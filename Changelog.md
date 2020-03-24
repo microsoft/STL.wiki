@@ -103,11 +103,11 @@
   - Removed comment now that `to_address()` is now totally `constexpr`. [#568](https://github.com/microsoft/STL/pull/568)
   - Consistently use `__cpp_lib_byte` to detect whether `std::byte` is available. [#577](https://github.com/microsoft/STL/pull/577)
   - Replaced `_STATIC_UNLESS_PURE` with `static`. (This was a macro workaround for a compiler bug that was fixed.) [#584](https://github.com/microsoft/STL/pull/584)
-- [X] Infrastructure Improvements:
-  - Updated build compiler to VS16.6 Preview 1
-  - Updated to CMake to v3.16.5
-  - Updated Ninja to v1.10.0
-  - Updated Python to v3.8.2
+- [X] Infrastructure improvements:
+  - Updated build compiler to VS 2019 16.6 Preview 1.
+  - Updated CMake to 3.16.5.
+  - Updated Ninja to 1.10.0.
+  - Updated Python to 3.8.2.
 
 # Future
 - [ ] `std` test suite running in PRs.
