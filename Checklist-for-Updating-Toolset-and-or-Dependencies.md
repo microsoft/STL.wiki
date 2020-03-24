@@ -1,8 +1,8 @@
-* Check for new versions of each of the components listed near the top of `azure-devops/provision-agent.ps1` (except for LLVM, which should be locked to the version required in `<yvals_core.h>`).
-* Edit that file to point to the new dependency versions, and update `README.md`.
-* Test that the updated `azure-devops/provision-agent.ps1` correctly sets up all the new dependencies in a temporary Windows Server 2019 VM.
-* Disable the other agents in Azure Pipelines and manually queue a build of `master` such that the temporary VM is used to build. This ensures that the new dependencies don't break the build.
-* Create a pull request with the updated `README.md` and `azure-devops/provision-agent.ps1`, and merge that into `master`.
-* Delete all the agents from Azure Pipelines on https://dev.azure.com/vclibs/STL/_settings/agentqueues?queueId=19&view=agents
-* Recycle all the VMs in the virtual machine scale set "MSVCSTL-BUILD". They will automatically pick up the updated `provision-agent.ps1` and the new VMs will have updated dependencies installed.
-* Create a pull request that updates the `vcpkg` submodule and merge that to `master`.
+1. Create a new branch in your own fork.
+2. Edit `$/azure-devops/create-new-agent-image.ps1` and `$/azure-devops/provision-image.ps1` to make the changes/updates you want to make. Most changes will be merely updating version numbers which happens in `provision-image.ps1`.
+3. If you have not before, follow the instructions at https://docs.microsoft.com/en-us/powershell/azure/install-az-ps?view=azps-3.6.1 to install the Azure PowerShell tools. (This only needs to be done once per machine.)
+4. Run `$/azure-devops/create-new-agent-image.ps1`.
+5. On https://dev.azure.com/vclibs/STL/_settings/agentqueues, add a new Azure virtual machine scale set pool pointing to the scale set generated in the previous step. Name the pool the same name as the generated resource group to make them easy to find. Choose 1 standby machine with a maximum of 6 so as to not exceed our 100 core quota.
+6. Update `$/azure-devops/run-build.yml` to point to the new pool.
+7. Create/update a PR from your branch to Microsoft/STL master. If there are substantial code review changes, delete the created pool from https://dev.azure.com/vclibs/_settings/agentpools, delete the resource group from the Azure portal, make the code review requested changes, and restart from step 4.
+8. After your PR merges, delete the old unused pool from https://dev.azure.com/vclibs/_settings/agentpools, and the previous resource group from the Azure portal.
