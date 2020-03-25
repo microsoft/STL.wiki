@@ -27,6 +27,13 @@
   - P1612R1 [#305](https://github.com/microsoft/STL/pull/305) Relocating `endian` To `<bit>`
   - P1690R1 [#341](https://github.com/microsoft/STL/pull/341) Refining Heterogeneous Lookup For Unordered Containers
   - P1902R1 [#353](https://github.com/microsoft/STL/pull/353) Missing Feature-Test Macros 2017-2019
+- [X] Fixed bugs:
+  - Restored `swap(unique_ptr&, unique_ptr&)` which was mistakenly removed. [#170](https://github.com/microsoft/STL/pull/170)
+  - When erasing an empty range in a `vector`, avoided self-move-assigning all elements. [#228](https://github.com/microsoft/STL/pull/228)
+- [X] Improved performance:
+  - Fixed a codegen size regression in `atomic<integral>` and `atomic<pointer>`. [#227](https://github.com/microsoft/STL/pull/227)
+- [X] Code cleanups:
+  - Removed unnecessary `public` keywords in `struct` inheritance. [#219](https://github.com/microsoft/STL/pull/219)
 
 # Shipped in VS 2019 16.6
 - [X] Deprecate `std::rel_ops`. [#402](https://github.com/microsoft/STL/pull/402)
