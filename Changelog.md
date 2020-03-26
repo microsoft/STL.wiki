@@ -105,6 +105,7 @@
   - Removed layers of calls to helpers and `std::forward` in `std::invoke`. [#585](https://github.com/microsoft/STL/pull/585)
 - [X] Improved throughput:
   - `<array>` no longer includes `<algorithm>`, `<iterator>`, and `<tuple>`; this is a source-breaking change for projects that weren't strict about including what they use. [#482](https://github.com/microsoft/STL/pull/482)
+  - Reworked the machinery for the `is_invocable` family of type traits, improving throughput. [#408](https://github.com/microsoft/STL/pull/408)
 - [X] Code cleanups:
   - Consistently use empty braces to construct tags like `_Meow{}`. [#497](https://github.com/microsoft/STL/pull/497)
   - Avoid declaring multiple variables on a single line. [#550](https://github.com/microsoft/STL/pull/550)
