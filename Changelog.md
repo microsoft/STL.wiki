@@ -123,6 +123,9 @@
   - Updated CMake to 3.16.5.
   - Updated Ninja to 1.10.0.
   - Updated Python to 3.8.2.
+  - Introduced CI testing using `lit`. [#520](https://github.com/microsoft/STL/pull/520)
+    - Fully ported `libcxx` testsuite.
+    - Partially ported `std` testsuite.
 - [X] Updated `_MSVC_STL_UPDATE`. [#637](https://github.com/microsoft/STL/pull/637)
 
 # Future
