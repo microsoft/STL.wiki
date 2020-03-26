@@ -34,6 +34,7 @@
   - Fixed a codegen size regression in `atomic<integral>` and `atomic<pointer>`. [#227](https://github.com/microsoft/STL/pull/227)
 - [X] Code cleanups:
   - Removed unnecessary `public` keywords in `struct` inheritance. [#219](https://github.com/microsoft/STL/pull/219)
+- [X] Updated `_MSVC_STL_UPDATE`. [#253](https://github.com/microsoft/STL/pull/253) [#358](https://github.com/microsoft/STL/pull/358)
 
 # Shipped in VS 2019 16.6
 - [X] Deprecate `std::rel_ops`. [#402](https://github.com/microsoft/STL/pull/402)
@@ -71,6 +72,7 @@
 - [X] Code cleanups:
   - `src/syserror.cpp` now uses range-for and `static_cast`. [#481](https://github.com/microsoft/STL/pull/481)
   - Changed macro constants to `constexpr` variables. [#487](https://github.com/microsoft/STL/pull/487)
+- [X] Updated `_MSVC_STL_UPDATE`. [#429](https://github.com/microsoft/STL/pull/429) [#486](https://github.com/microsoft/STL/pull/486)
 
 # Shipped in VS 2019 16.7
 - [X] Merged C++20 features:
@@ -119,6 +121,7 @@
   - Updated CMake to 3.16.5.
   - Updated Ninja to 1.10.0.
   - Updated Python to 3.8.2.
+- [X] Updated `_MSVC_STL_UPDATE`. [#637](https://github.com/microsoft/STL/pull/637)
 
 # Future
 - [ ] `std` test suite running in PRs.
