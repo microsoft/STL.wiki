@@ -46,6 +46,7 @@
   - P0619R4 [#380](https://github.com/microsoft/STL/pull/380) Removing C++17-Deprecated Features In C++20
   - P0879R0 [#425](https://github.com/microsoft/STL/pull/425) `constexpr` For Swapping Functions
   - P0883R2 [#390](https://github.com/microsoft/STL/pull/390) Fixing Atomic Initialization
+  - P0935R0 [#415](https://github.com/microsoft/STL/pull/415) Eradicating Unnecessarily Explicit Default Constructors
   - P1006R1 [#397](https://github.com/microsoft/STL/pull/397) `constexpr` For `pointer_traits<T*>::pointer_to()`
   - P1165R1 [#467](https://github.com/microsoft/STL/pull/467) Consistently Propagating Stateful Allocators In `basic_string`'s `operator+()`
   - P1423R3 [#470](https://github.com/microsoft/STL/pull/470) `char8_t` Backward Compatibility Remediation
