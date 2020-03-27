@@ -1,11 +1,11 @@
 # Shipped in VS 2019 16.5
-- [X] Announce this repo at [CppCon 2019](https://cppcon.org/).
-- [X] Add initial documentation: readme, license, and roadmap.
-- [X] Add initial CMake build scripts for Desktop-only msvcp.
-- [X] Investigate continuous integration options, like GitHub Actions or Azure Pipelines. (Chose Azure Pipelines.)
-- [X] Builds running in PRs.
-- [X] Investigate test harness solutions, either building our own to more closely match the internal system in a reasonable way, or using libcxx's `lit`. (Chose to build our own.)
-- [X] Begin auditing test case source files from the `devcrt` and `tr1` test suites.
+- [X] Announced this repo at [CppCon 2019](https://cppcon.org/).
+- [X] Added initial documentation: readme, license, and roadmap.
+- [X] Added initial CMake build scripts for Desktop-only msvcp.
+- [X] Investigated continuous integration options, like GitHub Actions or Azure Pipelines. (Chose Azure Pipelines.)
+- [X] Automated builds running in PRs.
+- [X] Investigated test harness solutions, either building our own to more closely match the internal system in a reasonable way, or using libcxx's `lit`. (Chose to use `lit`.)
+- [X] Began auditing test case source files from the `std` and `tr1` test suites.
 - [X] Implemented [Custom Autolinks](https://github.com/microsoft/STL/wiki/Custom-Autolinks) in this repo.
 - [X] [WG21 Belfast Meeting](https://wg21.link/n4814).
 - [X] Merged C++20 features:
@@ -34,10 +34,11 @@
   - Fixed a codegen size regression in `atomic<integral>` and `atomic<pointer>`. [#227](https://github.com/microsoft/STL/pull/227)
 - [X] Code cleanups:
   - Removed unnecessary `public` keywords in `struct` inheritance. [#219](https://github.com/microsoft/STL/pull/219)
+  - Used `iter[idx]` for clarity in `<algorithm>`. [#289](https://github.com/microsoft/STL/pull/289) (Note that this was reverted in VS 2019 16.6 by [#464](https://github.com/microsoft/STL/pull/464).)
 - [X] Updated `_MSVC_STL_UPDATE`. [#253](https://github.com/microsoft/STL/pull/253) [#358](https://github.com/microsoft/STL/pull/358)
 
 # Shipped in VS 2019 16.6
-- [X] Deprecate `std::rel_ops`. [#402](https://github.com/microsoft/STL/pull/402)
+- [X] Deprecated `std::rel_ops`. [#402](https://github.com/microsoft/STL/pull/402)
 - [X] [WG21 Prague Meeting](https://wg21.link/n4817).
 - [X] Merged C++20 features:
   - P0122R7 [#142](https://github.com/microsoft/STL/pull/142) `<span>`
@@ -68,17 +69,20 @@
   - `tests/tr1` [#485](https://github.com/microsoft/STL/pull/485)
 - [X] Fixed bugs:
   - `complex` `acos()`, `acosh()`, and `asinh()` now return correct results. [#401](https://github.com/microsoft/STL/pull/401)
-  - Fixed `std::filesystem::remove` on ReFS. [#407](https://github.com/microsoft/STL/pull/407)
+  - `complex` `pow()` is now overloaded correctly. [#383](https://github.com/microsoft/STL/pull/383)
+  - Fixed `std::filesystem::remove()` on ReFS. [#407](https://github.com/microsoft/STL/pull/407)
+  - Avoided using `iter[idx]` in all algorithms, because it's problematic with some unusual but Standard-conforming iterators. [#464](https://github.com/microsoft/STL/pull/464)
+  - `<system_error>` now maps `ERROR_BROKEN_PIPE` to `errc::broken_pipe`. [#406](https://github.com/microsoft/STL/pull/406)
 - [X] Improved performance:
   - Significantly improved performance of `string + null terminated` and `null terminated + string` `operator+` overloads in `<string>`. [#467](https://github.com/microsoft/STL/pull/467)
   - Reduced memory consumption of `system_category().message()`. [#457](https://github.com/microsoft/STL/pull/457)
-  - Optimized `is_permutation` and `operator==` for unordered multi-containers. [#423](https://github.com/microsoft/STL/pull/423)
+  - Optimized `is_permutation()` and `operator==` for unordered multi-containers. [#423](https://github.com/microsoft/STL/pull/423)
 - [X] Improved throughput:
   - Significantly improved compile times for `<iterator>` and `<array>`. Note that this is a source-breaking change for user code that expected STL headers to include other headers in certain ways. [#355](https://github.com/microsoft/STL/pull/355)
 - [X] Code cleanups:
   - `src/syserror.cpp` now uses range-for and `static_cast`. [#481](https://github.com/microsoft/STL/pull/481)
   - Changed macro constants to `constexpr` variables. [#487](https://github.com/microsoft/STL/pull/487)
-  - Cleaned up the implementation of `sort`. [#449](https://github.com/microsoft/STL/pull/449)
+  - Cleaned up the implementation of `sort()`. [#449](https://github.com/microsoft/STL/pull/449)
 - [X] Updated `_MSVC_STL_UPDATE`. [#429](https://github.com/microsoft/STL/pull/429) [#486](https://github.com/microsoft/STL/pull/486)
 
 # Shipped in VS 2019 16.7
@@ -104,7 +108,7 @@
 - [X] Fixed bugs:
   - `operator/` and `operator%` for `chrono::duration` now properly SFINAE away when `common_type_t<Rep1, Rep2>` can't be formed. [#573](https://github.com/microsoft/STL/pull/573)
   - `<filesystem>` `directory_iterator` now properly handles `"."` and `".."` on network drives. [#494](https://github.com/microsoft/STL/pull/494)
-  - `<filesystem>` `space` no longer requires read permissions for every directory along the path in some cases, and resolves symbolic links. [#552](https://github.com/microsoft/STL/pull/552)
+  - `<filesystem>` `space()` no longer requires read permissions for every directory along the path in some cases, and resolves symbolic links. [#552](https://github.com/microsoft/STL/pull/552)
   - `<filesystem>` now considers `ERROR_BAD_NETPATH` as a "file does not exist" condition. [#616](https://github.com/microsoft/STL/pull/616)
   - `filesystem::path::path(const Source&)` is now properly removed from overload resolution when `Source` is a non-iterator with member `value_type` even in C++20 mode. [#631](https://github.com/microsoft/STL/pull/631)
   - The CMake release build now correctly uses the compiler flags in `VCLIBS_RELEASE_OPTIONS`. [#608](https://github.com/microsoft/STL/pull/610)
@@ -114,7 +118,7 @@
   - Strengthened `noexcept` for `array` iterators, also improving the behavior of `span` construction from `array` iterators. [#627](https://github.com/microsoft/STL/pull/627)
 - [X] Improved performance:
   - Massively improved the performance of `<system_error>` by avoiding the need for synchronization when constructing error categories. [#529](https://github.com/microsoft/STL/pull/529)
-  - Removed layers of calls to helpers and `std::forward` in `std::invoke`. [#585](https://github.com/microsoft/STL/pull/585)
+  - Removed layers of calls to helpers and `forward()` in `invoke()`. [#585](https://github.com/microsoft/STL/pull/585)
 - [X] Improved throughput:
   - `<array>` no longer includes `<algorithm>`, `<iterator>`, and `<tuple>`; this is a source-breaking change for projects that weren't strict about including what they use. [#482](https://github.com/microsoft/STL/pull/482)
   - Reworked the machinery for the `is_invocable` family of type traits, improving throughput. [#408](https://github.com/microsoft/STL/pull/408)
