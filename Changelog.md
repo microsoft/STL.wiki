@@ -63,16 +63,22 @@
   - LWG-3335 [#514](https://github.com/microsoft/STL/pull/514) Addition of `range_size_t` to `<ranges>`
   - LWG-3379 [#565](https://github.com/microsoft/STL/pull/565) "`safe`" in several library names is misleading
 - [X] Added test suites (not yet running):
-  - `tests/tr1` [#485](https://github.com/microsoft/STL/pull/485)
+  - `tests/libcxx` [#394](https://github.com/microsoft/STL/pull/394)
   - `tests/std` [#498](https://github.com/microsoft/STL/pull/498)
+  - `tests/tr1` [#485](https://github.com/microsoft/STL/pull/485)
 - [X] Fixed bugs:
   - `complex` `acos()`, `acosh()`, and `asinh()` now return correct results. [#401](https://github.com/microsoft/STL/pull/401)
+  - Fixed `std::filesystem::remove` on ReFS. [#407](https://github.com/microsoft/STL/pull/407)
 - [X] Improved performance:
   - Significantly improved performance of `string + null terminated` and `null terminated + string` `operator+` overloads in `<string>`. [#467](https://github.com/microsoft/STL/pull/467)
   - Reduced memory consumption of `system_category().message()`. [#457](https://github.com/microsoft/STL/pull/457)
+  - Optimized `is_permutation` and `operator==` for unordered multi-containers. [#423](https://github.com/microsoft/STL/pull/423)
+- [X] Improved throughput:
+  - Significantly improved compile times for `<iterator>` and `<array>`. Note that this is a source-breaking change for user code that expected STL headers to include other headers in certain ways. [#355](https://github.com/microsoft/STL/pull/355)
 - [X] Code cleanups:
   - `src/syserror.cpp` now uses range-for and `static_cast`. [#481](https://github.com/microsoft/STL/pull/481)
   - Changed macro constants to `constexpr` variables. [#487](https://github.com/microsoft/STL/pull/487)
+  - Cleaned up the implementation of `sort`. [#449](https://github.com/microsoft/STL/pull/449)
 - [X] Updated `_MSVC_STL_UPDATE`. [#429](https://github.com/microsoft/STL/pull/429) [#486](https://github.com/microsoft/STL/pull/486)
 
 # Shipped in VS 2019 16.7
