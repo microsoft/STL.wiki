@@ -1,5 +1,5 @@
 1. Create a new branch in your own fork.
-2. Edit `$/azure-devops/create-new-agent-image.ps1` and `$/azure-devops/provision-image.ps1` to make the changes/updates you want to make. Most changes will be merely updating version numbers which happens in `provision-image.ps1`.
+2. Edit `$/azure-devops/create-new-agent-image.ps1` and `$/azure-devops/provision-image.ps1` to make the changes/updates you want to make. Most changes will be merely updating version numbers which happens in `provision-image.ps1`. Ensure dependent tools like CMake and LLVM match those shipping with the equivalently supported Visual Studio release.
 3. If you have not before, follow the instructions at https://docs.microsoft.com/en-us/powershell/azure/install-az-ps?view=azps-3.6.1 to install the Azure PowerShell tools. (This only needs to be done once per machine.)
 4. Run `$/azure-devops/create-new-agent-image.ps1`.
 5. On https://dev.azure.com/vclibs/STL/_settings/agentqueues, add a new Azure virtual machine scale set pool pointing to the scale set generated in the previous step. Name the pool the same name as the generated resource group to make them easy to find. Choose 1 standby machine with a maximum of 6 so as to not exceed our 100 core quota.
