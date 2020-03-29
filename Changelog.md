@@ -130,8 +130,9 @@
   - Replaced `_STATIC_UNLESS_PURE` with `static`. (This was a macro workaround for a compiler bug that was fixed.) [#584](https://github.com/microsoft/STL/pull/584)
   - Removed `#if 1` `#endif` pair after [LWG-3150](https://cplusplus.github.io/LWG/issue3150) was accepted. [#638](https://github.com/microsoft/STL/pull/638)
 - [X] Infrastructure improvements:
-  - Updated dependencies. [#620](https://github.com/microsoft/STL/pull/620)
-    - Updated build compiler to VS 2019 16.6 Preview 1.
+  - Updated dependencies. [#620](https://github.com/microsoft/STL/pull/620), [#645](https://github.com/microsoft/STL/pull/645)
+    - Updated build compiler to VS 2019 16.6 Preview 2.
+    - Updated Clang to 10.0.0.
     - Updated CMake to 3.16.5.
     - Updated Ninja to 1.10.0.
     - Updated Python to 3.8.2.
