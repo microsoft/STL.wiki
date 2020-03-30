@@ -139,9 +139,9 @@
   - Introduced CI testing using `lit`. [#520](https://github.com/microsoft/STL/pull/520)
     - Fully ported `libcxx` testsuite.
     - Partially ported `std` testsuite.
+    - Partially ported `tr1` testsuite.
 - [X] Updated `_MSVC_STL_UPDATE`. [#637](https://github.com/microsoft/STL/pull/637)
 
 # Future
-- [ ] `tr1` test suite running in PRs.
 - [ ] Bring remaining build system components online so that we can shut down the old internal build system.
 - [ ] Enable automatic ingestion of GitHub changes into Visual Studio.
