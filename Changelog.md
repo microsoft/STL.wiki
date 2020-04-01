@@ -27,6 +27,7 @@
   - P1612R1 [#305](https://github.com/microsoft/STL/pull/305) Relocating `endian` To `<bit>`
   - P1690R1 [#341](https://github.com/microsoft/STL/pull/341) Refining Heterogeneous Lookup For Unordered Containers
   - P1902R1 [#353](https://github.com/microsoft/STL/pull/353) Missing Feature-Test Macros 2017-2019
+  - P1959R0 [#381](https://github.com/microsoft/STL/pull/381) Removing weak_equality And strong_equality
 - [X] Fixed bugs:
   - Restored `swap(unique_ptr&, unique_ptr&)` which was mistakenly removed. [#170](https://github.com/microsoft/STL/pull/170)
   - When erasing an empty range in a `vector`, avoided self-move-assigning all elements. [#228](https://github.com/microsoft/STL/pull/228)
