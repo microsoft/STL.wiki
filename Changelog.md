@@ -144,6 +144,7 @@
     - Partially ported `std` testsuite.
     - Partially ported `tr1` testsuite. [#652](https://github.com/microsoft/STL/pull/652)
     - Added testing instructions to the README. [#647](https://github.com/microsoft/STL/pull/647)
+  - Updated the pull request template to reflect that testing is now online [#644](https://github.com/microsoft/STL/pull/644)
 - [X] Updated `_MSVC_STL_UPDATE`. [#637](https://github.com/microsoft/STL/pull/637)
 
 # Future
