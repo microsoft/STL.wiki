@@ -133,7 +133,6 @@
   - Replaced `_STATIC_UNLESS_PURE` with `static`. (This was a macro workaround for a compiler bug that was fixed.) [#584](https://github.com/microsoft/STL/pull/584)
   - Removed `#if 1` `#endif` pair after [LWG-3150](https://cplusplus.github.io/LWG/issue3150) was accepted. [#638](https://github.com/microsoft/STL/pull/638)
   - Removed comments after [LWG-3201](https://cplusplus.github.io/LWG/issue3201) was accepted. [#640](https://github.com/microsoft/STL/pull/640)
-  - Changed non-Standard `__pragma` to Standard `_Pragma`. [#662](https://github.com/microsoft/STL/pull/662)
 - [X] Infrastructure improvements:
   - Updated dependencies. [#620](https://github.com/microsoft/STL/pull/620), [#645](https://github.com/microsoft/STL/pull/645)
     - Updated build compiler to VS 2019 16.6 Preview 2.
