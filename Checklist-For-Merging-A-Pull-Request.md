@@ -1,5 +1,6 @@
 # Always
 
+* Merge GitHub and MSVC PRs at the same time, after both of their tests have passed.
 * Proofread the commit message.
   * The title should be clear, i.e. suitable for scanning in `git log`, `gitk`, etc.
   * The body can be empty (i.e. the PR number records what happened and why), or it can contain a small or large amount of additional information. However, it shouldn't be a messy concatenation of commit messages during development (e.g. "fixed typo", "code review feedback", etc.).
