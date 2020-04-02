@@ -132,6 +132,7 @@
   - Consistently use `__cpp_lib_byte` to detect whether `std::byte` is available. [#577](https://github.com/microsoft/STL/pull/577)
   - Replaced `_STATIC_UNLESS_PURE` with `static`. (This was a macro workaround for a compiler bug that was fixed.) [#584](https://github.com/microsoft/STL/pull/584)
   - Removed `#if 1` `#endif` pair after [LWG-3150](https://cplusplus.github.io/LWG/issue3150) was accepted. [#638](https://github.com/microsoft/STL/pull/638)
+  - Removed comments after [LWG-3201](https://cplusplus.github.io/LWG/issue3201) was accepted. [#640](https://github.com/microsoft/STL/pull/640)
 - [X] Infrastructure improvements:
   - Updated dependencies. [#620](https://github.com/microsoft/STL/pull/620), [#645](https://github.com/microsoft/STL/pull/645)
     - Updated build compiler to VS 2019 16.6 Preview 2.
@@ -144,7 +145,9 @@
     - Partially ported `std` testsuite.
     - Partially ported `tr1` testsuite. [#652](https://github.com/microsoft/STL/pull/652)
     - Added testing instructions to the README. [#647](https://github.com/microsoft/STL/pull/647)
-  - Updated the pull request template to reflect that testing is now online [#644](https://github.com/microsoft/STL/pull/644)
+  - Updated the pull request template to reflect that testing is now online. [#644](https://github.com/microsoft/STL/pull/644)
+  - `VCLIBS_SUFFIX` is now a CMake cache variable. [#649](https://github.com/microsoft/STL/pull/649)
+  - Used `constexpr is_sorted()` in `validate.cpp`. [#650](https://github.com/microsoft/STL/pull/650)
 - [X] Updated `_MSVC_STL_UPDATE`. [#637](https://github.com/microsoft/STL/pull/637)
 
 # Future
