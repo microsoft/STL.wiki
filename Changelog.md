@@ -89,6 +89,7 @@
 # Shipped in VS 2019 16.7
 - [X] Merged C++20 features:
   - P0476R2 [#583](https://github.com/microsoft/STL/pull/583) `<bit>` `bit_cast`
+  - P0674R1 [#309](https://github.com/microsoft/STL/pull/309) `make_shared()` For Arrays
   - P0722R3 [#692](https://github.com/microsoft/STL/pull/692) Efficient Sized `delete` For Variable Sized Classes (library support types)
   - P1023R0 [#599](https://github.com/microsoft/STL/pull/599) `constexpr` For `std::array` Comparisons
   - P1115R3 [#566](https://github.com/microsoft/STL/pull/566) `erase()`/`erase_if()` Return `size_type`
