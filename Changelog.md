@@ -12,9 +12,12 @@
   - P0325R4 [#135](https://github.com/microsoft/STL/pull/135) `to_array()`
   - P0340R3 [#284](https://github.com/microsoft/STL/pull/284) SFINAE-Friendly `underlying_type`
   - P0356R5 [#158](https://github.com/microsoft/STL/pull/158) `bind_front()`
+    - P1651R0 `bind_front()` Should Not Unwrap `reference_wrapper`
+    - LWG-3184 Inconsistencies in `bind_front` wording
   - P0439R0 [#124](https://github.com/microsoft/STL/pull/124) `enum class memory_order`
   - P0553R4 [#310](https://github.com/microsoft/STL/pull/310) `<bit>` Rotating And Counting Functions
   - P0556R3 [#310](https://github.com/microsoft/STL/pull/310) `<bit>` `ispow2()`, `ceil2()`, `floor2()`, ~~`log2p1()`~~ `bit_length()`
+    - P1355R2 Narrow Contract For `ceil2()`
   - P0595R2 [#353](https://github.com/microsoft/STL/pull/353) `is_constant_evaluated()`
   - P0631R8 [#261](https://github.com/microsoft/STL/pull/261) `<numbers>` Math Constants
   - P0655R1 [#201](https://github.com/microsoft/STL/pull/201) `visit<R>()`
@@ -27,7 +30,7 @@
   - P1612R1 [#305](https://github.com/microsoft/STL/pull/305) Relocating `endian` To `<bit>`
   - P1690R1 [#341](https://github.com/microsoft/STL/pull/341) Refining Heterogeneous Lookup For Unordered Containers
   - P1902R1 [#353](https://github.com/microsoft/STL/pull/353) Missing Feature-Test Macros 2017-2019
-  - P1959R0 [#381](https://github.com/microsoft/STL/pull/381) Removing weak_equality And strong_equality
+  - P1959R0 [#381](https://github.com/microsoft/STL/pull/381) Removing `weak_equality` And `strong_equality`
 - [X] Fixed bugs:
   - Restored `swap(unique_ptr&, unique_ptr&)` which was mistakenly removed. [#170](https://github.com/microsoft/STL/pull/170)
   - When erasing an empty range in a `vector`, avoided self-move-assigning all elements. [#228](https://github.com/microsoft/STL/pull/228)
@@ -43,7 +46,20 @@
 - [X] [WG21 Prague Meeting](https://wg21.link/n4817).
 - [X] Merged C++20 features:
   - P0122R7 [#142](https://github.com/microsoft/STL/pull/142) `<span>`
+    - P1024R3 Enhancing `span` Usability
+    - P1085R2 Removing `span` Comparisons
+    - P1227R2 Unsigned `span::size()`
+    - P1394R4 Range Constructor For `span`
+    - P1872R0 `span` Should Have `size_type`, Not `index_type`
+    - LWG-3101 `span`'s `Container` constructors need another constraint
+    - LWG-3102 Clarify `span` `iterator` and `const_iterator` behavior
+    - LWG-3103 Errors in taking subview of `span` should be ill-formed where possible
+    - LWG-3144 `span` does not have a `const_pointer` typedef
+    - LWG-3198 Bad constraint on `std::span::span()`
+    - LWG-3274 Missing feature test macro for `<span>`
+    - LWG-3369 `span`'s deduction-guide for built-in arrays doesn't work
   - P0202R3 [#425](https://github.com/microsoft/STL/pull/425) `constexpr` For `<algorithm>` And `exchange()`
+    - LWG-3256 Feature testing macro for `constexpr` algorithms
   - P0357R3 [#393](https://github.com/microsoft/STL/pull/393) Supporting Incomplete Types In `reference_wrapper`
   - P0619R4 [#380](https://github.com/microsoft/STL/pull/380) Removing C++17-Deprecated Features In C++20
   - P0879R0 [#425](https://github.com/microsoft/STL/pull/425) `constexpr` For Swapping Functions
@@ -90,6 +106,8 @@
 - [X] Merged C++20 features:
   - P0476R2 [#583](https://github.com/microsoft/STL/pull/583) `<bit>` `bit_cast`
   - P0674R1 [#309](https://github.com/microsoft/STL/pull/309) `make_shared()` For Arrays
+    - LWG-3005 Destruction order of arrays by `make_shared`/`allocate_shared` only recommended?
+    - LWG-3007 `allocate_shared` should rebind allocator to cv-unqualified `value_type` for construction
   - P0722R3 [#692](https://github.com/microsoft/STL/pull/692) Efficient Sized `delete` For Variable Sized Classes (library support types)
   - P1023R0 [#599](https://github.com/microsoft/STL/pull/599) `constexpr` For `std::array` Comparisons
   - P1115R3 [#566](https://github.com/microsoft/STL/pull/566) `erase()`/`erase_if()` Return `size_type`
