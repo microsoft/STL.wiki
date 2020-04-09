@@ -170,7 +170,3 @@
   * `VCLIBS_SUFFIX` is now a CMake cache variable. [#649](https://github.com/microsoft/STL/pull/649)
   * Used `constexpr is_sorted()` in `validate.cpp`. [#650](https://github.com/microsoft/STL/pull/650)
 - Updated `_MSVC_STL_UPDATE`. [#637](https://github.com/microsoft/STL/pull/637) [#676](https://github.com/microsoft/STL/pull/676)
-
-# Future
-- [ ] Bring remaining build system components online so that we can shut down the old internal build system.
-- [ ] Enable automatic ingestion of GitHub changes into Visual Studio.
