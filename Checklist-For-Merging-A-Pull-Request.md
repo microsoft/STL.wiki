@@ -12,6 +12,12 @@
 
 * In addition to closing the issue, tag it as `fixed` (and remove `work in progress` if that was present). Leave the other tags unchanged. We use `fixed` to mark issues that were solved via commits, as opposed to being `resolved` without a commit.
 * Update the wiki's [Changelog](https://github.com/microsoft/STL/wiki/Changelog).
+  * If a primary feature was implemented simultaneously with patch papers and/or LWG issue resolutions, list them as sub-bullets. The patch papers and LWG issues should have been mentioned in the GitHub issue for the primary feature; you can copy and modify the Markdown there. For example, after closing issue [#13](https://github.com/microsoft/STL/issues/13), take its Markdown to record:
+
+> - Merged C++20 features:
+>   * P0356R5 [#158](https://github.com/microsoft/STL/pull/158) `bind_front()`
+>     + P1651R0 `bind_front()` Should Not Unwrap `reference_wrapper`
+>     + LWG-3184 Inconsistencies in `bind_front` wording
 
 # When Adding Features (Or LWG Issues)
 
