@@ -1,175 +1,175 @@
 # Shipped in VS 2019 16.5
-- [X] Announced this repo at [CppCon 2019](https://cppcon.org/).
-- [X] Added initial documentation: readme, license, and roadmap.
-- [X] Added initial CMake build scripts for Desktop-only msvcp.
-- [X] Investigated continuous integration options, like GitHub Actions or Azure Pipelines. (Chose Azure Pipelines.)
-- [X] Automated builds running in PRs.
-- [X] Investigated test harness solutions, either building our own to more closely match the internal system in a reasonable way, or using libcxx's `lit`. (Chose to use `lit`.)
-- [X] Began auditing test case source files from the `std` and `tr1` test suites.
-- [X] Implemented [Custom Autolinks](https://github.com/microsoft/STL/wiki/Custom-Autolinks) in this repo.
-- [X] [WG21 Belfast Meeting](https://wg21.link/n4814).
-- [X] Merged C++20 features:
-  - P0325R4 [#135](https://github.com/microsoft/STL/pull/135) `to_array()`
-  - P0340R3 [#284](https://github.com/microsoft/STL/pull/284) SFINAE-Friendly `underlying_type`
-  - P0356R5 [#158](https://github.com/microsoft/STL/pull/158) `bind_front()`
-    - P1651R0 `bind_front()` Should Not Unwrap `reference_wrapper`
-    - LWG-3184 Inconsistencies in `bind_front` wording
-  - P0439R0 [#124](https://github.com/microsoft/STL/pull/124) `enum class memory_order`
-  - P0553R4 [#310](https://github.com/microsoft/STL/pull/310) `<bit>` Rotating And Counting Functions
-  - P0556R3 [#310](https://github.com/microsoft/STL/pull/310) `<bit>` `ispow2()`, `ceil2()`, `floor2()`, ~~`log2p1()`~~ `bit_length()`
-    - P1355R2 Narrow Contract For `ceil2()`
-  - P0595R2 [#353](https://github.com/microsoft/STL/pull/353) `is_constant_evaluated()`
-  - P0631R8 [#261](https://github.com/microsoft/STL/pull/261) `<numbers>` Math Constants
-  - P0655R1 [#201](https://github.com/microsoft/STL/pull/201) `visit<R>()`
-  - P0738R2 [#246](https://github.com/microsoft/STL/pull/246) `istream_iterator` Cleanup
-  - P0767R1 [#179](https://github.com/microsoft/STL/pull/179) Deprecating `is_pod`
-  - P0966R1 [#176](https://github.com/microsoft/STL/pull/176) `string::reserve()` Should Not Shrink
-  - P1209R0 [#236](https://github.com/microsoft/STL/pull/236) `erase_if()`, `erase()`
-  - P1227R2 [#130](https://github.com/microsoft/STL/pull/130) Signed `std::ssize()`
-  - P1357R1 [#127](https://github.com/microsoft/STL/pull/127) `is_bounded_array`, `is_unbounded_array`
-  - P1612R1 [#305](https://github.com/microsoft/STL/pull/305) Relocating `endian` To `<bit>`
-  - P1690R1 [#341](https://github.com/microsoft/STL/pull/341) Refining Heterogeneous Lookup For Unordered Containers
-  - P1902R1 [#353](https://github.com/microsoft/STL/pull/353) Missing Feature-Test Macros 2017-2019
-  - P1959R0 [#381](https://github.com/microsoft/STL/pull/381) Removing `weak_equality` And `strong_equality`
-- [X] Fixed bugs:
-  - Restored `swap(unique_ptr&, unique_ptr&)` which was mistakenly removed. [#170](https://github.com/microsoft/STL/pull/170)
-  - When erasing an empty range in a `vector`, avoided self-move-assigning all elements. [#228](https://github.com/microsoft/STL/pull/228)
-- [X] Improved performance:
-  - Fixed a codegen size regression in `atomic<integral>` and `atomic<pointer>`. [#227](https://github.com/microsoft/STL/pull/227)
-- [X] Code cleanups:
-  - Removed unnecessary `public` keywords in `struct` inheritance. [#219](https://github.com/microsoft/STL/pull/219)
-  - Used `iter[idx]` for clarity in `<algorithm>`. [#289](https://github.com/microsoft/STL/pull/289) (Note that this was reverted in VS 2019 16.6 by [#464](https://github.com/microsoft/STL/pull/464).)
-- [X] Updated `_MSVC_STL_UPDATE`. [#253](https://github.com/microsoft/STL/pull/253) [#358](https://github.com/microsoft/STL/pull/358)
+- Announced this repo at [CppCon 2019](https://cppcon.org/).
+- Added initial documentation: readme, license, and roadmap.
+- Added initial CMake build scripts for Desktop-only msvcp.
+- Investigated continuous integration options, like GitHub Actions or Azure Pipelines. (Chose Azure Pipelines.)
+- Automated builds running in PRs.
+- Investigated test harness solutions, either building our own to more closely match the internal system in a reasonable way, or using libcxx's `lit`. (Chose to use `lit`.)
+- Began auditing test case source files from the `std` and `tr1` test suites.
+- Implemented [Custom Autolinks](https://github.com/microsoft/STL/wiki/Custom-Autolinks) in this repo.
+- [WG21 Belfast Meeting](https://wg21.link/n4814).
+- Merged C++20 features:
+  * P0325R4 [#135](https://github.com/microsoft/STL/pull/135) `to_array()`
+  * P0340R3 [#284](https://github.com/microsoft/STL/pull/284) SFINAE-Friendly `underlying_type`
+  * P0356R5 [#158](https://github.com/microsoft/STL/pull/158) `bind_front()`
+    + P1651R0 `bind_front()` Should Not Unwrap `reference_wrapper`
+    + LWG-3184 Inconsistencies in `bind_front` wording
+  * P0439R0 [#124](https://github.com/microsoft/STL/pull/124) `enum class memory_order`
+  * P0553R4 [#310](https://github.com/microsoft/STL/pull/310) `<bit>` Rotating And Counting Functions
+  * P0556R3 [#310](https://github.com/microsoft/STL/pull/310) `<bit>` `ispow2()`, `ceil2()`, `floor2()`, ~~`log2p1()`~~ `bit_length()`
+    + P1355R2 Narrow Contract For `ceil2()`
+  * P0595R2 [#353](https://github.com/microsoft/STL/pull/353) `is_constant_evaluated()`
+  * P0631R8 [#261](https://github.com/microsoft/STL/pull/261) `<numbers>` Math Constants
+  * P0655R1 [#201](https://github.com/microsoft/STL/pull/201) `visit<R>()`
+  * P0738R2 [#246](https://github.com/microsoft/STL/pull/246) `istream_iterator` Cleanup
+  * P0767R1 [#179](https://github.com/microsoft/STL/pull/179) Deprecating `is_pod`
+  * P0966R1 [#176](https://github.com/microsoft/STL/pull/176) `string::reserve()` Should Not Shrink
+  * P1209R0 [#236](https://github.com/microsoft/STL/pull/236) `erase_if()`, `erase()`
+  * P1227R2 [#130](https://github.com/microsoft/STL/pull/130) Signed `std::ssize()`
+  * P1357R1 [#127](https://github.com/microsoft/STL/pull/127) `is_bounded_array`, `is_unbounded_array`
+  * P1612R1 [#305](https://github.com/microsoft/STL/pull/305) Relocating `endian` To `<bit>`
+  * P1690R1 [#341](https://github.com/microsoft/STL/pull/341) Refining Heterogeneous Lookup For Unordered Containers
+  * P1902R1 [#353](https://github.com/microsoft/STL/pull/353) Missing Feature-Test Macros 2017-2019
+  * P1959R0 [#381](https://github.com/microsoft/STL/pull/381) Removing `weak_equality` And `strong_equality`
+- Fixed bugs:
+  * Restored `swap(unique_ptr&, unique_ptr&)` which was mistakenly removed. [#170](https://github.com/microsoft/STL/pull/170)
+  * When erasing an empty range in a `vector`, avoided self-move-assigning all elements. [#228](https://github.com/microsoft/STL/pull/228)
+- Improved performance:
+  * Fixed a codegen size regression in `atomic<integral>` and `atomic<pointer>`. [#227](https://github.com/microsoft/STL/pull/227)
+- Code cleanups:
+  * Removed unnecessary `public` keywords in `struct` inheritance. [#219](https://github.com/microsoft/STL/pull/219)
+  * Used `iter[idx]` for clarity in `<algorithm>`. [#289](https://github.com/microsoft/STL/pull/289) (Note that this was reverted in VS 2019 16.6 by [#464](https://github.com/microsoft/STL/pull/464).)
+- Updated `_MSVC_STL_UPDATE`. [#253](https://github.com/microsoft/STL/pull/253) [#358](https://github.com/microsoft/STL/pull/358)
 
 # Shipped in VS 2019 16.6
-- [X] Deprecated `std::rel_ops`. [#402](https://github.com/microsoft/STL/pull/402)
-- [X] [WG21 Prague Meeting](https://wg21.link/n4817).
-- [X] Merged C++20 features:
-  - P0122R7 [#142](https://github.com/microsoft/STL/pull/142) `<span>`
-    - P1024R3 Enhancing `span` Usability
-    - P1085R2 Removing `span` Comparisons
-    - P1227R2 Unsigned `span::size()`
-    - P1394R4 Range Constructor For `span`
-    - P1872R0 `span` Should Have `size_type`, Not `index_type`
-    - LWG-3101 `span`'s `Container` constructors need another constraint
-    - LWG-3102 Clarify `span` `iterator` and `const_iterator` behavior
-    - LWG-3103 Errors in taking subview of `span` should be ill-formed where possible
-    - LWG-3144 `span` does not have a `const_pointer` typedef
-    - LWG-3198 Bad constraint on `std::span::span()`
-    - LWG-3274 Missing feature test macro for `<span>`
-    - LWG-3369 `span`'s deduction-guide for built-in arrays doesn't work
-  - P0202R3 [#425](https://github.com/microsoft/STL/pull/425) `constexpr` For `<algorithm>` And `exchange()`
-    - LWG-3256 Feature testing macro for `constexpr` algorithms
-  - P0357R3 [#393](https://github.com/microsoft/STL/pull/393) Supporting Incomplete Types In `reference_wrapper`
-  - P0619R4 [#380](https://github.com/microsoft/STL/pull/380) Removing C++17-Deprecated Features In C++20
-  - P0879R0 [#425](https://github.com/microsoft/STL/pull/425) `constexpr` For Swapping Functions
-  - P0883R2 [#390](https://github.com/microsoft/STL/pull/390) Fixing Atomic Initialization
-  - P0935R0 [#415](https://github.com/microsoft/STL/pull/415) Eradicating Unnecessarily Explicit Default Constructors
-  - P1006R1 [#397](https://github.com/microsoft/STL/pull/397) `constexpr` For `pointer_traits<T*>::pointer_to()`
-  - P1165R1 [#467](https://github.com/microsoft/STL/pull/467) Consistently Propagating Stateful Allocators In `basic_string`'s `operator+()`
-  - P1423R3 [#470](https://github.com/microsoft/STL/pull/470) `char8_t` Backward Compatibility Remediation
-  - P1645R1 [#399](https://github.com/microsoft/STL/pull/399) `constexpr` For `<numeric>` Algorithms
-  - P1964R2 [#565](https://github.com/microsoft/STL/pull/565) Replacing `boolean` With _`boolean-testable`_
-  - P2091R0 [#565](https://github.com/microsoft/STL/pull/565) Fixing Issues With Range Access CPOs
-  - P2102R0 [#565](https://github.com/microsoft/STL/pull/565) Making "Implicit Expression Variations" More Explicit
-- [X] Merged **partial** C++20 features:
-  - P0896R4 [#565](https://github.com/microsoft/STL/pull/565) Ranges; includes algorithms `ranges::all_of`, `ranges::any_of`, `ranges::copy`, `ranges::copy_if`, `ranges::copy_n`, `ranges::count`, `ranges::count_if`, `ranges::equal`, `ranges::find`, `ranges::find_if`, `ranges::find_if_not`, `ranges::for_each`, `ranges::for_each_n`, `ranges::mismatch`, and `ranges::none_of`.
-  - P0896R4 [#589](https://github.com/microsoft/STL/pull/589) more Ranges; includes changes to `std::back_insert_iterator`, `std::front_insert_iterator`, and `std::insert_iterator` necessary to model the Ranges iterator concepts.
-- [X] Merged LWG issue resolutions:
-  - LWG-3194 [#565](https://github.com/microsoft/STL/pull/565) `ConvertibleTo` prose does not match code
-  - LWG-3326 [#588](https://github.com/microsoft/STL/pull/588) `enable_view` has false positives
-  - LWG-3335 [#514](https://github.com/microsoft/STL/pull/514) Addition of `range_size_t` to `<ranges>`
-  - LWG-3379 [#565](https://github.com/microsoft/STL/pull/565) "`safe`" in several library names is misleading
-- [X] Added test suites (not yet running):
-  - `tests/libcxx` [#394](https://github.com/microsoft/STL/pull/394)
-  - `tests/std` [#498](https://github.com/microsoft/STL/pull/498)
-  - `tests/tr1` [#485](https://github.com/microsoft/STL/pull/485)
-- [X] Fixed bugs:
-  - `complex` `acos()`, `acosh()`, and `asinh()` now return correct results. [#401](https://github.com/microsoft/STL/pull/401)
-  - `complex` `pow()` is now overloaded correctly. [#383](https://github.com/microsoft/STL/pull/383)
-  - Fixed `std::filesystem::remove()` on ReFS. [#407](https://github.com/microsoft/STL/pull/407)
-  - Avoided using `iter[idx]` in all algorithms, because it's problematic with some unusual but Standard-conforming iterators. [#464](https://github.com/microsoft/STL/pull/464)
-  - `<system_error>` now maps `ERROR_BROKEN_PIPE` to `errc::broken_pipe`. [#406](https://github.com/microsoft/STL/pull/406)
-- [X] Improved performance:
-  - Significantly improved performance of `string + null terminated` and `null terminated + string` `operator+` overloads in `<string>`. [#467](https://github.com/microsoft/STL/pull/467)
-  - Reduced memory consumption of `system_category().message()`. [#457](https://github.com/microsoft/STL/pull/457)
-  - Optimized `is_permutation()` and `operator==` for unordered multi-containers. [#423](https://github.com/microsoft/STL/pull/423)
-- [X] Improved throughput:
-  - Significantly improved compile times for `<iterator>` and `<array>`. Note that this is a source-breaking change for user code that expected STL headers to include other headers in certain ways. [#355](https://github.com/microsoft/STL/pull/355)
-- [X] Code cleanups:
-  - `src/syserror.cpp` now uses range-for and `static_cast`. [#481](https://github.com/microsoft/STL/pull/481)
-  - Changed macro constants to `constexpr` variables. [#487](https://github.com/microsoft/STL/pull/487)
-  - Cleaned up the implementation of `sort()`. [#449](https://github.com/microsoft/STL/pull/449)
-- [X] Updated `_MSVC_STL_UPDATE`. [#429](https://github.com/microsoft/STL/pull/429) [#486](https://github.com/microsoft/STL/pull/486)
+- Deprecated `std::rel_ops`. [#402](https://github.com/microsoft/STL/pull/402)
+- [WG21 Prague Meeting](https://wg21.link/n4817).
+- Merged C++20 features:
+  * P0122R7 [#142](https://github.com/microsoft/STL/pull/142) `<span>`
+    + P1024R3 Enhancing `span` Usability
+    + P1085R2 Removing `span` Comparisons
+    + P1227R2 Unsigned `span::size()`
+    + P1394R4 Range Constructor For `span`
+    + P1872R0 `span` Should Have `size_type`, Not `index_type`
+    + LWG-3101 `span`'s `Container` constructors need another constraint
+    + LWG-3102 Clarify `span` `iterator` and `const_iterator` behavior
+    + LWG-3103 Errors in taking subview of `span` should be ill-formed where possible
+    + LWG-3144 `span` does not have a `const_pointer` typedef
+    + LWG-3198 Bad constraint on `std::span::span()`
+    + LWG-3274 Missing feature test macro for `<span>`
+    + LWG-3369 `span`'s deduction-guide for built-in arrays doesn't work
+  * P0202R3 [#425](https://github.com/microsoft/STL/pull/425) `constexpr` For `<algorithm>` And `exchange()`
+    + LWG-3256 Feature testing macro for `constexpr` algorithms
+  * P0357R3 [#393](https://github.com/microsoft/STL/pull/393) Supporting Incomplete Types In `reference_wrapper`
+  * P0619R4 [#380](https://github.com/microsoft/STL/pull/380) Removing C++17-Deprecated Features In C++20
+  * P0879R0 [#425](https://github.com/microsoft/STL/pull/425) `constexpr` For Swapping Functions
+  * P0883R2 [#390](https://github.com/microsoft/STL/pull/390) Fixing Atomic Initialization
+  * P0935R0 [#415](https://github.com/microsoft/STL/pull/415) Eradicating Unnecessarily Explicit Default Constructors
+  * P1006R1 [#397](https://github.com/microsoft/STL/pull/397) `constexpr` For `pointer_traits<T*>::pointer_to()`
+  * P1165R1 [#467](https://github.com/microsoft/STL/pull/467) Consistently Propagating Stateful Allocators In `basic_string`'s `operator+()`
+  * P1423R3 [#470](https://github.com/microsoft/STL/pull/470) `char8_t` Backward Compatibility Remediation
+  * P1645R1 [#399](https://github.com/microsoft/STL/pull/399) `constexpr` For `<numeric>` Algorithms
+  * P1964R2 [#565](https://github.com/microsoft/STL/pull/565) Replacing `boolean` With _`boolean-testable`_
+  * P2091R0 [#565](https://github.com/microsoft/STL/pull/565) Fixing Issues With Range Access CPOs
+  * P2102R0 [#565](https://github.com/microsoft/STL/pull/565) Making "Implicit Expression Variations" More Explicit
+- Merged **partial** C++20 features:
+  * P0896R4 [#565](https://github.com/microsoft/STL/pull/565) Ranges; includes algorithms `ranges::all_of`, `ranges::any_of`, `ranges::copy`, `ranges::copy_if`, `ranges::copy_n`, `ranges::count`, `ranges::count_if`, `ranges::equal`, `ranges::find`, `ranges::find_if`, `ranges::find_if_not`, `ranges::for_each`, `ranges::for_each_n`, `ranges::mismatch`, and `ranges::none_of`.
+  * P0896R4 [#589](https://github.com/microsoft/STL/pull/589) more Ranges; includes changes to `std::back_insert_iterator`, `std::front_insert_iterator`, and `std::insert_iterator` necessary to model the Ranges iterator concepts.
+- Merged LWG issue resolutions:
+  * LWG-3194 [#565](https://github.com/microsoft/STL/pull/565) `ConvertibleTo` prose does not match code
+  * LWG-3326 [#588](https://github.com/microsoft/STL/pull/588) `enable_view` has false positives
+  * LWG-3335 [#514](https://github.com/microsoft/STL/pull/514) Addition of `range_size_t` to `<ranges>`
+  * LWG-3379 [#565](https://github.com/microsoft/STL/pull/565) "`safe`" in several library names is misleading
+- Added test suites (not yet running):
+  * `tests/libcxx` [#394](https://github.com/microsoft/STL/pull/394)
+  * `tests/std` [#498](https://github.com/microsoft/STL/pull/498)
+  * `tests/tr1` [#485](https://github.com/microsoft/STL/pull/485)
+- Fixed bugs:
+  * `complex` `acos()`, `acosh()`, and `asinh()` now return correct results. [#401](https://github.com/microsoft/STL/pull/401)
+  * `complex` `pow()` is now overloaded correctly. [#383](https://github.com/microsoft/STL/pull/383)
+  * Fixed `std::filesystem::remove()` on ReFS. [#407](https://github.com/microsoft/STL/pull/407)
+  * Avoided using `iter[idx]` in all algorithms, because it's problematic with some unusual but Standard-conforming iterators. [#464](https://github.com/microsoft/STL/pull/464)
+  * `<system_error>` now maps `ERROR_BROKEN_PIPE` to `errc::broken_pipe`. [#406](https://github.com/microsoft/STL/pull/406)
+- Improved performance:
+  * Significantly improved performance of `string + null terminated` and `null terminated + string` `operator+` overloads in `<string>`. [#467](https://github.com/microsoft/STL/pull/467)
+  * Reduced memory consumption of `system_category().message()`. [#457](https://github.com/microsoft/STL/pull/457)
+  * Optimized `is_permutation()` and `operator==` for unordered multi-containers. [#423](https://github.com/microsoft/STL/pull/423)
+- Improved throughput:
+  * Significantly improved compile times for `<iterator>` and `<array>`. Note that this is a source-breaking change for user code that expected STL headers to include other headers in certain ways. [#355](https://github.com/microsoft/STL/pull/355)
+- Code cleanups:
+  * `src/syserror.cpp` now uses range-for and `static_cast`. [#481](https://github.com/microsoft/STL/pull/481)
+  * Changed macro constants to `constexpr` variables. [#487](https://github.com/microsoft/STL/pull/487)
+  * Cleaned up the implementation of `sort()`. [#449](https://github.com/microsoft/STL/pull/449)
+- Updated `_MSVC_STL_UPDATE`. [#429](https://github.com/microsoft/STL/pull/429) [#486](https://github.com/microsoft/STL/pull/486)
 
 # Shipped in VS 2019 16.7
-- [X] Merged C++20 features:
-  - P0476R2 [#583](https://github.com/microsoft/STL/pull/583) `<bit>` `bit_cast`
-  - P0674R1 [#309](https://github.com/microsoft/STL/pull/309) `make_shared()` For Arrays
-    - LWG-3005 Destruction order of arrays by `make_shared`/`allocate_shared` only recommended?
-    - LWG-3007 `allocate_shared` should rebind allocator to cv-unqualified `value_type` for construction
-  - P0722R3 [#692](https://github.com/microsoft/STL/pull/692) Efficient Sized `delete` For Variable Sized Classes (library support types)
-  - P1023R0 [#599](https://github.com/microsoft/STL/pull/599) `constexpr` For `std::array` Comparisons
-  - P1115R3 [#566](https://github.com/microsoft/STL/pull/566) `erase()`/`erase_if()` Return `size_type`
-  - P1871R1 [#607](https://github.com/microsoft/STL/pull/607) `disable_sized_sentinel_for`; renames `disable_sized_sentinel` to `disable_sized_sentinel_for`.
-  - P1956R1 [#524](https://github.com/microsoft/STL/pull/524) `<bit>` `has_single_bit()`, `bit_ceil()`, `bit_floor()`, `bit_width()`
-  - P1976R2 [#500](https://github.com/microsoft/STL/pull/500) Explicit Constructors For Fixed-Extent `span` From Dynamic-Extent Ranges
-  - P2116R0 [#587](https://github.com/microsoft/STL/pull/587) Removing `tuple`-Like Protocol Support From Fixed-Extent `span`
-- [X] Merged **partial** C++20 features:
-  - P0768R1 [#515](https://github.com/microsoft/STL/pull/515) Library Support For The Spaceship Comparison Operator `<=>`; includes `lexicographical_compare_three_way`.
-  - P0784R7 [#501](https://github.com/microsoft/STL/pull/501) Library Support For More `constexpr` Containers; includes `construct_at`.
-  - P0896R4 [#385](https://github.com/microsoft/STL/pull/385) Ranges; includes function objects `ranges::equal_to`, `ranges::not_equal_to`, `ranges::less`, `ranges::less_equal`, `ranges::greater`, and `ranges::greater_equal`.
-  - P1614R2 [#385](https://github.com/microsoft/STL/pull/385) Adding Spaceship `<=>` To The Library; includes concepts `three_way_comparable` and `three_way_comparable_with`, type trait `compare_three_way_result` (with `_t` variant), and function object `compare_three_way`.
-- [X] Merged LWG issue resolutions:
-  - LWG-3149 [#635](https://github.com/microsoft/STL/pull/635) `DefaultConstructible` should require default initialization
-  - LWG-3255 [#506](https://github.com/microsoft/STL/pull/506) `span`'s `array` constructor is too strict
-  - LWG-3320 [#548](https://github.com/microsoft/STL/pull/548) `span::cbegin/cend` methods produce different results than `std::[ranges::]cbegin/cend`
-  - LWG-3329 [#512](https://github.com/microsoft/STL/pull/512) `totally_ordered_with` both directly and indirectly requires `common_reference_with`
-  - LWG-3330 [#513](https://github.com/microsoft/STL/pull/513) Include `<compare>` from most library headers
-  - LWG-3390 [#567](https://github.com/microsoft/STL/pull/567) `make_move_iterator()` cannot be used to construct a `move_iterator` for a move-only iterator
-- [X] Fixed bugs:
-  - `operator/` and `operator%` for `chrono::duration` now properly SFINAE away when `common_type_t<Rep1, Rep2>` can't be formed. [#573](https://github.com/microsoft/STL/pull/573)
-  - `<filesystem>` `directory_iterator` now properly handles `"."` and `".."` on network drives. [#494](https://github.com/microsoft/STL/pull/494)
-  - `<filesystem>` `space()` no longer requires read permissions for every directory along the path in some cases, and resolves symbolic links. [#552](https://github.com/microsoft/STL/pull/552)
-  - `<filesystem>` now considers `ERROR_BAD_NETPATH` as a "file does not exist" condition. [#616](https://github.com/microsoft/STL/pull/616)
-  - `filesystem::path::path(const Source&)` is now properly removed from overload resolution when `Source` is a non-iterator with member `value_type` even in C++20 mode. [#631](https://github.com/microsoft/STL/pull/631)
-  - The CMake release build now correctly uses the compiler flags in `VCLIBS_RELEASE_OPTIONS`. [#608](https://github.com/microsoft/STL/pull/610)
-  - Enabled the implementation of LWG-2899 in `/clr` mode now that the fix for the compiler bug triggered by such (VSO-1006185) has been released. [#417](https://github.com/microsoft/STL/pull/417)
-  - Fixed a bug specific to Clang 10 in `<system_error>` and removed the `_SILENCE_CLANG_CONCEPTS_MESSAGE` barrier in `<concepts>` now that we've worked with Clang developers to ensure Clang 10 and the STL play well together with concepts enabled. [#622](https://github.com/microsoft/STL/pull/622)
-- [X] Enhanced behavior:
-  - Strengthened `noexcept` for `array` iterators, also improving the behavior of `span` construction from `array` iterators. [#627](https://github.com/microsoft/STL/pull/627)
-- [X] Improved performance:
-  - Massively improved the performance of `<system_error>` by avoiding the need for synchronization when constructing error categories. [#529](https://github.com/microsoft/STL/pull/529)
-  - Removed layers of calls to helpers and `forward()` in `invoke()`. [#585](https://github.com/microsoft/STL/pull/585)
-  - Cached the result of `QueryPerformanceFrequency` in calls to `steady_clock::now()`. [#646](https://github.com/microsoft/STL/pull/646)
-  - `bitset::all` now returns upon finding the first non-set bit. [#671](https://github.com/microsoft/STL/pull/671)
-- [X] Improved throughput:
-  - `<array>` no longer includes `<algorithm>`, `<iterator>`, and `<tuple>`; this is a source-breaking change for projects that weren't strict about including what they use. [#482](https://github.com/microsoft/STL/pull/482)
-  - Reworked the machinery for the `is_invocable` family of type traits, improving throughput. [#408](https://github.com/microsoft/STL/pull/408)
-- [X] Code cleanups:
-  - Consistently use empty braces to construct tags like `_Meow{}`. [#497](https://github.com/microsoft/STL/pull/497)
-  - Avoid declaring multiple variables on a single line. [#550](https://github.com/microsoft/STL/pull/550)
-  - Removed comment now that `to_address()` is now totally `constexpr`. [#568](https://github.com/microsoft/STL/pull/568)
-  - Consistently use `__cpp_lib_byte` to detect whether `std::byte` is available. [#577](https://github.com/microsoft/STL/pull/577)
-  - Replaced `_STATIC_UNLESS_PURE` with `static`. (This was a macro workaround for a compiler bug that was fixed.) [#584](https://github.com/microsoft/STL/pull/584)
-  - Removed `#if 1` `#endif` pair after [LWG-3150](https://cplusplus.github.io/LWG/issue3150) was accepted. [#638](https://github.com/microsoft/STL/pull/638)
-  - Removed comments after [LWG-3201](https://cplusplus.github.io/LWG/issue3201) was accepted. [#640](https://github.com/microsoft/STL/pull/640)
-- [X] Infrastructure improvements:
-  - Updated dependencies. [#620](https://github.com/microsoft/STL/pull/620), [#645](https://github.com/microsoft/STL/pull/645)
-    - Updated build compiler to VS 2019 16.6 Preview 2.
-    - Updated Clang to 10.0.0.
-    - Updated CMake to 3.16.5.
-    - Updated Ninja to 1.10.0.
-    - Updated Python to 3.8.2.
-  - Introduced CI testing using `lit`. [#520](https://github.com/microsoft/STL/pull/520)
-    - Fully ported `libcxx` testsuite.
-    - Partially ported `std` testsuite.
-    - Partially ported `tr1` testsuite. [#652](https://github.com/microsoft/STL/pull/652)
-    - Added testing instructions to the README. [#647](https://github.com/microsoft/STL/pull/647)
-  - Updated the pull request template to reflect that testing is now online. [#644](https://github.com/microsoft/STL/pull/644)
-  - `VCLIBS_SUFFIX` is now a CMake cache variable. [#649](https://github.com/microsoft/STL/pull/649)
-  - Used `constexpr is_sorted()` in `validate.cpp`. [#650](https://github.com/microsoft/STL/pull/650)
-- [X] Updated `_MSVC_STL_UPDATE`. [#637](https://github.com/microsoft/STL/pull/637) [#676](https://github.com/microsoft/STL/pull/676)
+- Merged C++20 features:
+  * P0476R2 [#583](https://github.com/microsoft/STL/pull/583) `<bit>` `bit_cast`
+  * P0674R1 [#309](https://github.com/microsoft/STL/pull/309) `make_shared()` For Arrays
+    + LWG-3005 Destruction order of arrays by `make_shared`/`allocate_shared` only recommended?
+    + LWG-3007 `allocate_shared` should rebind allocator to cv-unqualified `value_type` for construction
+  * P0722R3 [#692](https://github.com/microsoft/STL/pull/692) Efficient Sized `delete` For Variable Sized Classes (library support types)
+  * P1023R0 [#599](https://github.com/microsoft/STL/pull/599) `constexpr` For `std::array` Comparisons
+  * P1115R3 [#566](https://github.com/microsoft/STL/pull/566) `erase()`/`erase_if()` Return `size_type`
+  * P1871R1 [#607](https://github.com/microsoft/STL/pull/607) `disable_sized_sentinel_for`; renames `disable_sized_sentinel` to `disable_sized_sentinel_for`.
+  * P1956R1 [#524](https://github.com/microsoft/STL/pull/524) `<bit>` `has_single_bit()`, `bit_ceil()`, `bit_floor()`, `bit_width()`
+  * P1976R2 [#500](https://github.com/microsoft/STL/pull/500) Explicit Constructors For Fixed-Extent `span` From Dynamic-Extent Ranges
+  * P2116R0 [#587](https://github.com/microsoft/STL/pull/587) Removing `tuple`-Like Protocol Support From Fixed-Extent `span`
+- Merged **partial** C++20 features:
+  * P0768R1 [#515](https://github.com/microsoft/STL/pull/515) Library Support For The Spaceship Comparison Operator `<=>`; includes `lexicographical_compare_three_way`.
+  * P0784R7 [#501](https://github.com/microsoft/STL/pull/501) Library Support For More `constexpr` Containers; includes `construct_at`.
+  * P0896R4 [#385](https://github.com/microsoft/STL/pull/385) Ranges; includes function objects `ranges::equal_to`, `ranges::not_equal_to`, `ranges::less`, `ranges::less_equal`, `ranges::greater`, and `ranges::greater_equal`.
+  * P1614R2 [#385](https://github.com/microsoft/STL/pull/385) Adding Spaceship `<=>` To The Library; includes concepts `three_way_comparable` and `three_way_comparable_with`, type trait `compare_three_way_result` (with `_t` variant), and function object `compare_three_way`.
+- Merged LWG issue resolutions:
+  * LWG-3149 [#635](https://github.com/microsoft/STL/pull/635) `DefaultConstructible` should require default initialization
+  * LWG-3255 [#506](https://github.com/microsoft/STL/pull/506) `span`'s `array` constructor is too strict
+  * LWG-3320 [#548](https://github.com/microsoft/STL/pull/548) `span::cbegin/cend` methods produce different results than `std::[ranges::]cbegin/cend`
+  * LWG-3329 [#512](https://github.com/microsoft/STL/pull/512) `totally_ordered_with` both directly and indirectly requires `common_reference_with`
+  * LWG-3330 [#513](https://github.com/microsoft/STL/pull/513) Include `<compare>` from most library headers
+  * LWG-3390 [#567](https://github.com/microsoft/STL/pull/567) `make_move_iterator()` cannot be used to construct a `move_iterator` for a move-only iterator
+- Fixed bugs:
+  * `operator/` and `operator%` for `chrono::duration` now properly SFINAE away when `common_type_t<Rep1, Rep2>` can't be formed. [#573](https://github.com/microsoft/STL/pull/573)
+  * `<filesystem>` `directory_iterator` now properly handles `"."` and `".."` on network drives. [#494](https://github.com/microsoft/STL/pull/494)
+  * `<filesystem>` `space()` no longer requires read permissions for every directory along the path in some cases, and resolves symbolic links. [#552](https://github.com/microsoft/STL/pull/552)
+  * `<filesystem>` now considers `ERROR_BAD_NETPATH` as a "file does not exist" condition. [#616](https://github.com/microsoft/STL/pull/616)
+  * `filesystem::path::path(const Source&)` is now properly removed from overload resolution when `Source` is a non-iterator with member `value_type` even in C++20 mode. [#631](https://github.com/microsoft/STL/pull/631)
+  * The CMake release build now correctly uses the compiler flags in `VCLIBS_RELEASE_OPTIONS`. [#608](https://github.com/microsoft/STL/pull/610)
+  * Enabled the implementation of LWG-2899 in `/clr` mode now that the fix for the compiler bug triggered by such (VSO-1006185) has been released. [#417](https://github.com/microsoft/STL/pull/417)
+  * Fixed a bug specific to Clang 10 in `<system_error>` and removed the `_SILENCE_CLANG_CONCEPTS_MESSAGE` barrier in `<concepts>` now that we've worked with Clang developers to ensure Clang 10 and the STL play well together with concepts enabled. [#622](https://github.com/microsoft/STL/pull/622)
+- Enhanced behavior:
+  * Strengthened `noexcept` for `array` iterators, also improving the behavior of `span` construction from `array` iterators. [#627](https://github.com/microsoft/STL/pull/627)
+- Improved performance:
+  * Massively improved the performance of `<system_error>` by avoiding the need for synchronization when constructing error categories. [#529](https://github.com/microsoft/STL/pull/529)
+  * Removed layers of calls to helpers and `forward()` in `invoke()`. [#585](https://github.com/microsoft/STL/pull/585)
+  * Cached the result of `QueryPerformanceFrequency` in calls to `steady_clock::now()`. [#646](https://github.com/microsoft/STL/pull/646)
+  * `bitset::all` now returns upon finding the first non-set bit. [#671](https://github.com/microsoft/STL/pull/671)
+- Improved throughput:
+  * `<array>` no longer includes `<algorithm>`, `<iterator>`, and `<tuple>`; this is a source-breaking change for projects that weren't strict about including what they use. [#482](https://github.com/microsoft/STL/pull/482)
+  * Reworked the machinery for the `is_invocable` family of type traits, improving throughput. [#408](https://github.com/microsoft/STL/pull/408)
+- Code cleanups:
+  * Consistently use empty braces to construct tags like `_Meow{}`. [#497](https://github.com/microsoft/STL/pull/497)
+  * Avoid declaring multiple variables on a single line. [#550](https://github.com/microsoft/STL/pull/550)
+  * Removed comment now that `to_address()` is now totally `constexpr`. [#568](https://github.com/microsoft/STL/pull/568)
+  * Consistently use `__cpp_lib_byte` to detect whether `std::byte` is available. [#577](https://github.com/microsoft/STL/pull/577)
+  * Replaced `_STATIC_UNLESS_PURE` with `static`. (This was a macro workaround for a compiler bug that was fixed.) [#584](https://github.com/microsoft/STL/pull/584)
+  * Removed `#if 1` `#endif` pair after [LWG-3150](https://cplusplus.github.io/LWG/issue3150) was accepted. [#638](https://github.com/microsoft/STL/pull/638)
+  * Removed comments after [LWG-3201](https://cplusplus.github.io/LWG/issue3201) was accepted. [#640](https://github.com/microsoft/STL/pull/640)
+- Infrastructure improvements:
+  * Updated dependencies. [#620](https://github.com/microsoft/STL/pull/620), [#645](https://github.com/microsoft/STL/pull/645)
+    + Updated build compiler to VS 2019 16.6 Preview 2.
+    + Updated Clang to 10.0.0.
+    + Updated CMake to 3.16.5.
+    + Updated Ninja to 1.10.0.
+    + Updated Python to 3.8.2.
+  * Introduced CI testing using `lit`. [#520](https://github.com/microsoft/STL/pull/520)
+    + Fully ported `libcxx` testsuite.
+    + Partially ported `std` testsuite.
+    + Partially ported `tr1` testsuite. [#652](https://github.com/microsoft/STL/pull/652)
+    + Added testing instructions to the README. [#647](https://github.com/microsoft/STL/pull/647)
+  * Updated the pull request template to reflect that testing is now online. [#644](https://github.com/microsoft/STL/pull/644)
+  * `VCLIBS_SUFFIX` is now a CMake cache variable. [#649](https://github.com/microsoft/STL/pull/649)
+  * Used `constexpr is_sorted()` in `validate.cpp`. [#650](https://github.com/microsoft/STL/pull/650)
+- Updated `_MSVC_STL_UPDATE`. [#637](https://github.com/microsoft/STL/pull/637) [#676](https://github.com/microsoft/STL/pull/676)
 
 # Future
 - [ ] Bring remaining build system components online so that we can shut down the old internal build system.
