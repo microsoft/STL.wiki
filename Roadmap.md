@@ -8,7 +8,7 @@ This is an overview of what we're planning to work on, roughly prioritized.
 
 * Build System: We need to extend our new CMake build system until it can completely replace our legacy build system.
 
-* Tests: We need a new test harness for our test suites devcrt, tr1, and libcxx. (It may be possible to adapt an existing test harness for our purposes. Our tests are unusually concerned about being compiled with multiple compilers and multiple command lines.)
+* Tests: We need a new test harness for our test suites std, tr1, and libcxx. (It may be possible to adapt an existing test harness for our purposes. Our tests are unusually concerned about being compiled with multiple compilers and multiple command lines.)
 
 * Continuous Integration: We'll need to use GitHub Actions, Azure Pipelines, or something else.
 
@@ -21,3 +21,5 @@ This is an overview of what we're planning to work on, roughly prioritized.
 * Fix Bugs: Filing bugs is nice, but fixing them is nicer.
 
 * Start vNext: We had a binary-incompatible branch named "WCFB02" in Team Foundation Version Control, where we accumulated significant overhauls and fixes. Due to time constraints, we didn't migrate it to Microsoft-internal MSVC git. Now we need to migrate this work to a branch of this repository, so we can resume those overhauls and accept more from the community.
+
+* Automate Codeflow: Enable automatic ingestion of GitHub changes into Visual Studio.
