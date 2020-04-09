@@ -7,7 +7,7 @@
 - Investigated test harness solutions, either building our own to more closely match the internal system in a reasonable way, or using libcxx's `lit`. (Chose to use `lit`.)
 - Began auditing test case source files from the `std` and `tr1` test suites.
 - Implemented [Custom Autolinks](https://github.com/microsoft/STL/wiki/Custom-Autolinks) in this repo.
-- [WG21 Belfast Meeting](https://wg21.link/n4814).
+- Attended [WG21 Belfast Meeting](https://wg21.link/n4814).
 - Merged C++20 features:
   * P0325R4 [#135](https://github.com/microsoft/STL/pull/135) `to_array()`
   * P0340R3 [#284](https://github.com/microsoft/STL/pull/284) SFINAE-Friendly `underlying_type`
@@ -43,7 +43,7 @@
 
 # Shipped in VS 2019 16.6
 - Deprecated `std::rel_ops`. [#402](https://github.com/microsoft/STL/pull/402)
-- [WG21 Prague Meeting](https://wg21.link/n4817).
+- Attended [WG21 Prague Meeting](https://wg21.link/n4817).
 - Merged C++20 features:
   * P0122R7 [#142](https://github.com/microsoft/STL/pull/142) `<span>`
     + P1024R3 Enhancing `span` Usability
