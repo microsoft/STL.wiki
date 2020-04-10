@@ -163,13 +163,17 @@
     + Updated CMake to 3.16.5.
     + Updated Ninja to 1.10.0.
     + Updated Python to 3.8.2.
+    + Added CUDA 10.1 Update 2 (not yet used). [#682](https://github.com/microsoft/STL/pull/682)
   * Introduced CI testing using `lit`. [#520](https://github.com/microsoft/STL/pull/520)
     + Fully ported `libcxx` testsuite.
     + Partially ported `std` testsuite.
     + Partially ported `tr1` testsuite. [#652](https://github.com/microsoft/STL/pull/652)
     + Added testing instructions to the README. [#647](https://github.com/microsoft/STL/pull/647)
+    + Added `/BE` test coverage (for EDG-powered IntelliSense). [#682](https://github.com/microsoft/STL/pull/682)
   * Updated the pull request template to reflect that testing is now online. [#644](https://github.com/microsoft/STL/pull/644)
   * `VCLIBS_SUFFIX` is now a CMake cache variable. [#649](https://github.com/microsoft/STL/pull/649)
-  * Used `constexpr is_sorted()` in `validate.cpp`. [#650](https://github.com/microsoft/STL/pull/650)
-  * Extended `validate.cpp` to reject long paths and paths containing spaces. [#699](https://github.com/microsoft/STL/pull/699)
+  * Improved code format validation:
+    + Reject long paths and paths containing spaces. [#699](https://github.com/microsoft/STL/pull/699)
+    + Moved code format validation into a separate stage. [#682](https://github.com/microsoft/STL/pull/682)
+    + Used `constexpr is_sorted()` in `validate.cpp`. [#650](https://github.com/microsoft/STL/pull/650)
 - Updated `_MSVC_STL_UPDATE`. [#637](https://github.com/microsoft/STL/pull/637) [#676](https://github.com/microsoft/STL/pull/676)
