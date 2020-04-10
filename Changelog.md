@@ -108,6 +108,7 @@
   * P0674R1 [#309](https://github.com/microsoft/STL/pull/309) `make_shared()` For Arrays
     + LWG-3005 Destruction order of arrays by `make_shared`/`allocate_shared` only recommended?
     + LWG-3007 `allocate_shared` should rebind allocator to cv-unqualified `value_type` for construction
+  * P0718R2 [#601](https://github.com/microsoft/STL/pull/601) `atomic<shared_ptr<T>>`, `atomic<weak_ptr<T>>`
   * P0722R3 [#692](https://github.com/microsoft/STL/pull/692) Efficient Sized `delete` For Variable Sized Classes (library support types)
   * P1023R0 [#599](https://github.com/microsoft/STL/pull/599) `constexpr` For `std::array` Comparisons
   * P1115R3 [#566](https://github.com/microsoft/STL/pull/566) `erase()`/`erase_if()` Return `size_type`
