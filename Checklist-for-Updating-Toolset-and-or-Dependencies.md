@@ -3,6 +3,6 @@
 3. If you have not before, follow the instructions at https://docs.microsoft.com/en-us/powershell/azure/install-az-ps?view=azps-3.6.1 to install the Azure PowerShell tools. (This only needs to be done once per machine.)
 4. Run `$/azure-devops/create-new-agent-image.ps1`.
 5. On https://dev.azure.com/vclibs/STL/_settings/agentqueues, add a new Azure virtual machine scale set pool pointing to the scale set generated in the previous step. Name the pool the same name as the generated resource group to make them easy to find. Choose 1 standby machine with a maximum of 6 so as to not exceed our 100 core quota.
-6. Update `$/azure-devops/run-build.yml` to point to the new pool.
+6. Update `$/azure-pipelines.yml` to point to the new pool.
 7. Create/update a PR from your branch to Microsoft/STL master. If there are substantial code review changes, delete the created pool from https://dev.azure.com/vclibs/_settings/agentpools, delete the resource group from the Azure portal, make the code review requested changes, and restart from step 4.
 8. After your PR merges, delete the old unused pool from https://dev.azure.com/vclibs/_settings/agentpools, and the previous resource group from the Azure portal.
