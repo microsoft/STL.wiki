@@ -171,4 +171,5 @@
   * Updated the pull request template to reflect that testing is now online. [#644](https://github.com/microsoft/STL/pull/644)
   * `VCLIBS_SUFFIX` is now a CMake cache variable. [#649](https://github.com/microsoft/STL/pull/649)
   * Used `constexpr is_sorted()` in `validate.cpp`. [#650](https://github.com/microsoft/STL/pull/650)
+  * Extended `validate.cpp` to reject long paths and paths containing spaces. [#699](https://github.com/microsoft/STL/pull/699)
 - Updated `_MSVC_STL_UPDATE`. [#637](https://github.com/microsoft/STL/pull/637) [#676](https://github.com/microsoft/STL/pull/676)
