@@ -48,6 +48,7 @@ This Changelog doesn't attempt to track whether changes shipped in VS 2019 16.x 
   * Removed layers of calls to helpers and `forward()` in `invoke()`. [#585](https://github.com/microsoft/STL/pull/585)
   * Cached the result of `QueryPerformanceFrequency` in calls to `steady_clock::now()`. [#646](https://github.com/microsoft/STL/pull/646)
   * `bitset::all` now returns upon finding the first non-set bit. [#671](https://github.com/microsoft/STL/pull/671)
+  * `std::gcd` now uses the same machinery as `std::countr_zero` instead of a hand-rolled bit counting loop. [#665](https://github.com/microsoft/STL/pull/665)
 - Improved throughput:
   * `<array>` no longer includes `<algorithm>`, `<iterator>`, and `<tuple>`; this is a source-breaking change for projects that weren't strict about including what they use. [#482](https://github.com/microsoft/STL/pull/482)
   * Reworked the machinery for the `is_invocable` family of type traits, improving throughput. [#408](https://github.com/microsoft/STL/pull/408)
@@ -79,6 +80,7 @@ This Changelog doesn't attempt to track whether changes shipped in VS 2019 16.x 
     + Reject long paths and paths containing spaces. [#699](https://github.com/microsoft/STL/pull/699)
     + Moved code format validation into a separate stage. [#682](https://github.com/microsoft/STL/pull/682)
     + Used `constexpr is_sorted()` in `validate.cpp`. [#650](https://github.com/microsoft/STL/pull/650)
+  * Added a new "question" issue template to encourage folks to ask questions about the STL implementation. [687](https://github.com/microsoft/STL/pull/687)
 - Updated `_MSVC_STL_UPDATE`. [#637](https://github.com/microsoft/STL/pull/637) [#676](https://github.com/microsoft/STL/pull/676)
 
 <!-- ********** End of VS 2019 16.7 ********** -->
