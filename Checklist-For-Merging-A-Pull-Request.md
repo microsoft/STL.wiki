@@ -1,10 +1,11 @@
 # Always
 
 * Merge GitHub and MSVC PRs at the same time, after both of their tests have passed.
+* Verify that the PR is [linked](https://help.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue) to the issues that it resolves.
+  * When [linking issues using keywords](https://help.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword), remember that the Words Of Power are important and they must be repeated when closing multiple issues.
 * Proofread the commit message.
   * The title should be clear, i.e. suitable for scanning in `git log`, `gitk`, etc.
   * The body can be empty (i.e. the PR number records what happened and why), or it can contain a small or large amount of additional information. However, it shouldn't be a messy concatenation of commit messages during development (e.g. "fixed typo", "code review feedback", etc.).
-  * When [closing issues using keywords](https://help.github.com/en/github/managing-your-work-on-github/closing-issues-using-keywords), remember that the Words Of Power are important and they must be repeated when closing multiple issues.
   * Double-check all numbers (e.g. paper numbers and issue numbers) to catch common mistakes like reversing digits.
 * Thank the contributor, especially if they're a first-time contributor! 😸
 
