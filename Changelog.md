@@ -62,6 +62,7 @@ This Changelog doesn't attempt to track whether changes shipped in VS 2019 16.x 
   * Removed `#if 1` `#endif` pair after [LWG-3150](https://cplusplus.github.io/LWG/issue3150) was accepted. [#638](https://github.com/microsoft/STL/pull/638)
   * Removed comments after [LWG-3201](https://cplusplus.github.io/LWG/issue3201) was accepted. [#640](https://github.com/microsoft/STL/pull/640)
   * Updated the STL's required compilers to Clang 10 and MSVC 19.26. [#708](https://github.com/microsoft/STL/pull/708)
+  * Promote some implicit conversions with explicit conversions to silence the new MSVC warning C5219 `implicit conversion from '%s' to '%s', possible loss of data`. [#730](https://github.com/microsoft/STL/pull/730)
 - Infrastructure improvements:
   * Updated dependencies. [#620](https://github.com/microsoft/STL/pull/620), [#645](https://github.com/microsoft/STL/pull/645)
     + Updated build compiler to VS 2019 16.6 Preview 2.
