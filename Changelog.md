@@ -9,8 +9,8 @@ This Changelog doesn't attempt to track whether changes shipped in VS 2019 16.x 
 - Merged C++20 features:
   * P0476R2 [#583](https://github.com/microsoft/STL/pull/583) `<bit>` `bit_cast`
   * P0674R1 [#309](https://github.com/microsoft/STL/pull/309) `make_shared()` For Arrays
-    + LWG-3005 Destruction order of arrays by `make_shared`/`allocate_shared` only recommended?
-    + LWG-3007 `allocate_shared` should rebind allocator to cv-unqualified `value_type` for construction
+    + [LWG-3005](https://wg21.link/lwg3005) Destruction order of arrays by `make_shared`/`allocate_shared` only recommended?
+    + [LWG-3007](https://wg21.link/lwg3007) `allocate_shared` should rebind allocator to cv-unqualified `value_type` for construction
   * P0718R2 [#601](https://github.com/microsoft/STL/pull/601) `atomic<shared_ptr<T>>`, `atomic<weak_ptr<T>>`
   * P0722R3 [#692](https://github.com/microsoft/STL/pull/692) Efficient Sized `delete` For Variable Sized Classes (library support types)
   * P1023R0 [#599](https://github.com/microsoft/STL/pull/599) `constexpr` For `std::array` Comparisons
@@ -26,12 +26,12 @@ This Changelog doesn't attempt to track whether changes shipped in VS 2019 16.x 
   * P0896R4 [#385](https://github.com/microsoft/STL/pull/385) Ranges; includes function objects `ranges::equal_to`, `ranges::not_equal_to`, `ranges::less`, `ranges::less_equal`, `ranges::greater`, and `ranges::greater_equal`.
   * P1614R2 [#385](https://github.com/microsoft/STL/pull/385) Adding Spaceship `<=>` To The Library; includes concepts `three_way_comparable` and `three_way_comparable_with`, type trait `compare_three_way_result` (with `_t` variant), and function object `compare_three_way`.
 - Merged LWG issue resolutions:
-  * LWG-3149 [#635](https://github.com/microsoft/STL/pull/635) `DefaultConstructible` should require default initialization
-  * LWG-3255 [#506](https://github.com/microsoft/STL/pull/506) `span`'s `array` constructor is too strict
-  * LWG-3320 [#548](https://github.com/microsoft/STL/pull/548) `span::cbegin/cend` methods produce different results than `std::[ranges::]cbegin/cend`
-  * LWG-3329 [#512](https://github.com/microsoft/STL/pull/512) `totally_ordered_with` both directly and indirectly requires `common_reference_with`
-  * LWG-3330 [#513](https://github.com/microsoft/STL/pull/513) Include `<compare>` from most library headers
-  * LWG-3390 [#567](https://github.com/microsoft/STL/pull/567) `make_move_iterator()` cannot be used to construct a `move_iterator` for a move-only iterator
+  * [LWG-3149](https://wg21.link/lwg3149) [#635](https://github.com/microsoft/STL/pull/635) `DefaultConstructible` should require default initialization
+  * [LWG-3255](https://wg21.link/lwg3255) [#506](https://github.com/microsoft/STL/pull/506) `span`'s `array` constructor is too strict
+  * [LWG-3320](https://wg21.link/lwg3320) [#548](https://github.com/microsoft/STL/pull/548) `span::cbegin/cend` methods produce different results than `std::[ranges::]cbegin/cend`
+  * [LWG-3329](https://wg21.link/lwg3329) [#512](https://github.com/microsoft/STL/pull/512) `totally_ordered_with` both directly and indirectly requires `common_reference_with`
+  * [LWG-3330](https://wg21.link/lwg3330) [#513](https://github.com/microsoft/STL/pull/513) Include `<compare>` from most library headers
+  * [LWG-3390](https://wg21.link/lwg3390) [#567](https://github.com/microsoft/STL/pull/567) `make_move_iterator()` cannot be used to construct a `move_iterator` for a move-only iterator
 - Fixed bugs:
   * `operator/` and `operator%` for `chrono::duration` now properly SFINAE away when `common_type_t<Rep1, Rep2>` can't be formed. [#573](https://github.com/microsoft/STL/pull/573)
   * `<filesystem>` `directory_iterator` now properly handles `"."` and `".."` on network drives. [#494](https://github.com/microsoft/STL/pull/494)
@@ -39,8 +39,8 @@ This Changelog doesn't attempt to track whether changes shipped in VS 2019 16.x 
   * `<filesystem>` now considers `ERROR_BAD_NETPATH` as a "file does not exist" condition. [#616](https://github.com/microsoft/STL/pull/616)
   * `filesystem::path::path(const Source&)` is now properly removed from overload resolution when `Source` is a non-iterator with member `value_type` even in C++20 mode. [#631](https://github.com/microsoft/STL/pull/631)
   * The CMake release build now correctly uses the compiler flags in `VCLIBS_RELEASE_OPTIONS`. [#608](https://github.com/microsoft/STL/pull/610)
-  * Enabled the implementation of LWG-2899 in `/clr` mode now that the fix for the compiler bug triggered by such (VSO-1006185) has been released. [#417](https://github.com/microsoft/STL/pull/417)
-  * Fixed a bug specific to Clang 10 in `<system_error>` and removed the `_SILENCE_CLANG_CONCEPTS_MESSAGE` barrier in `<concepts>` now that we've worked with Clang developers to ensure Clang 10 and the STL play well together with concepts enabled. [#622](https://github.com/microsoft/STL/pull/622)
+  * Enabled the implementation of [LWG-2899](https://wg21.link/lwg2899) in `/clr` mode now that the fix for the compiler bug triggered by such (VSO-1006185) has been released. [#417](https://github.com/microsoft/STL/pull/417)
+  * Fixed a bug specific to Clang 10 in `<system_error>` and removed the `_SILENCE_CLANG_CONCEPTS_MESSAGE` barrier in `<concepts>` now that we've worked with Clang developers to ensure Clang 10 and the STL play well together with Concepts enabled. [#622](https://github.com/microsoft/STL/pull/622)
   * `__cpp_lib_int_pow2` is no longer incorrectly defined when the compiler lacks support for the intrinsics necessary to implement `has_single_bit`, `bit_ceil`, `bit_floor`, and `bit_width`. Also, `__cpp_lib_bitops` is no longer defined when the compiler is EDG-imitating-MSVC, so IntelliSense properly reflects the non-availability of operations not yet supported by MSVC. [#695](https://github.com/microsoft/STL/pull/695)
   * Fixed a 43-year-old bug in `boyer_moore_searcher` by implementing a 40-year-old fix. [#724](https://github.com/microsoft/STL/pull/724)
   * `std::function` now handles over-aligned types. [#698](https://github.com/microsoft/STL/pull/698)
@@ -103,15 +103,15 @@ This Changelog doesn't attempt to track whether changes shipped in VS 2019 16.x 
     + P1227R2 Unsigned `span::size()`
     + P1394R4 Range Constructor For `span`
     + P1872R0 `span` Should Have `size_type`, Not `index_type`
-    + LWG-3101 `span`'s `Container` constructors need another constraint
-    + LWG-3102 Clarify `span` `iterator` and `const_iterator` behavior
-    + LWG-3103 Errors in taking subview of `span` should be ill-formed where possible
-    + LWG-3144 `span` does not have a `const_pointer` typedef
-    + LWG-3198 Bad constraint on `std::span::span()`
-    + LWG-3274 Missing feature test macro for `<span>`
-    + LWG-3369 `span`'s deduction-guide for built-in arrays doesn't work
+    + [LWG-3101](https://wg21.link/lwg3101) `span`'s `Container` constructors need another constraint
+    + [LWG-3102](https://wg21.link/lwg3102) Clarify `span` `iterator` and `const_iterator` behavior
+    + [LWG-3103](https://wg21.link/lwg3103) Errors in taking subview of `span` should be ill-formed where possible
+    + [LWG-3144](https://wg21.link/lwg3144) `span` does not have a `const_pointer` typedef
+    + [LWG-3198](https://wg21.link/lwg3198) Bad constraint on `std::span::span()`
+    + [LWG-3274](https://wg21.link/lwg3274) Missing feature test macro for `<span>`
+    + [LWG-3369](https://wg21.link/lwg3369) `span`'s deduction-guide for built-in arrays doesn't work
   * P0202R3 [#425](https://github.com/microsoft/STL/pull/425) `constexpr` For `<algorithm>` And `exchange()`
-    + LWG-3256 Feature testing macro for `constexpr` algorithms
+    + [LWG-3256](https://wg21.link/lwg3256) Feature testing macro for `constexpr` algorithms
   * P0357R3 [#393](https://github.com/microsoft/STL/pull/393) Supporting Incomplete Types In `reference_wrapper`
   * P0619R4 [#380](https://github.com/microsoft/STL/pull/380) Removing C++17-Deprecated Features In C++20
   * P0879R0 [#425](https://github.com/microsoft/STL/pull/425) `constexpr` For Swapping Functions
@@ -128,10 +128,10 @@ This Changelog doesn't attempt to track whether changes shipped in VS 2019 16.x 
   * P0896R4 [#565](https://github.com/microsoft/STL/pull/565) Ranges; includes algorithms `ranges::all_of`, `ranges::any_of`, `ranges::copy`, `ranges::copy_if`, `ranges::copy_n`, `ranges::count`, `ranges::count_if`, `ranges::equal`, `ranges::find`, `ranges::find_if`, `ranges::find_if_not`, `ranges::for_each`, `ranges::for_each_n`, `ranges::mismatch`, and `ranges::none_of`.
   * P0896R4 [#589](https://github.com/microsoft/STL/pull/589) more Ranges; includes changes to `std::back_insert_iterator`, `std::front_insert_iterator`, and `std::insert_iterator` necessary to model the Ranges iterator concepts.
 - Merged LWG issue resolutions:
-  * LWG-3194 [#565](https://github.com/microsoft/STL/pull/565) `ConvertibleTo` prose does not match code
-  * LWG-3326 [#588](https://github.com/microsoft/STL/pull/588) `enable_view` has false positives
-  * LWG-3335 [#514](https://github.com/microsoft/STL/pull/514) Addition of `range_size_t` to `<ranges>`
-  * LWG-3379 [#565](https://github.com/microsoft/STL/pull/565) "`safe`" in several library names is misleading
+  * [LWG-3194](https://wg21.link/lwg3194) [#565](https://github.com/microsoft/STL/pull/565) `ConvertibleTo` prose does not match code
+  * [LWG-3326](https://wg21.link/lwg3326) [#588](https://github.com/microsoft/STL/pull/588) `enable_view` has false positives
+  * [LWG-3335](https://wg21.link/lwg3335) [#514](https://github.com/microsoft/STL/pull/514) Addition of `range_size_t` to `<ranges>`
+  * [LWG-3379](https://wg21.link/lwg3379) [#565](https://github.com/microsoft/STL/pull/565) "`safe`" in several library names is misleading
 - Added test suites (not yet running):
   * `tests/libcxx` [#394](https://github.com/microsoft/STL/pull/394)
   * `tests/std` [#498](https://github.com/microsoft/STL/pull/498)
@@ -171,7 +171,7 @@ This Changelog doesn't attempt to track whether changes shipped in VS 2019 16.x 
   * P0340R3 [#284](https://github.com/microsoft/STL/pull/284) SFINAE-Friendly `underlying_type`
   * P0356R5 [#158](https://github.com/microsoft/STL/pull/158) `bind_front()`
     + P1651R0 `bind_front()` Should Not Unwrap `reference_wrapper`
-    + LWG-3184 Inconsistencies in `bind_front` wording
+    + [LWG-3184](https://wg21.link/lwg3184) Inconsistencies in `bind_front` wording
   * P0439R0 [#124](https://github.com/microsoft/STL/pull/124) `enum class memory_order`
   * P0553R4 [#310](https://github.com/microsoft/STL/pull/310) `<bit>` Rotating And Counting Functions
   * P0556R3 [#310](https://github.com/microsoft/STL/pull/310) `<bit>` `ispow2()`, `ceil2()`, `floor2()`, ~~`log2p1()`~~ `bit_length()`
