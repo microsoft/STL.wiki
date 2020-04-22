@@ -15,6 +15,7 @@ This Changelog doesn't attempt to track whether changes shipped in VS 2019 16.x 
   * P0722R3 [#692](https://github.com/microsoft/STL/pull/692) Efficient Sized `delete` For Variable Sized Classes (library support types)
   * P1023R0 [#599](https://github.com/microsoft/STL/pull/599) `constexpr` For `std::array` Comparisons
   * P1115R3 [#566](https://github.com/microsoft/STL/pull/566) `erase()`/`erase_if()` Return `size_type`
+  * P1831R1 [#634](https://github.com/microsoft/STL/pull/634) Deprecating `volatile` In The Standard Library
   * P1871R1 [#607](https://github.com/microsoft/STL/pull/607) `disable_sized_sentinel_for`; renames `disable_sized_sentinel` to `disable_sized_sentinel_for`.
   * P1956R1 [#524](https://github.com/microsoft/STL/pull/524) `<bit>` `has_single_bit()`, `bit_ceil()`, `bit_floor()`, `bit_width()`
   * P1976R2 [#500](https://github.com/microsoft/STL/pull/500) Explicit Constructors For Fixed-Extent `span` From Dynamic-Extent Ranges
@@ -42,8 +43,11 @@ This Changelog doesn't attempt to track whether changes shipped in VS 2019 16.x 
   * Fixed a bug specific to Clang 10 in `<system_error>` and removed the `_SILENCE_CLANG_CONCEPTS_MESSAGE` barrier in `<concepts>` now that we've worked with Clang developers to ensure Clang 10 and the STL play well together with concepts enabled. [#622](https://github.com/microsoft/STL/pull/622)
   * `__cpp_lib_int_pow2` is no longer incorrectly defined when the compiler lacks support for the intrinsics necessary to implement `has_single_bit`, `bit_ceil`, `bit_floor`, and `bit_width`. Also, `__cpp_lib_bitops` is no longer defined when the compiler is EDG-imitating-MSVC, so IntelliSense properly reflects the non-availability of operations not yet supported by MSVC. [#695](https://github.com/microsoft/STL/pull/695)
   * Fixed a 43-year-old bug in `boyer_moore_searcher` by implementing a 40-year-old fix. [#724](https://github.com/microsoft/STL/pull/724)
+  * `std::function` now handles over-aligned types. [#698](https://github.com/microsoft/STL/pull/698)
 - Enhanced behavior:
   * Strengthened `noexcept` for `array` iterators, also improving the behavior of `span` construction from `array` iterators. [#627](https://github.com/microsoft/STL/pull/627)
+  * Removed a `static_assert` in `<atomic>` that prevented certain (completely conforming) usage from compiling until users defined the macro `_ENABLE_ATOMIC_ALIGNMENT_FIX`. Note: MSVC's STL has generated correct code for such usage since VS 2015 Update 2, so this change doesn't degrade correctness in any way - it merely removes an annoying compilation roadblock that warned about potential ODR violations when mixing code compiled with ancient toolsets that generated incorrect code for such usage in the first place. [#723](https://github.com/microsoft/STL/pull/723)
+  * Enabled `bit_cast` for IntelliSense now that front-end support is available. [#733](https://github.com/microsoft/STL/pull/733)
 - Improved performance:
   * Massively improved the performance of `<system_error>` by avoiding the need for synchronization when constructing error categories. [#529](https://github.com/microsoft/STL/pull/529)
   * Removed layers of calls to helpers and `forward()` in `invoke()`. [#585](https://github.com/microsoft/STL/pull/585)
@@ -63,6 +67,7 @@ This Changelog doesn't attempt to track whether changes shipped in VS 2019 16.x 
   * Removed comments after [LWG-3201](https://cplusplus.github.io/LWG/issue3201) was accepted. [#640](https://github.com/microsoft/STL/pull/640)
   * Updated the STL's required compilers to Clang 10 and MSVC 19.26. [#708](https://github.com/microsoft/STL/pull/708)
   * Replace some implicit conversions with explicit conversions to silence the new MSVC warning C5219 `implicit conversion from '%s' to '%s', possible loss of data`. [#730](https://github.com/microsoft/STL/pull/730)
+  * Refactored some `for`-loops to follow the normal pattern. [#709](https://github.com/microsoft/STL/pull/709)
 - Infrastructure improvements:
   * Updated dependencies. [#620](https://github.com/microsoft/STL/pull/620), [#645](https://github.com/microsoft/STL/pull/645)
     + Updated build compiler to VS 2019 16.6 Preview 2.
