@@ -68,6 +68,7 @@ This Changelog doesn't attempt to track whether changes shipped in VS 2019 16.x 
   * Updated the STL's required compilers to Clang 10 and MSVC 19.26. [#708](https://github.com/microsoft/STL/pull/708)
   * Replace some implicit conversions with explicit conversions to silence the new MSVC warning C5219 `implicit conversion from '%s' to '%s', possible loss of data`. [#730](https://github.com/microsoft/STL/pull/730)
   * Refactored some `for`-loops to follow the normal pattern. [#709](https://github.com/microsoft/STL/pull/709)
+  * Removed the so-called `_ITERATOR_DEBUG_ARRAY_OVERLOADS` (See [#660](https://github.com/microsoft/STL/issues/660)). [#735](https://github.com/microsoft/STL/pull/735) 
 - Infrastructure improvements:
   * Updated dependencies. [#620](https://github.com/microsoft/STL/pull/620), [#645](https://github.com/microsoft/STL/pull/645)
     + Updated build compiler to VS 2019 16.6 Preview 2.
