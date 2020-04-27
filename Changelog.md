@@ -7,24 +7,24 @@ This Changelog doesn't attempt to track whether changes shipped in VS 2019 16.x 
 
 # Shipped in VS 2019 16.7
 - Merged C++20 features:
-  * P0476R2 [#583](https://github.com/microsoft/STL/pull/583) `<bit>` `bit_cast`
-  * P0674R1 [#309](https://github.com/microsoft/STL/pull/309) `make_shared()` For Arrays
+  * [P0476R2](https://wg21.link/P0476R2) [#583](https://github.com/microsoft/STL/pull/583) `<bit>` `bit_cast`
+  * [P0674R1](https://wg21.link/P0674R1) [#309](https://github.com/microsoft/STL/pull/309) `make_shared()` For Arrays
     + [LWG-3005](https://wg21.link/lwg3005) Destruction order of arrays by `make_shared`/`allocate_shared` only recommended?
     + [LWG-3007](https://wg21.link/lwg3007) `allocate_shared` should rebind allocator to cv-unqualified `value_type` for construction
-  * P0718R2 [#601](https://github.com/microsoft/STL/pull/601) `atomic<shared_ptr<T>>`, `atomic<weak_ptr<T>>`
-  * P0722R3 [#692](https://github.com/microsoft/STL/pull/692) Efficient Sized `delete` For Variable Sized Classes (library support types)
-  * P1023R0 [#599](https://github.com/microsoft/STL/pull/599) `constexpr` For `std::array` Comparisons
-  * P1115R3 [#566](https://github.com/microsoft/STL/pull/566) `erase()`/`erase_if()` Return `size_type`
-  * P1831R1 [#634](https://github.com/microsoft/STL/pull/634) Deprecating `volatile` In The Standard Library
-  * P1871R1 [#607](https://github.com/microsoft/STL/pull/607) `disable_sized_sentinel_for`; renames `disable_sized_sentinel` to `disable_sized_sentinel_for`.
-  * P1956R1 [#524](https://github.com/microsoft/STL/pull/524) `<bit>` `has_single_bit()`, `bit_ceil()`, `bit_floor()`, `bit_width()`
-  * P1976R2 [#500](https://github.com/microsoft/STL/pull/500) Explicit Constructors For Fixed-Extent `span` From Dynamic-Extent Ranges
-  * P2116R0 [#587](https://github.com/microsoft/STL/pull/587) Removing `tuple`-Like Protocol Support From Fixed-Extent `span`
+  * [P0718R2](https://wg21.link/P0718R2) [#601](https://github.com/microsoft/STL/pull/601) `atomic<shared_ptr<T>>`, `atomic<weak_ptr<T>>`
+  * [P0722R3](https://wg21.link/P0722R3) [#692](https://github.com/microsoft/STL/pull/692) Efficient Sized `delete` For Variable Sized Classes (library support types)
+  * [P1023R0](https://wg21.link/P1023R0) [#599](https://github.com/microsoft/STL/pull/599) `constexpr` For `std::array` Comparisons
+  * [P1115R3](https://wg21.link/P1115R3) [#566](https://github.com/microsoft/STL/pull/566) `erase()`/`erase_if()` Return `size_type`
+  * [P1831R1](https://wg21.link/P1831R1) [#634](https://github.com/microsoft/STL/pull/634) Deprecating `volatile` In The Standard Library
+  * [P1871R1](https://wg21.link/P1871R1) [#607](https://github.com/microsoft/STL/pull/607) `disable_sized_sentinel_for`; renames `disable_sized_sentinel` to `disable_sized_sentinel_for`.
+  * [P1956R1](https://wg21.link/P1956R1) [#524](https://github.com/microsoft/STL/pull/524) `<bit>` `has_single_bit()`, `bit_ceil()`, `bit_floor()`, `bit_width()`
+  * [P1976R2](https://wg21.link/P1976R2) [#500](https://github.com/microsoft/STL/pull/500) Explicit Constructors For Fixed-Extent `span` From Dynamic-Extent Ranges
+  * [P2116R0](https://wg21.link/P2116R0) [#587](https://github.com/microsoft/STL/pull/587) Removing `tuple`-Like Protocol Support From Fixed-Extent `span`
 - Merged **partial** C++20 features:
-  * P0768R1 [#515](https://github.com/microsoft/STL/pull/515) Library Support For The Spaceship Comparison Operator `<=>`; includes `lexicographical_compare_three_way`.
-  * P0784R7 [#501](https://github.com/microsoft/STL/pull/501) Library Support For More `constexpr` Containers; includes `construct_at`.
-  * P0896R4 [#385](https://github.com/microsoft/STL/pull/385) Ranges; includes function objects `ranges::equal_to`, `ranges::not_equal_to`, `ranges::less`, `ranges::less_equal`, `ranges::greater`, and `ranges::greater_equal`. Also implemented `ranges::subrange` and `ranges::view_interface` [#734](https://github.com/microsoft/STL/pull/734).
-  * P1614R2 [#385](https://github.com/microsoft/STL/pull/385) Adding Spaceship `<=>` To The Library; includes concepts `three_way_comparable` and `three_way_comparable_with`, type trait `compare_three_way_result` (with `_t` variant), and function object `compare_three_way`.
+  * [P0768R1](https://wg21.link/P0768R1) [#515](https://github.com/microsoft/STL/pull/515) Library Support For The Spaceship Comparison Operator `<=>`; includes `lexicographical_compare_three_way`.
+  * [P0784R7](https://wg21.link/P0784R7) [#501](https://github.com/microsoft/STL/pull/501) Library Support For More `constexpr` Containers; includes `construct_at`.
+  * [P0896R4](https://wg21.link/P0896R4) [#385](https://github.com/microsoft/STL/pull/385) Ranges; includes function objects `ranges::equal_to`, `ranges::not_equal_to`, `ranges::less`, `ranges::less_equal`, `ranges::greater`, and `ranges::greater_equal`. Also implemented `ranges::subrange` and `ranges::view_interface` [#734](https://github.com/microsoft/STL/pull/734).
+  * [P1614R2](https://wg21.link/P1614R2) [#385](https://github.com/microsoft/STL/pull/385) Adding Spaceship `<=>` To The Library; includes concepts `three_way_comparable` and `three_way_comparable_with`, type trait `compare_three_way_result` (with `_t` variant), and function object `compare_three_way`.
 - Merged LWG issue resolutions:
   * [LWG-3149](https://wg21.link/lwg3149) [#635](https://github.com/microsoft/STL/pull/635) `DefaultConstructible` should require default initialization
   * [LWG-3255](https://wg21.link/lwg3255) [#506](https://github.com/microsoft/STL/pull/506) `span`'s `array` constructor is too strict
@@ -68,7 +68,7 @@ This Changelog doesn't attempt to track whether changes shipped in VS 2019 16.x 
   * Updated the STL's required compilers to Clang 10 and MSVC 19.26. [#708](https://github.com/microsoft/STL/pull/708)
   * Replace some implicit conversions with explicit conversions to silence the new MSVC warning C5219 `implicit conversion from '%s' to '%s', possible loss of data`. [#730](https://github.com/microsoft/STL/pull/730)
   * Refactored some `for`-loops to follow the normal pattern. [#709](https://github.com/microsoft/STL/pull/709)
-  * Removed the so-called `_ITERATOR_DEBUG_ARRAY_OVERLOADS` (See [#660](https://github.com/microsoft/STL/issues/660)). [#735](https://github.com/microsoft/STL/pull/735)
+  * Removed the so-called `_ITERATOR_DEBUG_ARRAY_OVERLOADS` (see [#660](https://github.com/microsoft/STL/issues/660)). [#735](https://github.com/microsoft/STL/pull/735)
   * Silenced warnings for use of C++20 extensions in downlevel language modes when Clang believes the STL headers are not system headers. [#737](https://github.com/microsoft/STL/pull/737)
 - Infrastructure improvements:
   * Updated dependencies. [#620](https://github.com/microsoft/STL/pull/620), [#645](https://github.com/microsoft/STL/pull/645)
@@ -99,12 +99,12 @@ This Changelog doesn't attempt to track whether changes shipped in VS 2019 16.x 
 - Deprecated `std::rel_ops`. [#402](https://github.com/microsoft/STL/pull/402)
 - Attended [WG21 Prague Meeting](https://wg21.link/n4817).
 - Merged C++20 features:
-  * P0122R7 [#142](https://github.com/microsoft/STL/pull/142) `<span>`
-    + P1024R3 Enhancing `span` Usability
-    + P1085R2 Removing `span` Comparisons
-    + P1227R2 Unsigned `span::size()`
-    + P1394R4 Range Constructor For `span`
-    + P1872R0 `span` Should Have `size_type`, Not `index_type`
+  * [P0122R7](https://wg21.link/P0122R7) [#142](https://github.com/microsoft/STL/pull/142) `<span>`
+    + [P1024R3](https://wg21.link/P1024R3) Enhancing `span` Usability
+    + [P1085R2](https://wg21.link/P1085R2) Removing `span` Comparisons
+    + [P1227R2](https://wg21.link/P1227R2) Unsigned `span::size()`
+    + [P1394R4](https://wg21.link/P1394R4) Range Constructor For `span`
+    + [P1872R0](https://wg21.link/P1872R0) `span` Should Have `size_type`, Not `index_type`
     + [LWG-3101](https://wg21.link/lwg3101) `span`'s `Container` constructors need another constraint
     + [LWG-3102](https://wg21.link/lwg3102) Clarify `span` `iterator` and `const_iterator` behavior
     + [LWG-3103](https://wg21.link/lwg3103) Errors in taking subview of `span` should be ill-formed where possible
@@ -112,23 +112,23 @@ This Changelog doesn't attempt to track whether changes shipped in VS 2019 16.x 
     + [LWG-3198](https://wg21.link/lwg3198) Bad constraint on `std::span::span()`
     + [LWG-3274](https://wg21.link/lwg3274) Missing feature test macro for `<span>`
     + [LWG-3369](https://wg21.link/lwg3369) `span`'s deduction-guide for built-in arrays doesn't work
-  * P0202R3 [#425](https://github.com/microsoft/STL/pull/425) `constexpr` For `<algorithm>` And `exchange()`
+  * [P0202R3](https://wg21.link/P0202R3) [#425](https://github.com/microsoft/STL/pull/425) `constexpr` For `<algorithm>` And `exchange()`
     + [LWG-3256](https://wg21.link/lwg3256) Feature testing macro for `constexpr` algorithms
-  * P0357R3 [#393](https://github.com/microsoft/STL/pull/393) Supporting Incomplete Types In `reference_wrapper`
-  * P0619R4 [#380](https://github.com/microsoft/STL/pull/380) Removing C++17-Deprecated Features In C++20
-  * P0879R0 [#425](https://github.com/microsoft/STL/pull/425) `constexpr` For Swapping Functions
-  * P0883R2 [#390](https://github.com/microsoft/STL/pull/390) Fixing Atomic Initialization
-  * P0935R0 [#415](https://github.com/microsoft/STL/pull/415) Eradicating Unnecessarily Explicit Default Constructors
-  * P1006R1 [#397](https://github.com/microsoft/STL/pull/397) `constexpr` For `pointer_traits<T*>::pointer_to()`
-  * P1165R1 [#467](https://github.com/microsoft/STL/pull/467) Consistently Propagating Stateful Allocators In `basic_string`'s `operator+()`
-  * P1423R3 [#470](https://github.com/microsoft/STL/pull/470) `char8_t` Backward Compatibility Remediation
-  * P1645R1 [#399](https://github.com/microsoft/STL/pull/399) `constexpr` For `<numeric>` Algorithms
-  * P1964R2 [#565](https://github.com/microsoft/STL/pull/565) Replacing `boolean` With _`boolean-testable`_
-  * P2091R0 [#565](https://github.com/microsoft/STL/pull/565) Fixing Issues With Range Access CPOs
-  * P2102R0 [#565](https://github.com/microsoft/STL/pull/565) Making "Implicit Expression Variations" More Explicit
+  * [P0357R3](https://wg21.link/P0357R3) [#393](https://github.com/microsoft/STL/pull/393) Supporting Incomplete Types In `reference_wrapper`
+  * [P0619R4](https://wg21.link/P0619R4) [#380](https://github.com/microsoft/STL/pull/380) Removing C++17-Deprecated Features In C++20
+  * [P0879R0](https://wg21.link/P0879R0) [#425](https://github.com/microsoft/STL/pull/425) `constexpr` For Swapping Functions
+  * [P0883R2](https://wg21.link/P0883R2) [#390](https://github.com/microsoft/STL/pull/390) Fixing Atomic Initialization
+  * [P0935R0](https://wg21.link/P0935R0) [#415](https://github.com/microsoft/STL/pull/415) Eradicating Unnecessarily Explicit Default Constructors
+  * [P1006R1](https://wg21.link/P1006R1) [#397](https://github.com/microsoft/STL/pull/397) `constexpr` For `pointer_traits<T*>::pointer_to()`
+  * [P1165R1](https://wg21.link/P1165R1) [#467](https://github.com/microsoft/STL/pull/467) Consistently Propagating Stateful Allocators In `basic_string`'s `operator+()`
+  * [P1423R3](https://wg21.link/P1423R3) [#470](https://github.com/microsoft/STL/pull/470) `char8_t` Backward Compatibility Remediation
+  * [P1645R1](https://wg21.link/P1645R1) [#399](https://github.com/microsoft/STL/pull/399) `constexpr` For `<numeric>` Algorithms
+  * [P1964R2](https://wg21.link/P1964R2) [#565](https://github.com/microsoft/STL/pull/565) Replacing `boolean` With _`boolean-testable`_
+  * [P2091R0](https://wg21.link/P2091R0) [#565](https://github.com/microsoft/STL/pull/565) Fixing Issues With Range Access CPOs
+  * [P2102R0](https://wg21.link/P2102R0) [#565](https://github.com/microsoft/STL/pull/565) Making "Implicit Expression Variations" More Explicit
 - Merged **partial** C++20 features:
-  * P0896R4 [#565](https://github.com/microsoft/STL/pull/565) Ranges; includes algorithms `ranges::all_of`, `ranges::any_of`, `ranges::copy`, `ranges::copy_if`, `ranges::copy_n`, `ranges::count`, `ranges::count_if`, `ranges::equal`, `ranges::find`, `ranges::find_if`, `ranges::find_if_not`, `ranges::for_each`, `ranges::for_each_n`, `ranges::mismatch`, and `ranges::none_of`.
-  * P0896R4 [#589](https://github.com/microsoft/STL/pull/589) more Ranges; includes changes to `std::back_insert_iterator`, `std::front_insert_iterator`, and `std::insert_iterator` necessary to model the Ranges iterator concepts.
+  * [P0896R4](https://wg21.link/P0896R4) [#565](https://github.com/microsoft/STL/pull/565) Ranges; includes algorithms `ranges::all_of`, `ranges::any_of`, `ranges::copy`, `ranges::copy_if`, `ranges::copy_n`, `ranges::count`, `ranges::count_if`, `ranges::equal`, `ranges::find`, `ranges::find_if`, `ranges::find_if_not`, `ranges::for_each`, `ranges::for_each_n`, `ranges::mismatch`, and `ranges::none_of`.
+  * [P0896R4](https://wg21.link/P0896R4) [#589](https://github.com/microsoft/STL/pull/589) more Ranges; includes changes to `std::back_insert_iterator`, `std::front_insert_iterator`, and `std::insert_iterator` necessary to model the Ranges iterator concepts.
 - Merged LWG issue resolutions:
   * [LWG-3194](https://wg21.link/lwg3194) [#565](https://github.com/microsoft/STL/pull/565) `ConvertibleTo` prose does not match code
   * [LWG-3326](https://wg21.link/lwg3326) [#588](https://github.com/microsoft/STL/pull/588) `enable_view` has false positives
@@ -169,28 +169,28 @@ This Changelog doesn't attempt to track whether changes shipped in VS 2019 16.x 
 - Implemented [Custom Autolinks](https://github.com/microsoft/STL/wiki/Custom-Autolinks) in this repo.
 - Attended [WG21 Belfast Meeting](https://wg21.link/n4814).
 - Merged C++20 features:
-  * P0325R4 [#135](https://github.com/microsoft/STL/pull/135) `to_array()`
-  * P0340R3 [#284](https://github.com/microsoft/STL/pull/284) SFINAE-Friendly `underlying_type`
-  * P0356R5 [#158](https://github.com/microsoft/STL/pull/158) `bind_front()`
-    + P1651R0 `bind_front()` Should Not Unwrap `reference_wrapper`
+  * [P0325R4](https://wg21.link/P0325R4) [#135](https://github.com/microsoft/STL/pull/135) `to_array()`
+  * [P0340R3](https://wg21.link/P0340R3) [#284](https://github.com/microsoft/STL/pull/284) SFINAE-Friendly `underlying_type`
+  * [P0356R5](https://wg21.link/P0356R5) [#158](https://github.com/microsoft/STL/pull/158) `bind_front()`
+    + [P1651R0](https://wg21.link/P1651R0) `bind_front()` Should Not Unwrap `reference_wrapper`
     + [LWG-3184](https://wg21.link/lwg3184) Inconsistencies in `bind_front` wording
-  * P0439R0 [#124](https://github.com/microsoft/STL/pull/124) `enum class memory_order`
-  * P0553R4 [#310](https://github.com/microsoft/STL/pull/310) `<bit>` Rotating And Counting Functions
-  * P0556R3 [#310](https://github.com/microsoft/STL/pull/310) `<bit>` `ispow2()`, `ceil2()`, `floor2()`, ~~`log2p1()`~~ `bit_length()`
-    + P1355R2 Narrow Contract For `ceil2()`
-  * P0595R2 [#353](https://github.com/microsoft/STL/pull/353) `is_constant_evaluated()`
-  * P0631R8 [#261](https://github.com/microsoft/STL/pull/261) `<numbers>` Math Constants
-  * P0655R1 [#201](https://github.com/microsoft/STL/pull/201) `visit<R>()`
-  * P0738R2 [#246](https://github.com/microsoft/STL/pull/246) `istream_iterator` Cleanup
-  * P0767R1 [#179](https://github.com/microsoft/STL/pull/179) Deprecating `is_pod`
-  * P0966R1 [#176](https://github.com/microsoft/STL/pull/176) `string::reserve()` Should Not Shrink
-  * P1209R0 [#236](https://github.com/microsoft/STL/pull/236) `erase_if()`, `erase()`
-  * P1227R2 [#130](https://github.com/microsoft/STL/pull/130) Signed `std::ssize()`
-  * P1357R1 [#127](https://github.com/microsoft/STL/pull/127) `is_bounded_array`, `is_unbounded_array`
-  * P1612R1 [#305](https://github.com/microsoft/STL/pull/305) Relocating `endian` To `<bit>`
-  * P1690R1 [#341](https://github.com/microsoft/STL/pull/341) Refining Heterogeneous Lookup For Unordered Containers
-  * P1902R1 [#353](https://github.com/microsoft/STL/pull/353) Missing Feature-Test Macros 2017-2019
-  * P1959R0 [#381](https://github.com/microsoft/STL/pull/381) Removing `weak_equality` And `strong_equality`
+  * [P0439R0](https://wg21.link/P0439R0) [#124](https://github.com/microsoft/STL/pull/124) `enum class memory_order`
+  * [P0553R4](https://wg21.link/P0553R4) [#310](https://github.com/microsoft/STL/pull/310) `<bit>` Rotating And Counting Functions
+  * [P0556R3](https://wg21.link/P0556R3) [#310](https://github.com/microsoft/STL/pull/310) `<bit>` `ispow2()`, `ceil2()`, `floor2()`, ~~`log2p1()`~~ `bit_length()`
+    + [P1355R2](https://wg21.link/P1355R2) Narrow Contract For `ceil2()`
+  * [P0595R2](https://wg21.link/P0595R2) [#353](https://github.com/microsoft/STL/pull/353) `is_constant_evaluated()`
+  * [P0631R8](https://wg21.link/P0631R8) [#261](https://github.com/microsoft/STL/pull/261) `<numbers>` Math Constants
+  * [P0655R1](https://wg21.link/P0655R1) [#201](https://github.com/microsoft/STL/pull/201) `visit<R>()`
+  * [P0738R2](https://wg21.link/P0738R2) [#246](https://github.com/microsoft/STL/pull/246) `istream_iterator` Cleanup
+  * [P0767R1](https://wg21.link/P0767R1) [#179](https://github.com/microsoft/STL/pull/179) Deprecating `is_pod`
+  * [P0966R1](https://wg21.link/P0966R1) [#176](https://github.com/microsoft/STL/pull/176) `string::reserve()` Should Not Shrink
+  * [P1209R0](https://wg21.link/P1209R0) [#236](https://github.com/microsoft/STL/pull/236) `erase_if()`, `erase()`
+  * [P1227R2](https://wg21.link/P1227R2) [#130](https://github.com/microsoft/STL/pull/130) Signed `std::ssize()`
+  * [P1357R1](https://wg21.link/P1357R1) [#127](https://github.com/microsoft/STL/pull/127) `is_bounded_array`, `is_unbounded_array`
+  * [P1612R1](https://wg21.link/P1612R1) [#305](https://github.com/microsoft/STL/pull/305) Relocating `endian` To `<bit>`
+  * [P1690R1](https://wg21.link/P1690R1) [#341](https://github.com/microsoft/STL/pull/341) Refining Heterogeneous Lookup For Unordered Containers
+  * [P1902R1](https://wg21.link/P1902R1) [#353](https://github.com/microsoft/STL/pull/353) Missing Feature-Test Macros 2017-2019
+  * [P1959R0](https://wg21.link/P1959R0) [#381](https://github.com/microsoft/STL/pull/381) Removing `weak_equality` And `strong_equality`
 - Fixed bugs:
   * Restored `swap(unique_ptr&, unique_ptr&)` which was mistakenly removed. [#170](https://github.com/microsoft/STL/pull/170)
   * When erasing an empty range in a `vector`, avoided self-move-assigning all elements. [#228](https://github.com/microsoft/STL/pull/228)
