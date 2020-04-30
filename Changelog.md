@@ -63,6 +63,7 @@ This Changelog doesn't attempt to track whether changes shipped in VS 2019 16.x 
 - Improved throughput:
   * `<array>` no longer includes `<algorithm>`, `<iterator>`, and `<tuple>`; this is a source-breaking change for projects that weren't strict about including what they use. [#482](https://github.com/microsoft/STL/pull/482)
   * Reworked the machinery for the `is_invocable` family of type traits, improving throughput. [#408](https://github.com/microsoft/STL/pull/408)
+  * `~scoped_lock()` now uses fold expressions, instead of helper functions in `<tuple>` that weren't used by product code anywhere else. [#760](https://github.com/microsoft/STL/pull/760)
 - Code cleanups:
   * Consistently use empty braces to construct tags like `_Meow{}`. [#497](https://github.com/microsoft/STL/pull/497)
   * Avoid declaring multiple variables on a single line. [#550](https://github.com/microsoft/STL/pull/550)
