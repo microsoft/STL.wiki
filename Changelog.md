@@ -73,6 +73,7 @@ This Changelog doesn't attempt to track whether changes shipped in VS 2019 16.x 
   * Removed the so-called `_ITERATOR_DEBUG_ARRAY_OVERLOADS` (see [#660](https://github.com/microsoft/STL/issues/660)). [#735](https://github.com/microsoft/STL/pull/735)
   * Silenced warnings for use of C++20 extensions in downlevel language modes when Clang believes the STL headers are not system headers. [#737](https://github.com/microsoft/STL/pull/737)
   * Removed and updated compiler bug workarounds. [#742](https://github.com/microsoft/STL/pull/742)
+  * Fixed spelling mistakes. [#743](https://github.com/microsoft/STL/pull/743)
 - Infrastructure improvements:
   * Updated dependencies. [#620](https://github.com/microsoft/STL/pull/620), [#645](https://github.com/microsoft/STL/pull/645)
     + Updated build compiler to VS 2019 16.6 Preview 2.
