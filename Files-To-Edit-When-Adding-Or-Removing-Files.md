@@ -50,6 +50,10 @@ When editing any installers related files, we need to remember to notify the **v
 
   When adding **Standard** *public headers*, add to this list to ensure they're included in the 'experimental modules' support.
 
+* **src/qa/VC/FE/compiler/test.lst**
+
+  When adding **Standard** *public headers*, add 'experimental modules' test coverage here.
+
 * **src/vctools/crt/managed/msvcurt.settings.targets**
 
   When adding *sources*, this is used by our build system (for /clr:pure's msvcurt*.lib). 
