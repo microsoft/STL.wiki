@@ -45,11 +45,13 @@ This Changelog doesn't attempt to track whether changes shipped in VS 2019 16.x 
   * `__cpp_lib_int_pow2` is no longer incorrectly defined when the compiler lacks support for the intrinsics necessary to implement `has_single_bit`, `bit_ceil`, `bit_floor`, and `bit_width`. Also, `__cpp_lib_bitops` is no longer defined when the compiler is EDG-imitating-MSVC, so IntelliSense properly reflects the non-availability of operations not yet supported by MSVC. [#695](https://github.com/microsoft/STL/pull/695)
   * Fixed a 43-year-old bug in `boyer_moore_searcher` by implementing a 40-year-old fix. [#724](https://github.com/microsoft/STL/pull/724)
   * `std::function` now handles over-aligned types. [#698](https://github.com/microsoft/STL/pull/698)
+  * `<cvt/sjis_0208>` now correctly recognizes bad second bytes. [#755](https://github.com/microsoft/STL/pull/755)
 - Enhanced behavior:
   * Strengthened `noexcept` for `array` iterators, also improving the behavior of `span` construction from `array` iterators. [#627](https://github.com/microsoft/STL/pull/627)
   * Removed a `static_assert` in `<atomic>` that prevented certain (completely conforming) usage from compiling until users defined the macro `_ENABLE_ATOMIC_ALIGNMENT_FIX`. Note: MSVC's STL has generated correct code for such usage since VS 2015 Update 2, so this change doesn't degrade correctness in any way - it merely removes an annoying compilation roadblock that warned about potential ODR violations when mixing code compiled with ancient toolsets that generated incorrect code for such usage in the first place. [#723](https://github.com/microsoft/STL/pull/723)
   * Enabled `bit_cast` for IntelliSense now that front-end support is available. [#733](https://github.com/microsoft/STL/pull/733)
   * `complex`'s `real(T)` and `imag(T)` setters now properly return `void`. [#367](https://github.com/microsoft/STL/pull/367)
+  * Fixed Clang warnings in STL headers (when they aren't suppressed by Clang's treatment of "system headers") and enhanced test coverage to remain clean. [#755](https://github.com/microsoft/STL/pull/755)
 - Improved performance:
   * Massively improved the performance of `<system_error>` by avoiding the need for synchronization when constructing error categories. [#529](https://github.com/microsoft/STL/pull/529)
   * Removed layers of calls to helpers and `forward()` in `invoke()`. [#585](https://github.com/microsoft/STL/pull/585)
