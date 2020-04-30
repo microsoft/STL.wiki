@@ -76,6 +76,8 @@ This Changelog doesn't attempt to track whether changes shipped in VS 2019 16.x 
   * Silenced warnings for use of C++20 extensions in downlevel language modes when Clang believes the STL headers are not system headers. [#737](https://github.com/microsoft/STL/pull/737)
   * Removed and updated compiler bug workarounds. [#742](https://github.com/microsoft/STL/pull/742)
   * Fixed spelling mistakes. [#743](https://github.com/microsoft/STL/pull/743)
+  * Improved build instructions: now the command-line build matches the IDE build, and respects `.gitignore`. [#764](https://github.com/microsoft/STL/pull/764)
+  * Removed unused `_RAISE` macro. Modernized code to use `{}` for `index_sequence`, `nullptr`, and more C++ casts. Extracted assignments before comparisons. Used `unsigned int` consistently. [#764](https://github.com/microsoft/STL/pull/764)
 - Infrastructure improvements:
   * Updated dependencies. [#620](https://github.com/microsoft/STL/pull/620), [#645](https://github.com/microsoft/STL/pull/645)
     + Updated build compiler to VS 2019 16.6 Preview 2.
