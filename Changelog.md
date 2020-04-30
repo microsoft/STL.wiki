@@ -52,6 +52,7 @@ This Changelog doesn't attempt to track whether changes shipped in VS 2019 16.x 
   * Enabled `bit_cast` for IntelliSense now that front-end support is available. [#733](https://github.com/microsoft/STL/pull/733)
   * `complex`'s `real(T)` and `imag(T)` setters now properly return `void`. [#367](https://github.com/microsoft/STL/pull/367)
   * Fixed Clang warnings in STL headers (when they aren't suppressed by Clang's treatment of "system headers") and enhanced test coverage to remain clean. [#755](https://github.com/microsoft/STL/pull/755)
+  * We now detect compiler support for `consteval` by testing `__cpp_consteval`. [#765](https://github.com/microsoft/STL/pull/765)
 - Improved performance:
   * Massively improved the performance of `<system_error>` by avoiding the need for synchronization when constructing error categories. [#529](https://github.com/microsoft/STL/pull/529)
   * Removed layers of calls to helpers and `forward()` in `invoke()`. [#585](https://github.com/microsoft/STL/pull/585)
