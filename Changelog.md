@@ -58,6 +58,7 @@ This Changelog doesn't attempt to track whether changes shipped in VS 2019 16.x 
   * Cached the result of `QueryPerformanceFrequency` in calls to `steady_clock::now()`. [#646](https://github.com/microsoft/STL/pull/646)
   * `bitset::all` now returns upon finding the first non-set bit. [#671](https://github.com/microsoft/STL/pull/671)
   * `gcd` now uses the same machinery as `countr_zero` instead of a hand-rolled bit counting loop. [#665](https://github.com/microsoft/STL/pull/665)
+  * `atomic_thread_fence` now avoids unnecessary contention by using separate guard variables. [#740](https://github.com/microsoft/STL/pull/740)
 - Improved throughput:
   * `<array>` no longer includes `<algorithm>`, `<iterator>`, and `<tuple>`; this is a source-breaking change for projects that weren't strict about including what they use. [#482](https://github.com/microsoft/STL/pull/482)
   * Reworked the machinery for the `is_invocable` family of type traits, improving throughput. [#408](https://github.com/microsoft/STL/pull/408)
