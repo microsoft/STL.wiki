@@ -53,6 +53,7 @@ This Changelog doesn't attempt to track whether changes shipped in VS 2019 16.x 
   * `complex`'s `real(T)` and `imag(T)` setters now properly return `void`. [#367](https://github.com/microsoft/STL/pull/367)
   * Fixed Clang warnings in STL headers (when they aren't suppressed by Clang's treatment of "system headers") and enhanced test coverage to remain clean. [#755](https://github.com/microsoft/STL/pull/755)
   * We now detect compiler support for `consteval` by testing `__cpp_consteval`. [#765](https://github.com/microsoft/STL/pull/765)
+  * Fixed CUDA warnings/errors. [#772](https://github.com/microsoft/STL/pull/772)
 - Improved performance:
   * Massively improved the performance of `<system_error>` by avoiding the need for synchronization when constructing error categories. [#529](https://github.com/microsoft/STL/pull/529)
   * Removed layers of calls to helpers and `forward()` in `invoke()`. [#585](https://github.com/microsoft/STL/pull/585)
@@ -81,6 +82,7 @@ This Changelog doesn't attempt to track whether changes shipped in VS 2019 16.x 
   * Fixed spelling mistakes. [#743](https://github.com/microsoft/STL/pull/743)
   * Improved build instructions: now the command-line build matches the IDE build, and respects `.gitignore`. [#764](https://github.com/microsoft/STL/pull/764)
   * Removed unused `_RAISE` macro. Modernized code to use `{}` for `index_sequence`, `nullptr`, and more C++ casts. Extracted assignments before comparisons. Used `unsigned int` consistently. [#764](https://github.com/microsoft/STL/pull/764)
+  * Avoided shadowing `_Noinit` and removed an unnecessary `struct`. [#772](https://github.com/microsoft/STL/pull/772)
 - Infrastructure improvements:
   * Updated dependencies. [#620](https://github.com/microsoft/STL/pull/620), [#645](https://github.com/microsoft/STL/pull/645)
     + Updated build compiler to VS 2019 16.6 Preview 2.
