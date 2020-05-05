@@ -35,6 +35,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [LWG-3329](https://wg21.link/lwg3329) [#512](https://github.com/microsoft/STL/pull/512) `totally_ordered_with` both directly and indirectly requires `common_reference_with`
   * [LWG-3330](https://wg21.link/lwg3330) [#513](https://github.com/microsoft/STL/pull/513) Include `<compare>` from most library headers
   * [LWG-3390](https://wg21.link/lwg3390) [#567](https://github.com/microsoft/STL/pull/567) `make_move_iterator()` cannot be used to construct a `move_iterator` for a move-only iterator
+  * [LWG-3420](https://wg21.link/lwg3420) [#786](https://github.com/microsoft/STL/pull/786) _`cpp17-iterator`_ should check that the type looks like an iterator first [Not yet merged to the C++ Working Draft, but we've chosen to implement speculatively]
 - Fixed bugs:
   * `operator/` and `operator%` for `chrono::duration` now properly SFINAE away when `common_type_t<Rep1, Rep2>` can't be formed. [#573](https://github.com/microsoft/STL/pull/573)
   * `<filesystem>` `directory_iterator` now properly handles `"."` and `".."` on network drives. [#494](https://github.com/microsoft/STL/pull/494)
