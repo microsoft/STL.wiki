@@ -107,7 +107,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + Moved code format validation into a separate stage. [#682](https://github.com/microsoft/STL/pull/682)
     + Used `constexpr is_sorted()` in `validate.cpp`. [#650](https://github.com/microsoft/STL/pull/650)
   * Added a new "question" issue template to encourage folks to ask questions about the STL implementation. [#687](https://github.com/microsoft/STL/pull/687)
-- Updated `_MSVC_STL_UPDATE`. [#637](https://github.com/microsoft/STL/pull/637) [#676](https://github.com/microsoft/STL/pull/676)
+- Updated `_MSVC_STL_UPDATE`. [#637](https://github.com/microsoft/STL/pull/637) [#676](https://github.com/microsoft/STL/pull/676) [#793](https://github.com/microsoft/STL/pull/793)
 
 <!-- ********** End of VS 2019 16.7 ********** -->
 
