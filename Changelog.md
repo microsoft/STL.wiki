@@ -35,7 +35,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [LWG-3329](https://wg21.link/lwg3329) [#512](https://github.com/microsoft/STL/pull/512) `totally_ordered_with` both directly and indirectly requires `common_reference_with`
   * [LWG-3330](https://wg21.link/lwg3330) [#513](https://github.com/microsoft/STL/pull/513) Include `<compare>` from most library headers
   * [LWG-3390](https://wg21.link/lwg3390) [#567](https://github.com/microsoft/STL/pull/567) `make_move_iterator()` cannot be used to construct a `move_iterator` for a move-only iterator
-  * [LWG-3420](https://wg21.link/lwg3420) [#786](https://github.com/microsoft/STL/pull/786) _`cpp17-iterator`_ should check that the type looks like an iterator first [Not yet merged to the C++ Working Draft, but we've chosen to implement speculatively]
+  * [LWG-3420](https://wg21.link/lwg3420) [#786](https://github.com/microsoft/STL/pull/786) _`cpp17-iterator`_ should check that the type looks like an iterator first [Not yet merged to the C++ Working Draft, but we've chosen to implement this speculatively]
 - Fixed bugs:
   * `operator/` and `operator%` for `chrono::duration` now properly SFINAE away when `common_type_t<Rep1, Rep2>` can't be formed. [#573](https://github.com/microsoft/STL/pull/573)
   * `<filesystem>` `directory_iterator` now properly handles `"."` and `".."` on network drives. [#494](https://github.com/microsoft/STL/pull/494)
@@ -49,6 +49,12 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Fixed a 43-year-old bug in `boyer_moore_searcher` by implementing a 40-year-old fix. [#724](https://github.com/microsoft/STL/pull/724)
   * `std::function` now handles over-aligned types. [#698](https://github.com/microsoft/STL/pull/698)
   * `<cvt/sjis_0208>` now correctly recognizes bad second bytes. [#755](https://github.com/microsoft/STL/pull/755)
+  * Fixed several bugs in `complex`'s Sufficient Additional Overloads. [#791](https://github.com/microsoft/STL/pull/791)
+    + `arg(real)` now behaves like `arg(complex)`, instead of always returning `0`.
+    + `conj(real)` now behaves like `conj(complex)`, returning an imaginary part of negative zero.
+    + `proj(real)` now behaves like `proj(complex)`, mapping negative infinity to positive infinity.
+    + `conj` and `proj` now return `complex`.
+    + `norm` now upgrades integers to `double` before squaring, instead of after.
 - Enhanced behavior:
   * Strengthened `noexcept` for `array` iterators, also improving the behavior of `span` construction from `array` iterators. [#627](https://github.com/microsoft/STL/pull/627)
   * Removed a `static_assert` in `<atomic>` that prevented certain (completely conforming) usage from compiling until users defined the macro `_ENABLE_ATOMIC_ALIGNMENT_FIX`. Note: MSVC's STL has generated correct code for such usage since VS 2015 Update 2, so this change doesn't degrade correctness in any way - it merely removes an annoying compilation roadblock that warned about potential ODR violations when mixing code compiled with ancient toolsets that generated incorrect code for such usage in the first place. [#723](https://github.com/microsoft/STL/pull/723)
