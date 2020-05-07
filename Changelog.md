@@ -92,6 +92,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Improved build instructions: now the command-line build matches the IDE build, and respects `.gitignore`. [#764](https://github.com/microsoft/STL/pull/764)
   * Removed unused `_RAISE` macro. Modernized code to use `{}` for `index_sequence`, `nullptr`, and more C++ casts. Extracted assignments before comparisons. Used `unsigned int` consistently. [#764](https://github.com/microsoft/STL/pull/764)
   * Avoided shadowing `_Noinit` and removed an unnecessary `struct`. [#772](https://github.com/microsoft/STL/pull/772)
+  * Removed redundant suppressions of warning C6294. [#794](https://github.com/microsoft/STL/pull/794)
 - Infrastructure improvements:
   * Updated dependencies. [#620](https://github.com/microsoft/STL/pull/620), [#645](https://github.com/microsoft/STL/pull/645)
     + Updated build compiler to VS 2019 16.6 Preview 2.
