@@ -108,6 +108,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + Added testing instructions to the README. [#647](https://github.com/microsoft/STL/pull/647)
     + Added `/BE` test coverage (for EDG-powered IntelliSense). [#682](https://github.com/microsoft/STL/pull/682)
     + Improved test infrastructure (speedups, timeouts, shuffling, etc.). [#769](https://github.com/microsoft/STL/pull/769)
+    + Skipped `/clr` test coverage (as `/clr` support libraries aren't yet built). [#796](https://github.com/microsoft/STL/pull/796)
   * Updated the pull request template to reflect that testing is now online. [#644](https://github.com/microsoft/STL/pull/644)
   * `VCLIBS_SUFFIX` is now a CMake cache variable. [#649](https://github.com/microsoft/STL/pull/649)
   * Improved code format validation:
