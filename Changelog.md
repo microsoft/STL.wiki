@@ -55,6 +55,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + `proj(real)` now behaves like `proj(complex)`, mapping negative infinity to positive infinity.
     + `conj` and `proj` now return `complex`.
     + `norm` now upgrades integers to `double` before squaring, instead of after.
+  * `<filesystem>` now consistently handles nonexistent network paths when the Windows API emits `ERROR_INVALID_NAME`. [#800](https://github.com/microsoft/STL/pull/800)
 - Enhanced behavior:
   * Strengthened `noexcept` for `array` iterators, also improving the behavior of `span` construction from `array` iterators. [#627](https://github.com/microsoft/STL/pull/627)
   * Removed a `static_assert` in `<atomic>` that prevented certain (completely conforming) usage from compiling until users defined the macro `_ENABLE_ATOMIC_ALIGNMENT_FIX`. Note: MSVC's STL has generated correct code for such usage since VS 2015 Update 2, so this change doesn't degrade correctness in any way - it merely removes an annoying compilation roadblock that warned about potential ODR violations when mixing code compiled with ancient toolsets that generated incorrect code for such usage in the first place. [#723](https://github.com/microsoft/STL/pull/723)
