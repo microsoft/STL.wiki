@@ -107,7 +107,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + Fully ported `libcxx` testsuite.
     + Partially ported `std` testsuite.
     + Partially ported `tr1` testsuite. [#652](https://github.com/microsoft/STL/pull/652)
-    + Added testing instructions to the README. [#647](https://github.com/microsoft/STL/pull/647)
+    + Added testing instructions to the README. [#647](https://github.com/microsoft/STL/pull/647) [#783](https://github.com/microsoft/STL/pull/783)
     + Added `/BE` test coverage (for EDG-powered IntelliSense). [#682](https://github.com/microsoft/STL/pull/682)
     + Improved test infrastructure (speedups, timeouts, shuffling, etc.). [#769](https://github.com/microsoft/STL/pull/769)
     + Skipped `/clr` test coverage (as `/clr` support libraries aren't yet built). [#796](https://github.com/microsoft/STL/pull/796)
