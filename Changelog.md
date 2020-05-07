@@ -8,7 +8,8 @@ This Changelog doesn't attempt to track whether changes shipped in VS 2019 16.x 
 C++20 features generally require the [`/std:c++latest` compiler option](https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=vs-2019).
 
 # Shipped in VS 2019 16.8
-- No changes yet.
+- Merged **partial** C++20 features:
+  * [P0896R4](https://wg21.link/P0896R4) [#787](https://github.com/microsoft/STL/pull/787) `move_sentinel` and changes to `move_iterator`
 
 <!-- ******************************************************* -->
 <!-- *** WARNING: MSVC-PRs will ship in 16.8 UNLESS you  *** -->
