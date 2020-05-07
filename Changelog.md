@@ -7,6 +7,16 @@ This Changelog doesn't attempt to track whether changes shipped in VS 2019 16.x 
 
 C++20 features generally require the [`/std:c++latest` compiler option](https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=vs-2019).
 
+# Shipped in VS 2019 16.8
+- No changes yet.
+
+<!-- ******************************************************* -->
+<!-- *** WARNING: MSVC-PRs will ship in 16.8 UNLESS you  *** -->
+<!-- *** manually request for them to be ported to 16.7! *** -->
+<!-- ******************************************************* -->
+
+<!-- ********** End of VS 2019 16.8 ********** -->
+
 # Shipped in VS 2019 16.7
 - Merged C++20 features:
   * [P0415R1](https://wg21.link/P0415R1) [#367](https://github.com/microsoft/STL/pull/367) `constexpr` For `<complex>` (Again)
