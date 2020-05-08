@@ -10,6 +10,9 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 # Shipped in VS 2019 16.8
 - Merged **partial** C++20 features:
   * [P0896R4](https://wg21.link/P0896R4) [#787](https://github.com/microsoft/STL/pull/787) `move_sentinel` and changes to `move_iterator`
+- Improved performance:
+  * We transformed some more occurrences - hopefully the last of them - of adding/subtracting 1 from an iterator into increment/decrement. [#803](https://github.com/microsoft/STL/pull/803)
+
 
 <!-- ******************************************************* -->
 <!-- *** WARNING: MSVC-PRs will ship in 16.8 UNLESS you  *** -->
