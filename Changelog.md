@@ -8,10 +8,7 @@ This Changelog doesn't attempt to track whether changes shipped in VS 2019 16.x 
 C++20 features generally require the [`/std:c++latest` compiler option](https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=vs-2019).
 
 # Shipped in VS 2019 16.8
-- Merged **partial** C++20 features:
-  * [P0896R4](https://wg21.link/P0896R4) [#787](https://github.com/microsoft/STL/pull/787) `move_sentinel` and changes to `move_iterator`
-- Improved performance:
-  * We transformed some more occurrences - hopefully the last of them - of adding/subtracting 1 from an iterator into increment/decrement. [#803](https://github.com/microsoft/STL/pull/803)
+- Nothing yet.
 
 
 <!-- ******************************************************* -->
@@ -40,7 +37,11 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Merged **partial** C++20 features:
   * [P0768R1](https://wg21.link/P0768R1) [#515](https://github.com/microsoft/STL/pull/515) Library Support For The Spaceship Comparison Operator `<=>`; includes `lexicographical_compare_three_way`.
   * [P0784R7](https://wg21.link/P0784R7) [#501](https://github.com/microsoft/STL/pull/501) Library Support For More `constexpr` Containers; includes `construct_at`.
-  * [P0896R4](https://wg21.link/P0896R4) [#385](https://github.com/microsoft/STL/pull/385) Ranges; includes function objects `ranges::equal_to`, `ranges::not_equal_to`, `ranges::less`, `ranges::less_equal`, `ranges::greater`, and `ranges::greater_equal`. Also implemented `ranges::subrange` and `ranges::view_interface` [#734](https://github.com/microsoft/STL/pull/734). Also implemented changes to `reverse_iterator` to better adapt C++20 iterators [#759](https://github.com/microsoft/STL/pull/759).
+  * [P0896R4](https://wg21.link/P0896R4) Ranges:
+    * [#385](https://github.com/microsoft/STL/pull/385) function objects `ranges::equal_to`, `ranges::not_equal_to`, `ranges::less`, `ranges::less_equal`, `ranges::greater`, and `ranges::greater_equal`
+    * [#734](https://github.com/microsoft/STL/pull/734) `ranges::subrange` and `ranges::view_interface`
+    * [#759](https://github.com/microsoft/STL/pull/759) changes to `reverse_iterator` to better adapt C++20 iterators
+    * [#787](https://github.com/microsoft/STL/pull/787) similar changes to `move_iterator`, implement `move_sentinel`
   * [P1614R2](https://wg21.link/P1614R2) [#385](https://github.com/microsoft/STL/pull/385) Adding Spaceship `<=>` To The Library; includes concepts `three_way_comparable` and `three_way_comparable_with`, type trait `compare_three_way_result` (with `_t` variant), and function object `compare_three_way`.
 - Merged LWG issue resolutions:
   * [LWG-3149](https://wg21.link/lwg3149) [#635](https://github.com/microsoft/STL/pull/635) `DefaultConstructible` should require default initialization
@@ -85,7 +86,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * `bitset::all` now returns upon finding the first non-set bit. [#671](https://github.com/microsoft/STL/pull/671)
   * `gcd` now uses the same machinery as `countr_zero` instead of a hand-rolled bit counting loop. [#665](https://github.com/microsoft/STL/pull/665)
   * `atomic_thread_fence` now avoids unnecessary contention by using separate guard variables. [#740](https://github.com/microsoft/STL/pull/740)
-  * `<algorithm>` now decrements copies of iterators, which could be more efficient for certain user-defined iterators than subtracting `1`. [#771](https://github.com/microsoft/STL/pull/771)
+  * `<algorithm>` now decrements copies of iterators, which could be more efficient for certain user-defined iterators than subtracting `1`. [#771](https://github.com/microsoft/STL/pull/771) and [#803](https://github.com/microsoft/STL/pull/803)
 - Improved throughput:
   * `<array>` no longer includes `<algorithm>`, `<iterator>`, and `<tuple>`; this is a source-breaking change for projects that weren't strict about including what they use. [#482](https://github.com/microsoft/STL/pull/482)
   * Reworked the machinery for the `is_invocable` family of type traits, improving throughput. [#408](https://github.com/microsoft/STL/pull/408)
