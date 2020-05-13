@@ -15,10 +15,10 @@
 * Update the wiki's [Changelog](https://github.com/microsoft/STL/wiki/Changelog).
   * If a primary feature was implemented simultaneously with patch papers and/or LWG issue resolutions, list them as sub-bullets. The patch papers and LWG issues should have been mentioned in the GitHub issue for the primary feature; you can copy and modify the Markdown there. For example, after closing issue [#13](https://github.com/microsoft/STL/issues/13), take its Markdown to record:
 
-   > - Merged C++20 features:
-   >   * P0356R5 [#158](https://github.com/microsoft/STL/pull/158) `bind_front()`
-   >     + P1651R0 `bind_front()` Should Not Unwrap `reference_wrapper`
-   >     + LWG-3184 Inconsistencies in `bind_front` wording
+    > - Merged C++20 features:
+    >   * P0356R5 [#158](https://github.com/microsoft/STL/pull/158) `bind_front()`
+    >     + P1651R0 `bind_front()` Should Not Unwrap `reference_wrapper`
+    >     + LWG-3184 Inconsistencies in `bind_front` wording
 
 * Archive the Pull Request's card which should now be in the "Done" column of the Code Review project.
 
