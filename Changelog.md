@@ -9,6 +9,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 
 # Shipped in VS 2019 16.8
 - Merged **partial** C++20 features:
+  * [P0896R4](https://wg21.link/P0896R4) Ranges; includes the `ranges::find_end` algorithm. [#815](https://github.com/microsoft/STL/pull/815)
   * [P1135R6](https://wg21.link/P1135R6) The C++20 Synchronization Library; includes `atomic_flag::test` and lock-free integral types. [#684](https://github.com/microsoft/STL/pull/684)
 
 <!-- ******************************************************* -->
