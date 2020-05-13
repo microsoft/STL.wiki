@@ -11,8 +11,6 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Merged **partial** C++20 features:
   * [P0896R4](https://wg21.link/P0896R4) Ranges; includes the `ranges::find_end` algorithm. [#815](https://github.com/microsoft/STL/pull/815)
   * [P1135R6](https://wg21.link/P1135R6) The C++20 Synchronization Library; includes `atomic_flag::test` and lock-free integral types. [#684](https://github.com/microsoft/STL/pull/684)
-- Improved performance:
-  * Reimplemented `call_once` in terms of the [`InitOnceBeginInitialize`](https://docs.microsoft.com/en-us/windows/win32/api/synchapi/nf-synchapi-initoncebegininitialize) and [`InitOnceComplete`](https://docs.microsoft.com/en-us/windows/win32/api/synchapi/nf-synchapi-initoncecomplete) Win32 APIs, eliminating some overhead. [#688](https://github.com/microsoft/STL/pull/688)
 
 <!-- ******************************************************* -->
 <!-- *** WARNING: MSVC-PRs will ship in 16.8 UNLESS you  *** -->
@@ -90,7 +88,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * `gcd` now uses the same machinery as `countr_zero` instead of a hand-rolled bit counting loop. [#665](https://github.com/microsoft/STL/pull/665)
   * `atomic_thread_fence` now avoids unnecessary contention by using separate guard variables. [#740](https://github.com/microsoft/STL/pull/740)
   * `<algorithm>` now decrements copies of iterators, which could be more efficient for certain user-defined iterators than subtracting `1`. [#771](https://github.com/microsoft/STL/pull/771) and [#803](https://github.com/microsoft/STL/pull/803)
-  * `<mutex>` `call_once` uses `InitOnceBeginInitialize` and `InitOnceComplete` unconditionally now that we no longer support Windows XP, and avoids trips through try regions and `std::current_exception`. [#606](https://github.com/microsoft/STL/issues/606)
+  * `<mutex>` `call_once` uses `InitOnceBeginInitialize` and `InitOnceComplete` unconditionally now that we no longer support Windows XP, and avoids trips through try regions and `std::current_exception`. [#688](https://github.com/microsoft/STL/pull/688)
 - Improved throughput:
   * `<array>` no longer includes `<algorithm>`, `<iterator>`, and `<tuple>`; this is a source-breaking change for projects that weren't strict about including what they use. [#482](https://github.com/microsoft/STL/pull/482)
   * Reworked the machinery for the `is_invocable` family of type traits, improving throughput. [#408](https://github.com/microsoft/STL/pull/408)
