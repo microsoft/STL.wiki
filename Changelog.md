@@ -8,8 +8,8 @@ This Changelog doesn't attempt to track whether changes shipped in VS 2019 16.x 
 C++20 features generally require the [`/std:c++latest` compiler option](https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=vs-2019).
 
 # Shipped in VS 2019 16.8
-- Nothing yet.
-
+- Merged **partial** C++20 features:
+  * [P1135R6](https://wg21.link/P1135R6) The C++20 Synchronization Library; includes `atomic_flag::test` and lock-free integral types. [#684](https://github.com/microsoft/STL/pull/684)
 
 <!-- ******************************************************* -->
 <!-- *** WARNING: MSVC-PRs will ship in 16.8 UNLESS you  *** -->
