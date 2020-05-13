@@ -11,6 +11,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Merged **partial** C++20 features:
   * [P0896R4](https://wg21.link/P0896R4) Ranges; includes the `ranges::find_end` algorithm. [#815](https://github.com/microsoft/STL/pull/815)
   * [P1135R6](https://wg21.link/P1135R6) The C++20 Synchronization Library; includes `atomic_flag::test` and lock-free integral types. [#684](https://github.com/microsoft/STL/pull/684)
+- Fixed bugs:
+  * Fixed a race condition in the parallel `adjacent_find` algorithm that could cause it to return a result other than the first under heavy load. [#816](https://github.com/microsoft/STL/pull/816)
 
 <!-- ******************************************************* -->
 <!-- *** WARNING: MSVC-PRs will ship in 16.8 UNLESS you  *** -->
