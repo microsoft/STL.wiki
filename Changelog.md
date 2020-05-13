@@ -87,8 +87,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * `bitset::all` now returns upon finding the first non-set bit. [#671](https://github.com/microsoft/STL/pull/671)
   * `gcd` now uses the same machinery as `countr_zero` instead of a hand-rolled bit counting loop. [#665](https://github.com/microsoft/STL/pull/665)
   * `atomic_thread_fence` now avoids unnecessary contention by using separate guard variables. [#740](https://github.com/microsoft/STL/pull/740)
-  * `<algorithm>` now decrements copies of iterators, which could be more efficient for certain user-defined iterators than subtracting `1`. [#771](https://github.com/microsoft/STL/pull/771) and [#803](https://github.com/microsoft/STL/pull/803)
-  * `<mutex>` `call_once` uses `InitOnceBeginInitialize` and `InitOnceComplete` unconditionally now that we no longer support Windows XP, and avoids trips through try regions and `std::current_exception`. [#688](https://github.com/microsoft/STL/pull/688)
+  * `<algorithm>` now increments/decrements copies of iterators, which could be more efficient for certain user-defined iterators than adding/subtracting `1`. [#771](https://github.com/microsoft/STL/pull/771) [#803](https://github.com/microsoft/STL/pull/803)
+  * `<mutex>` `call_once` uses `InitOnceBeginInitialize` and `InitOnceComplete` unconditionally now that we no longer support Windows XP, and avoids trips through `try` regions and `std::current_exception`. [#688](https://github.com/microsoft/STL/pull/688)
 - Improved throughput:
   * `<array>` no longer includes `<algorithm>`, `<iterator>`, and `<tuple>`; this is a source-breaking change for projects that weren't strict about including what they use. [#482](https://github.com/microsoft/STL/pull/482)
   * Reworked the machinery for the `is_invocable` family of type traits, improving throughput. [#408](https://github.com/microsoft/STL/pull/408)
