@@ -8,16 +8,7 @@ This Changelog doesn't attempt to track whether changes shipped in VS 2019 16.x 
 C++20 features generally require the [`/std:c++latest` compiler option](https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=vs-2019).
 
 # Shipped in VS 2019 16.8
-- Merged **partial** C++20 features:
-  * [P0896R4](https://wg21.link/P0896R4) Ranges; includes the `ranges::find_end` algorithm. [#815](https://github.com/microsoft/STL/pull/815)
-  * [P1135R6](https://wg21.link/P1135R6) The C++20 Synchronization Library; includes `atomic_flag::test` and lock-free integral types. [#684](https://github.com/microsoft/STL/pull/684)
-- Fixed bugs:
-  * Fixed a race condition in the parallel `adjacent_find` algorithm that could cause it to return a result other than the first under heavy load. [#816](https://github.com/microsoft/STL/pull/816)
-
-<!-- ******************************************************* -->
-<!-- *** WARNING: MSVC-PRs will ship in 16.8 UNLESS you  *** -->
-<!-- *** manually request for them to be ported to 16.7! *** -->
-<!-- ******************************************************* -->
+- No changes yet.
 
 <!-- ********** End of VS 2019 16.8 ********** -->
 
@@ -42,10 +33,12 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [P0768R1](https://wg21.link/P0768R1) [#515](https://github.com/microsoft/STL/pull/515) Library Support For The Spaceship Comparison Operator `<=>`; includes `lexicographical_compare_three_way`.
   * [P0784R7](https://wg21.link/P0784R7) [#501](https://github.com/microsoft/STL/pull/501) Library Support For More `constexpr` Containers; includes `construct_at`.
   * [P0896R4](https://wg21.link/P0896R4) Ranges:
-    * [#385](https://github.com/microsoft/STL/pull/385) function objects `ranges::equal_to`, `ranges::not_equal_to`, `ranges::less`, `ranges::less_equal`, `ranges::greater`, and `ranges::greater_equal`
-    * [#734](https://github.com/microsoft/STL/pull/734) `ranges::subrange` and `ranges::view_interface`
-    * [#759](https://github.com/microsoft/STL/pull/759) changes to `reverse_iterator` to better adapt C++20 iterators
-    * [#787](https://github.com/microsoft/STL/pull/787) similar changes to `move_iterator`, implement `move_sentinel`
+    + [#385](https://github.com/microsoft/STL/pull/385) function objects `ranges::equal_to`, `ranges::not_equal_to`, `ranges::less`, `ranges::less_equal`, `ranges::greater`, and `ranges::greater_equal`
+    + [#734](https://github.com/microsoft/STL/pull/734) `ranges::subrange` and `ranges::view_interface`
+    + [#759](https://github.com/microsoft/STL/pull/759) changes to `reverse_iterator` to better adapt C++20 iterators
+    + [#787](https://github.com/microsoft/STL/pull/787) similar changes to `move_iterator`, implement `move_sentinel`
+    + [#815](https://github.com/microsoft/STL/pull/815) algorithm `ranges::find_end`
+  * [P1135R6](https://wg21.link/P1135R6) The C++20 Synchronization Library; includes `atomic_flag::test` and lock-free integral types. [#684](https://github.com/microsoft/STL/pull/684)
   * [P1614R2](https://wg21.link/P1614R2) [#385](https://github.com/microsoft/STL/pull/385) Adding Spaceship `<=>` To The Library; includes concepts `three_way_comparable` and `three_way_comparable_with`, type trait `compare_three_way_result` (with `_t` variant), and function object `compare_three_way`.
 - Merged LWG issue resolutions:
   * [LWG-3149](https://wg21.link/lwg3149) [#635](https://github.com/microsoft/STL/pull/635) `DefaultConstructible` should require default initialization
@@ -75,6 +68,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + `conj` and `proj` now return `complex`.
     + `norm` now upgrades integers to `double` before squaring, instead of after.
   * `<filesystem>` now consistently handles nonexistent network paths when the Windows API emits `ERROR_INVALID_NAME`. [#800](https://github.com/microsoft/STL/pull/800)
+  * Fixed a race condition in the parallel `adjacent_find` algorithm that could cause it to return a result other than the first under heavy load. [#816](https://github.com/microsoft/STL/pull/816)
 - Enhanced behavior:
   * Strengthened `noexcept` for `array` iterators, also improving the behavior of `span` construction from `array` iterators. [#627](https://github.com/microsoft/STL/pull/627)
   * Removed a `static_assert` in `<atomic>` that prevented certain (completely conforming) usage from compiling until users defined the macro `_ENABLE_ATOMIC_ALIGNMENT_FIX`. Note: MSVC's STL has generated correct code for such usage since VS 2015 Update 2, so this change doesn't degrade correctness in any way - it merely removes an annoying compilation roadblock that warned about potential ODR violations when mixing code compiled with ancient toolsets that generated incorrect code for such usage in the first place. [#723](https://github.com/microsoft/STL/pull/723)
@@ -140,7 +134,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Added a new "question" issue template to encourage folks to ask questions about the STL implementation. [#687](https://github.com/microsoft/STL/pull/687)
 - Updated `_MSVC_STL_UPDATE`. [#637](https://github.com/microsoft/STL/pull/637) [#676](https://github.com/microsoft/STL/pull/676) [#793](https://github.com/microsoft/STL/pull/793)
 
-<!-- ********** End of VS 2019 16.7 ********** -->
+<!-- End of VS 2019 16.7, DO NOT add new changes here! -->
 
 # Shipped in VS 2019 16.6
 - Deprecated `std::rel_ops`. [#402](https://github.com/microsoft/STL/pull/402)
