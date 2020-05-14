@@ -25,6 +25,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Merged C++20 features:
   * [P0415R1](https://wg21.link/P0415R1) [#367](https://github.com/microsoft/STL/pull/367) `constexpr` For `<complex>` (Again)
   * [P0476R2](https://wg21.link/P0476R2) [#583](https://github.com/microsoft/STL/pull/583) `<bit>` `bit_cast`
+  * [P0586R2](https://wg21.link/P0586R2) [#621](https://github.com/microsoft/STL/pull/621) Integer Comparison Functions
   * [P0674R1](https://wg21.link/P0674R1) [#309](https://github.com/microsoft/STL/pull/309) `make_shared()` For Arrays
     + [LWG-3005](https://wg21.link/lwg3005) Destruction order of arrays by `make_shared`/`allocate_shared` only recommended?
     + [LWG-3007](https://wg21.link/lwg3007) `allocate_shared` should rebind allocator to cv-unqualified `value_type` for construction
