@@ -38,6 +38,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + [#759](https://github.com/microsoft/STL/pull/759) changes to `reverse_iterator` to better adapt C++20 iterators
     + [#787](https://github.com/microsoft/STL/pull/787) similar changes to `move_iterator`, implement `move_sentinel`
     + [#815](https://github.com/microsoft/STL/pull/815) algorithm `ranges::find_end`
+    + [#821](https://github.com/microsoft/STL/pull/821) algorithm `ranges::find_first_of`
+    + [#822](https://github.com/microsoft/STL/pull/822) algorithm `ranges::adjacent_find`
   * [P1135R6](https://wg21.link/P1135R6) The C++20 Synchronization Library; includes `atomic_flag::test` and lock-free integral types. [#684](https://github.com/microsoft/STL/pull/684)
   * [P1614R2](https://wg21.link/P1614R2) [#385](https://github.com/microsoft/STL/pull/385) Adding Spaceship `<=>` To The Library; includes concepts `three_way_comparable` and `three_way_comparable_with`, type trait `compare_three_way_result` (with `_t` variant), and function object `compare_three_way`.
 - Merged LWG issue resolutions:
