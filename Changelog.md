@@ -82,7 +82,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Improved performance:
   * Massively improved the performance of `<system_error>` by avoiding the need for synchronization when constructing error categories. [#529](https://github.com/microsoft/STL/pull/529)
   * Removed layers of calls to helpers and `forward()` in `invoke()`. [#585](https://github.com/microsoft/STL/pull/585)
-  * Cached the result of `QueryPerformanceFrequency` in calls to `steady_clock::now()`. [#646](https://github.com/microsoft/STL/pull/646)
+  * Cached the result of `QueryPerformanceFrequency` in calls to `steady_clock::now()`, and avoided one division. [#646](https://github.com/microsoft/STL/pull/646) [#653](https://github.com/microsoft/STL/pull/653)
   * `bitset::all` now returns upon finding the first non-set bit. [#671](https://github.com/microsoft/STL/pull/671)
   * `gcd` now uses the same machinery as `countr_zero` instead of a hand-rolled bit counting loop. [#665](https://github.com/microsoft/STL/pull/665)
   * `atomic_thread_fence` now avoids unnecessary contention by using separate guard variables. [#740](https://github.com/microsoft/STL/pull/740)
