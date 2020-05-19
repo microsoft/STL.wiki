@@ -8,7 +8,12 @@ This Changelog doesn't attempt to track whether changes shipped in VS 2019 16.x 
 C++20 features generally require the [`/std:c++latest` compiler option](https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=vs-2019).
 
 # Shipped in VS 2019 16.8
-- No changes yet.
+- Improved test coverage:
+  * Added test cases for the large integer fallback in `<charconv>` `to_chars()` plain shortest round-trip. [#835](https://github.com/microsoft/STL/pull/835)
+  * Future-proofed test code for the upcoming addition of C++20 `std::chrono::last`. [#837](https://github.com/microsoft/STL/pull/837)
+  * Enabled more libcxx test coverage for `span`. [#839](https://github.com/microsoft/STL/pull/839)
+- Code cleanups:
+  * Updated comment to cite [LWG-3446](https://wg21.link/lwg3446). [#841](https://github.com/microsoft/STL/pull/841)
 
 <!-- ********** End of VS 2019 16.8 ********** -->
 
@@ -49,7 +54,9 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [LWG-3329](https://wg21.link/lwg3329) [#512](https://github.com/microsoft/STL/pull/512) `totally_ordered_with` both directly and indirectly requires `common_reference_with`
   * [LWG-3330](https://wg21.link/lwg3330) [#513](https://github.com/microsoft/STL/pull/513) Include `<compare>` from most library headers
   * [LWG-3390](https://wg21.link/lwg3390) [#567](https://github.com/microsoft/STL/pull/567) `make_move_iterator()` cannot be used to construct a `move_iterator` for a move-only iterator
-  * [LWG-3420](https://wg21.link/lwg3420) [#786](https://github.com/microsoft/STL/pull/786) _`cpp17-iterator`_ should check that the type looks like an iterator first [Not yet merged to the C++ Working Draft, but we've chosen to implement this speculatively]
+- Merged **proposed** resolutions for LWG issues (not yet accepted for the C++ Working Draft, but we've chosen to implement this speculatively):
+  * [LWG-3420](https://wg21.link/lwg3420) [#786](https://github.com/microsoft/STL/pull/786) _`cpp17-iterator`_ should check that the type looks like an iterator first
+  * [LWG-3446](https://wg21.link/lwg3446) [#834](https://github.com/microsoft/STL/pull/834) `indirectly_readable_traits` ambiguity for types with both `value_type` and `element_type`
 - Fixed bugs:
   * `operator/` and `operator%` for `chrono::duration` now properly SFINAE away when `common_type_t<Rep1, Rep2>` can't be formed. [#573](https://github.com/microsoft/STL/pull/573)
   * `<filesystem>` `directory_iterator` now properly handles `"."` and `".."` on network drives. [#494](https://github.com/microsoft/STL/pull/494)
