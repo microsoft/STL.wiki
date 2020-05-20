@@ -3,11 +3,9 @@ For the current production version, see the [VS 2019 Release Notes](https://docs
 
 For the current preview version, see the [VS 2019 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes-preview).
 
-This Changelog doesn't attempt to track whether changes shipped in VS 2019 16.x Preview Y versus Preview Z.
-
 C++20 features generally require the [`/std:c++latest` compiler option](https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=vs-2019).
 
-# Shipped in VS 2019 16.8
+# Shipped in VS 2019 16.8 Preview 1
 - Improved test coverage:
   * Added test cases for the large integer fallback in `<charconv>` `to_chars()` plain shortest round-trip. [#835](https://github.com/microsoft/STL/pull/835)
   * Future-proofed test code for the upcoming addition of C++20 `std::chrono::last`. [#837](https://github.com/microsoft/STL/pull/837)
@@ -15,7 +13,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Code cleanups:
   * Updated comment to cite [LWG-3446](https://wg21.link/lwg3446). [#841](https://github.com/microsoft/STL/pull/841)
 
-<!-- ********** End of VS 2019 16.8 ********** -->
+<!-- ********** End of VS 2019 16.8 Preview 1 ********** -->
 
 # Shipped in VS 2019 16.7
 - Merged C++20 features:
