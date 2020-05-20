@@ -5,7 +5,7 @@ For the current preview version, see the [VS 2019 Preview Release Notes](https:/
 
 C++20 features generally require the [`/std:c++latest` compiler option](https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=vs-2019).
 
-# Shipped in VS 2019 16.8 Preview 1
+# Expected in VS 2019 16.8 Preview 1
 - Improved test coverage:
   * Added test cases for the large integer fallback in `<charconv>` `to_chars()` plain shortest round-trip. [#835](https://github.com/microsoft/STL/pull/835)
   * Future-proofed test code for the upcoming addition of C++20 `std::chrono::last`. [#837](https://github.com/microsoft/STL/pull/837)
@@ -15,7 +15,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 
 <!-- ********** End of VS 2019 16.8 Preview 1 ********** -->
 
-# Shipped in VS 2019 16.7
+# VS 2019 16.7
 - Merged C++20 features:
   * [P0415R1](https://wg21.link/P0415R1) [#367](https://github.com/microsoft/STL/pull/367) `constexpr` For `<complex>` (Again)
   * [P0476R2](https://wg21.link/P0476R2) [#583](https://github.com/microsoft/STL/pull/583) `<bit>` `bit_cast`
@@ -144,7 +144,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 
 <!-- End of VS 2019 16.7, DO NOT add new changes here! -->
 
-# Shipped in VS 2019 16.6
+# VS 2019 16.6
 - Deprecated `std::rel_ops`. [#402](https://github.com/microsoft/STL/pull/402)
 - Attended [WG21 Prague Meeting](https://wg21.link/n4817).
 - Merged C++20 features:
@@ -207,7 +207,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 
 <!-- End of VS 2019 16.6, DO NOT add new changes here! -->
 
-# Shipped in VS 2019 16.5
+# VS 2019 16.5
 - Announced this repo at [CppCon 2019](https://cppcon.org/).
 - Added initial documentation: readme, license, and roadmap.
 - Added initial CMake build scripts for Desktop-only msvcp.
