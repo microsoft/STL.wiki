@@ -6,6 +6,8 @@ For the current preview version, see the [VS 2019 Preview Release Notes](https:/
 C++20 features generally require the [`/std:c++latest` compiler option](https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=vs-2019).
 
 # Expected in VS 2019 16.8 Preview 1
+- Merged C++20 features:
+  * [P1032R1](https://wg21.link/P1032R1) [#491](https://github.com/microsoft/STL/pull/491) Miscellaneous `constexpr`
 - Improved test coverage:
   * Added test cases for the large integer fallback in `<charconv>` `to_chars()` plain shortest round-trip. [#835](https://github.com/microsoft/STL/pull/835)
   * Future-proofed test code for the upcoming addition of C++20 `std::chrono::last`. [#837](https://github.com/microsoft/STL/pull/837)
