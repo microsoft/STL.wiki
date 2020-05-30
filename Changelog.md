@@ -7,13 +7,23 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 
 # Expected in VS 2019 16.8 Preview 1
 - Merged C++20 features:
-  * [P1032R1](https://wg21.link/P1032R1) [#491](https://github.com/microsoft/STL/pull/491) Miscellaneous `constexpr`
+  * [P1032R1](https://wg21.link/P1032R1) [#491](https://github.com/microsoft/STL/pull/491) [#861](https://github.com/microsoft/STL/pull/861) Miscellaneous `constexpr`
+- Fixed bugs:
+  * `variant` no longer emits warnings about narrowing/sign conversions when determining which alternative should be activated for a given initializer. (Warnings can still be emitted by the chosen initialization; that's intentional and desirable.) [#858](https://github.com/microsoft/STL/pull/858)
+- Improved performance:
+  * Extended `equal()`'s `memcmp()` optimization to `ranges::equal_to` and arbitrary contiguous iterators. [#831](https://github.com/microsoft/STL/pull/831)
 - Improved test coverage:
   * Added test cases for the large integer fallback in `<charconv>` `to_chars()` plain shortest round-trip. [#835](https://github.com/microsoft/STL/pull/835)
   * Future-proofed test code for the upcoming addition of C++20 `std::chrono::last`. [#837](https://github.com/microsoft/STL/pull/837)
   * Enabled more libcxx test coverage for `span`. [#839](https://github.com/microsoft/STL/pull/839)
+  * Added test coverage for the new `/Zc:preprocessor` compiler option. [#677](https://github.com/microsoft/STL/pull/677)
+  * Added tests for [LWG-3018](https://wg21.link/lwg3018) "`shared_ptr` of function type". [#833](https://github.com/microsoft/STL/pull/833)
+  * Fixed "unresolved" tests by linking with `/MANIFEST:EMBED`. [#862](https://github.com/microsoft/STL/pull/862)
+  * The test harness now emits a "note" for unsupported locales instead of a warning. [#866](https://github.com/microsoft/STL/pull/866)
 - Code cleanups:
   * Updated comment to cite [LWG-3446](https://wg21.link/lwg3446). [#841](https://github.com/microsoft/STL/pull/841)
+  * Renamed identifiers like `_R1` to `_Rx1`, avoiding any resemblance to macros. [#865](https://github.com/microsoft/STL/pull/865)
+  * Added comments to `<execution>`, mentioning the subtle control flow. [#849](https://github.com/microsoft/STL/pull/849)
 
 <!-- ********** End of VS 2019 16.8 Preview 1 ********** -->
 
