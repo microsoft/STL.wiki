@@ -1,7 +1,9 @@
-# Release Availability
-For the current production version, see the [VS 2019 Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes).
+# Table of Contents
 
-For the current preview version, see the [VS 2019 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes-preview).
+* [Expected in VS 2019 16.8 Preview 1](#expected-in-vs-2019-168-preview-1)
+* [VS 2019 16.7](#vs-2019-167) - current preview version, see the [VS 2019 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes-preview)
+* [VS 2019 16.6](#vs-2019-166) - current production version, see the [VS 2019 Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes)
+* [VS 2019 16.5](#vs-2019-165)
 
 C++20 features generally require the [`/std:c++latest` compiler option](https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=vs-2019).
 
@@ -28,6 +30,9 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 <!-- ********** End of VS 2019 16.8 Preview 1 ********** -->
 
 # VS 2019 16.7
+
+Note: These changes weren't recorded on a per-Preview basis.
+
 - Merged C++20 features:
   * [P0415R1](https://wg21.link/P0415R1) [#367](https://github.com/microsoft/STL/pull/367) `constexpr` For `<complex>` (Again)
   * [P0476R2](https://wg21.link/P0476R2) [#583](https://github.com/microsoft/STL/pull/583) `<bit>` `bit_cast`
