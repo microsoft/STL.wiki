@@ -20,6 +20,10 @@ Adds, renames, and deletes are handled identically, except that the IDE's list o
 
   When adding *public headers*, so that customers who are using this header as a way to test all the standard library headers are actually testing all the standard library headers.
 
+* **tests/std/tests/include_each_header_alone_matrix.lst**
+
+  When adding *public headers*, this test makes sure each header can be included by itself and that we don't have any accidental internal dependencies.
+
 ## Edits in the MSVC team's internal repository
 
 Ask an STL maintainer to do this for you if you change the set of files in a pull request.
@@ -41,10 +45,6 @@ When editing any installers related files, we need to remember to notify the **v
 * **src/vctools/crt/copy_crt/copy_crt.nativeproj**
 
   When adding *headers*, this is used by parts of the build that consume the "live" headers.
-
-* **src/qa/VC/Libs/devcrt/tests/CPP/include_each_header_alone_matrix.lst**
-
-  When adding *public headers*, this test makes sure each header can be included by itself and that we don't have any accidental internal dependencies.
 
 * **src/vctools/StdIfc/modules/core.cpp**
 
