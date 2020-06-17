@@ -10,6 +10,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 # Expected in VS 2019 16.8 Preview 1
 - Merged C++20 features:
   * [P1032R1](https://wg21.link/P1032R1) [#491](https://github.com/microsoft/STL/pull/491) [#861](https://github.com/microsoft/STL/pull/861) Miscellaneous `constexpr`
+- Merged **partial** C++20 features:
+  * [P0912R5](https://wg21.link/P0912R5) [#894](https://github.com/microsoft/STL/pull/894) Library Support For Coroutines (missing noop coroutines and symmetric transfer support)
 - Fixed bugs:
   * `variant` no longer emits warnings about narrowing/sign conversions when determining which alternative should be activated for a given initializer. (Warnings can still be emitted by the chosen initialization; that's intentional and desirable.) [#858](https://github.com/microsoft/STL/pull/858)
   * `condition_variable_any` now correctly unlocks-and-relocks the lock argument to timed wait functions when given a non-positive relative timeout or absolute time in the past. [#685](https://github.com/microsoft/STL/pull/685)
