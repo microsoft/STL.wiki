@@ -32,6 +32,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Updated comment to cite [LWG-3446](https://wg21.link/lwg3446). [#841](https://github.com/microsoft/STL/pull/841)
   * Renamed identifiers like `_R1` to `_Rx1`, avoiding any resemblance to macros. [#865](https://github.com/microsoft/STL/pull/865)
   * Added comments to `<execution>`, mentioning the subtle control flow. [#849](https://github.com/microsoft/STL/pull/849)
+  * Avoided function-style casts in test code. [#899](https://github.com/microsoft/STL/pull/899)
 - Infrastructure improvements:
   * Updated dependencies.
     + Updated build compiler to VS 2019 16.7 Preview 2. [#851](https://github.com/microsoft/STL/pull/851)
