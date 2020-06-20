@@ -35,6 +35,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Infrastructure improvements:
   * Updated dependencies.
     + Updated build compiler to VS 2019 16.7 Preview 2. [#851](https://github.com/microsoft/STL/pull/851)
+- Updated `_MSVC_STL_UPDATE`. [#897](https://github.com/microsoft/STL/pull/897)
 
 <!-- ********** End of VS 2019 16.8 Preview 1 ********** -->
 
