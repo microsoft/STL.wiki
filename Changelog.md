@@ -11,6 +11,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Merged C++20 features:
   * [P1032R1](https://wg21.link/P1032R1) [#491](https://github.com/microsoft/STL/pull/491) [#861](https://github.com/microsoft/STL/pull/861) Miscellaneous `constexpr`
 - Merged **partial** C++20 features:
+  * [P0896R4](https://wg21.link/P0896R4) Ranges:
+    + [#888](https://github.com/microsoft/STL/pull/888) algorithm `ranges::move`
   * [P0912R5](https://wg21.link/P0912R5) [#894](https://github.com/microsoft/STL/pull/894) Library Support For Coroutines (missing noop coroutines and symmetric transfer support)
 - Fixed bugs:
   * `variant` no longer emits warnings about narrowing/sign conversions when determining which alternative should be activated for a given initializer. (Warnings can still be emitted by the chosen initialization; that's intentional and desirable.) [#858](https://github.com/microsoft/STL/pull/858)
