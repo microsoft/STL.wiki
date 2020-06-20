@@ -28,6 +28,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Added tests for [LWG-3018](https://wg21.link/lwg3018) "`shared_ptr` of function type". [#833](https://github.com/microsoft/STL/pull/833)
   * Fixed "unresolved" tests by linking with `/MANIFEST:EMBED`. [#862](https://github.com/microsoft/STL/pull/862)
   * The test harness now emits a "note" for unsupported locales instead of a warning. [#866](https://github.com/microsoft/STL/pull/866)
+  * Prevented failing tests from displaying assertion/crash dialog boxes. Also, the standard output streams of failing tests are no longer lost due to buffering. [#906](https://github.com/microsoft/STL/pull/906)
 - Code cleanups:
   * Updated comment to cite [LWG-3446](https://wg21.link/lwg3446). [#841](https://github.com/microsoft/STL/pull/841)
   * Renamed identifiers like `_R1` to `_Rx1`, avoiding any resemblance to macros. [#865](https://github.com/microsoft/STL/pull/865)
