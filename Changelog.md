@@ -20,6 +20,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Improved performance:
   * Extended `equal()`'s `memcmp()` optimization to `ranges::equal_to` and arbitrary contiguous iterators. [#831](https://github.com/microsoft/STL/pull/831)
   * `optional` no longer unnecessarily zero-fills its storage when default constructed. [#878](https://github.com/microsoft/STL/pull/878)
+  * Improved `span`'s debug codegen by simplifying its representation (as `/std:c++latest` isn't ABI-frozen). [#877](https://github.com/microsoft/STL/pull/877)
 - Improved test coverage:
   * Added test cases for the large integer fallback in `<charconv>` `to_chars()` plain shortest round-trip. [#835](https://github.com/microsoft/STL/pull/835)
   * Future-proofed test code for the upcoming addition of C++20 `std::chrono::last`. [#837](https://github.com/microsoft/STL/pull/837)
