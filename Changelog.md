@@ -43,7 +43,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Renamed internal headers to `.hpp` and adjusted `clang-format` to sort them last. [#902](https://github.com/microsoft/STL/pull/902)
 - Infrastructure improvements:
   * Updated dependencies.
-    + Updated build compiler to VS 2019 16.7 Preview 2. [#851](https://github.com/microsoft/STL/pull/851)
+    + Updated build compiler to VS 2019 16.7 Preview 2. [#851](https://github.com/microsoft/STL/pull/851) [#911](https://github.com/microsoft/STL/pull/911)
 - Updated `_MSVC_STL_UPDATE`. [#897](https://github.com/microsoft/STL/pull/897)
 
 <!-- ********** End of VS 2019 16.8 Preview 1 ********** -->
