@@ -39,7 +39,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Renamed identifiers like `_R1` to `_Rx1`, avoiding any resemblance to macros. [#865](https://github.com/microsoft/STL/pull/865)
   * Added comments to `<execution>`, mentioning the subtle control flow. [#849](https://github.com/microsoft/STL/pull/849)
   * Avoided function-style casts in test code. [#899](https://github.com/microsoft/STL/pull/899)
-  * Cleaned up `stl/src`, changing C casts to C++ casts, `0` to `nullptr`, and more. [#900](https://github.com/microsoft/STL/pull/900)
+  * Cleaned up `stl/src`, changing C casts to C++ casts, `0` to `nullptr`, and more. [#900](https://github.com/microsoft/STL/pull/900) [#912](https://github.com/microsoft/STL/pull/912)
   * Added `ranges::_Ubegin` and `ranges::_Uend` internal helper functions to simplify getting "unwrapped" iterators from a range. [#901](https://github.com/microsoft/STL/pull/901)
   * Renamed internal headers to `.hpp` and adjusted `clang-format` to sort them last. [#902](https://github.com/microsoft/STL/pull/902)
 - Infrastructure improvements:
