@@ -16,6 +16,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + [#892](https://github.com/microsoft/STL/pull/892) algorithm `ranges::is_permutation`
     + [#896](https://github.com/microsoft/STL/pull/896) algorithm `ranges::search`
   * [P0912R5](https://wg21.link/P0912R5) [#894](https://github.com/microsoft/STL/pull/894) Library Support For Coroutines (missing noop coroutines and symmetric transfer support)
+- Merged LWG issue resolutions:
+  * [LWG-2597](https://wg21.link/lwg2597) [#884](https://github.com/microsoft/STL/pull/884) `std::log` misspecified for complex numbers
 - Fixed bugs:
   * `variant` no longer emits warnings about narrowing/sign conversions when determining which alternative should be activated for a given initializer. (Warnings can still be emitted by the chosen initialization; that's intentional and desirable.) [#858](https://github.com/microsoft/STL/pull/858)
   * `condition_variable_any` now correctly unlocks-and-relocks the lock argument to timed wait functions when given a non-positive relative timeout or absolute time in the past. [#685](https://github.com/microsoft/STL/pull/685)
