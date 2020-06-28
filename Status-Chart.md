@@ -1,6 +1,6 @@
-# Status 2020-05-01
+# Status 2020-06-26
 
-[[/images/status-2020-05-01.png]]
+[[/images/status-2020-06-26.png]]
 
 # Explanation
 
