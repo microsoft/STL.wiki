@@ -23,3 +23,8 @@ This is an overview of what we're planning to work on, roughly prioritized.
 * Start vNext: We had a binary-incompatible branch named "WCFB02" in Team Foundation Version Control, where we accumulated significant overhauls and fixes. Due to time constraints, we didn't migrate it to Microsoft-internal MSVC git. Now we need to migrate this work to a branch of this repository, so we can resume those overhauls and accept more from the community.
 
 * Automate Codeflow: Enable automatic ingestion of GitHub changes into Visual Studio.
+
+# Tentative Timeline
+
+* H2 2020: Finish C++20.
+* H1 2021: Work on vNext. (We currently don't know how much time we'll have to work on vNext. Hopefully it will be more than 6 months.)
