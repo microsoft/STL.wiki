@@ -15,6 +15,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + [#888](https://github.com/microsoft/STL/pull/888) algorithm `ranges::move`
     + [#892](https://github.com/microsoft/STL/pull/892) algorithm `ranges::is_permutation`
     + [#896](https://github.com/microsoft/STL/pull/896) algorithm `ranges::search`
+    + [#914](https://github.com/microsoft/STL/pull/914) algorithm `ranges::search_n`
     + [#915](https://github.com/microsoft/STL/pull/915) algorithms `ranges::is_sorted` and `ranges::is_sorted_until`
     + [#925](https://github.com/microsoft/STL/pull/925) concepts `std::permutable` and `std::sortable`
   * [P0912R5](https://wg21.link/P0912R5) [#894](https://github.com/microsoft/STL/pull/894) Library Support For Coroutines (missing noop coroutines and symmetric transfer support)
