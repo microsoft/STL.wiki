@@ -16,6 +16,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + [#888](https://github.com/microsoft/STL/pull/888) algorithm `ranges::move`
     + [#892](https://github.com/microsoft/STL/pull/892) algorithm `ranges::is_permutation`
     + [#896](https://github.com/microsoft/STL/pull/896) algorithm `ranges::search`
+    + [#904](https://github.com/microsoft/STL/pull/904) algorithms `ranges::fill` and `ranges::fill_n`
     + [#914](https://github.com/microsoft/STL/pull/914) algorithm `ranges::search_n`
     + [#915](https://github.com/microsoft/STL/pull/915) algorithms `ranges::is_sorted` and `ranges::is_sorted_until`
     + [#916](https://github.com/microsoft/STL/pull/916) algorithms `ranges::min`, `ranges::max`, `ranges::minmax`, `ranges::clamp`, `ranges::min_element`, `ranges::max_element`, and `ranges::minmax_element`
