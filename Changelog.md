@@ -10,6 +10,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 # Expected in VS 2019 16.8 Preview 1
 - Merged C++20 features:
   * [P1032R1](https://wg21.link/P1032R1) [#491](https://github.com/microsoft/STL/pull/491) [#861](https://github.com/microsoft/STL/pull/861) Miscellaneous `constexpr`
+  * Completed [P0553R4](https://wg21.link/P0553R4) and [P0556R3](https://wg21.link/P0556R3) by adding MSVC support for the functions in `<bit>` that were previously only supported when compiling with Clang.
 - Merged **partial** C++20 features:
   * [P0896R4](https://wg21.link/P0896R4) Ranges:
     + [#888](https://github.com/microsoft/STL/pull/888) algorithm `ranges::move`
