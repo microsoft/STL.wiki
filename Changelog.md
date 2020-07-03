@@ -49,6 +49,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * The test harness now emits a "note" for unsupported locales instead of a warning. [#866](https://github.com/microsoft/STL/pull/866)
   * Prevented failing tests from displaying assertion/crash dialog boxes. Also, the standard output streams of failing tests are no longer lost due to buffering. [#906](https://github.com/microsoft/STL/pull/906)
   * Increased test coverage in the ranges spaceship test by removing compiler bug workarounds. [#852](https://github.com/microsoft/STL/pull/852)
+  * Improved ranges test machinery. [#959](https://github.com/microsoft/STL/pull/959)
 - Code cleanups:
   * Updated comment to cite [LWG-3446](https://wg21.link/lwg3446). [#841](https://github.com/microsoft/STL/pull/841)
   * Renamed identifiers like `_R1` to `_Rx1`, avoiding any resemblance to macros. [#865](https://github.com/microsoft/STL/pull/865)
