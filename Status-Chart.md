@@ -1,6 +1,8 @@
-# Status 2020-06-26
+# Link
 
-[[/images/status-2020-06-26.png]]
+See [microsoft.github.io/STL/](https://microsoft.github.io/STL/) for our status chart, updated weekly.
+
+(This is powered by [Chart.js](https://www.chartjs.org/), so we're unable to embed it directly within this wiki.)
 
 # Explanation
 
