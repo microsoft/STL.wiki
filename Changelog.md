@@ -14,7 +14,13 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + [#984](https://github.com/microsoft/STL/pull/984) algorithm `ranges::replace_if`
 - Improved performance:
   * Take advantage of new 64-bit intrinsics in atomics on x86, avoiding compare-and-swap loops in most cases. [#986](https://github.com/microsoft/STL/pull/986)
-- Updated `_MSVC_STL_UPDATE` [#989](https://github.com/microsoft/STL/pull/989).
+- Code cleanups:
+  * Simplified comments, as `using _Pred` and `using operator<` weren't necessary to mention. [#977](https://github.com/microsoft/STL/pull/977)
+  * Removed compiler workarounds and used braces to construct objects. [#978](https://github.com/microsoft/STL/pull/978)
+  * Improved ranges test machinery to better tolerate `using`-directives. [#979](https://github.com/microsoft/STL/pull/979)
+  * Consistently formatted `requires`, preparing for when clang-format becomes aware of concepts. [#999](https://github.com/microsoft/STL/pull/999)
+- Updated `_MSVC_STL_UPDATE`. [#989](https://github.com/microsoft/STL/pull/989)
+
 # Expected in VS 2019 16.8 Preview 1
 - Merged C++20 features:
   * Completed [P0553R4](https://wg21.link/P0553R4) and [P0556R3](https://wg21.link/P0556R3) [#795](https://github.com/microsoft/STL/pull/795) by adding MSVC support for the functions in `<bit>` that were previously only supported when compiling with Clang (`bit_ceil`, `bit_floor`, `bit_width`, `countl_one`, `countl_zero`, `countr_one`, `countr_zero`, `has_single_bit`, `popcount`, `rotl`, and `rotr`).
