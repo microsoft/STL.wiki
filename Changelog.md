@@ -48,7 +48,6 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * `variant` no longer emits warnings about narrowing/sign conversions when determining which alternative should be activated for a given initializer. (Warnings can still be emitted by the chosen initialization; that's intentional and desirable.) [#858](https://github.com/microsoft/STL/pull/858)
   * `condition_variable_any` now correctly unlocks-and-relocks the lock argument to timed wait functions when given a non-positive relative timeout or absolute time in the past. [#685](https://github.com/microsoft/STL/pull/685)
   * `std::pow` is now templated to handle integral and floating-point types as required by C++11 and later. For example, `std::pow(float, int)` previously returned `float` and now returns `double`. [#903](https://github.com/microsoft/STL/pull/903)
-  * Fixed a regression between VS 2019 16.6 and 16.7 where `steady_clock::now()` overflowed after approximately 15 minutes. [#972](https://github.com/microsoft/STL/pull/972)
 - Improved performance:
   * Extended `equal()`'s `memcmp()` optimization to `ranges::equal_to` and arbitrary contiguous iterators. [#831](https://github.com/microsoft/STL/pull/831)
   * `optional` no longer unnecessarily zero-fills its storage when default constructed. [#878](https://github.com/microsoft/STL/pull/878)
@@ -156,7 +155,7 @@ Note: These changes weren't recorded on a per-Preview basis.
   * Massively improved the performance of `<system_error>` by avoiding the need for synchronization when constructing error categories. [#529](https://github.com/microsoft/STL/pull/529)
   * Removed layers of calls to helpers and `forward()` in `invoke()`. [#585](https://github.com/microsoft/STL/pull/585)
   * Cached the result of `QueryPerformanceFrequency` in calls to `steady_clock::now()`. [#646](https://github.com/microsoft/STL/pull/646)
-  * Avoided one division in `steady_clock::now()`. [#653](https://github.com/microsoft/STL/pull/653) (Note that this was reverted in VS 2019 16.8 Preview 1 by [#972](https://github.com/microsoft/STL/pull/972).)
+  * [#653](https://github.com/microsoft/STL/pull/653) attempted to avoid one division in `steady_clock::now()`. This caused a regression where `steady_clock::now()` overflowed after approximately 15 minutes, so it was reverted by [#972](https://github.com/microsoft/STL/pull/972). The revert was ported to VS 2019 16.7 Preview 5, separately from the commit order in GitHub.)
   * `bitset::all` now returns upon finding the first non-set bit. [#671](https://github.com/microsoft/STL/pull/671)
   * `gcd` now uses the same machinery as `countr_zero` instead of a hand-rolled bit counting loop. [#665](https://github.com/microsoft/STL/pull/665)
   * `atomic_thread_fence` now avoids unnecessary contention by using separate guard variables. [#740](https://github.com/microsoft/STL/pull/740)
