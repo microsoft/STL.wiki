@@ -22,7 +22,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Removed compiler workarounds and used braces to construct objects. [#978](https://github.com/microsoft/STL/pull/978)
   * Improved ranges test machinery to better tolerate `using`-directives. [#979](https://github.com/microsoft/STL/pull/979)
   * Consistently formatted `requires`, preparing for when clang-format becomes aware of concepts. [#999](https://github.com/microsoft/STL/pull/999)
-  * Modernized the implementation and tests for `ranges::copy` [#956](https://github.com/microsoft/STL/pull/956), `ranges::copy_if` [#958](https://github.com/microsoft/STL/pull/958).
+  * Modernized the implementation and tests for `ranges::copy` [#956](https://github.com/microsoft/STL/pull/956), `ranges::copy_if` [#958](https://github.com/microsoft/STL/pull/958), `ranges::move` [#970](https://github.com/microsoft/STL/pull/970).
 - Infrastructure improvements:
   * Updated build compiler to VS 2019 16.7 Preview 3. [#1015](https://github.com/microsoft/STL/pull/1015)
 - Updated `_MSVC_STL_UPDATE`. [#989](https://github.com/microsoft/STL/pull/989)
