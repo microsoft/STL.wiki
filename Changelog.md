@@ -11,6 +11,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 # Expected in VS 2019 16.8 Preview 2
 - Merged **partial** C++20 features:
   * [P0896R4](https://wg21.link/P0896R4) Ranges:
+    + [#905](https://github.com/microsoft/STL/pull/905) algorithms `ranges::generate` and `ranges::generate_n`
     + [#984](https://github.com/microsoft/STL/pull/984) algorithm `ranges::replace_if`
 - Improved performance:
   * Take advantage of new 64-bit intrinsics in atomics on x86, avoiding compare-and-swap loops in most cases. [#986](https://github.com/microsoft/STL/pull/986)
