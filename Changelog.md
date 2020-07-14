@@ -28,6 +28,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Provided comparison operators for `map`, `multimap`, `set`, and `multiset` instead of their internal base class `_Tree`. [#1022](https://github.com/microsoft/STL/pull/1022)
 - Infrastructure improvements:
   * Updated build compiler to VS 2019 16.7 Preview 3. [#1015](https://github.com/microsoft/STL/pull/1015)
+  * Updated vcpkg to 2020.06. [#1042](https://github.com/microsoft/STL/pull/1042)
 - Updated `_MSVC_STL_UPDATE`. [#989](https://github.com/microsoft/STL/pull/989)
 
 # Expected in VS 2019 16.8 Preview 1
