@@ -19,6 +19,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + [#941](https://github.com/microsoft/STL/pull/941) algorithm `ranges::transform`
 - Fixed bugs:
   + Removed a bogus overload of `ranges::copy_n` that wasn't supposed to exist and wouldn't have compiled. [#957](https://github.com/microsoft/STL/pull/957)
+  + `filesystem_error` now transcodes wide characters with no equivalent in the current locale to replacement characters instead of failing and throwing `system error`. [#1010](https://github.com/microsoft/STL/pull/1010)
 - Improved performance:
   * Take advantage of new 64-bit intrinsics in atomics on x86, avoiding compare-and-swap loops in most cases. [#986](https://github.com/microsoft/STL/pull/986)
 - Code cleanups:
