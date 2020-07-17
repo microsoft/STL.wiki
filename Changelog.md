@@ -11,6 +11,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 # Expected in VS 2019 16.8 Preview 2
 - Merged **partial** C++20 features:
   * [P0896R4](https://wg21.link/P0896R4) Ranges:
+    + [#1026](https://github.com/microsoft/STL/pull/1026) algorithm `ranges::copy_backward`
     + [#905](https://github.com/microsoft/STL/pull/905) algorithms `ranges::generate` and `ranges::generate_n`
     + [#976](https://github.com/microsoft/STL/pull/976) algorithms `ranges::is_partitioned`, `ranges::partition`, `ranges::partition_copy`, and `ranges::partition_point`
     + [#1005](https://github.com/microsoft/STL/pull/1005) algorithms `ranges::remove`, ,`ranges::remove_if`, `ranges::remove_copy`, and `ranges::remove_copy_if`
