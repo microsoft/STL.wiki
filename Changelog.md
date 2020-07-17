@@ -15,6 +15,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + [#976](https://github.com/microsoft/STL/pull/976) algorithms `ranges::is_partitioned`, `ranges::partition`, `ranges::partition_copy`, and `ranges::partition_point`
     + [#983](https://github.com/microsoft/STL/pull/983) algorithms `ranges::replace`, `ranges::replace_copy`, and `ranges::replace_copy_if`
     + [#984](https://github.com/microsoft/STL/pull/984) algorithm `ranges::replace_if`
+    + [#941](https://github.com/microsoft/STL/pull/941) algorithm `ranges::transform`
 - Fixed bugs:
   + Removed a bogus overload of `ranges::copy_n` that wasn't supposed to exist and wouldn't have compiled. [#957](https://github.com/microsoft/STL/pull/957)
 - Improved performance:
