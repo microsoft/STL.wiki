@@ -1,5 +1,6 @@
 # Table of Contents
 
+* [Expected in VS 2019 16.8 Preview 3](#expected-in-vs-2019-168-preview-3)
 * [Expected in VS 2019 16.8 Preview 2](#expected-in-vs-2019-168-preview-2)
 * [Expected in VS 2019 16.8 Preview 1](#expected-in-vs-2019-168-preview-1)
 * [VS 2019 16.7](#vs-2019-167) - current preview version, see the [VS 2019 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes-preview)
@@ -8,13 +9,16 @@
 
 C++20 features generally require the [`/std:c++latest` compiler option](https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=vs-2019).
 
+# Expected in VS 2019 16.8 Preview 3
+- No changes yet.
+
 # Expected in VS 2019 16.8 Preview 2
 - Merged **partial** C++20 features:
   * [P0896R4](https://wg21.link/P0896R4) Ranges:
     + [#1026](https://github.com/microsoft/STL/pull/1026) algorithm `ranges::copy_backward`
     + [#905](https://github.com/microsoft/STL/pull/905) algorithms `ranges::generate` and `ranges::generate_n`
     + [#976](https://github.com/microsoft/STL/pull/976) algorithms `ranges::is_partitioned`, `ranges::partition`, `ranges::partition_copy`, and `ranges::partition_point`
-    + [#1005](https://github.com/microsoft/STL/pull/1005) algorithms `ranges::remove`, ,`ranges::remove_if`, `ranges::remove_copy`, and `ranges::remove_copy_if`
+    + [#1005](https://github.com/microsoft/STL/pull/1005) algorithms `ranges::remove`, `ranges::remove_if`, `ranges::remove_copy`, and `ranges::remove_copy_if`
     + [#983](https://github.com/microsoft/STL/pull/983) algorithms `ranges::replace`, `ranges::replace_copy`, and `ranges::replace_copy_if`
     + [#984](https://github.com/microsoft/STL/pull/984) algorithm `ranges::replace_if`
     + [#941](https://github.com/microsoft/STL/pull/941) algorithm `ranges::transform`
