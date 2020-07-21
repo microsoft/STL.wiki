@@ -13,6 +13,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Merged **partial** C++20 features:
   * [P0896R4](https://wg21.link/P0896R4) Ranges:
     + [#1028](https://github.com/microsoft/STL/pull/1028) algorithm `ranges::reverse`
+- Fixed bugs:
+  * Fixed `0 <=> partial_ordering::unordered` to return the correct value, and improved `<compare>` codegen. [#1049](https://github.com/microsoft/STL/pull/1049)
 
 # Expected in VS 2019 16.8 Preview 2
 - Merged **partial** C++20 features:
@@ -25,8 +27,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + [#984](https://github.com/microsoft/STL/pull/984) algorithm `ranges::replace_if`
     + [#941](https://github.com/microsoft/STL/pull/941) algorithm `ranges::transform`
 - Fixed bugs:
-  + Removed a bogus overload of `ranges::copy_n` that wasn't supposed to exist and wouldn't have compiled. [#957](https://github.com/microsoft/STL/pull/957)
-  + `filesystem_error` now transcodes wide characters with no equivalent in the current locale to replacement characters instead of failing and throwing `system error`. [#1010](https://github.com/microsoft/STL/pull/1010)
+  * Removed a bogus overload of `ranges::copy_n` that wasn't supposed to exist and wouldn't have compiled. [#957](https://github.com/microsoft/STL/pull/957)
+  * `filesystem_error` now transcodes wide characters with no equivalent in the current locale to replacement characters instead of failing and throwing `system error`. [#1010](https://github.com/microsoft/STL/pull/1010)
 - Improved performance:
   * Take advantage of new 64-bit intrinsics in atomics on x86, avoiding compare-and-swap loops in most cases. [#986](https://github.com/microsoft/STL/pull/986)
 - Code cleanups:
