@@ -10,6 +10,8 @@
 C++20 features generally require the [`/std:c++latest` compiler option](https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=vs-2019).
 
 # Expected in VS 2019 16.8 Preview 3
+- Merged C++20 features:
+  * [P0528R3](https://wg21.link/P0528R3) Atomic Compare-And-Exchange With Padding Bits [#1029](https://github.com/microsoft/STL/pull/1029)
 - Merged **partial** C++20 features:
   * [P0896R4](https://wg21.link/P0896R4) Ranges:
     + [#1028](https://github.com/microsoft/STL/pull/1028) algorithm `ranges::reverse`
