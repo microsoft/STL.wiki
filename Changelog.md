@@ -11,14 +11,14 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 
 # Expected in VS 2019 16.8 Preview 3
 - Merged C++20 features:
-  * [P0528R3](https://wg21.link/P0528R3) Atomic Compare-And-Exchange With Padding Bits [#1029](https://github.com/microsoft/STL/pull/1029)
+  * [P0528R3](https://wg21.link/P0528R3) [#1029](https://github.com/microsoft/STL/pull/1029) Atomic Compare-And-Exchange With Padding Bits
 - Merged **partial** C++20 features:
   * [P0896R4](https://wg21.link/P0896R4) Ranges:
     + [#1028](https://github.com/microsoft/STL/pull/1028) algorithm `ranges::reverse`
 - Fixed bugs:
   * Fixed `0 <=> partial_ordering::unordered` to return the correct value, and improved `<compare>` codegen. [#1049](https://github.com/microsoft/STL/pull/1049)
-- Performance improvements:
-  * Enabled more constexpr in `<system_error>` using the `[[msvc::noop_dtor]]` attribute we requested from c1xx. [#1016](https://github.com/microsoft/STL/pull/1016)
+- Improved performance:
+  * Enabled more `constexpr` in `<system_error>` using the `[[msvc::noop_dtor]]` attribute we requested from the MSVC compiler front-end. [#1016](https://github.com/microsoft/STL/pull/1016)
 
 # Expected in VS 2019 16.8 Preview 2
 - Merged **partial** C++20 features:
