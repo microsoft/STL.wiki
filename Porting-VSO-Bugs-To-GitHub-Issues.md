@@ -27,16 +27,16 @@ mention `std::` or C++. For example, "`<type_traits>`: `is_cute` should be true 
         * `info needed` - We need a complete test case or other information.
         * `vNext` - Breaks binary compatibility.
 
-5. The GitHub issue needs cross-references:
+5. The GitHub issue needs cross-references. This must appear in the main issue, not a comment. After posting, verify that the AB#number syntax is automatically hyperlinked.
 
-    * "Also tracked by Microsoft-internal VSO-number." or
-    * "Also tracked by DevCom-number and Microsoft-internal VSO-number."
+    * "Also tracked by Microsoft-internal VSO-number / AB#number." or
+    * "Also tracked by DevCom-number and Microsoft-internal VSO-number / AB#number."
 
 # VSO Bug
 
-6. The VSO bug needs to be tagged `STL-GitHub` which allows us to distinguish what has been ported from what remains to be ported.
+6. Verify that the GitHub issue appears as a Link.
 
-7. The VSO bug needs to link to the GitHub issue. Just paste the URL in a comment.
+7. The VSO bug needs to be tagged `STL-GitHub` which allows us to distinguish what has been ported from what remains to be ported.
 
 # Open Questions
 
