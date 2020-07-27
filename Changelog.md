@@ -15,6 +15,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Merged **partial** C++20 features:
   * [P0896R4](https://wg21.link/P0896R4) Ranges:
     + [#1028](https://github.com/microsoft/STL/pull/1028) algorithm `ranges::reverse`
+    + [#1052](https://github.com/microsoft/STL/pull/1052) algorithms `ranges::sample` and `ranges::shuffle`
     + [#1039](https://github.com/microsoft/STL/pull/1039) algorithms `ranges::unique` and `ranges::unique_copy`
 - Fixed bugs:
   * Fixed `0 <=> partial_ordering::unordered` to return the correct value, and improved `<compare>` codegen. [#1049](https://github.com/microsoft/STL/pull/1049)
