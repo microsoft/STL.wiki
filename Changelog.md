@@ -17,6 +17,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + [#1028](https://github.com/microsoft/STL/pull/1028) algorithm `ranges::reverse`
 - Fixed bugs:
   * Fixed `0 <=> partial_ordering::unordered` to return the correct value, and improved `<compare>` codegen. [#1049](https://github.com/microsoft/STL/pull/1049)
+  * `discrete_distribution` no longer yields invalid results when its parameters sum very close to, but not equal to 1. [#1025](https://github.com/microsoft/STL/pull/1025)
 - Improved performance:
   * Enabled more `constexpr` in `<system_error>` using the `[[msvc::noop_dtor]]` attribute we requested from the MSVC compiler front-end. [#1016](https://github.com/microsoft/STL/pull/1016)
   * Hand-vectorized `std::reverse_copy` [#804](https://github.com/microsoft/STL/pull/804)
