@@ -23,6 +23,11 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Improved performance:
   * Enabled more `constexpr` in `<system_error>` using the `[[msvc::noop_dtor]]` attribute we requested from the MSVC compiler front-end. [#1016](https://github.com/microsoft/STL/pull/1016)
   * Hand-vectorized `std::reverse_copy` [#804](https://github.com/microsoft/STL/pull/804)
+- Code cleanups:
+  * Updated the implementations of some of the oldest Range algorithms to match our current style:
+    + [#1058](https://github.com/microsoft/STL/pull/1058) the `ranges::find` family
+    + [#1060](https://github.com/microsoft/STL/pull/1060) the `ranges::for_each` family
+    + [#1061](https://github.com/microsoft/STL/pull/1061) the `ranges::all_of` family
 
 # Expected in VS 2019 16.8 Preview 2
 - Merged **partial** C++20 features:
