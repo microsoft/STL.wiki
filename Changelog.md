@@ -19,6 +19,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Fixed `0 <=> partial_ordering::unordered` to return the correct value, and improved `<compare>` codegen. [#1049](https://github.com/microsoft/STL/pull/1049)
 - Improved performance:
   * Enabled more `constexpr` in `<system_error>` using the `[[msvc::noop_dtor]]` attribute we requested from the MSVC compiler front-end. [#1016](https://github.com/microsoft/STL/pull/1016)
+  * Hand-vectorized `std::reverse_copy` [#804](https://github.com/microsoft/STL/pull/804)
 
 # Expected in VS 2019 16.8 Preview 2
 - Merged **partial** C++20 features:
