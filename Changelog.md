@@ -28,6 +28,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + [#1058](https://github.com/microsoft/STL/pull/1058) the `ranges::find` family
     + [#1060](https://github.com/microsoft/STL/pull/1060) the `ranges::for_each` family
     + [#1061](https://github.com/microsoft/STL/pull/1061) the `ranges::all_of` family
+  * Took advantage of some of the clang-format changes in LLVM 10 to keep our codebase looking nice [#1075](https://github.com/microsoft/STL/pull/1075)
 
 # Expected in VS 2019 16.8 Preview 2
 - Merged **partial** C++20 features:
