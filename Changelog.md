@@ -14,6 +14,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [P0528R3](https://wg21.link/P0528R3) [#1029](https://github.com/microsoft/STL/pull/1029) Atomic Compare-And-Exchange With Padding Bits
 - Merged **partial** C++20 features:
   * [P0896R4](https://wg21.link/P0896R4) Ranges:
+    + [#1053](https://github.com/microsoft/STL/pull/1053) algorithm `ranges::move_backward`
     + [#1028](https://github.com/microsoft/STL/pull/1028) algorithm `ranges::reverse`
     + [#1052](https://github.com/microsoft/STL/pull/1052) algorithms `ranges::sample` and `ranges::shuffle`
     + [#1039](https://github.com/microsoft/STL/pull/1039) algorithms `ranges::unique` and `ranges::unique_copy`
