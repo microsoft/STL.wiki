@@ -1,7 +1,7 @@
 # 
 
 # MSVC STL Contributors Meeting Logistics
-We are currently working on determining the best format, frequency, and method for determining agenda for the STL Contributors Meetings.  You can see some of the initial discussion in issue GH-921.  We expect contributors who wish to attend the meeting to register beforehand (providing minimal information) and further details will be sent out closer to the date of the meeting.  
+We are currently working on determining the best format, frequency, and method for determining agenda for the STL Contributors Meetings.  You can see some of the initial discussion in issue [GH-921](https://github.com/microsoft/STL/issues/921).  We expect contributors who wish to attend the meeting to register beforehand (providing minimal information) and further details will be sent out closer to the date of the meeting.  
 
 ***
 # Meeting Notes
