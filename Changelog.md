@@ -17,6 +17,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + [#1028](https://github.com/microsoft/STL/pull/1028) algorithm `ranges::reverse`
     + [#1052](https://github.com/microsoft/STL/pull/1052) algorithms `ranges::sample` and `ranges::shuffle`
     + [#1039](https://github.com/microsoft/STL/pull/1039) algorithms `ranges::unique` and `ranges::unique_copy`
+    + [#1044](https://github.com/microsoft/STL/pull/1044) Concept `mergeable`, and algorithms `ranges::includes`, `ranges::set_difference`, `ranges::set_intersection`, `ranges::set_symmetric_difference`, and `ranges::set_union`
 - Fixed bugs:
   * Fixed `0 <=> partial_ordering::unordered` to return the correct value, and improved `<compare>` codegen. [#1049](https://github.com/microsoft/STL/pull/1049)
   * `discrete_distribution` no longer yields invalid results when its parameters sum very close to, but not equal to 1. [#1025](https://github.com/microsoft/STL/pull/1025)
