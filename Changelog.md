@@ -23,16 +23,16 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Fixed `0 <=> partial_ordering::unordered` to return the correct value, and improved `<compare>` codegen. [#1049](https://github.com/microsoft/STL/pull/1049)
   * `discrete_distribution` no longer yields invalid results when its parameters sum very close to, but not equal to 1. [#1025](https://github.com/microsoft/STL/pull/1025)
   * `move_iterator::current` is no longer inadvertently a `protected` data member - it has become properly `private` and been renamed. [#1080](https://github.com/microsoft/STL/pull/1080)
-  * Range algorithms no longer mis-handle pointer-to-member predicates and projections when they are larger than `void*`. [#1091](https://github.com/microsoft/STL/pull/1091)
+  * Range algorithms no longer mishandle pointer-to-member predicates and projections when they are larger than `void*`. [#1091](https://github.com/microsoft/STL/pull/1091)
 - Improved performance:
   * Enabled more `constexpr` in `<system_error>` using the `[[msvc::noop_dtor]]` attribute we requested from the MSVC compiler front-end. [#1016](https://github.com/microsoft/STL/pull/1016)
-  * Hand-vectorized `std::reverse_copy` [#804](https://github.com/microsoft/STL/pull/804)
+  * Hand-vectorized `std::reverse_copy`. [#804](https://github.com/microsoft/STL/pull/804)
 - Code cleanups:
   * Updated the implementations of some of the oldest Range algorithms to match our current style:
     + [#1058](https://github.com/microsoft/STL/pull/1058) the `ranges::find` family
     + [#1060](https://github.com/microsoft/STL/pull/1060) the `ranges::for_each` family
     + [#1061](https://github.com/microsoft/STL/pull/1061) the `ranges::all_of` family
-  * Took advantage of some of the clang-format changes in LLVM 10 to keep our codebase looking nice [#1075](https://github.com/microsoft/STL/pull/1075)
+  * Took advantage of some of the clang-format changes in LLVM 10 to keep our codebase looking nice. [#1075](https://github.com/microsoft/STL/pull/1075)
 
 # Expected in VS 2019 16.8 Preview 2
 - Merged **partial** C++20 features:
