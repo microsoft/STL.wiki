@@ -26,6 +26,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * `move_iterator::current` is no longer inadvertently a `protected` data member - it has become properly `private` and been renamed. [#1080](https://github.com/microsoft/STL/pull/1080)
   * Range algorithms no longer mishandle pointer-to-member predicates and projections when they are larger than `void*`. [#1091](https://github.com/microsoft/STL/pull/1091)
   * The `slice_array`, `gslice_array`, `mask_array`, and `indirect_array` helpers defined in `<valarray>` now have proper copy constructors and copy assignment operators. [#988](https://github.com/microsoft/STL/pull/988)
+  * Fixed a bug in `ranges::iter_swap` that would cause it to sometimes drop one of the "swapped" values on the floor. [#1072](https://github.com/microsoft/STL/pull/1072)
 - Improved performance:
   * Enabled more `constexpr` in `<system_error>` using the `[[msvc::noop_dtor]]` attribute we requested from the MSVC compiler front-end. [#1016](https://github.com/microsoft/STL/pull/1016)
   * Hand-vectorized `std::reverse_copy`. [#804](https://github.com/microsoft/STL/pull/804)
