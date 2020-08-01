@@ -32,6 +32,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Enabled more `constexpr` in `<system_error>` using the `[[msvc::noop_dtor]]` attribute we requested from the MSVC compiler front-end. [#1016](https://github.com/microsoft/STL/pull/1016)
   * Hand-vectorized `std::reverse_copy`. [#804](https://github.com/microsoft/STL/pull/804)
   * Refactored the comparison category types into aggregates so they can be passed in registers. [#1065](https://github.com/microsoft/STL/pull/1065)
+- Improved throughput:
+  * Simplified `is_function`, `is_object`, `is_member_function_pointer`, `is_member_object_pointer`, and `is_member_pointer`. [#460](https://github.com/microsoft/STL/pull/460)
 - Code cleanups:
   * Updated the implementations of some of the oldest Range algorithms to match our current style:
     + [#1058](https://github.com/microsoft/STL/pull/1058) the `ranges::find` family
