@@ -13,6 +13,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Merged C++20 features:
   * [P0528R3](https://wg21.link/P0528R3) [#1029](https://github.com/microsoft/STL/pull/1029) Atomic Compare-And-Exchange With Padding Bits
   * Added the last parts to finish [P0811R3](https://wg21.link/P0811R3) [#1048](https://github.com/microsoft/STL/pull/1048) `midpoint()`, `lerp()`, adding `constexpr` support and improving handling of infinite arguments.
+  * [P1001R2](https://wg21.link/P1001R2) [#1111](https://github.com/microsoft/STL/pull/1111) `execution::unseq`
 - Merged **partial** C++20 features:
   * [P0896R4](https://wg21.link/P0896R4) Ranges:
     + [#1053](https://github.com/microsoft/STL/pull/1053) algorithm `ranges::move_backward`
