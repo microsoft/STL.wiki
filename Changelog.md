@@ -39,6 +39,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Optimized `std::fill` and `std::fill_n` for `vector<bool>`. [#879](https://github.com/microsoft/STL/pull/879)
 - Improved throughput:
   * Simplified `is_function`, `is_object`, `is_member_function_pointer`, `is_member_object_pointer`, and `is_member_pointer`. [#460](https://github.com/microsoft/STL/pull/460)
+- Improved test coverage:
+  * Enabled "multiple translation unit" tests which hadn't been running in the new test infrastructure. These tests detect problems like forgetting to mark header-only non-templated functions as `inline`. [#1109](https://github.com/microsoft/STL/pull/1109)
 - Code cleanups:
   * Updated the implementations of some of the oldest Range algorithms to match our current style:
     + [#1058](https://github.com/microsoft/STL/pull/1058) the `ranges::find` family
