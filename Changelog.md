@@ -2,9 +2,9 @@
 
 * [Expected in VS 2019 16.8 Preview 3](#expected-in-vs-2019-168-preview-3)
 * [Expected in VS 2019 16.8 Preview 2](#expected-in-vs-2019-168-preview-2)
-* [Expected in VS 2019 16.8 Preview 1](#expected-in-vs-2019-168-preview-1)
-* [VS 2019 16.7](#vs-2019-167) - current preview version, see the [VS 2019 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes-preview)
-* [VS 2019 16.6](#vs-2019-166) - current production version, see the [VS 2019 Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes)
+* [VS 2019 16.8 Preview 1](#vs-2019-168-preview-1) - current preview version, see the [VS 2019 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes-preview)
+* [VS 2019 16.7](#vs-2019-167) - current production version, see the [VS 2019 Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes)
+* [VS 2019 16.6](#vs-2019-166)
 * [VS 2019 16.5](#vs-2019-165)
 
 C++20 features generally require the [`/std:c++latest` compiler option](https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=vs-2019).
@@ -87,7 +87,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Updated vcpkg to 2020.06. [#1042](https://github.com/microsoft/STL/pull/1042)
 - Updated `_MSVC_STL_UPDATE`. [#989](https://github.com/microsoft/STL/pull/989)
 
-# Expected in VS 2019 16.8 Preview 1
+# VS 2019 16.8 Preview 1
 - Merged C++20 features:
   * Completed [P0553R4](https://wg21.link/P0553R4) and [P0556R3](https://wg21.link/P0556R3) [#795](https://github.com/microsoft/STL/pull/795) by adding MSVC support for the functions in `<bit>` that were previously only supported when compiling with Clang (`bit_ceil`, `bit_floor`, `bit_width`, `countl_one`, `countl_zero`, `countr_one`, `countr_zero`, `has_single_bit`, `popcount`, `rotl`, and `rotr`).
   * [P1032R1](https://wg21.link/P1032R1) [#491](https://github.com/microsoft/STL/pull/491) [#861](https://github.com/microsoft/STL/pull/861) Miscellaneous `constexpr`
@@ -146,8 +146,6 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 <!-- ********** End of VS 2019 16.8 Preview 1 ********** -->
 
 # VS 2019 16.7
-
-Note: These changes weren't recorded on a per-Preview basis.
 
 - Merged C++20 features:
   * [P0415R1](https://wg21.link/P0415R1) [#367](https://github.com/microsoft/STL/pull/367) `constexpr` For `<complex>` (Again)
