@@ -18,7 +18,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [P0896R4](https://wg21.link/P0896R4) Ranges:
     + [#1053](https://github.com/microsoft/STL/pull/1053) algorithm `ranges::move_backward`
     + [#1063](https://github.com/microsoft/STL/pull/1063) algorithm `ranges::nth_element`
-    + [#1028](https://github.com/microsoft/STL/pull/1028) algorithm `ranges::reverse`
+    + [#1028](https://github.com/microsoft/STL/pull/1028) algorithm `ranges::reverse` (vectorized like `std::reverse`)
+    + [#1095](https://github.com/microsoft/STL/pull/1095) algorithm `ranges::reverse_copy` (vectorized like `std::reverse_copy`)
     + [#1073](https://github.com/microsoft/STL/pull/1073) algorithms `ranges::rotate` and `ranges::rotate_copy`
     + [#1052](https://github.com/microsoft/STL/pull/1052) algorithms `ranges::sample` and `ranges::shuffle`
     + [#1039](https://github.com/microsoft/STL/pull/1039) algorithms `ranges::unique` and `ranges::unique_copy`
