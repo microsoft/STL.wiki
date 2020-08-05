@@ -58,6 +58,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Removed unnecessary `std::` qualification from product and test code. [#1119](https://github.com/microsoft/STL/pull/1119)
 - Infrastructure improvements:
   * `CMakeLists.txt` now defaults to using our `vcpkg` submodule, simplifying our build process. [#1124](https://github.com/microsoft/STL/pull/1124)
+- Updated `_MSVC_STL_UPDATE`. [#1144](https://github.com/microsoft/STL/pull/1144)
 
 # Expected in VS 2019 16.8 Preview 2
 - Merged **partial** C++20 features:
