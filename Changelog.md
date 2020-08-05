@@ -17,6 +17,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Merged **partial** C++20 features:
   * [P0896R4](https://wg21.link/P0896R4) Ranges:
     + [#1053](https://github.com/microsoft/STL/pull/1053) algorithm `ranges::move_backward`
+    + [#1099](https://github.com/microsoft/STL/pull/1099) algorithms `ranges::next_permutation` and `ranges::prev_permutation`
     + [#1063](https://github.com/microsoft/STL/pull/1063) algorithm `ranges::nth_element`
     + [#1028](https://github.com/microsoft/STL/pull/1028) algorithm `ranges::reverse` (vectorized like `std::reverse`)
     + [#1095](https://github.com/microsoft/STL/pull/1095) algorithm `ranges::reverse_copy` (vectorized like `std::reverse_copy`)
