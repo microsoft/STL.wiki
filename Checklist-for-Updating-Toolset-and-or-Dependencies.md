@@ -2,7 +2,7 @@
 2. Edit `$/azure-devops/create-vmss.ps1` and `$/azure-devops/provision-image.ps1` to make the changes/updates you want to make. Most changes will be merely updating version numbers which happens in `provision-image.ps1`. ~~Ensure dependent tools like CMake and LLVM match those shipping with the equivalently supported Visual Studio release.~~
 3. This only needs to be done once per machine:
     * [Install PowerShell 7.x.](https://github.com/PowerShell/PowerShell/releases) This installs `pwsh.exe`.
-    * [Install Azure PowerShell.](https://docs.microsoft.com/en-us/powershell/azure/install-az-ps)
+    * [Install Azure PowerShell.](https://docs.microsoft.com/en-us/powershell/azure/install-az-ps) Run `Connect-AzAccount` to sign in.
 4. Run `$/azure-devops/create-vmss.ps1`. This is a slow step, you can expect it to take up to an hour to complete. During peak Azure traffic times - roughly 17:00 to 19:00 Pacific Time - the script may simply fail.
 5. On https://dev.azure.com/vclibs/STL/_settings/agentqueues, add a new Azure virtual machine scale set pool pointing to the scale set generated in the previous step. Give the pool the same name as the generated resource group to make them easy to find. Choose 0 standby machines with a maximum of 12 so as to not exceed our 200 core quota (12 VMs with 16 cores = 192 cores total).
 6. Update `$/azure-pipelines.yml` to point to the new pool.
