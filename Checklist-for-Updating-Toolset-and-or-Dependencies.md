@@ -1,5 +1,5 @@
 1. Create a new branch in your own fork.
-2. Edit `$/azure-devops/create-vmss.ps1` and `$/azure-devops/provision-image.ps1` to make the changes/updates you want to make. Most changes will be merely updating version numbers which happens in `provision-image.ps1`. ~~Ensure dependent tools like CMake and LLVM match those shipping with the equivalently supported Visual Studio release.~~
+2. Edit `$/azure-devops/create-vmss.ps1` and `$/azure-devops/provision-image.ps1` to make the changes/updates you want to make. Most changes will be merely updating version numbers which happens in `provision-image.ps1`.
 3. This only needs to be done once per machine:
     * [Install PowerShell 7.x.](https://github.com/PowerShell/PowerShell/releases) This installs `pwsh.exe`.
     * [Install Azure PowerShell.](https://docs.microsoft.com/en-us/powershell/azure/install-az-ps) Run `Connect-AzAccount` to sign in.
