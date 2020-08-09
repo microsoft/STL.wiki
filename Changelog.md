@@ -42,6 +42,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * `weak_ptr` conversions now preserve control blocks for expired objects. [#1104](https://github.com/microsoft/STL/pull/1104)
   * Fixed `<bit>`'s `countl_zero` to correctly use the `bsr` instruction as a fallback for old CPUs that don't support the `lzcnt` instruction. [#1108](https://github.com/microsoft/STL/pull/1108)
   * Fixed `partial_sort_copy` to perform only operations that are required by the Standard to compile. [#1088](https://github.com/microsoft/STL/pull/1088)
+  * Fixed `deque::erase(iter, iter)` to no longer perform self-move-assignments when called with an empty range. [#1148](https://github.com/microsoft/STL/pull/1148)
 - Improved performance:
   * Enabled more `constexpr` in `<system_error>` using the `[[msvc::noop_dtor]]` attribute we requested from the MSVC compiler front-end. [#1016](https://github.com/microsoft/STL/pull/1016)
   * Hand-vectorized `std::reverse_copy`. [#804](https://github.com/microsoft/STL/pull/804)
