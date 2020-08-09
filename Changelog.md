@@ -30,7 +30,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + [#1076](https://github.com/microsoft/STL/pull/1076) range access function `ranges::ssize`
   * [P1135R6](https://wg21.link/P1135R6) The C++20 Synchronization Library:
     + This feature adds a new satellite DLL "`atomic_wait`".
-    + [#593](https://github.com/microsoft/STL/pull/593) `std::atomic::wait`
+    + [#593](https://github.com/microsoft/STL/pull/593) [#1143](https://github.com/microsoft/STL/pull/1143) `std::atomic::wait`
     + [#1136](https://github.com/microsoft/STL/pull/1136) [P1644R0](https://wg21.link/P1644R0) Adding wait/notify To `atomic<shared_ptr<T>>`, `atomic<weak_ptr<T>>`
 - Fixed bugs:
   * Fixed `0 <=> partial_ordering::unordered` to return the correct value, and improved `<compare>` codegen. [#1049](https://github.com/microsoft/STL/pull/1049)
