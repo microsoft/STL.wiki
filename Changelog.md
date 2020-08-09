@@ -16,6 +16,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [P1001R2](https://wg21.link/P1001R2) [#1111](https://github.com/microsoft/STL/pull/1111) `execution::unseq`
 - Merged **partial** C++20 features:
   * [P0896R4](https://wg21.link/P0896R4) Ranges:
+    + [#1081](https://github.com/microsoft/STL/pull/1081) algorithm `ranges::lexicographical_compare`
     + [#1101](https://github.com/microsoft/STL/pull/1101) algorithm `ranges::merge`
     + [#1053](https://github.com/microsoft/STL/pull/1053) algorithm `ranges::move_backward`
     + [#1099](https://github.com/microsoft/STL/pull/1099) algorithms `ranges::next_permutation` and `ranges::prev_permutation`
