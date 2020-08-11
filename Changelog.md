@@ -48,6 +48,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Hand-vectorized `std::reverse_copy`. [#804](https://github.com/microsoft/STL/pull/804)
   * Refactored the comparison category types into aggregates so they can be passed in registers. [#1065](https://github.com/microsoft/STL/pull/1065)
   * Optimized `std::fill` and `std::fill_n` for `vector<bool>`. [#879](https://github.com/microsoft/STL/pull/879)
+  * Applied DisableThreadLibraryCalls to all 'satellite' DLLs. [#1142](https://github.com/microsoft/STL/pull/1142)
 - Improved throughput:
   * Simplified `is_function`, `is_object`, `is_member_function_pointer`, `is_member_object_pointer`, and `is_member_pointer`. [#460](https://github.com/microsoft/STL/pull/460)
 - Improved test coverage:
