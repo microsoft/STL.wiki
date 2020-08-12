@@ -25,6 +25,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + [#1095](https://github.com/microsoft/STL/pull/1095) algorithm `ranges::reverse_copy` (vectorized like `std::reverse_copy`)
     + [#1073](https://github.com/microsoft/STL/pull/1073) algorithms `ranges::rotate` and `ranges::rotate_copy`
     + [#1052](https://github.com/microsoft/STL/pull/1052) algorithms `ranges::sample` and `ranges::shuffle`
+    + [#1127](https://github.com/microsoft/STL/pull/1127) algorithm `ranges::sort`
     + [#1039](https://github.com/microsoft/STL/pull/1039) algorithms `ranges::unique` and `ranges::unique_copy`
     + [#1044](https://github.com/microsoft/STL/pull/1044) Concept `mergeable`, and algorithms `ranges::includes`, `ranges::set_difference`, `ranges::set_intersection`, `ranges::set_symmetric_difference`, and `ranges::set_union`
     + [#1076](https://github.com/microsoft/STL/pull/1076) range access function `ranges::ssize`
