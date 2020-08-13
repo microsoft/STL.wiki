@@ -49,6 +49,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Fixed `coroutine_handle<>::resume` and `coroutine_handle<>::operator()` to allow exceptions to be thrown from coroutines. [#1182](https://github.com/microsoft/STL/pull/1182)
   * Fixed `piecewise_constant_distribution` and `piecewise_linear_distribution` to return correctly distributed values. [#1032](https://github.com/microsoft/STL/pull/1032)
   * Fixed `deque` (and therefore `queue` and `stack`) compiler errors in unusual scenarios where `iter + int` and `iter - int` would invoke an unexpected operator overload. [#1161](https://github.com/microsoft/STL/pull/1161)
+  * Fixed `any` and `atomic` compiler errors when building with `/Zc:noexceptTypes-`. [#1150](https://github.com/microsoft/STL/pull/1150)
 - Improved performance:
   * Enabled more `constexpr` in `<system_error>` using the `[[msvc::noop_dtor]]` attribute we requested from the MSVC compiler front-end. [#1016](https://github.com/microsoft/STL/pull/1016)
   * Hand-vectorized `std::reverse_copy`. [#804](https://github.com/microsoft/STL/pull/804)
