@@ -31,6 +31,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + [#1039](https://github.com/microsoft/STL/pull/1039) algorithms `ranges::unique` and `ranges::unique_copy`
     + [#1044](https://github.com/microsoft/STL/pull/1044) Concept `mergeable`, and algorithms `ranges::includes`, `ranges::set_difference`, `ranges::set_intersection`, `ranges::set_symmetric_difference`, and `ranges::set_union`
     + [#1076](https://github.com/microsoft/STL/pull/1076) range access function `ranges::ssize`
+    + [#1083](https://github.com/microsoft/STL/pull/1083) iterator adaptor `counted_iterator`
   * [P1135R6](https://wg21.link/P1135R6) The C++20 Synchronization Library:
     + This feature adds a new satellite DLL "`atomic_wait`".
     + [#593](https://github.com/microsoft/STL/pull/593) [#1143](https://github.com/microsoft/STL/pull/1143) [#1179](https://github.com/microsoft/STL/pull/1179) `std::atomic::wait`
