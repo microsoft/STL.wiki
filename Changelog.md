@@ -70,6 +70,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + [#1062](https://github.com/microsoft/STL/pull/1062) `ranges::swap_ranges` and `ranges::distance`
   * Took advantage of some of the clang-format changes in LLVM 10 to keep our codebase looking nice. [#1075](https://github.com/microsoft/STL/pull/1075)
   * Removed unnecessary `std::` qualification from product and test code. [#1119](https://github.com/microsoft/STL/pull/1119)
+  * Cleaned up compiler bug workarounds, which will be possible to remove in the near future. [#1191](https://github.com/microsoft/STL/pull/1191)
 - Infrastructure improvements:
   * `CMakeLists.txt` now defaults to using our `vcpkg` submodule, simplifying our build process. [#1124](https://github.com/microsoft/STL/pull/1124)
   * Updated build compiler to VS 2019 16.8 Preview 1. [#1153](https://github.com/microsoft/STL/pull/1153) [#1185](https://github.com/microsoft/STL/pull/1185)
