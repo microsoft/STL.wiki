@@ -1,4 +1,4 @@
-This repo supports [custom autolinks](https://help.github.com/en/articles/autolinked-references-and-urls), which work in GitHub conversations like issues and pull requests, but not the repo's own files. Anyone can use them simply by mentioning a special prefix, followed by a number.
+This repo supports [custom autolinks](https://docs.github.com/en/github/writing-on-github/autolinked-references-and-urls), which work in GitHub conversations like issues and pull requests, but not the repo's own files. Anyone can use them simply by mentioning a special prefix, followed by a number.
 
 # Examples
 
