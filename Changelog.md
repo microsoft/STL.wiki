@@ -14,6 +14,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [P0019R8](https://wg21.link/P0019R8) [#843](https://github.com/microsoft/STL/pull/843) `atomic_ref`
   * [P0528R3](https://wg21.link/P0528R3) [#1029](https://github.com/microsoft/STL/pull/1029) Atomic Compare-And-Exchange With Padding Bits (for MSVC; Clang support is pending compiler intrinsics, see [LLVM-46685](https://bugs.llvm.org/show_bug.cgi?id=46685))
   * Added the last parts to finish [P0811R3](https://wg21.link/P0811R3) [#1048](https://github.com/microsoft/STL/pull/1048) `midpoint()`, `lerp()`, adding `constexpr` support and improving handling of infinite arguments.
+  * Define `__cpp_lib_coroutine` to the proper value for C++20 when the compiler defines `__cpp_impl_coroutine` to the proper value (which MSVC will in an upcoming 16.8 preview), effectively completing support for C++20 coroutines. [#1204](https://github.com/microsoft/STL/pull/1204)
   * [P1001R2](https://wg21.link/P1001R2) [#1111](https://github.com/microsoft/STL/pull/1111) `execution::unseq`
 - Merged **partial** C++20 features:
   * [P0896R4](https://wg21.link/P0896R4) Ranges:
