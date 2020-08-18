@@ -44,7 +44,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * The `slice_array`, `gslice_array`, `mask_array`, and `indirect_array` helpers defined in `<valarray>` now have proper copy constructors and copy assignment operators. [#988](https://github.com/microsoft/STL/pull/988)
   * Fixed a bug in `ranges::iter_swap` that would cause it to sometimes drop one of the "swapped" values on the floor. [#1072](https://github.com/microsoft/STL/pull/1072)
   * `weak_ptr` conversions now preserve control blocks for expired objects. [#1104](https://github.com/microsoft/STL/pull/1104)
-  * Fixed `<bit>`'s `countl_zero` to correctly use the `bsr` instruction as a fallback for old CPUs that don't support the `lzcnt` instruction. [#1108](https://github.com/microsoft/STL/pull/1108)
+  * Fixed `<bit>`'s `countl_zero` to correctly use the `bsr` instruction as a fallback for old CPUs that don't support the `lzcnt` instruction. [#1108](https://github.com/microsoft/STL/pull/1108) [#1166](https://github.com/microsoft/STL/pull/1166)
   * Fixed `partial_sort_copy` to perform only operations that are required by the Standard to compile. [#1088](https://github.com/microsoft/STL/pull/1088)
   * Fixed `deque::erase(iter, iter)` to no longer perform self-move-assignments when called with an empty range. [#1148](https://github.com/microsoft/STL/pull/1148)
   * Fixed `coroutine_handle<>::resume` and `coroutine_handle<>::operator()` to allow exceptions to be thrown from coroutines. [#1182](https://github.com/microsoft/STL/pull/1182)
