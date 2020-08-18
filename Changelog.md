@@ -52,6 +52,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Fixed `deque` (and therefore `queue` and `stack`) compiler errors in unusual scenarios where `iter + int` and `iter - int` would invoke an unexpected operator overload. [#1161](https://github.com/microsoft/STL/pull/1161)
   * Fixed `any` and `atomic` compiler errors when building with [`/Zc:noexceptTypes-`](https://docs.microsoft.com/en-us/cpp/build/reference/zc-noexcepttypes?view=vs-2019). [#1150](https://github.com/microsoft/STL/pull/1150)
   * Fixed `<charconv>` hexfloat `from_chars()` to correctly handle numbers like `"0.fffffffffffff8p-1022"` which are just below `numeric_limits<Floating>::min()`. [#934](https://github.com/microsoft/STL/pull/934)
+  * Changed `shared_ptr`'s atomic functions to use `SRWLOCK` instead of a naive spinlock, fixing priority inversion and improving performance. [#1200](https://github.com/microsoft/STL/pull/1200)
 - Improved performance:
   * Enabled more `constexpr` in `<system_error>` using the `[[msvc::noop_dtor]]` attribute we requested from the MSVC compiler front-end. [#1016](https://github.com/microsoft/STL/pull/1016)
   * Hand-vectorized `std::reverse_copy`. [#804](https://github.com/microsoft/STL/pull/804)
