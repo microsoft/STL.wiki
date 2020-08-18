@@ -9,7 +9,7 @@ mention `std::` or C++. For example, "`<type_traits>`: `is_cute` should be true 
 
 2. The GitHub issue needs a good test case and/or explanation, suitable for contributors who are skilled and eager to help, but who aren't deeply familiar with the context and history. This often requires a fair amount of work.
 
-3. The GitHub issue should take advantage of source code quoting whenever possible, using [permalinks](https://help.github.com/en/github/managing-files-in-a-repository/getting-permanent-links-to-files) to code snippets.
+3. The GitHub issue should take advantage of source code quoting whenever possible, using [permalinks](https://docs.github.com/en/github/managing-files-in-a-repository/getting-permanent-links-to-files) to code snippets.
 
 4. The GitHub issue needs one main tag, plus optional tags. Common examples:
 
