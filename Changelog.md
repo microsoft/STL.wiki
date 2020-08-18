@@ -1,5 +1,7 @@
 # Table of Contents
 
+* [Expected in VS 2019 16.9 Preview 1](#expected-in-vs-2019-169-preview-1)
+* [Expected in VS 2019 16.8 Preview 4](#expected-in-vs-2019-168-preview-4)
 * [Expected in VS 2019 16.8 Preview 3](#expected-in-vs-2019-168-preview-3)
 * [Expected in VS 2019 16.8 Preview 2](#expected-in-vs-2019-168-preview-2)
 * [VS 2019 16.8 Preview 1](#vs-2019-168-preview-1) - current preview version, see the [VS 2019 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes-preview)
@@ -8,6 +10,12 @@
 * [VS 2019 16.5](#vs-2019-165)
 
 C++20 features generally require the [`/std:c++latest` compiler option](https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=vs-2019).
+
+# Expected in VS 2019 16.9 Preview 1
+- No changes yet.
+
+# Expected in VS 2019 16.8 Preview 4
+- No changes yet.
 
 # Expected in VS 2019 16.8 Preview 3
 - Merged C++20 features:
@@ -162,8 +170,6 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + Updated build compiler to VS 2019 16.7 Preview 2. [#851](https://github.com/microsoft/STL/pull/851) [#911](https://github.com/microsoft/STL/pull/911)
 - Updated `_MSVC_STL_UPDATE`. [#897](https://github.com/microsoft/STL/pull/897)
 
-<!-- ********** End of VS 2019 16.8 Preview 1 ********** -->
-
 # VS 2019 16.7
 
 - Merged C++20 features:
@@ -293,8 +299,6 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Added a new "question" issue template to encourage folks to ask questions about the STL implementation. [#687](https://github.com/microsoft/STL/pull/687)
 - Updated `_MSVC_STL_UPDATE`. [#637](https://github.com/microsoft/STL/pull/637) [#676](https://github.com/microsoft/STL/pull/676) [#793](https://github.com/microsoft/STL/pull/793)
 
-<!-- End of VS 2019 16.7, DO NOT add new changes here! -->
-
 # VS 2019 16.6
 - Deprecated `std::rel_ops`. [#402](https://github.com/microsoft/STL/pull/402)
 - Attended [WG21 Prague Meeting](https://wg21.link/n4817).
@@ -356,8 +360,6 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Cleaned up the implementation of `sort()`. [#449](https://github.com/microsoft/STL/pull/449)
 - Updated `_MSVC_STL_UPDATE`. [#429](https://github.com/microsoft/STL/pull/429) [#486](https://github.com/microsoft/STL/pull/486)
 
-<!-- End of VS 2019 16.6, DO NOT add new changes here! -->
-
 # VS 2019 16.5
 - Announced this repo at [CppCon 2019](https://cppcon.org/).
 - Added initial documentation: readme, license, and roadmap.
@@ -400,5 +402,3 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Removed unnecessary `public` keywords in `struct` inheritance. [#219](https://github.com/microsoft/STL/pull/219)
   * Used `iter[idx]` for clarity in `<algorithm>`. [#289](https://github.com/microsoft/STL/pull/289) (Note that this was reverted in VS 2019 16.6 by [#464](https://github.com/microsoft/STL/pull/464).)
 - Updated `_MSVC_STL_UPDATE`. [#253](https://github.com/microsoft/STL/pull/253) [#358](https://github.com/microsoft/STL/pull/358)
-
-<!-- End of VS 2019 16.5, DO NOT add new changes here! -->
