@@ -14,7 +14,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [P0019R8](https://wg21.link/P0019R8) [#843](https://github.com/microsoft/STL/pull/843) `atomic_ref`
   * [P0528R3](https://wg21.link/P0528R3) [#1029](https://github.com/microsoft/STL/pull/1029) Atomic Compare-And-Exchange With Padding Bits (for MSVC; Clang support is pending compiler intrinsics, see [LLVM-46685](https://bugs.llvm.org/show_bug.cgi?id=46685))
   * Added the last parts to finish [P0811R3](https://wg21.link/P0811R3) [#1048](https://github.com/microsoft/STL/pull/1048) `midpoint()`, `lerp()`, adding `constexpr` support and improving handling of infinite arguments.
-  * Define `__cpp_lib_coroutine` to the proper value for C++20 when the compiler defines `__cpp_impl_coroutine` to the proper value (which MSVC will in an upcoming 16.8 preview), effectively completing support for C++20 coroutines. [#1204](https://github.com/microsoft/STL/pull/1204)
+  * Defined `__cpp_lib_coroutine` to the proper value for C++20 when the compiler defines `__cpp_impl_coroutine` to the proper value (which MSVC will in an upcoming 16.8 preview), effectively completing support for C++20 coroutines. [#1204](https://github.com/microsoft/STL/pull/1204)
   * [P1001R2](https://wg21.link/P1001R2) [#1111](https://github.com/microsoft/STL/pull/1111) `execution::unseq`
 - Merged **partial** C++20 features:
   * [P0896R4](https://wg21.link/P0896R4) Ranges:
@@ -257,7 +257,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Removed `#if 1` `#endif` pair after [LWG-3150](https://cplusplus.github.io/LWG/issue3150) was accepted. [#638](https://github.com/microsoft/STL/pull/638)
   * Removed comments after [LWG-3201](https://cplusplus.github.io/LWG/issue3201) was accepted. [#640](https://github.com/microsoft/STL/pull/640)
   * Updated the STL's required compilers to Clang 10 and MSVC 19.26. [#708](https://github.com/microsoft/STL/pull/708)
-  * Replace some implicit conversions with explicit conversions to silence the new MSVC warning C5219 `implicit conversion from '%s' to '%s', possible loss of data`. [#730](https://github.com/microsoft/STL/pull/730)
+  * Replaced some implicit conversions with explicit conversions to silence the new MSVC warning C5219 `implicit conversion from '%s' to '%s', possible loss of data`. [#730](https://github.com/microsoft/STL/pull/730)
   * Refactored some `for`-loops to follow the normal pattern. [#709](https://github.com/microsoft/STL/pull/709)
   * Removed the so-called `_ITERATOR_DEBUG_ARRAY_OVERLOADS` (see [#660](https://github.com/microsoft/STL/issues/660)). [#735](https://github.com/microsoft/STL/pull/735)
   * Silenced warnings for use of C++20 extensions in downlevel language modes when Clang believes the STL headers are not system headers. [#737](https://github.com/microsoft/STL/pull/737)
