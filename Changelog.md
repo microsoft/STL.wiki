@@ -1,6 +1,9 @@
 # Table of Contents
 
 * [Expected in VS 2019 16.9 Preview 1](#expected-in-vs-2019-169-preview-1)
+- Code cleanups:
+  * Worked around some IntelliSense bugs in the concepts-enabled C++20 parts of the STL. [#1216](https://github.com/microsoft/STL/pull/1216)
+
 * [Expected in VS 2019 16.8 Preview 4](#expected-in-vs-2019-168-preview-4)
 * [Expected in VS 2019 16.8 Preview 3](#expected-in-vs-2019-168-preview-3)
 * [Expected in VS 2019 16.8 Preview 2](#expected-in-vs-2019-168-preview-2)
