@@ -14,6 +14,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Merged **partial** C++20 features:
   * [P0896R4](https://wg21.link/P0896R4) Ranges:
     + [#1132](https://github.com/microsoft/STL/pull/1132) range adaptor `ranges::ref_view`
+- Fixed bugs:
+  * Fixed incorrect constants that were producing incorrect results for `cosh()` and `sinh()`. [#1156](https://github.com/microsoft/STL/pull/1156)
 - Improved documentation:
   * The README's IDE instructions now explain how to use the vcpkg submodule. [#873](https://github.com/microsoft/STL/pull/873)
 - Code cleanups:
