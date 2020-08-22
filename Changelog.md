@@ -26,6 +26,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Improved test coverage:
   * Added a test to verify that `deque::erase(iter, iter)` no longer performs self-move-assignments when called with an empty range. [#1203](https://github.com/microsoft/STL/pull/1203)
   * Removed experimental `/await` from test configurations, and re-enabled various tests now that compiler bugs have been fixed. [#1207](https://github.com/microsoft/STL/pull/1207)
+  * Added a test for `<coroutine>` "end-to-end" behavior. [#1215](https://github.com/microsoft/STL/pull/1215)
 - Code cleanups:
   * Worked around some IntelliSense bugs in the concepts-enabled C++20 parts of the STL. [#1216](https://github.com/microsoft/STL/pull/1216)
 - Infrastructure improvements:
