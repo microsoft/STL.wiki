@@ -1,5 +1,4 @@
 # Table of Contents
-
 * [Expected in VS 2019 16.9 Preview 1](#expected-in-vs-2019-169-preview-1)
 * [Expected in VS 2019 16.8 Preview 4](#expected-in-vs-2019-168-preview-4)
 * [Expected in VS 2019 16.8 Preview 3](#expected-in-vs-2019-168-preview-3)
@@ -12,6 +11,9 @@
 C++20 features generally require the [`/std:c++latest` compiler option](https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=vs-2019).
 
 # Expected in VS 2019 16.9 Preview 1
+- Merged **partial** C++20 features:
+  * [P0896R4](https://wg21.link/P0896R4) Ranges:
+    + [#1132](https://github.com/microsoft/STL/pull/1132) range adaptor `ranges::ref_view`
 - Improved documentation:
   * The README's IDE instructions now explain how to use the vcpkg submodule. [#873](https://github.com/microsoft/STL/pull/873)
 - Code cleanups:
