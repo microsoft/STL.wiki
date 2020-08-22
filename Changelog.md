@@ -20,6 +20,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + Hexfloat output now ignores precision, as required by the Standard.
     + Implemented [LWG-231](https://cplusplus.github.io/LWG/issue231) (resolved in C++11, but overlooked); now, `0` precision for scientific or general notation is directly passed to `sprintf`, instead of being replaced with `6` precision.
     + Negative precision no longer crashes.
+  * Fixed compiler errors in the "iterator unwrapping" machinery for `counted_iterator`. [#1213](https://github.com/microsoft/STL/pull/1213)
 - Improved documentation:
   * The README's IDE instructions now explain how to use the vcpkg submodule. [#873](https://github.com/microsoft/STL/pull/873)
 - Improved test coverage:
