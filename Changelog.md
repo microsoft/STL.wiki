@@ -2,8 +2,8 @@
 * [Expected in VS 2019 16.9 Preview 1](#expected-in-vs-2019-169-preview-1)
 * [Expected in VS 2019 16.8 Preview 4](#expected-in-vs-2019-168-preview-4)
 * [Expected in VS 2019 16.8 Preview 3](#expected-in-vs-2019-168-preview-3)
-* [Expected in VS 2019 16.8 Preview 2](#expected-in-vs-2019-168-preview-2)
-* [VS 2019 16.8 Preview 1](#vs-2019-168-preview-1) - current preview version, see the [VS 2019 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes-preview)
+* [VS 2019 16.8 Preview 2](#vs-2019-168-preview-2) - current preview version, see the [VS 2019 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes-preview)
+* [VS 2019 16.8 Preview 1](#vs-2019-168-preview-1)
 * [VS 2019 16.7](#vs-2019-167) - current production version, see the [VS 2019 Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes)
 * [VS 2019 16.6](#vs-2019-166)
 * [VS 2019 16.5](#vs-2019-165)
@@ -117,7 +117,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Removed a timing assumption from `test_atomic_wait.hpp` that was causing intermittent test failures.
 - Updated `_MSVC_STL_UPDATE`. [#1144](https://github.com/microsoft/STL/pull/1144)
 
-# Expected in VS 2019 16.8 Preview 2
+# VS 2019 16.8 Preview 2
 - Merged **partial** C++20 features:
   * [P0896R4](https://wg21.link/P0896R4) Ranges:
     + [#1026](https://github.com/microsoft/STL/pull/1026) algorithm `ranges::copy_backward`
