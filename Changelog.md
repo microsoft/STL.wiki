@@ -14,6 +14,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Merged **partial** C++20 features:
   * [P0896R4](https://wg21.link/P0896R4) Ranges:
     + [#1132](https://github.com/microsoft/STL/pull/1132) range adaptor `ranges::ref_view`
+    + [#1201](https://github.com/microsoft/STL/pull/1201) range factories `views::empty` and `views::single`
 - Fixed bugs:
   * Fixed incorrect constants that were producing incorrect results for `cosh()` and `sinh()`. [#1156](https://github.com/microsoft/STL/pull/1156)
   * Fixed 3 bugs in how `ostream << floating_point` handles precision: [#1173](https://github.com/microsoft/STL/pull/1173)
