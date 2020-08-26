@@ -11,8 +11,9 @@ Toolset Update
 3. Run `$/azure-devops/create-vmss.ps1`. This is a slow step, you can expect it to take up to an hour to complete. During peak Azure traffic times - roughly 17:00 to 19:00 Pacific Time - the script may simply fail.
 4. On https://dev.azure.com/vclibs/STL/_settings/agentqueues, add a new Azure virtual machine scale set pool pointing to the scale set generated in the previous step. Give the pool the same name as the generated resource group to make them easy to find. Choose a maximum number of 12 machines with 0 standby machines so as to not exceed our 200 core quota (12 VMs with 16 cores = 192 cores total).
 5. Update `$/azure-pipelines.yml` to point to the new pool.
-6. Create/update a PR from your branch to microsoft/STL. If there are substantial code review changes, delete the created pool from https://dev.azure.com/vclibs/_settings/agentpools, delete the resource group from the Azure portal, make the code review requested changes, and restart from step 3.
-7. After your PR merges, delete the old unused pool from https://dev.azure.com/vclibs/_settings/agentpools, and the previous resource group from the Azure portal.
+6. Update `$/README.md` to mention any new toolset/dependency versions.
+7. Create/update a PR from your branch to microsoft/STL. If there are substantial code review changes, delete the created pool from https://dev.azure.com/vclibs/_settings/agentpools, delete the resource group from the Azure portal, make the code review requested changes, and restart from step 3.
+8. After your PR merges, delete the old unused pool from https://dev.azure.com/vclibs/_settings/agentpools, and the previous resource group from the Azure portal.
 
 Resource Groups
 ===
