@@ -23,6 +23,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + Negative precision no longer crashes.
   * Fixed compiler errors in the "iterator unwrapping" machinery for `counted_iterator`. [#1213](https://github.com/microsoft/STL/pull/1213)
   * `get_time()` now ignores case when parsing day and month names, as required by the Standard. [#1168](https://github.com/microsoft/STL/pull/1168)
+  * `<experimental/generator>` now defines an `unhandled_exception()` member function, required for C++20 coroutine promise types, even when `/EHs` isn't being used. [#1219](https://github.com/microsoft/STL/pull/1219)
 - Improved performance:
   * Improved debug codegen in `<valarray>` by extracting repeated calls to `size()`. Also improved readability by expanding macros, and avoided unnecessary use of magic statics for non-trivial types. [#1165](https://github.com/microsoft/STL/pull/1165)
 - Improved documentation:
