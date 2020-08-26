@@ -29,6 +29,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Improved performance:
   * Improved debug codegen in `<valarray>` by extracting repeated calls to `size()`. Also improved readability by expanding macros, and avoided unnecessary use of magic statics for non-trivial types. [#1165](https://github.com/microsoft/STL/pull/1165)
   * `vector` now avoids quadratic complexity when its `size()` is near `max_size()` (which is effectively impossible for the default `allocator`, making this an extremely obscure scenario). Now, if geometric growth would exceed `max_size()`, we clamp to `max_size()`. [#1221](https://github.com/microsoft/STL/pull/1221)
+- Enhanced behavior:
+  * Strengthened `noexcept` for all container iterators. [#1227](https://github.com/microsoft/STL/pull/1227)
 - Improved documentation:
   * The README's IDE instructions now explain how to use the vcpkg submodule. [#873](https://github.com/microsoft/STL/pull/873)
 - Improved test coverage:
