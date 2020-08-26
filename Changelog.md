@@ -33,6 +33,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Strengthened `noexcept` for all container iterators. [#1227](https://github.com/microsoft/STL/pull/1227)
 - Improved documentation:
   * The README's IDE instructions now explain how to use the vcpkg submodule. [#873](https://github.com/microsoft/STL/pull/873)
+  * The README's command prompt instructions now explicitly explain how to build both x86 and x64. [#1226](https://github.com/microsoft/STL/pull/1226)
 - Improved test coverage:
   * Added a test to verify that `deque::erase(iter, iter)` no longer performs self-move-assignments when called with an empty range. [#1203](https://github.com/microsoft/STL/pull/1203)
   * Removed experimental `/await` from test configurations, and re-enabled various tests now that compiler bugs have been fixed. [#1207](https://github.com/microsoft/STL/pull/1207)
