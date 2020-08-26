@@ -126,7 +126,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Removed a bogus overload of `ranges::copy_n` that wasn't supposed to exist and wouldn't have compiled. [#957](https://github.com/microsoft/STL/pull/957)
   * `filesystem_error` now transcodes wide characters with no equivalent in the current locale to replacement characters instead of failing and throwing `system error`. [#1010](https://github.com/microsoft/STL/pull/1010)
 - Improved performance:
-  * Take advantage of new 64-bit intrinsics in atomics on x86, avoiding compare-and-swap loops in most cases. [#986](https://github.com/microsoft/STL/pull/986)
+  * Take advantage of new 64-bit intrinsics in atomics on x86, avoiding compare-and-swap loops in most cases. [#986](https://github.com/microsoft/STL/pull/986) This was reverted in VS 2019 16.9 Preview 1 by [#1222](https://github.com/microsoft/STL/pull/1222) due to an incompatibility with the Windows 8.1 SDK.
 - Code cleanups:
   * Simplified comments, as `using _Pred` and `using operator<` weren't necessary to mention. [#977](https://github.com/microsoft/STL/pull/977)
   * Removed compiler workarounds and used braces to construct objects. [#978](https://github.com/microsoft/STL/pull/978) [#1020](https://github.com/microsoft/STL/pull/1020)
