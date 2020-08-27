@@ -44,6 +44,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Infrastructure improvements:
   * Enhanced our Code Format Validation check to detect lines exceeding 120 columns, and cleaned up a few occurrences in areas where clang-format had been suppressed. [#1214](https://github.com/microsoft/STL/pull/1214)
   * Added `/analyze` to PR/CI builds, and fixed the resulting warnings. [#1009](https://github.com/microsoft/STL/pull/1009)
+  * Updated build compiler to VS 2019 16.8 Preview 2. [#1233](https://github.com/microsoft/STL/pull/1233)
 
 # Expected in VS 2019 16.8 Preview 4
 - No changes yet.
