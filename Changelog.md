@@ -39,7 +39,6 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Removed experimental `/await` from test configurations, and re-enabled various tests now that compiler bugs have been fixed. [#1207](https://github.com/microsoft/STL/pull/1207)
   * Added a test for `<coroutine>` "end-to-end" behavior. [#1215](https://github.com/microsoft/STL/pull/1215)
 - Code cleanups:
-  * Worked around some IntelliSense bugs in the concepts-enabled C++20 parts of the STL. [#1216](https://github.com/microsoft/STL/pull/1216)
   * Removed an unnecessary compiler option `/d2Zi+` from `CMakeLists.txt`. [#1218](https://github.com/microsoft/STL/pull/1218)
 - Infrastructure improvements:
   * Enhanced our Code Format Validation check to detect lines exceeding 120 columns, and cleaned up a few occurrences in areas where clang-format had been suppressed. [#1214](https://github.com/microsoft/STL/pull/1214)
@@ -113,6 +112,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Took advantage of some of the clang-format changes in LLVM 10 to keep our codebase looking nice. [#1075](https://github.com/microsoft/STL/pull/1075)
   * Removed unnecessary `std::` qualification from product and test code. [#1119](https://github.com/microsoft/STL/pull/1119)
   * Cleaned up compiler bug workarounds, which will be possible to remove in the near future. [#1191](https://github.com/microsoft/STL/pull/1191)
+  * Worked around some IntelliSense bugs in the concepts-enabled C++20 parts of the STL. [#1216](https://github.com/microsoft/STL/pull/1216)
 - Infrastructure improvements:
   * `CMakeLists.txt` now defaults to using our `vcpkg` submodule, simplifying our build process. [#1124](https://github.com/microsoft/STL/pull/1124)
   * Updated build compiler to VS 2019 16.8 Preview 1. [#1153](https://github.com/microsoft/STL/pull/1153) [#1185](https://github.com/microsoft/STL/pull/1185)
