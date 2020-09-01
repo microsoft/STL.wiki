@@ -16,10 +16,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Merged **partial** C++20 features:
   * [P0896R4](https://wg21.link/P0896R4) Ranges:
     + [#1132](https://github.com/microsoft/STL/pull/1132) view `ranges::ref_view`
-    + [#1201](https://github.com/microsoft/STL/pull/1201) range factories `views::empty` and `views::single`
     + [#1229](https://github.com/microsoft/STL/pull/1229) range adaptors `views::all` and `views::reverse`
-- Merged LWG issue resolutions:
-  * [LWG-1203](https://wg21.link/lwg1203) [#1225](https://github.com/microsoft/STL/pull/1225) More useful rvalue stream insertion
 - Fixed bugs:
   * Fixed incorrect constants that were producing incorrect results for `cosh()` and `sinh()`. [#1156](https://github.com/microsoft/STL/pull/1156)
   * Fixed 3 bugs in how `ostream << floating_point` handles precision: [#1173](https://github.com/microsoft/STL/pull/1173)
@@ -27,25 +24,14 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + Implemented [LWG-231](https://cplusplus.github.io/LWG/issue231) (resolved in C++11, but overlooked); now, `0` precision for scientific or general notation is directly passed to `sprintf`, instead of being replaced with `6` precision.
     + Negative precision no longer crashes.
   * Fixed compiler errors in the "iterator unwrapping" machinery for `counted_iterator`. [#1213](https://github.com/microsoft/STL/pull/1213)
-  * `get_time()` now ignores case when parsing day and month names, as required by the Standard. [#1168](https://github.com/microsoft/STL/pull/1168) [#1240](https://github.com/microsoft/STL/pull/1240)
-  * `<experimental/generator>` now defines an `unhandled_exception()` member function, required for C++20 coroutine promise types, even when `/EHs` isn't being used. [#1219](https://github.com/microsoft/STL/pull/1219)
-- Improved performance:
-  * Improved debug codegen in `<valarray>` by extracting repeated calls to `size()`. Also improved readability by expanding macros, and avoided unnecessary use of magic statics for non-trivial types. [#1165](https://github.com/microsoft/STL/pull/1165)
-  * `vector` now avoids quadratic complexity when its `size()` is near `max_size()` (which is effectively impossible for the default `allocator`, making this an extremely obscure scenario). Now, if geometric growth would exceed `max_size()`, we clamp to `max_size()`. [#1221](https://github.com/microsoft/STL/pull/1221)
-- Enhanced behavior:
-  * Strengthened `noexcept` for all container iterators. [#1227](https://github.com/microsoft/STL/pull/1227)
 - Improved documentation:
   * The README's IDE instructions now explain how to use the vcpkg submodule. [#873](https://github.com/microsoft/STL/pull/873)
-  * The README's command prompt instructions now explicitly explain how to build both x86 and x64. [#1226](https://github.com/microsoft/STL/pull/1226)
 - Improved test coverage:
   * Added a test to verify that `deque::erase(iter, iter)` no longer performs self-move-assignments when called with an empty range. [#1203](https://github.com/microsoft/STL/pull/1203)
   * Removed experimental `/await` from test configurations, and re-enabled various tests now that compiler bugs have been fixed. [#1207](https://github.com/microsoft/STL/pull/1207)
   * Added a test for `<coroutine>` "end-to-end" behavior. [#1215](https://github.com/microsoft/STL/pull/1215)
-- Code cleanups:
-  * Removed an unnecessary compiler option `/d2Zi+` from `CMakeLists.txt`. [#1218](https://github.com/microsoft/STL/pull/1218)
 - Infrastructure improvements:
   * Enhanced our Code Format Validation check to detect lines exceeding 120 columns, and cleaned up a few occurrences in areas where clang-format had been suppressed. [#1214](https://github.com/microsoft/STL/pull/1214)
-  * Added `/analyze` to PR/CI builds, and fixed the resulting warnings. [#1009](https://github.com/microsoft/STL/pull/1009)
   * Updated build compiler to VS 2019 16.8 Preview 2. [#1233](https://github.com/microsoft/STL/pull/1233)
 
 # Expected in VS 2019 16.8 Preview 4
@@ -75,10 +61,13 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + [#1044](https://github.com/microsoft/STL/pull/1044) Concept `mergeable`, and algorithms `ranges::includes`, `ranges::set_difference`, `ranges::set_intersection`, `ranges::set_symmetric_difference`, and `ranges::set_union`
     + [#1076](https://github.com/microsoft/STL/pull/1076) range access function `ranges::ssize`
     + [#1083](https://github.com/microsoft/STL/pull/1083) iterator adaptor `counted_iterator`
+    + [#1201](https://github.com/microsoft/STL/pull/1201) range factories `views::empty` and `views::single`
   * [P1135R6](https://wg21.link/P1135R6) The C++20 Synchronization Library:
     + This feature adds a new satellite DLL "`atomic_wait`".
     + [#593](https://github.com/microsoft/STL/pull/593) [#1143](https://github.com/microsoft/STL/pull/1143) [#1179](https://github.com/microsoft/STL/pull/1179) `std::atomic::wait`
     + [#1136](https://github.com/microsoft/STL/pull/1136) [P1644R0](https://wg21.link/P1644R0) Adding wait/notify To `atomic<shared_ptr<T>>`, `atomic<weak_ptr<T>>`
+- Merged LWG issue resolutions:
+  * [LWG-1203](https://wg21.link/lwg1203) [#1225](https://github.com/microsoft/STL/pull/1225) More useful rvalue stream insertion
 - Fixed bugs:
   * Fixed `0 <=> partial_ordering::unordered` to return the correct value, and improved `<compare>` codegen. [#1049](https://github.com/microsoft/STL/pull/1049)
   * `discrete_distribution` no longer yields invalid results when its parameters sum very close to, but not equal to 1. [#1025](https://github.com/microsoft/STL/pull/1025)
@@ -96,14 +85,22 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Fixed `any` and `atomic` compiler errors when building with [`/Zc:noexceptTypes-`](https://docs.microsoft.com/en-us/cpp/build/reference/zc-noexcepttypes?view=vs-2019). [#1150](https://github.com/microsoft/STL/pull/1150)
   * Fixed `<charconv>` hexfloat `from_chars()` to correctly handle numbers like `"0.fffffffffffff8p-1022"` which are just below `numeric_limits<Floating>::min()`. [#934](https://github.com/microsoft/STL/pull/934)
   * Changed `shared_ptr`'s atomic functions to use `SRWLOCK` instead of a naive spinlock, fixing priority inversion and improving performance. [#1200](https://github.com/microsoft/STL/pull/1200)
+  * `get_time()` now ignores case when parsing day and month names, as required by the Standard. [#1168](https://github.com/microsoft/STL/pull/1168) [#1240](https://github.com/microsoft/STL/pull/1240)
+  * `<experimental/generator>` now defines an `unhandled_exception()` member function, required for C++20 coroutine promise types, even when `/EHs` isn't being used. [#1219](https://github.com/microsoft/STL/pull/1219)
 - Improved performance:
   * Enabled more `constexpr` in `<system_error>` using the `[[msvc::noop_dtor]]` attribute we requested from the MSVC compiler front-end. [#1016](https://github.com/microsoft/STL/pull/1016)
   * Hand-vectorized `std::reverse_copy`. [#804](https://github.com/microsoft/STL/pull/804)
   * Refactored the comparison category types into aggregates so they can be passed in registers. [#1065](https://github.com/microsoft/STL/pull/1065)
   * Optimized `std::fill` and `std::fill_n` for `vector<bool>`. [#879](https://github.com/microsoft/STL/pull/879)
-  * Applied DisableThreadLibraryCalls to all 'satellite' DLLs. [#1142](https://github.com/microsoft/STL/pull/1142)
+  * Applied `DisableThreadLibraryCalls` to all 'satellite' DLLs. [#1142](https://github.com/microsoft/STL/pull/1142)
+  * Improved debug codegen in `<valarray>` by extracting repeated calls to `size()`. Also improved readability by expanding macros, and avoided unnecessary use of magic statics for non-trivial types. [#1165](https://github.com/microsoft/STL/pull/1165)
+  * `vector` now avoids quadratic complexity when its `size()` is near `max_size()` (which is effectively impossible for the default `allocator`, making this an extremely obscure scenario). Now, if geometric growth would exceed `max_size()`, we clamp to `max_size()`. [#1221](https://github.com/microsoft/STL/pull/1221)
+- Enhanced behavior:
+  * Strengthened `noexcept` for all container iterators. [#1227](https://github.com/microsoft/STL/pull/1227)
 - Improved throughput:
   * Simplified `is_function`, `is_object`, `is_member_function_pointer`, `is_member_object_pointer`, and `is_member_pointer`. [#460](https://github.com/microsoft/STL/pull/460)
+- Improved documentation:
+  * The README's command prompt instructions now explicitly explain how to build both x86 and x64. [#1226](https://github.com/microsoft/STL/pull/1226)
 - Improved test coverage:
   * Enabled "multiple translation unit" tests which hadn't been running in the new test infrastructure. These tests detect problems like forgetting to mark header-only non-templated functions as `inline`. [#1109](https://github.com/microsoft/STL/pull/1109)
 - Code cleanups:
@@ -116,10 +113,12 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Removed unnecessary `std::` qualification from product and test code. [#1119](https://github.com/microsoft/STL/pull/1119)
   * Cleaned up compiler bug workarounds, which will be possible to remove in the near future. [#1191](https://github.com/microsoft/STL/pull/1191)
   * Worked around some IntelliSense bugs in the concepts-enabled C++20 parts of the STL. [#1216](https://github.com/microsoft/STL/pull/1216)
+  * Removed an unnecessary compiler option `/d2Zi+` from `CMakeLists.txt`. [#1218](https://github.com/microsoft/STL/pull/1218)
 - Infrastructure improvements:
   * `CMakeLists.txt` now defaults to using our `vcpkg` submodule, simplifying our build process. [#1124](https://github.com/microsoft/STL/pull/1124)
   * Updated build compiler to VS 2019 16.8 Preview 1. [#1153](https://github.com/microsoft/STL/pull/1153) [#1185](https://github.com/microsoft/STL/pull/1185)
   * Removed a timing assumption from `test_atomic_wait.hpp` that was causing intermittent test failures.
+  * Added `/analyze` to PR/CI builds, and fixed the resulting warnings. [#1009](https://github.com/microsoft/STL/pull/1009)
 - Updated `_MSVC_STL_UPDATE`. [#1144](https://github.com/microsoft/STL/pull/1144)
 
 # VS 2019 16.8 Preview 2
@@ -136,7 +135,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Removed a bogus overload of `ranges::copy_n` that wasn't supposed to exist and wouldn't have compiled. [#957](https://github.com/microsoft/STL/pull/957)
   * `filesystem_error` now transcodes wide characters with no equivalent in the current locale to replacement characters instead of failing and throwing `system error`. [#1010](https://github.com/microsoft/STL/pull/1010)
 - Improved performance:
-  * Take advantage of new 64-bit intrinsics in atomics on x86, avoiding compare-and-swap loops in most cases. [#986](https://github.com/microsoft/STL/pull/986) This was reverted in VS 2019 16.9 Preview 1 by [#1222](https://github.com/microsoft/STL/pull/1222) due to an incompatibility with the Windows 8.1 SDK.
+  * Take advantage of new 64-bit intrinsics in atomics on x86, avoiding compare-and-swap loops in most cases. [#986](https://github.com/microsoft/STL/pull/986) This was reverted in VS 2019 16.8 Preview 3 by [#1222](https://github.com/microsoft/STL/pull/1222) due to an incompatibility with the Windows 8.1 SDK.
 - Code cleanups:
   * Simplified comments, as `using _Pred` and `using operator<` weren't necessary to mention. [#977](https://github.com/microsoft/STL/pull/977)
   * Removed compiler workarounds and used braces to construct objects. [#978](https://github.com/microsoft/STL/pull/978) [#1020](https://github.com/microsoft/STL/pull/1020)
