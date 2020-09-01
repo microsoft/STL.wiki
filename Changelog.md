@@ -15,6 +15,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [P0896R4](https://wg21.link/P0896R4) Ranges:
     + [#1132](https://github.com/microsoft/STL/pull/1132) range adaptor `ranges::ref_view`
     + [#1201](https://github.com/microsoft/STL/pull/1201) range factories `views::empty` and `views::single`
+  * [P1135R6](https://wg21.link/P1135R6) `<barrier>`, `<latch>`, and `<semaphore>`, completing the C++20 synchronization library! [#1057](https://github.com/microsoft/STL/pull/1057)
 - Merged LWG issue resolutions:
   * [LWG-1203](https://wg21.link/lwg1203) [#1225](https://github.com/microsoft/STL/pull/1225) More useful rvalue stream insertion
 - Fixed bugs:
