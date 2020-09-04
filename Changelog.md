@@ -20,6 +20,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + [#1229](https://github.com/microsoft/STL/pull/1229) range adaptors `views::all` and `views::reverse`
 - Fixed bugs:
   * `fill` now works correctly with pointers-to-`volatile` integral types. (This change also applies our `memset`/`memcmp` optimizations for `fill`/`equal` a bit more aggressively; they now activate for filling contiguous ranges of `bool` or comparing such with contiguous ranges of single-byte integer types.) [#1160](https://github.com/microsoft/STL/pull/1160)
+- Code cleanups:
+  * Consistently use `conjunction_v` for short-circuiting in conditional `explicit` clauses [#1241](https://github.com/microsoft/STL/pull/1241)
 - Infrastructure improvements:
   * Updated build compiler to VS 2019 16.8 Preview 2. [#1233](https://github.com/microsoft/STL/pull/1233)
 
