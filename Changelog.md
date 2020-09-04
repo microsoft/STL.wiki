@@ -15,7 +15,6 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [P1135R6](https://wg21.link/P1135R6) `<barrier>`, `<latch>`, and `<semaphore>`, completing the C++20 synchronization library! [#1057](https://github.com/microsoft/STL/pull/1057)
 - Merged **partial** C++20 features:
   * [P0896R4](https://wg21.link/P0896R4) Ranges:
-    + [#1092](https://github.com/microsoft/STL/pull/1092) `common_iterator`
     + [#1231](https://github.com/microsoft/STL/pull/1231) algorithms `ranges::partial_sort` and `ranges::partial_sort_copy`
     + [#1229](https://github.com/microsoft/STL/pull/1229) range adaptors `views::all` and `views::reverse`
     + [#1252](https://github.com/microsoft/STL/pull/1252) range adaptor `views::filter`
