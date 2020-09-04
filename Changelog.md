@@ -21,6 +21,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + [#1245](https://github.com/microsoft/STL/pull/1245) P1391R4 Range Constructor For `string_view`
 - Fixed bugs:
   * `fill` now works correctly with pointers-to-`volatile` integral types. (This change also applies our `memset`/`memcmp` optimizations for `fill`/`equal` a bit more aggressively; they now activate for filling contiguous ranges of `bool` or comparing such with contiguous ranges of single-byte integer types.) [#1160](https://github.com/microsoft/STL/pull/1160)
+  * `valarray::operator[]` now verifies its argument is in range when `/D_CONTAINER_DEBUG_LEVEL=1`. [#1247](https://github.com/microsoft/STL/pull/1247)
 - Code cleanups:
   * Consistently use `conjunction_v` for short-circuiting in conditional `explicit` clauses [#1241](https://github.com/microsoft/STL/pull/1241)
 - Infrastructure improvements:
