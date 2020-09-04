@@ -18,6 +18,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + [#1092](https://github.com/microsoft/STL/pull/1092) `common_iterator`
     + [#1231](https://github.com/microsoft/STL/pull/1231) algorithms `ranges::partial_sort` and `ranges::partial_sort_copy`
     + [#1229](https://github.com/microsoft/STL/pull/1229) range adaptors `views::all` and `views::reverse`
+    + [#1245](https://github.com/microsoft/STL/pull/1245) P1391R4 Range Constructor For `string_view`
 - Fixed bugs:
   * `fill` now works correctly with pointers-to-`volatile` integral types. (This change also applies our `memset`/`memcmp` optimizations for `fill`/`equal` a bit more aggressively; they now activate for filling contiguous ranges of `bool` or comparing such with contiguous ranges of single-byte integer types.) [#1160](https://github.com/microsoft/STL/pull/1160)
 - Code cleanups:
