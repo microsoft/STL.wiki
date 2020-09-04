@@ -17,6 +17,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [P0896R4](https://wg21.link/P0896R4) Ranges:
     + [#1229](https://github.com/microsoft/STL/pull/1229) range adaptors `views::all` and `views::reverse`
     + [#1092](https://github.com/microsoft/STL/pull/1092) `common_iterator`
+- Improved performance:
+  * Applied our `memset`/`memcmp` optimizations for `fill`/`equal` a bit more aggressively; they now activate for filling contiguous ranges of `bool` or comparing such with contiguous ranges of single-byte integer types. [#1160](https://github.com/microsoft/STL/pull/1160)
 - Infrastructure improvements:
   * Updated build compiler to VS 2019 16.8 Preview 2. [#1233](https://github.com/microsoft/STL/pull/1233)
 
