@@ -24,6 +24,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * `valarray::operator[]` now verifies its argument is in range when `/D_CONTAINER_DEBUG_LEVEL=1`. [#1247](https://github.com/microsoft/STL/pull/1247)
 - Code cleanups:
   * Consistently use `conjunction_v` for short-circuiting in conditional `explicit` clauses [#1241](https://github.com/microsoft/STL/pull/1241)
+  * Expose null pointer constants masquerading as integers by replacing `0` with `nullptr` in a great many places [#1250](https://github.com/microsoft/STL/pull/1250)
 - Infrastructure improvements:
   * Updated build compiler to VS 2019 16.8 Preview 2. [#1233](https://github.com/microsoft/STL/pull/1233)
 
