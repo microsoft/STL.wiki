@@ -24,6 +24,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Fixed bugs:
   * `fill` now works correctly with pointers-to-`volatile` integral types. (This change also applies our `memset`/`memcmp` optimizations for `fill`/`equal` a bit more aggressively; they now activate for filling contiguous ranges of `bool` or comparing such with contiguous ranges of single-byte integer types.) [#1160](https://github.com/microsoft/STL/pull/1160)
   * `valarray::operator[]` now verifies its argument is in range when `/D_CONTAINER_DEBUG_LEVEL=1`. [#1247](https://github.com/microsoft/STL/pull/1247)
+- Enhanced behavior:
+  * `basic_string` and `basic_string_view` now enforce the requirement that their character types must be non-array, trivial, standard-layout types. [#1262](https://github.com/microsoft/STL/pull/1262)
 - Code cleanups:
   * Consistently use `conjunction_v` for short-circuiting in conditional `explicit` clauses [#1241](https://github.com/microsoft/STL/pull/1241)
   * Expose null pointer constants masquerading as integers by replacing `0` with `nullptr` in a great many places [#1250](https://github.com/microsoft/STL/pull/1250)
