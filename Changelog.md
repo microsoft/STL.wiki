@@ -11,24 +11,6 @@
 C++20 features generally require the [`/std:c++latest` compiler option](https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=vs-2019).
 
 # Expected in VS 2019 16.9 Preview 1
-- Merged C++20 features:
-  * [P1135R6](https://wg21.link/P1135R6) `<barrier>`, `<latch>`, and `<semaphore>`, completing the C++20 synchronization library! [#1057](https://github.com/microsoft/STL/pull/1057)
-- Merged **partial** C++20 features:
-  * [P0896R4](https://wg21.link/P0896R4) Ranges:
-    + [#1231](https://github.com/microsoft/STL/pull/1231) algorithms `ranges::partial_sort` and `ranges::partial_sort_copy`
-    + [#1229](https://github.com/microsoft/STL/pull/1229) range adaptors `views::all` and `views::reverse`
-    + [#1252](https://github.com/microsoft/STL/pull/1252) range adaptor `views::filter`
-    + [#1253](https://github.com/microsoft/STL/pull/1253) range adaptors `views::drop` and `views::take`
-    + [#1258](https://github.com/microsoft/STL/pull/1258) range adaptor `views::transform`
-    + [#1245](https://github.com/microsoft/STL/pull/1245) P1391R4 Range Constructor For `string_view`
-- Fixed bugs:
-  * `fill` now works correctly with pointers-to-`volatile` integral types. (This change also applies our `memset`/`memcmp` optimizations for `fill`/`equal` a bit more aggressively; they now activate for filling contiguous ranges of `bool` or comparing such with contiguous ranges of single-byte integer types.) [#1160](https://github.com/microsoft/STL/pull/1160)
-  * `valarray::operator[]` now verifies its argument is in range when `/D_CONTAINER_DEBUG_LEVEL=1`. [#1247](https://github.com/microsoft/STL/pull/1247)
-- Enhanced behavior:
-  * `basic_string` and `basic_string_view` now enforce the requirement that their character types must be non-array, trivial, standard-layout types. [#1262](https://github.com/microsoft/STL/pull/1262)
-- Code cleanups:
-  * Consistently use `conjunction_v` for short-circuiting in conditional `explicit` clauses [#1241](https://github.com/microsoft/STL/pull/1241)
-  * Expose null pointer constants masquerading as integers by replacing `0` with `nullptr` in a great many places [#1250](https://github.com/microsoft/STL/pull/1250)
 - Infrastructure improvements:
   * Updated build compiler to VS 2019 16.8 Preview 2. [#1233](https://github.com/microsoft/STL/pull/1233)
 
@@ -42,6 +24,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Added the last parts to finish [P0811R3](https://wg21.link/P0811R3) [#1048](https://github.com/microsoft/STL/pull/1048) `midpoint()`, `lerp()`, adding `constexpr` support and improving handling of infinite arguments.
   * Defined `__cpp_lib_coroutine` to the proper value for C++20 when the compiler defines `__cpp_impl_coroutine` to the proper value (which MSVC will in an upcoming 16.8 preview), effectively completing support for C++20 coroutines. [#1204](https://github.com/microsoft/STL/pull/1204)
   * [P1001R2](https://wg21.link/P1001R2) [#1111](https://github.com/microsoft/STL/pull/1111) `execution::unseq`
+  * [P1135R6](https://wg21.link/P1135R6) `<barrier>`, `<latch>`, and `<semaphore>`, completing the C++20 synchronization library! [#1057](https://github.com/microsoft/STL/pull/1057)
 - Merged **partial** C++20 features:
   * [P0896R4](https://wg21.link/P0896R4) Ranges:
     + [#1081](https://github.com/microsoft/STL/pull/1081) algorithm `ranges::lexicographical_compare`
@@ -56,11 +39,17 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + [#1127](https://github.com/microsoft/STL/pull/1127) algorithm `ranges::sort`
     + [#1137](https://github.com/microsoft/STL/pull/1137) algorithm `ranges::uninitialized_move`
     + [#1039](https://github.com/microsoft/STL/pull/1039) algorithms `ranges::unique` and `ranges::unique_copy`
+    + [#1231](https://github.com/microsoft/STL/pull/1231) algorithms `ranges::partial_sort` and `ranges::partial_sort_copy`
     + [#1044](https://github.com/microsoft/STL/pull/1044) Concept `mergeable`, and algorithms `ranges::includes`, `ranges::set_difference`, `ranges::set_intersection`, `ranges::set_symmetric_difference`, and `ranges::set_union`
     + [#1076](https://github.com/microsoft/STL/pull/1076) range access function `ranges::ssize`
     + [#1083](https://github.com/microsoft/STL/pull/1083) iterator adaptor `counted_iterator`
     + [#1132](https://github.com/microsoft/STL/pull/1132) view `ranges::ref_view`
     + [#1201](https://github.com/microsoft/STL/pull/1201) range factories `views::empty` and `views::single`
+    + [#1229](https://github.com/microsoft/STL/pull/1229) range adaptors `views::all` and `views::reverse`
+    + [#1252](https://github.com/microsoft/STL/pull/1252) range adaptor `views::filter`
+    + [#1253](https://github.com/microsoft/STL/pull/1253) range adaptors `views::drop` and `views::take`
+    + [#1258](https://github.com/microsoft/STL/pull/1258) range adaptor `views::transform`
+    + [#1245](https://github.com/microsoft/STL/pull/1245) P1391R4 Range Constructor For `string_view`
   * [P1135R6](https://wg21.link/P1135R6) The C++20 Synchronization Library:
     + This feature adds a new satellite DLL "`atomic_wait`".
     + [#593](https://github.com/microsoft/STL/pull/593) [#1143](https://github.com/microsoft/STL/pull/1143) [#1179](https://github.com/microsoft/STL/pull/1179) `std::atomic::wait`
@@ -92,6 +81,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * `get_time()` now ignores case when parsing day and month names, as required by the Standard. [#1168](https://github.com/microsoft/STL/pull/1168) [#1240](https://github.com/microsoft/STL/pull/1240)
   * `<experimental/generator>` now defines an `unhandled_exception()` member function, required for C++20 coroutine promise types, even when `/EHs` isn't being used. [#1219](https://github.com/microsoft/STL/pull/1219)
   * Fixed compiler errors in the "iterator unwrapping" machinery for `counted_iterator`. [#1213](https://github.com/microsoft/STL/pull/1213)
+  * `fill` now works correctly with pointers-to-`volatile` integral types. (This change also applies our `memset`/`memcmp` optimizations for `fill`/`equal` a bit more aggressively; they now activate for filling contiguous ranges of `bool` or comparing such with contiguous ranges of single-byte integer types.) [#1160](https://github.com/microsoft/STL/pull/1160)
+  * `valarray::operator[]` now verifies its argument is in range when `/D_CONTAINER_DEBUG_LEVEL=1`. [#1247](https://github.com/microsoft/STL/pull/1247)
 - Improved performance:
   * Enabled more `constexpr` in `<system_error>` using the `[[msvc::noop_dtor]]` attribute we requested from the MSVC compiler front-end. [#1016](https://github.com/microsoft/STL/pull/1016)
   * Hand-vectorized `std::reverse_copy`. [#804](https://github.com/microsoft/STL/pull/804)
@@ -102,6 +93,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * `vector` now avoids quadratic complexity when its `size()` is near `max_size()` (which is effectively impossible for the default `allocator`, making this an extremely obscure scenario). Now, if geometric growth would exceed `max_size()`, we clamp to `max_size()`. [#1221](https://github.com/microsoft/STL/pull/1221)
 - Enhanced behavior:
   * Strengthened `noexcept` for all container iterators. [#1227](https://github.com/microsoft/STL/pull/1227)
+  * `basic_string` and `basic_string_view` now enforce the requirement that their character types must be non-array, trivial, standard-layout types. [#1262](https://github.com/microsoft/STL/pull/1262)
 - Improved throughput:
   * Simplified `is_function`, `is_object`, `is_member_function_pointer`, `is_member_object_pointer`, and `is_member_pointer`. [#460](https://github.com/microsoft/STL/pull/460)
 - Improved documentation:
@@ -123,6 +115,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Cleaned up compiler bug workarounds, which will be possible to remove in the near future. [#1191](https://github.com/microsoft/STL/pull/1191)
   * Worked around some IntelliSense bugs in the concepts-enabled C++20 parts of the STL. [#1216](https://github.com/microsoft/STL/pull/1216)
   * Removed an unnecessary compiler option `/d2Zi+` from `CMakeLists.txt`. [#1218](https://github.com/microsoft/STL/pull/1218)
+  * Consistently use `conjunction_v` for short-circuiting in conditional `explicit` clauses [#1241](https://github.com/microsoft/STL/pull/1241)
+  * Expose null pointer constants masquerading as integers by replacing `0` with `nullptr` in a great many places [#1250](https://github.com/microsoft/STL/pull/1250)
 - Infrastructure improvements:
   * `CMakeLists.txt` now defaults to using our `vcpkg` submodule, simplifying our build process. [#1124](https://github.com/microsoft/STL/pull/1124)
   * Updated build compiler to VS 2019 16.8 Preview 1. [#1153](https://github.com/microsoft/STL/pull/1153) [#1185](https://github.com/microsoft/STL/pull/1185)
