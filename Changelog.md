@@ -17,6 +17,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + [#1271](https://github.com/microsoft/STL/pull/1271) `views::take` and `views::drop` now handle `basic_string_view` as specified in WG21-P1739.
 - Infrastructure improvements:
   * Updated build compiler to VS 2019 16.8 Preview 2. [#1233](https://github.com/microsoft/STL/pull/1233)
+  * Updated build compiler to VS 2019 16.8 Preview 3. [#1290](https://github.com/microsoft/STL/pull/1290)
 - Updated `_MSVC_STL_UPDATE`. [#1272](https://github.com/microsoft/STL/pull/1272)
 
 # Expected in VS 2019 16.8 Preview 4
