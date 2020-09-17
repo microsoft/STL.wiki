@@ -8,7 +8,7 @@ Toolset Update
 ===
 1. Create a new branch in your own fork.
 2. Edit `$/azure-devops/create-vmss.ps1` and `$/azure-devops/provision-image.ps1` to make the changes/updates you want to make. Most changes will be merely updating version numbers which happens in `provision-image.ps1`.
-3. Run `$/azure-devops/create-vmss.ps1`. This is a slow step, you can expect it to take up to an hour to complete. During peak Azure traffic times - roughly 17:00 to 19:00 Pacific Time - the script may simply fail.
+3. Run `$/azure-devops/create-vmss.ps1`. This should take approximately 20 minutes. It can fail if the current pool is completely busy processing PRs, leaving insufficiently many cores to create one more VM. (We may want to request a quota increase in the future, which would make this impossible.)
 4. On https://dev.azure.com/vclibs/STL/_settings/agentqueues, add a new Azure virtual machine scale set pool pointing to the scale set generated in the previous step. Give the pool the same name as the generated resource group to make them easy to find. Choose a maximum number of 12 machines with 0 standby machines so as to not exceed our 200 core quota (12 VMs with 16 cores = 192 cores total).
 5. Update `$/azure-pipelines.yml` to point to the new pool.
 6. Update `$/README.md` to mention any new toolset/dependency versions.
