@@ -1,4 +1,5 @@
 # Table of Contents
+* [Expected in VS 2019 16.9 Preview 2](#expected-in-vs-2019-169-preview-2)
 * [Expected in VS 2019 16.9 Preview 1](#expected-in-vs-2019-169-preview-1)
 * [Expected in VS 2019 16.8 Preview 4](#expected-in-vs-2019-168-preview-4)
 * [VS 2019 16.8 Preview 3](#vs-2019-168-preview-3) - current preview version, see the [VS 2019 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes-preview)
@@ -10,12 +11,16 @@
 
 C++20 features generally require the [`/std:c++latest` compiler option](https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=vs-2019).
 
+# Expected in VS 2019 16.9 Preview 2
+- Merged **partial** C++20 features:
+  * [P0896R4](https://wg21.link/P0896R4) Ranges:
+    + [#1313](https://github.com/microsoft/STL/pull/1313) `ranges::construct_at` and `ranges::destroy_at`
+
 # Expected in VS 2019 16.9 Preview 1
 - Merged **partial** C++20 features:
   * [P0896R4](https://wg21.link/P0896R4) Ranges:
     + [#1268](https://github.com/microsoft/STL/pull/1268) `common_iterator` (Which was originally merged in [#1092](https://github.com/microsoft/STL/pull/1092) but had to be reverted in [#1265](https://github.com/microsoft/STL/pull/1265) due to a logistical error.)
     + [#1271](https://github.com/microsoft/STL/pull/1271) `views::take` and `views::drop` now handle `basic_string_view` as specified in WG21-P1739.
-    + [#1313](https://github.com/microsoft/STL/pull/1313) `ranges::construct_at` and `ranges::destroy_at`
 - Infrastructure improvements:
   * Updated build compiler to VS 2019 16.8 Preview 3. [#1290](https://github.com/microsoft/STL/pull/1290)
 - Updated `_MSVC_STL_UPDATE`. [#1272](https://github.com/microsoft/STL/pull/1272)
