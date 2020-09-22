@@ -1,8 +1,8 @@
 # Table of Contents
 * [Expected in VS 2019 16.9 Preview 1](#expected-in-vs-2019-169-preview-1)
 * [Expected in VS 2019 16.8 Preview 4](#expected-in-vs-2019-168-preview-4)
-* [Expected in VS 2019 16.8 Preview 3](#expected-in-vs-2019-168-preview-3)
-* [VS 2019 16.8 Preview 2](#vs-2019-168-preview-2) - current preview version, see the [VS 2019 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes-preview)
+* [VS 2019 16.8 Preview 3](#vs-2019-168-preview-3) - current preview version, see the [VS 2019 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes-preview)
+* [VS 2019 16.8 Preview 2](#vs-2019-168-preview-2)
 * [VS 2019 16.8 Preview 1](#vs-2019-168-preview-1)
 * [VS 2019 16.7](#vs-2019-167) - current production version, see the [VS 2019 Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes)
 * [VS 2019 16.6](#vs-2019-166)
