@@ -18,6 +18,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [P0896R4](https://wg21.link/P0896R4) Ranges:
     + [#1313](https://github.com/microsoft/STL/pull/1313) `ranges::construct_at` and `ranges::destroy_at`
     + [#1164](https://github.com/microsoft/STL/pull/1164) algorithms `ranges::uninitialized_default_construct`, `ranges::uninitialized_default_construct_n`, `ranges::uninitialized_value_construct`, `ranges::uninitialized_value_construct_n`, `ranges::uninitialized_fill`, `ranges::uninitialized_fill_n`, `ranges::uninitialized_copy`, `ranges::uninitialized_copy_n`, `ranges::uninitialized_move_n`
+- Improved test coverage:
+  * Added more `<charconv>` `to_chars()` test cases. [#1278](https://github.com/microsoft/STL/pull/1278)
 
 # Expected in VS 2019 16.9 Preview 1
 - Merged **partial** C++20 features:
