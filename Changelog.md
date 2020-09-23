@@ -22,6 +22,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Fixed the `invocable_r` family of type traits to handle C++17 deferred temporary materialization. [#1282](https://github.com/microsoft/STL/pull/1282)
 - Improved test coverage:
   * Added more `<charconv>` `to_chars()` test cases. [#1278](https://github.com/microsoft/STL/pull/1278)
+- Code cleanups:
+  * Removed compiler bug workarounds. [#1291](https://github.com/microsoft/STL/pull/1291)
 
 # Expected in VS 2019 16.9 Preview 1
 - Merged **partial** C++20 features:
