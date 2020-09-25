@@ -24,6 +24,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Fixed a compiler error in `atomic_ref<[u]int8_t>::operator--(int)`. [#1303](https://github.com/microsoft/STL/pull/1303)
   * Removed non-Standard implicitly converting constructors from `complex`. [#1294](https://github.com/microsoft/STL/pull/1294)
   * Enabled `constexpr` destruction of `memory_resource`. [#1314](https://github.com/microsoft/STL/pull/1314)
+- Improved performance:
+  * Removed unused code for Windows XP (and Server 2003) support, slightly improving runtime performance and decreasing the size of the STL's DLL by 1%. [#1194](https://github.com/microsoft/STL/pull/1194)
 - Enhanced behavior:
   * Changed `_Execute_once()`, an internal helper function, to be compatible with XFG, an enhanced version of the Control Flow Guard feature. [#1318](https://github.com/microsoft/STL/pull/1318)
 - Improved test coverage:
