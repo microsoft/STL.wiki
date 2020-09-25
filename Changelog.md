@@ -13,6 +13,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 
 # Expected in VS 2019 16.9 Preview 2
 - Merged C++20 features:
+  * [P0339R6](https://wg21.link/P0339R6) [#1311](https://github.com/microsoft/STL/pull/1311) `polymorphic_allocator<>`
   * [P0660R10](https://wg21.link/P0660R10) [#1196](https://github.com/microsoft/STL/pull/1196) `<stop_token>` And `jthread`
   * [P1007R3](https://wg21.link/P1007R3) [#1306](https://github.com/microsoft/STL/pull/1306) `assume_aligned()`
 - Merged **partial** C++20 features:
