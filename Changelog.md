@@ -36,6 +36,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Added more `<charconv>` `to_chars()` test cases. [#1278](https://github.com/microsoft/STL/pull/1278)
 - Code cleanups:
   * Removed compiler bug workarounds. [#1291](https://github.com/microsoft/STL/pull/1291)
+  * Removed unused `#include` directives from `stl/src` files, and changed inclusions from `<meow.h>` to `<cmeow>`. [#1270](https://github.com/microsoft/STL/pull/1270)
 
 # Expected in VS 2019 16.9 Preview 1
 - Merged **partial** C++20 features:
