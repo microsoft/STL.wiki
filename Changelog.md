@@ -29,6 +29,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Fixed a compiler error in `<complex>` (introduced in VS 2019 16.7 by [#367](https://github.com/microsoft/STL/pull/367)) when compiling with the Intel C++ Compiler's 80-bit `long double` mode. [#1316](https://github.com/microsoft/STL/pull/1316)
     + *Note:* 80-bit `long double` remains unsupported by MSVC.
   * Fixed compiler errors (with clang-tidy and IntelliSense-in-Clang-mode) caused by `intrin0.h` including `intrin.h`, which no longer happens. [#1300](https://github.com/microsoft/STL/issues/1300)
+  * Fixed undefined behavior and incorrect results in `geometric_distribution`, `poisson_distribution`, `binomial_distribution`, and `gamma_distribution`. [#1159](https://github.com/microsoft/STL/pull/1159)
 - Improved performance:
   * Removed unused code for Windows XP (and Server 2003) support, slightly improving runtime performance and decreasing the size of the STL's DLL by 1%. [#1194](https://github.com/microsoft/STL/pull/1194)
 - Enhanced behavior:
