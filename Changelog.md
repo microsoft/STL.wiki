@@ -31,6 +31,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Fixed compiler errors (with clang-tidy and IntelliSense-in-Clang-mode) caused by `intrin0.h` including `intrin.h`, which no longer happens. [#1300](https://github.com/microsoft/STL/issues/1300)
   * Fixed undefined behavior and incorrect results in `geometric_distribution`, `poisson_distribution`, `binomial_distribution`, and `gamma_distribution`. [#1159](https://github.com/microsoft/STL/pull/1159)
   * Fixed incorrect results (infinity and NaN) in `normal_distribution`, `lognormal_distribution`, `fisher_f_distribution`, and `student_t_distribution`. [#1228](https://github.com/microsoft/STL/pull/1228)
+  * Fixed `bind_front()` to determine its return type from the decayed types of its arguments. [#1293](https://github.com/microsoft/STL/pull/1293)
 - Improved performance:
   * Removed unused code for Windows XP (and Server 2003) support, slightly improving runtime performance and decreasing the size of the STL's DLL by 1%. [#1194](https://github.com/microsoft/STL/pull/1194)
   * Optimized `<charconv>` `from_chars()` by simplifying how it assembles floating-point values, and by using the branchless rounding technique that was originally invented for `hex` precision `to_chars()`. [#1220](https://github.com/microsoft/STL/pull/1220)
