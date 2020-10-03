@@ -34,7 +34,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Fixed `bind_front()` to determine its return type from the decayed types of its arguments. [#1293](https://github.com/microsoft/STL/pull/1293)
   * Fixed `pow(complex, arithmetic)` to strictly follow the Standard's rules and return correct results. [#1299](https://github.com/microsoft/STL/pull/1299)
 - Improved performance:
-  * Removed unused code for Windows XP (and Server 2003) support, slightly improving runtime performance and decreasing the size of the STL's DLL by 1%. [#1194](https://github.com/microsoft/STL/pull/1194)
+  * Removed unused code for Windows XP (and Server 2003) support, slightly improving runtime performance and decreasing the size of the STL's DLL by 1%. [#1194](https://github.com/microsoft/STL/pull/1194) [#1325](https://github.com/microsoft/STL/pull/1325)
   * Optimized `<charconv>` `from_chars()` by simplifying how it assembles floating-point values, and by using the branchless rounding technique that was originally invented for `hex` precision `to_chars()`. [#1220](https://github.com/microsoft/STL/pull/1220)
 - Enhanced behavior:
   * Changed `_Execute_once()`, an internal helper function, to be compatible with XFG, an enhanced version of the Control Flow Guard feature. [#1318](https://github.com/microsoft/STL/pull/1318)
