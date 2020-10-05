@@ -41,6 +41,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Changed `_Execute_once()`, an internal helper function, to be compatible with XFG, an enhanced version of the Control Flow Guard feature. [#1318](https://github.com/microsoft/STL/pull/1318)
 - Improved test coverage:
   * Added more `<charconv>` `to_chars()` test cases. [#1278](https://github.com/microsoft/STL/pull/1278)
+  * Added tests for `get_time()` being called with a format specification that's longer than the stream's contents. [#1326](https://github.com/microsoft/STL/pull/1326)
 - Code cleanups:
   * Removed compiler bug workarounds. [#1291](https://github.com/microsoft/STL/pull/1291)
   * Removed unused `#include` directives from `stl/src` files, and changed inclusions from `<meow.h>` to `<cmeow>`. [#1270](https://github.com/microsoft/STL/pull/1270)
