@@ -26,8 +26,6 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Removed non-Standard implicitly converting constructors from `complex`. [#1294](https://github.com/microsoft/STL/pull/1294)
   * Enabled `constexpr` destruction of `memory_resource`. [#1314](https://github.com/microsoft/STL/pull/1314)
   * `std::filesystem::create_directories()` now throws an exception (or fails with an `error_code`) when called with an empty `path`. [#1285](https://github.com/microsoft/STL/pull/1285)
-  * Fixed a compiler error in `<complex>` (introduced in VS 2019 16.7 by [#367](https://github.com/microsoft/STL/pull/367)) when compiling with the Intel C++ Compiler's 80-bit `long double` mode. [#1316](https://github.com/microsoft/STL/pull/1316)
-    + *Note:* 80-bit `long double` remains unsupported by MSVC.
   * Fixed compiler errors (with clang-tidy and IntelliSense-in-Clang-mode) caused by `intrin0.h` including `intrin.h`, which no longer happens. [#1300](https://github.com/microsoft/STL/issues/1300)
   * Fixed undefined behavior and incorrect results in `geometric_distribution`, `poisson_distribution`, `binomial_distribution`, and `gamma_distribution`. [#1159](https://github.com/microsoft/STL/pull/1159)
   * Fixed incorrect results (infinity and NaN) in `normal_distribution`, `lognormal_distribution`, `fisher_f_distribution`, and `student_t_distribution`. [#1228](https://github.com/microsoft/STL/pull/1228)
@@ -58,7 +56,9 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Updated `_MSVC_STL_UPDATE`. [#1272](https://github.com/microsoft/STL/pull/1272)
 
 # Expected in VS 2019 16.8 Preview 4
-- No changes yet.
+- Fixed bugs:
+  * Fixed a compiler error in `<complex>` (introduced in VS 2019 16.7 by [#367](https://github.com/microsoft/STL/pull/367)) when compiling with the Intel C++ Compiler's 80-bit `long double` mode. [#1316](https://github.com/microsoft/STL/pull/1316)
+    + *Note:* 80-bit `long double` remains unsupported by MSVC.
 
 # VS 2019 16.8 Preview 3
 - Merged C++20 features:
