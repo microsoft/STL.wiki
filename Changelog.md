@@ -32,6 +32,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Fixed incorrect results (infinity and NaN) in `normal_distribution`, `lognormal_distribution`, `fisher_f_distribution`, and `student_t_distribution`. [#1228](https://github.com/microsoft/STL/pull/1228)
   * Fixed `bind_front()` to determine its return type from the decayed types of its arguments. [#1293](https://github.com/microsoft/STL/pull/1293)
   * Fixed `pow(complex, arithmetic)` to strictly follow the Standard's rules and return correct results. [#1299](https://github.com/microsoft/STL/pull/1299)
+  * Fixed `_Node_handle` - the internal class template that reifies the Standard's _`node-handle`_ family of exposition-only types - to destroy contained values with an allocator rebound to the value type instead of to the type of the node. [#1310](https://github.com/microsoft/STL/pull/1310)
 - Improved performance:
   * Removed unused code for Windows XP (and Server 2003) support, slightly improving runtime performance and decreasing the size of the STL's DLL by 1%. [#1194](https://github.com/microsoft/STL/pull/1194) [#1325](https://github.com/microsoft/STL/pull/1325)
   * Optimized `<charconv>` `from_chars()` by simplifying how it assembles floating-point values, and by using the branchless rounding technique that was originally invented for `hex` precision `to_chars()`. [#1220](https://github.com/microsoft/STL/pull/1220)
