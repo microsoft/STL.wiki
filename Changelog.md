@@ -20,6 +20,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [P0896R4](https://wg21.link/P0896R4) Ranges:
     + [#1313](https://github.com/microsoft/STL/pull/1313) `ranges::construct_at` and `ranges::destroy_at`
     + [#1164](https://github.com/microsoft/STL/pull/1164) algorithms `ranges::uninitialized_default_construct`, `ranges::uninitialized_default_construct_n`, `ranges::uninitialized_value_construct`, `ranges::uninitialized_value_construct_n`, `ranges::uninitialized_fill`, `ranges::uninitialized_fill_n`, `ranges::uninitialized_copy`, `ranges::uninitialized_copy_n`, `ranges::uninitialized_move_n`
+    + [#11281](https://github.com/microsoft/STL/pull/1281) Changes to the stream iterators (`istream_iterator`, `ostream_iterator`, `istreambuf_iterator`, and `ostreambuf_iterator`) to model the C++20 iterator concepts
 - Fixed bugs:
   * Fixed the `invocable_r` family of type traits to handle C++17 deferred temporary materialization. [#1282](https://github.com/microsoft/STL/pull/1282)
   * Fixed a compiler error in `atomic_ref<[u]int8_t>::operator--(int)`. [#1303](https://github.com/microsoft/STL/pull/1303)
