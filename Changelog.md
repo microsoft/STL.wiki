@@ -46,6 +46,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Removed compiler bug workarounds. [#1291](https://github.com/microsoft/STL/pull/1291)
   * Removed unused `#include` directives from `stl/src` files, and changed inclusions from `<meow.h>` to `<cmeow>`. [#1270](https://github.com/microsoft/STL/pull/1270)
   * Removed unnecessary macros and a compiler bug workaround. [#1307](https://github.com/microsoft/STL/pull/1307)
+- Infrastructure improvements:
+  * Our pre-build code checks ("validate" and "clang-format") now both run even if one fails, and the tests are now skipped when the build fails. (Certainly one of our most 'leet contributions.) [#1337](https://github.com/microsoft/STL/pull/1337)
 - Updated `_MSVC_STL_UPDATE`. [#1340](https://github.com/microsoft/STL/pull/1340)
 
 # Expected in VS 2019 16.9 Preview 1
