@@ -4,6 +4,16 @@ This is a one-time process on your development machine:
 1. [Install PowerShell 7.x.](https://github.com/PowerShell/PowerShell/releases) This installs `pwsh.exe`.
 2. [Install Azure PowerShell.](https://docs.microsoft.com/en-us/powershell/azure/install-az-ps) Run `Connect-AzAccount` to sign in.
 
+To check the installed versions of Azure PowerShell:
+```pwsh
+Get-InstalledModule -Name Az -AllVersions | Select-Object -Property Name, Version
+```
+
+To update Azure PowerShell:
+```pwsh
+Update-Module -Name Az -Scope CurrentUser
+```
+
 Toolset Update
 ===
 1. Create a new branch in your own fork.
