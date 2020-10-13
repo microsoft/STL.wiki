@@ -1,8 +1,8 @@
 # Table of Contents
 * [Expected in VS 2019 16.9 Preview 2](#expected-in-vs-2019-169-preview-2)
 * [Expected in VS 2019 16.9 Preview 1](#expected-in-vs-2019-169-preview-1)
-* [Expected in VS 2019 16.8 Preview 4](#expected-in-vs-2019-168-preview-4)
-* [VS 2019 16.8 Preview 3](#vs-2019-168-preview-3) - current preview version, see the [VS 2019 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes-preview)
+* [VS 2019 16.8 Preview 4](#vs-2019-168-preview-4) - current preview version, see the [VS 2019 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes-preview)
+* [VS 2019 16.8 Preview 3](#vs-2019-168-preview-3)
 * [VS 2019 16.8 Preview 2](#vs-2019-168-preview-2)
 * [VS 2019 16.8 Preview 1](#vs-2019-168-preview-1)
 * [VS 2019 16.7](#vs-2019-167) - current production version, see the [VS 2019 Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes)
@@ -60,7 +60,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Updated build compiler to VS 2019 16.8 Preview 3. [#1290](https://github.com/microsoft/STL/pull/1290)
 - Updated `_MSVC_STL_UPDATE`. [#1272](https://github.com/microsoft/STL/pull/1272)
 
-# Expected in VS 2019 16.8 Preview 4
+# VS 2019 16.8 Preview 4
 - Fixed bugs:
   * Fixed a compiler error in `<complex>` (introduced in VS 2019 16.7 by [#367](https://github.com/microsoft/STL/pull/367)) when compiling with the Intel C++ Compiler's 80-bit `long double` mode. [#1316](https://github.com/microsoft/STL/pull/1316)
     + *Note:* 80-bit `long double` remains unsupported by MSVC.
