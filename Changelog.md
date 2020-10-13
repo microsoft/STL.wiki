@@ -39,6 +39,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Changed `vector`'s move constructor to be more optimizer-friendly. [#1330](https://github.com/microsoft/STL/pull/1330)
 - Enhanced behavior:
   * Changed `_Execute_once()`, an internal helper function, to be compatible with XFG, an enhanced version of the Control Flow Guard feature. [#1318](https://github.com/microsoft/STL/pull/1318) [#1356](https://github.com/microsoft/STL/pull/1356)
+  * Added checks to `optional::operator*` and `optional::operator->` that fire when called on an empty `optional` when `_CONTAINER_DEBUG_LEVEL > 0` (which is implied by `_ITERATOR_DEBUG_LEVEL != 0`). [#1362](https://github.com/microsoft/STL/pull/1362)
 - Improved test coverage:
   * Added more `<charconv>` `to_chars()` test cases. [#1278](https://github.com/microsoft/STL/pull/1278)
   * Added tests for `get_time()` being called with a format specification that's longer than the stream's contents. [#1326](https://github.com/microsoft/STL/pull/1326)
