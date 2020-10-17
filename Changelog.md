@@ -33,6 +33,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Fixed `bind_front()` to determine its return type from the decayed types of its arguments. [#1293](https://github.com/microsoft/STL/pull/1293)
   * Fixed `pow(complex, arithmetic)` to strictly follow the Standard's rules and return correct results. [#1299](https://github.com/microsoft/STL/pull/1299)
   * Fixed `_Node_handle` - the internal class template that reifies the Standard's _`node-handle`_ family of exposition-only types - to destroy contained values with an allocator rebound to the value type instead of to the type of the node. [#1310](https://github.com/microsoft/STL/pull/1310)
+  * Fixed overflow when converting extreme relative times (like `duration::max()`) to absolute times in `condition_variable_any::wait_for()`, `condition_variable::wait_for()`, `recursive_timed_mutex::try_lock_for()`, `shared_timed_mutex::try_lock_for()`, `shared_timed_mutex::try_lock_shared_for()`, `this_thread::sleep_for()`, and `timed_mutex::try_lock_for()`. [#1371](https://github.com/microsoft/STL/pull/1371)
 - Improved performance:
   * Removed unused code for Windows XP (and Server 2003) support, slightly improving runtime performance and decreasing the size of the STL's DLL by 1%. [#1194](https://github.com/microsoft/STL/pull/1194) [#1325](https://github.com/microsoft/STL/pull/1325)
   * Optimized `<charconv>` `from_chars()` by simplifying how it assembles floating-point values, and by using the branchless rounding technique that was originally invented for `hex` precision `to_chars()`. [#1220](https://github.com/microsoft/STL/pull/1220)
@@ -49,6 +50,9 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Removed unnecessary macros and a compiler bug workaround. [#1307](https://github.com/microsoft/STL/pull/1307)
 - Infrastructure improvements:
   * Our pre-build code checks ("validate" and "clang-format") now both run even if one fails, and the tests are now skipped when the build fails. (Certainly one of our most leet contributions.) [#1337](https://github.com/microsoft/STL/pull/1337)
+  * Updated dependencies. [#1371](https://github.com/microsoft/STL/pull/1371)
+    + Updated build compiler to VS 2019 16.8 Preview 4.
+    + Updated Python to 3.9.0.
 - Updated `_MSVC_STL_UPDATE`. [#1340](https://github.com/microsoft/STL/pull/1340)
 
 # Expected in VS 2019 16.9 Preview 1
