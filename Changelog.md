@@ -16,6 +16,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [P0339R6](https://wg21.link/P0339R6) [#1311](https://github.com/microsoft/STL/pull/1311) `polymorphic_allocator<>`
   * [P0660R10](https://wg21.link/P0660R10) [#1196](https://github.com/microsoft/STL/pull/1196) `<stop_token>` And `jthread`
   * [P1007R3](https://wg21.link/P1007R3) [#1306](https://github.com/microsoft/STL/pull/1306) `assume_aligned()`
+  * [P1020R1](https://wg21.link/P1020R1) [#1315](https://github.com/microsoft/STL/pull/1315) Smart Pointer Creation With Default Initialization
 - Merged **partial** C++20 features:
   * [P0896R4](https://wg21.link/P0896R4) Ranges:
     + [#1313](https://github.com/microsoft/STL/pull/1313) `ranges::construct_at` and `ranges::destroy_at`
