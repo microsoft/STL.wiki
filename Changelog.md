@@ -55,9 +55,9 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Removed unnecessary code in `ranges::uninitialized_default_construct_n`. [#1377](https://github.com/microsoft/STL/pull/1377)
 - Infrastructure improvements:
   * Our pre-build code checks ("validate" and "clang-format") now both run even if one fails, and the tests are now skipped when the build fails. (Certainly one of our most leet contributions.) [#1337](https://github.com/microsoft/STL/pull/1337)
-  * Updated dependencies. [#1371](https://github.com/microsoft/STL/pull/1371)
-    + Updated build compiler to VS 2019 16.8 Preview 4.
-    + Updated Python to 3.9.0.
+  * Updated dependencies. 
+    + Updated build compiler to VS 2019 16.8 Preview 5. [#1399](https://github.com/microsoft/STL/pull/1399)
+    + Updated Python to 3.9.0. [#1371](https://github.com/microsoft/STL/pull/1371)
 - Updated `_MSVC_STL_UPDATE`. [#1340](https://github.com/microsoft/STL/pull/1340)
 
 # Expected in VS 2019 16.9 Preview 1
