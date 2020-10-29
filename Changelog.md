@@ -63,6 +63,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Removed unnecessary macros and a compiler bug workaround. [#1307](https://github.com/microsoft/STL/pull/1307)
   * Removed unnecessary code in `ranges::uninitialized_default_construct_n`. [#1377](https://github.com/microsoft/STL/pull/1377)
   * Changed test code to consistently use `unsigned int` instead of `unsigned`. [#1390](https://github.com/microsoft/STL/pull/1390)
+  * Moved helper structs in separately compiled code into unnamed namespaces. [#1398](https://github.com/microsoft/STL/pull/1398)
 - Infrastructure improvements:
   * Our pre-build code checks ("validate" and "clang-format") now both run even if one fails, and the tests are now skipped when the build fails. (Certainly one of our most leet contributions.) [#1337](https://github.com/microsoft/STL/pull/1337)
   * Updated dependencies. 
