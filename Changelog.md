@@ -61,6 +61,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Removed unused `#include` directives from `stl/src` files, and changed inclusions from `<meow.h>` to `<cmeow>`. [#1270](https://github.com/microsoft/STL/pull/1270)
   * Removed unnecessary macros and a compiler bug workaround. [#1307](https://github.com/microsoft/STL/pull/1307)
   * Removed unnecessary code in `ranges::uninitialized_default_construct_n`. [#1377](https://github.com/microsoft/STL/pull/1377)
+  * Changed test code to consistently use `unsigned int` instead of `unsigned`. [#1390](https://github.com/microsoft/STL/pull/1390)
 - Infrastructure improvements:
   * Our pre-build code checks ("validate" and "clang-format") now both run even if one fails, and the tests are now skipped when the build fails. (Certainly one of our most leet contributions.) [#1337](https://github.com/microsoft/STL/pull/1337)
   * Updated dependencies. 
