@@ -15,6 +15,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Merged C++20 features:
   * [P0339R6](https://wg21.link/P0339R6) [#1311](https://github.com/microsoft/STL/pull/1311) `polymorphic_allocator<>`
   * [P0660R10](https://wg21.link/P0660R10) [#1196](https://github.com/microsoft/STL/pull/1196) `<stop_token>` And `jthread`
+  * [P0768R1](https://wg21.link/P0768R1) [#1370](https://github.com/microsoft/STL/pull/1370) Library Support For The Spaceship Comparison Operator `<=>`
+    + This feature was mostly implemented in VS 2019 16.0; it's now complete with the addition of the spaceship customization point objects `strong_order`, `weak_order`, `partial_order`, `compare_strong_order_fallback`, `compare_weak_order_fallback`, and `compare_partial_order_fallback`.
   * [P1007R3](https://wg21.link/P1007R3) [#1306](https://github.com/microsoft/STL/pull/1306) `assume_aligned()`
   * [P1020R1](https://wg21.link/P1020R1) [#1315](https://github.com/microsoft/STL/pull/1315) Smart Pointer Creation With Default Initialization
 - Merged **partial** C++20 features:
