@@ -4,7 +4,7 @@ This repo supports [custom autolinks](https://docs.github.com/en/github/writing-
 
 |            Pattern | Notes | Example |
 |--------------------|-------|---------|
-| DevCom-&lt;num&gt; | Developer Community bugs     | [DevCom-724444](https://developercommunity.visualstudio.com/content/problem/724444/meow.html) |
+| DevCom-&lt;num&gt; | Developer Community bugs     | [DevCom-724444](https://developercommunity2.visualstudio.com/t/724444) |
 | LLVM-&lt;num&gt;   | Clang/LLVM/libcxx bugs       | [LLVM-41915](https://bugs.llvm.org/show_bug.cgi?id=41915) |
 | LLVM-D&lt;num&gt;  | Clang/LLVM/libcxx patches    | [LLVM-D73138](https://reviews.llvm.org/D73138) |
 | LWG-&lt;num&gt;    | Library Working Group issues | [LWG-3080](https://cplusplus.github.io/LWG/issue3080) |
