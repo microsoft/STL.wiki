@@ -47,8 +47,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Fixed `get_time()` to correctly handle format specifications without delimiters; for example, `"20201029"` can now be parsed with `"%Y%m%d"`. [#1280](https://github.com/microsoft/STL/pull/1280)
   * Fixed the ordered associative containers (`map`, `multimap`, `set`, `multiset`) so that their move constructors and move assignment operators don't attempt to swap their comparators (which could fail to compile, especially for lambdas which aren't assignable). [#1357](https://github.com/microsoft/STL/pull/1357)
 - Improved performance:
-  * Removed unused code for Windows XP (and Server 2003) support, slightly improving runtime performance and decreasing the size of the STL's DLL by 1%. [#1194](https://github.com/microsoft/STL/pull/1194) [#1325](https://github.com/microsoft/STL/pull/1325) 
-  * Remove more unused code for Windows XP support, including some largish tables, decreasing the size of the STL's DLL by another 2%. [#1397](https://github.com/microsoft/STL/pull/1397)
+  * Removed unused code for Windows XP (and Server 2003) support, slightly improving runtime performance and decreasing the size of the STL's DLL by 3%. [#1194](https://github.com/microsoft/STL/pull/1194) [#1325](https://github.com/microsoft/STL/pull/1325) [#1397](https://github.com/microsoft/STL/pull/1397)
   * Optimized `<charconv>` `from_chars()` by simplifying how it assembles floating-point values, and by using the branchless rounding technique that was originally invented for `hex` precision `to_chars()`. [#1220](https://github.com/microsoft/STL/pull/1220)
   * Changed `vector`'s move constructor to be more optimizer-friendly. [#1330](https://github.com/microsoft/STL/pull/1330)
   * Optimized the `fill` family of algorithms (including `fill_n`, the `uninitialized_` forms, and the `ranges::` forms) to use `memset` when setting scalars to all-bits-zero. [#1273](https://github.com/microsoft/STL/pull/1273)
@@ -70,7 +69,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Changed test code to construct `initializer_list` with Standard code, instead of our internal constructor. [#1400](https://github.com/microsoft/STL/pull/1400)
 - Infrastructure improvements:
   * Our pre-build code checks ("validate" and "clang-format") now both run even if one fails, and the tests are now skipped when the build fails. (Certainly one of our most leet contributions.) [#1337](https://github.com/microsoft/STL/pull/1337)
-  * Updated dependencies. 
+  * Updated dependencies.
     + Updated build compiler to VS 2019 16.8 Preview 5. [#1399](https://github.com/microsoft/STL/pull/1399)
     + Updated Python to 3.9.0. [#1371](https://github.com/microsoft/STL/pull/1371)
 - Updated `_MSVC_STL_UPDATE`. [#1340](https://github.com/microsoft/STL/pull/1340)
