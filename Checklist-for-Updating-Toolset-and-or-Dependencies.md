@@ -19,7 +19,10 @@ Toolset Update
 1. Create a new branch in your own fork.
 2. Edit `$/azure-devops/create-vmss.ps1` and `$/azure-devops/provision-image.ps1` to make the changes/updates you want to make. Most changes will be merely updating version numbers which happens in `provision-image.ps1`.
 3. Run `$/azure-devops/create-vmss.ps1`. This should take approximately 20 minutes.
-4. On https://dev.azure.com/vclibs/STL/_settings/agentqueues, add a new Azure virtual machine scale set pool pointing to the scale set generated in the previous step. Give the pool the same name as the generated resource group to make them easy to find. Choose a maximum number of 32 machines with 0 standby machines so as to not exceed our 1056 core quota. (This leaves enough room to create one more VM for this update process. (32 + 1) VMs * 32 cores each = 1056 cores total.)
+4. On https://dev.azure.com/vclibs/STL/_settings/agentqueues, add a new Azure virtual machine scale set pool pointing to the scale set generated in the previous step.
+    * Give the pool the same name as the generated resource group to make them easy to find.
+    * Choose a maximum number of 32 machines with 0 standby machines so as to not exceed our 1056 core quota. (This leaves enough room to create one more VM for this update process. (32 + 1) VMs * 32 cores each = 1056 cores total.)
+    * Set the "delay before deleting excess idle agents" to 10 minutes.
 5. Update `$/azure-pipelines.yml` to point to the new pool.
 6. Update `$/README.md` to mention any new toolset/dependency versions.
 7. Create/update a PR from your branch to microsoft/STL. If there are substantial code review changes, delete the created pool from https://dev.azure.com/vclibs/_settings/agentpools, delete the resource group from the Azure portal, make the code review requested changes, and restart from step 3.
