@@ -13,6 +13,7 @@
     * Type `microsoft/STL` into the filter and wait for the repo to appear (this is **slow**). Select it.
     * This will display "Review your pipeline YAML" with the contents of `azure-pipelines.yml`.
     * Click "Run" which will display "Creating pipeline..." and will then start a CI build.
+- In `README.md`, update the `[Pipelines]` link, as the `definitionId` will have changed.
 
 # Open Questions
 - [vclibs / STL / Pipelines][]
