@@ -60,6 +60,9 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Enhanced behavior:
   * Changed `_Execute_once()`, an internal helper function, to be compatible with XFG, an enhanced version of the Control Flow Guard feature. [#1318](https://github.com/microsoft/STL/pull/1318) [#1356](https://github.com/microsoft/STL/pull/1356)
   * Added checks to `optional::operator*` and `optional::operator->` that fire when called on an empty `optional` when `_CONTAINER_DEBUG_LEVEL > 0` (which is implied by `_ITERATOR_DEBUG_LEVEL != 0`). [#1362](https://github.com/microsoft/STL/pull/1362)
+  * Header improvements: [#1405](https://github.com/microsoft/STL/pull/1405)
+    + `<tuple>` no longer includes `<new>`.
+    + Changed most (but not all) C wrapper headers to be ["core headers"](https://github.com/microsoft/STL/wiki/The-Difference-Between-Core-And-Non-Core-Headers).
 - Improved test coverage:
   * Added more `<charconv>` `to_chars()` test cases. [#1278](https://github.com/microsoft/STL/pull/1278)
   * Added tests for `get_time()` being called with a format specification that's longer than the stream's contents. [#1326](https://github.com/microsoft/STL/pull/1326)
