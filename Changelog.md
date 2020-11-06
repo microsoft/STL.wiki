@@ -20,6 +20,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [P1007R3](https://wg21.link/P1007R3) [#1306](https://github.com/microsoft/STL/pull/1306) `assume_aligned()`
   * [P1020R1](https://wg21.link/P1020R1) [#1315](https://github.com/microsoft/STL/pull/1315) Smart Pointer Creation With Default Initialization
 - Merged **partial** C++20 features:
+  * [P0355R7](https://wg21.link/P0355R7) `<chrono>` Calendars And Time Zones:
+    + [#1341](https://github.com/microsoft/STL/pull/1341) `operator<<(basic_ostream&, const duration&)`
   * [P0896R4](https://wg21.link/P0896R4) Ranges:
     + [#1313](https://github.com/microsoft/STL/pull/1313) `ranges::construct_at` and `ranges::destroy_at`
     + [#1164](https://github.com/microsoft/STL/pull/1164) algorithms `ranges::uninitialized_default_construct`, `ranges::uninitialized_default_construct_n`, `ranges::uninitialized_value_construct`, `ranges::uninitialized_value_construct_n`, `ranges::uninitialized_fill`, `ranges::uninitialized_fill_n`, `ranges::uninitialized_copy`, `ranges::uninitialized_copy_n`, `ranges::uninitialized_move_n`
