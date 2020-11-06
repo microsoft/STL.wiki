@@ -51,6 +51,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Optimized `<charconv>` `from_chars()` by simplifying how it assembles floating-point values, and by using the branchless rounding technique that was originally invented for `hex` precision `to_chars()`. [#1220](https://github.com/microsoft/STL/pull/1220)
   * Changed `vector`'s move constructor to be more optimizer-friendly. [#1330](https://github.com/microsoft/STL/pull/1330)
   * Optimized the `fill` family of algorithms (including `fill_n`, the `uninitialized_` forms, and the `ranges::` forms) to use `memset` when setting scalars to all-bits-zero. [#1273](https://github.com/microsoft/STL/pull/1273)
+  * Used new compiler intrinsics in `<cmath>`'s `float` and `long double` overloads of `ceil`, `copysign`, `floor`, `round`, and `trunc`. [#1336](https://github.com/microsoft/STL/pull/1336)
 - Enhanced behavior:
   * Changed `_Execute_once()`, an internal helper function, to be compatible with XFG, an enhanced version of the Control Flow Guard feature. [#1318](https://github.com/microsoft/STL/pull/1318) [#1356](https://github.com/microsoft/STL/pull/1356)
   * Added checks to `optional::operator*` and `optional::operator->` that fire when called on an empty `optional` when `_CONTAINER_DEBUG_LEVEL > 0` (which is implied by `_ITERATOR_DEBUG_LEVEL != 0`). [#1362](https://github.com/microsoft/STL/pull/1362)
