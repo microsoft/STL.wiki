@@ -60,6 +60,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Updated the `libcxx` test suite. [#1090](https://github.com/microsoft/STL/pull/1090)
   * Fixed the range adaptor tests to properly test `const` rvalues. [#1393](https://github.com/microsoft/STL/pull/1393)
   * Overhauled the test harness, improving its performance for both manual and CI runs. (For example, on one machine, testing time decreased from 75 minutes to 60 minutes.) [#1394](https://github.com/microsoft/STL/pull/1394)
+  * Accelerated CI tests by dividing them into shards across many machines. [#1414](https://github.com/microsoft/STL/pull/1414)
 - Code cleanups:
   * Removed compiler bug workarounds. [#1291](https://github.com/microsoft/STL/pull/1291) [#1327](https://github.com/microsoft/STL/pull/1327)
   * Removed unused `#include` directives from `stl/src` files, and changed inclusions from `<meow.h>` to `<cmeow>`. [#1270](https://github.com/microsoft/STL/pull/1270)
