@@ -53,6 +53,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Fixed the ordered associative containers (`map`, `multimap`, `set`, `multiset`) so that their move constructors and move assignment operators don't attempt to swap their comparators (which could fail to compile, especially for lambdas which aren't assignable). [#1357](https://github.com/microsoft/STL/pull/1357)
   * Fixed a crash when a user-defined class, deriving from `streambuf`, threw an exception from its constructor. [#1358](https://github.com/microsoft/STL/pull/1358)
   * Fixed two lines in ranges machinery that mistakenly said `noexcept(noexcept(is_nothrow_v))` (which is always `noexcept(true)`). Now they say `noexcept(is_nothrow_v)` as intended. [#1417](https://github.com/microsoft/STL/pull/1417)
+  * Marked `hash<coroutine_handle<>>::operator()` as `const`, required by the Standard. [#1423](https://github.com/microsoft/STL/pull/1423)
 - Improved performance:
   * Removed unused code for Windows XP (and Server 2003) support, slightly improving runtime performance and decreasing the size of the STL's DLL by 3%. [#1194](https://github.com/microsoft/STL/pull/1194) [#1325](https://github.com/microsoft/STL/pull/1325) [#1397](https://github.com/microsoft/STL/pull/1397)
   * Optimized `<charconv>` `from_chars()` by simplifying how it assembles floating-point values, and by using the branchless rounding technique that was originally invented for `hex` precision `to_chars()`. [#1220](https://github.com/microsoft/STL/pull/1220)
