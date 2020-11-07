@@ -27,6 +27,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + [#1164](https://github.com/microsoft/STL/pull/1164) algorithms `ranges::uninitialized_default_construct`, `ranges::uninitialized_default_construct_n`, `ranges::uninitialized_value_construct`, `ranges::uninitialized_value_construct_n`, `ranges::uninitialized_fill`, `ranges::uninitialized_fill_n`, `ranges::uninitialized_copy`, `ranges::uninitialized_copy_n`, `ranges::uninitialized_move_n`
     + [#1281](https://github.com/microsoft/STL/pull/1281) Changes to the stream iterators (`istream_iterator`, `ostream_iterator`, `istreambuf_iterator`, and `ostreambuf_iterator`) to model the C++20 iterator concepts
     + [#1366](https://github.com/microsoft/STL/pull/1366) view `ranges::drop_while_view`
+    + [#1406](https://github.com/microsoft/STL/pull/1406) view `ranges::elements_view`
     + [#1334](https://github.com/microsoft/STL/pull/1334) view `ranges::istream_view`
     + [#1372](https://github.com/microsoft/STL/pull/1372) view `ranges::take_while_view`
     + [#1305](https://github.com/microsoft/STL/pull/1305) `views::common`
