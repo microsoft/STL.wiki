@@ -83,6 +83,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Moved helper structs in separately compiled code into unnamed namespaces. [#1398](https://github.com/microsoft/STL/pull/1398)
   * Changed test code to construct `initializer_list` with Standard code, instead of our internal constructor. [#1400](https://github.com/microsoft/STL/pull/1400)
   * Changed test code to always `remove_cvref_t` the argument to `enable_borrowed_range` (because the library doesn't allow user specializations for cv-qualified types or reference types). [#1415](https://github.com/microsoft/STL/pull/1415)
+  * Renamed internal `<ranges>` machinery to `_Category_base`, which avoids shadowing the internal `_Iterator_base` used throughout the STL. [#1420](https://github.com/microsoft/STL/pull/1420)
 - Infrastructure improvements:
   * Our pre-build code checks ("validate" and "clang-format") now both run even if one fails, and the tests are now skipped when the build fails. (Certainly one of our most leet contributions.) [#1337](https://github.com/microsoft/STL/pull/1337)
   * Accelerated CI tests by dividing them into shards across many machines. [#1414](https://github.com/microsoft/STL/pull/1414)
