@@ -65,6 +65,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Header improvements: [#1405](https://github.com/microsoft/STL/pull/1405)
     + `<tuple>` no longer includes `<new>`.
     + Changed most (but not all) C wrapper headers to be ["core headers"](https://github.com/microsoft/STL/wiki/The-Difference-Between-Core-And-Non-Core-Headers).
+- Improved throughput:
+  * Replaced one use of tag dispatch with `if constexpr`, and changed several uses of type trait structs to variable templates (which the MSVC compiler recognizes and efficiently handles). [#1413](https://github.com/microsoft/STL/pull/1413)
 - Improved test coverage:
   * Added more `<charconv>` `to_chars()` test cases. [#1278](https://github.com/microsoft/STL/pull/1278)
   * Added tests for `get_time()` being called with a format specification that's longer than the stream's contents. [#1326](https://github.com/microsoft/STL/pull/1326)
