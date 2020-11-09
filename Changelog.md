@@ -13,7 +13,14 @@
 C++20 features generally require the [`/std:c++latest` compiler option](https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=vs-2019).
 
 # Expected in VS 2019 16.9 Preview 3
-- No changes yet.
+- Fixed bugs:
+  * Fixed several issues in `complex` `sqrt()` and `log()`: [#935](https://github.com/microsoft/STL/pull/935)
+    + Fixed `sqrt()` overflow for huge inputs.
+    + Fixed `sqrt()` inaccuracy for tiny inputs, due to internal underflow.
+    + Fixed `log()` inaccuracy for tiny inputs, due to internal underflow.
+    + Improved accuracy of `log()` when |z| ~= 1.
+    + Fixed `log(complex<float>{1, 0})` for certain combinations of compile-time and run-time settings; now it correctly returns `0`.
+    + These correctness fixes have a moderate performance cost, partially mitigated by using hardware FMA when available on x86/x64/arm64.
 
 # Expected in VS 2019 16.9 Preview 2
 - Merged C++20 features:
