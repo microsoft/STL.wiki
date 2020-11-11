@@ -1,12 +1,9 @@
 # Table of Contents
 * [Expected in VS 2019 16.9 Preview 3](#expected-in-vs-2019-169-preview-3)
 * [Expected in VS 2019 16.9 Preview 2](#expected-in-vs-2019-169-preview-2)
-* [Expected in VS 2019 16.9 Preview 1](#expected-in-vs-2019-169-preview-1)
-* [VS 2019 16.8 Preview 4](#vs-2019-168-preview-4) - current preview version, see the [VS 2019 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes-preview)
-* [VS 2019 16.8 Preview 3](#vs-2019-168-preview-3)
-* [VS 2019 16.8 Preview 2](#vs-2019-168-preview-2)
-* [VS 2019 16.8 Preview 1](#vs-2019-168-preview-1)
-* [VS 2019 16.7](#vs-2019-167) - current production version, see the [VS 2019 Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes)
+* [VS 2019 16.9 Preview 1](#vs-2019-169-preview-1) - current preview version, see the [VS 2019 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes-preview)
+* [VS 2019 16.8](#vs-2019-168) - current production version, see the [VS 2019 Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes)
+* [VS 2019 16.7](#vs-2019-167)
 * [VS 2019 16.6](#vs-2019-166)
 * [VS 2019 16.5](#vs-2019-165)
 
@@ -105,7 +102,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + Updated Python to 3.9.0. [#1371](https://github.com/microsoft/STL/pull/1371)
 - Updated `_MSVC_STL_UPDATE`. [#1340](https://github.com/microsoft/STL/pull/1340)
 
-# Expected in VS 2019 16.9 Preview 1
+# VS 2019 16.9 Preview 1
 - Merged **partial** C++20 features:
   * [P0896R4](https://wg21.link/P0896R4) Ranges:
     + [#1268](https://github.com/microsoft/STL/pull/1268) `common_iterator` (Which was originally merged in [#1092](https://github.com/microsoft/STL/pull/1092) but had to be reverted in [#1265](https://github.com/microsoft/STL/pull/1265) due to a logistical error.)
@@ -114,51 +111,74 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Updated build compiler to VS 2019 16.8 Preview 3. [#1290](https://github.com/microsoft/STL/pull/1290)
 - Updated `_MSVC_STL_UPDATE`. [#1272](https://github.com/microsoft/STL/pull/1272)
 
-# VS 2019 16.8 Preview 4
-- Fixed bugs:
-  * Fixed a compiler error in `<complex>` (introduced in VS 2019 16.7 by [#367](https://github.com/microsoft/STL/pull/367)) when compiling with the Intel C++ Compiler's 80-bit `long double` mode. [#1316](https://github.com/microsoft/STL/pull/1316)
-    + *Note:* 80-bit `long double` remains unsupported by MSVC.
-
-# VS 2019 16.8 Preview 3
+# VS 2019 16.8
 - Merged C++20 features:
   * [P0019R8](https://wg21.link/P0019R8) [#843](https://github.com/microsoft/STL/pull/843) `atomic_ref`
   * [P0528R3](https://wg21.link/P0528R3) [#1029](https://github.com/microsoft/STL/pull/1029) Atomic Compare-And-Exchange With Padding Bits (for MSVC; Clang support is pending compiler intrinsics, see [LLVM-46685](https://bugs.llvm.org/show_bug.cgi?id=46685))
-  * Added the last parts to finish [P0811R3](https://wg21.link/P0811R3) [#1048](https://github.com/microsoft/STL/pull/1048) `midpoint()`, `lerp()`, adding `constexpr` support and improving handling of infinite arguments.
-  * Defined `__cpp_lib_coroutine` to the proper value for C++20 when the compiler defines `__cpp_impl_coroutine` to the proper value (which MSVC will in an upcoming 16.8 preview), effectively completing support for C++20 coroutines. [#1204](https://github.com/microsoft/STL/pull/1204)
+  * Completed [P0553R4](https://wg21.link/P0553R4) and [P0556R3](https://wg21.link/P0556R3) [#795](https://github.com/microsoft/STL/pull/795) by adding MSVC support for the functions in `<bit>` that were previously only supported when compiling with Clang (`bit_ceil`, `bit_floor`, `bit_width`, `countl_one`, `countl_zero`, `countr_one`, `countr_zero`, `has_single_bit`, `popcount`, `rotl`, and `rotr`).
+  * Completed [P0811R3](https://wg21.link/P0811R3) [#1048](https://github.com/microsoft/STL/pull/1048) `midpoint()`, `lerp()` by adding `constexpr` support and improving handling of infinite arguments.
+  * [P0912R5](https://wg21.link/P0912R5) [#894](https://github.com/microsoft/STL/pull/894) [#961](https://github.com/microsoft/STL/pull/961) [#1204](https://github.com/microsoft/STL/pull/1204) Library Support For Coroutines
   * [P1001R2](https://wg21.link/P1001R2) [#1111](https://github.com/microsoft/STL/pull/1111) `execution::unseq`
-  * [P1135R6](https://wg21.link/P1135R6) `<barrier>`, `<latch>`, and `<semaphore>`, completing the C++20 synchronization library! [#1057](https://github.com/microsoft/STL/pull/1057)
+  * [P1032R1](https://wg21.link/P1032R1) [#491](https://github.com/microsoft/STL/pull/491) [#861](https://github.com/microsoft/STL/pull/861) Miscellaneous `constexpr`
+  * [P1065R2](https://wg21.link/P1065R2) [#703](https://github.com/microsoft/STL/pull/703) `constexpr` INVOKE
+  * Completed [P1135R6](https://wg21.link/P1135R6) The C++20 Synchronization Library:
+    + This feature adds a new satellite DLL "`atomic_wait`".
+    + [#593](https://github.com/microsoft/STL/pull/593) [#1143](https://github.com/microsoft/STL/pull/1143) [#1179](https://github.com/microsoft/STL/pull/1179) `std::atomic::wait`
+    + [P1644R0](https://wg21.link/P1644R0) [#1136](https://github.com/microsoft/STL/pull/1136) Adding wait/notify To `atomic<shared_ptr<T>>`, `atomic<weak_ptr<T>>`
+    + [#1057](https://github.com/microsoft/STL/pull/1057) `<barrier>`, `<latch>`, and `<semaphore>`
 - Merged **partial** C++20 features:
   * [P0896R4](https://wg21.link/P0896R4) Ranges:
-    + [#1081](https://github.com/microsoft/STL/pull/1081) algorithm `ranges::lexicographical_compare`
-    + [#1101](https://github.com/microsoft/STL/pull/1101) algorithm `ranges::merge`
-    + [#1053](https://github.com/microsoft/STL/pull/1053) algorithm `ranges::move_backward`
-    + [#1099](https://github.com/microsoft/STL/pull/1099) algorithms `ranges::next_permutation` and `ranges::prev_permutation`
-    + [#1063](https://github.com/microsoft/STL/pull/1063) algorithm `ranges::nth_element`
+    + [#888](https://github.com/microsoft/STL/pull/888) algorithm `ranges::move`
+    + [#892](https://github.com/microsoft/STL/pull/892) algorithm `ranges::is_permutation`
+    + [#896](https://github.com/microsoft/STL/pull/896) algorithm `ranges::search`
+    + [#904](https://github.com/microsoft/STL/pull/904) algorithms `ranges::fill` and `ranges::fill_n`
+    + [#905](https://github.com/microsoft/STL/pull/905) algorithms `ranges::generate` and `ranges::generate_n`
+    + [#914](https://github.com/microsoft/STL/pull/914) algorithm `ranges::search_n`
+    + [#915](https://github.com/microsoft/STL/pull/915) algorithms `ranges::is_sorted` and `ranges::is_sorted_until`
+    + [#916](https://github.com/microsoft/STL/pull/916) algorithms `ranges::min`, `ranges::max`, `ranges::minmax`, `ranges::clamp`, `ranges::min_element`, `ranges::max_element`, and `ranges::minmax_element`
+    + [#917](https://github.com/microsoft/STL/pull/917) algorithms `ranges::lower_bound`, `ranges::upper_bound`, `ranges::equal_range`, and `ranges::binary_search`
+    + [#918](https://github.com/microsoft/STL/pull/918) algorithm `ranges::swap_ranges`
+    + [#925](https://github.com/microsoft/STL/pull/925) concepts `std::permutable` and `std::sortable`
+    + [#930](https://github.com/microsoft/STL/pull/930) algorithms `ranges::is_heap`, `ranges::is_heap_until`, `ranges::make_heap`, `ranges::push_heap`, `ranges::pop_heap`, and `ranges::sort_heap`
+    + [#941](https://github.com/microsoft/STL/pull/941) algorithm `ranges::transform`
+    + [#976](https://github.com/microsoft/STL/pull/976) algorithms `ranges::is_partitioned`, `ranges::partition`, `ranges::partition_copy`, and `ranges::partition_point`
+    + [#983](https://github.com/microsoft/STL/pull/983) algorithms `ranges::replace`, `ranges::replace_copy`, and `ranges::replace_copy_if`
+    + [#984](https://github.com/microsoft/STL/pull/984) algorithm `ranges::replace_if`
+    + [#1005](https://github.com/microsoft/STL/pull/1005) algorithms `ranges::remove`, `ranges::remove_if`, `ranges::remove_copy`, and `ranges::remove_copy_if`
+    + [#1026](https://github.com/microsoft/STL/pull/1026) algorithm `ranges::copy_backward`
     + [#1028](https://github.com/microsoft/STL/pull/1028) algorithm `ranges::reverse` (vectorized like `std::reverse`)
-    + [#1095](https://github.com/microsoft/STL/pull/1095) algorithm `ranges::reverse_copy` (vectorized like `std::reverse_copy`)
-    + [#1073](https://github.com/microsoft/STL/pull/1073) algorithms `ranges::rotate` and `ranges::rotate_copy`
-    + [#1052](https://github.com/microsoft/STL/pull/1052) algorithms `ranges::sample` and `ranges::shuffle`
-    + [#1127](https://github.com/microsoft/STL/pull/1127) algorithm `ranges::sort`
-    + [#1137](https://github.com/microsoft/STL/pull/1137) algorithm `ranges::uninitialized_move`
     + [#1039](https://github.com/microsoft/STL/pull/1039) algorithms `ranges::unique` and `ranges::unique_copy`
-    + [#1231](https://github.com/microsoft/STL/pull/1231) algorithms `ranges::partial_sort` and `ranges::partial_sort_copy`
     + [#1044](https://github.com/microsoft/STL/pull/1044) Concept `mergeable`, and algorithms `ranges::includes`, `ranges::set_difference`, `ranges::set_intersection`, `ranges::set_symmetric_difference`, and `ranges::set_union`
+    + [#1052](https://github.com/microsoft/STL/pull/1052) algorithms `ranges::sample` and `ranges::shuffle`
+    + [#1053](https://github.com/microsoft/STL/pull/1053) algorithm `ranges::move_backward`
+    + [#1063](https://github.com/microsoft/STL/pull/1063) algorithm `ranges::nth_element`
+    + [#1073](https://github.com/microsoft/STL/pull/1073) algorithms `ranges::rotate` and `ranges::rotate_copy`
     + [#1076](https://github.com/microsoft/STL/pull/1076) range access function `ranges::ssize`
+    + [#1081](https://github.com/microsoft/STL/pull/1081) algorithm `ranges::lexicographical_compare`
     + [#1083](https://github.com/microsoft/STL/pull/1083) iterator adaptor `counted_iterator`
+    + [#1095](https://github.com/microsoft/STL/pull/1095) algorithm `ranges::reverse_copy` (vectorized like `std::reverse_copy`)
+    + [#1099](https://github.com/microsoft/STL/pull/1099) algorithms `ranges::next_permutation` and `ranges::prev_permutation`
+    + [#1101](https://github.com/microsoft/STL/pull/1101) algorithm `ranges::merge`
+    + [#1127](https://github.com/microsoft/STL/pull/1127) algorithm `ranges::sort`
     + [#1132](https://github.com/microsoft/STL/pull/1132) view `ranges::ref_view`
+    + [#1137](https://github.com/microsoft/STL/pull/1137) algorithm `ranges::uninitialized_move`
     + [#1201](https://github.com/microsoft/STL/pull/1201) range factories `views::empty` and `views::single`
     + [#1229](https://github.com/microsoft/STL/pull/1229) range adaptors `views::all` and `views::reverse`
+    + [#1231](https://github.com/microsoft/STL/pull/1231) algorithms `ranges::partial_sort` and `ranges::partial_sort_copy`
+    + [#1245](https://github.com/microsoft/STL/pull/1245) [P1391R4](https://wg21.link/P1391R4) Range Constructor For `string_view`
     + [#1252](https://github.com/microsoft/STL/pull/1252) range adaptor `views::filter`
     + [#1253](https://github.com/microsoft/STL/pull/1253) range adaptors `views::drop` and `views::take`
     + [#1258](https://github.com/microsoft/STL/pull/1258) range adaptor `views::transform`
-    + [#1245](https://github.com/microsoft/STL/pull/1245) P1391R4 Range Constructor For `string_view`
-  * [P1135R6](https://wg21.link/P1135R6) The C++20 Synchronization Library:
-    + This feature adds a new satellite DLL "`atomic_wait`".
-    + [#593](https://github.com/microsoft/STL/pull/593) [#1143](https://github.com/microsoft/STL/pull/1143) [#1179](https://github.com/microsoft/STL/pull/1179) `std::atomic::wait`
-    + [#1136](https://github.com/microsoft/STL/pull/1136) [P1644R0](https://wg21.link/P1644R0) Adding wait/notify To `atomic<shared_ptr<T>>`, `atomic<weak_ptr<T>>`
 - Merged LWG issue resolutions:
   * [LWG-1203](https://wg21.link/lwg1203) [#1225](https://github.com/microsoft/STL/pull/1225) More useful rvalue stream insertion
+  * [LWG-2597](https://wg21.link/lwg2597) [#884](https://github.com/microsoft/STL/pull/884) `std::log` misspecified for complex numbers
+  * [LWG-3070](https://wg21.link/lwg3070) [#923](https://github.com/microsoft/STL/pull/923) `path::lexically_relative` causes surprising results if a filename can also be a root-name
 - Fixed bugs:
+  * `variant` no longer emits warnings about narrowing/sign conversions when determining which alternative should be activated for a given initializer. (Warnings can still be emitted by the chosen initialization; that's intentional and desirable.) [#858](https://github.com/microsoft/STL/pull/858)
+  * `condition_variable_any` now correctly unlocks-and-relocks the lock argument to timed wait functions when given a non-positive relative timeout or absolute time in the past. [#685](https://github.com/microsoft/STL/pull/685)
+  * `std::pow` is now templated to handle integral and floating-point types as required by C++11 and later. For example, `std::pow(float, int)` previously returned `float` and now returns `double`. [#903](https://github.com/microsoft/STL/pull/903)
+  * Removed a bogus overload of `ranges::copy_n` that wasn't supposed to exist and wouldn't have compiled. [#957](https://github.com/microsoft/STL/pull/957)
+  * `filesystem_error` now transcodes wide characters with no equivalent in the current locale to replacement characters instead of failing and throwing `system error`. [#1010](https://github.com/microsoft/STL/pull/1010)
   * Fixed `0 <=> partial_ordering::unordered` to return the correct value, and improved `<compare>` codegen. [#1049](https://github.com/microsoft/STL/pull/1049)
   * `discrete_distribution` no longer yields invalid results when its parameters sum very close to, but not equal to 1. [#1025](https://github.com/microsoft/STL/pull/1025)
   * `move_iterator::current` is no longer inadvertently a `protected` data member - it has become properly `private` and been renamed. [#1080](https://github.com/microsoft/STL/pull/1080)
@@ -185,12 +205,18 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Fixed compiler errors in the "iterator unwrapping" machinery for `counted_iterator`. [#1213](https://github.com/microsoft/STL/pull/1213)
   * `fill` now works correctly with pointers-to-`volatile` integral types. (This change also applies our `memset`/`memcmp` optimizations for `fill`/`equal` a bit more aggressively; they now activate for filling contiguous ranges of `bool` or comparing such with contiguous ranges of single-byte integer types.) [#1160](https://github.com/microsoft/STL/pull/1160)
   * `valarray::operator[]` now verifies its argument is in range when `/D_CONTAINER_DEBUG_LEVEL=1`. [#1247](https://github.com/microsoft/STL/pull/1247)
+  * Fixed a compiler error in `<complex>` (introduced in VS 2019 16.7 by [#367](https://github.com/microsoft/STL/pull/367)) when compiling with the Intel C++ Compiler's 80-bit `long double` mode. [#1316](https://github.com/microsoft/STL/pull/1316)
+    + *Note:* 80-bit `long double` remains unsupported by MSVC.
 - Improved performance:
+  * Extended `equal()`'s `memcmp()` optimization to `ranges::equal_to` and arbitrary contiguous iterators. [#831](https://github.com/microsoft/STL/pull/831)
+  * `optional` no longer unnecessarily zero-fills its storage when default constructed. [#878](https://github.com/microsoft/STL/pull/878)
+  * Improved `span`'s debug codegen by simplifying its representation (as `/std:c++latest` isn't ABI-frozen). [#877](https://github.com/microsoft/STL/pull/877)
+  * Use `__iso_volatile_store64` for relaxed atomics on x86, and use `__iso_volatile_store64` unconditionally. [#694](https://github.com/microsoft/STL/pull/694)
   * Enabled more `constexpr` in `<system_error>` using the `[[msvc::noop_dtor]]` attribute we requested from the MSVC compiler front-end. [#1016](https://github.com/microsoft/STL/pull/1016)
   * Hand-vectorized `std::reverse_copy`. [#804](https://github.com/microsoft/STL/pull/804)
   * Refactored the comparison category types into aggregates so they can be passed in registers. [#1065](https://github.com/microsoft/STL/pull/1065)
   * Optimized `std::fill` and `std::fill_n` for `vector<bool>`. [#879](https://github.com/microsoft/STL/pull/879)
-  * Applied `DisableThreadLibraryCalls` to all 'satellite' DLLs. [#1142](https://github.com/microsoft/STL/pull/1142)
+  * Applied `DisableThreadLibraryCalls` to all "satellite" DLLs. [#1142](https://github.com/microsoft/STL/pull/1142)
   * Improved debug codegen in `<valarray>` by extracting repeated calls to `size()`. Also improved readability by expanding macros, and avoided unnecessary use of magic statics for non-trivial types. [#1165](https://github.com/microsoft/STL/pull/1165)
   * `vector` now avoids quadratic complexity when its `size()` is near `max_size()` (which is effectively impossible for the default `allocator`, making this an extremely obscure scenario). Now, if geometric growth would exceed `max_size()`, we clamp to `max_size()`. [#1221](https://github.com/microsoft/STL/pull/1221)
 - Enhanced behavior:
@@ -202,91 +228,6 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * The README's IDE instructions now explain how to use the vcpkg submodule. [#873](https://github.com/microsoft/STL/pull/873)
   * The README's command prompt instructions now explicitly explain how to build both x86 and x64. [#1226](https://github.com/microsoft/STL/pull/1226)
 - Improved test coverage:
-  * Enabled "multiple translation unit" tests which hadn't been running in the new test infrastructure. These tests detect problems like forgetting to mark header-only non-templated functions as `inline`. [#1109](https://github.com/microsoft/STL/pull/1109)
-  * Added a test to verify that `deque::erase(iter, iter)` no longer performs self-move-assignments when called with an empty range. [#1203](https://github.com/microsoft/STL/pull/1203)
-  * Removed experimental `/await` from test configurations, and re-enabled various tests now that compiler bugs have been fixed. [#1207](https://github.com/microsoft/STL/pull/1207)
-  * Added a test for `<coroutine>` "end-to-end" behavior. [#1215](https://github.com/microsoft/STL/pull/1215)
-- Code cleanups:
-  * Updated the implementations of some of the oldest Range algorithms to match our current style:
-    + [#1058](https://github.com/microsoft/STL/pull/1058) the `ranges::find` family
-    + [#1060](https://github.com/microsoft/STL/pull/1060) the `ranges::for_each` family
-    + [#1061](https://github.com/microsoft/STL/pull/1061) the `ranges::all_of` family
-    + [#1062](https://github.com/microsoft/STL/pull/1062) `ranges::swap_ranges` and `ranges::distance`
-  * Took advantage of some of the clang-format changes in LLVM 10 to keep our codebase looking nice. [#1075](https://github.com/microsoft/STL/pull/1075)
-  * Removed unnecessary `std::` qualification from product and test code. [#1119](https://github.com/microsoft/STL/pull/1119)
-  * Cleaned up compiler bug workarounds, which will be possible to remove in the near future. [#1191](https://github.com/microsoft/STL/pull/1191)
-  * Worked around some IntelliSense bugs in the concepts-enabled C++20 parts of the STL. [#1216](https://github.com/microsoft/STL/pull/1216)
-  * Removed an unnecessary compiler option `/d2Zi+` from `CMakeLists.txt`. [#1218](https://github.com/microsoft/STL/pull/1218)
-  * Consistently use `conjunction_v` for short-circuiting in conditional `explicit` clauses [#1241](https://github.com/microsoft/STL/pull/1241)
-  * Expose null pointer constants masquerading as integers by replacing `0` with `nullptr` in a great many places [#1250](https://github.com/microsoft/STL/pull/1250)
-- Infrastructure improvements:
-  * `CMakeLists.txt` now defaults to using our `vcpkg` submodule, simplifying our build process. [#1124](https://github.com/microsoft/STL/pull/1124)
-  * Updated build compiler to VS 2019 16.8 Preview 1. [#1153](https://github.com/microsoft/STL/pull/1153) [#1185](https://github.com/microsoft/STL/pull/1185)
-  * Removed a timing assumption from `test_atomic_wait.hpp` that was causing intermittent test failures.
-  * Added `/analyze` to PR/CI builds, and fixed the resulting warnings. [#1009](https://github.com/microsoft/STL/pull/1009)
-  * Enhanced our Code Format Validation check to detect lines exceeding 120 columns, and cleaned up a few occurrences in areas where clang-format had been suppressed. [#1214](https://github.com/microsoft/STL/pull/1214)
-- Updated `_MSVC_STL_UPDATE`. [#1144](https://github.com/microsoft/STL/pull/1144)
-
-# VS 2019 16.8 Preview 2
-- Merged **partial** C++20 features:
-  * [P0896R4](https://wg21.link/P0896R4) Ranges:
-    + [#1026](https://github.com/microsoft/STL/pull/1026) algorithm `ranges::copy_backward`
-    + [#905](https://github.com/microsoft/STL/pull/905) algorithms `ranges::generate` and `ranges::generate_n`
-    + [#976](https://github.com/microsoft/STL/pull/976) algorithms `ranges::is_partitioned`, `ranges::partition`, `ranges::partition_copy`, and `ranges::partition_point`
-    + [#1005](https://github.com/microsoft/STL/pull/1005) algorithms `ranges::remove`, `ranges::remove_if`, `ranges::remove_copy`, and `ranges::remove_copy_if`
-    + [#983](https://github.com/microsoft/STL/pull/983) algorithms `ranges::replace`, `ranges::replace_copy`, and `ranges::replace_copy_if`
-    + [#984](https://github.com/microsoft/STL/pull/984) algorithm `ranges::replace_if`
-    + [#941](https://github.com/microsoft/STL/pull/941) algorithm `ranges::transform`
-- Fixed bugs:
-  * Removed a bogus overload of `ranges::copy_n` that wasn't supposed to exist and wouldn't have compiled. [#957](https://github.com/microsoft/STL/pull/957)
-  * `filesystem_error` now transcodes wide characters with no equivalent in the current locale to replacement characters instead of failing and throwing `system error`. [#1010](https://github.com/microsoft/STL/pull/1010)
-- Improved performance:
-  * Take advantage of new 64-bit intrinsics in atomics on x86, avoiding compare-and-swap loops in most cases. [#986](https://github.com/microsoft/STL/pull/986) This was reverted in VS 2019 16.8 Preview 3 by [#1222](https://github.com/microsoft/STL/pull/1222) due to an incompatibility with the Windows 8.1 SDK.
-- Code cleanups:
-  * Simplified comments, as `using _Pred` and `using operator<` weren't necessary to mention. [#977](https://github.com/microsoft/STL/pull/977)
-  * Removed compiler workarounds and used braces to construct objects. [#978](https://github.com/microsoft/STL/pull/978) [#1020](https://github.com/microsoft/STL/pull/1020)
-  * Improved ranges test machinery to better tolerate `using`-directives. [#979](https://github.com/microsoft/STL/pull/979)
-  * Consistently formatted `requires`, preparing for when clang-format becomes aware of concepts. [#999](https://github.com/microsoft/STL/pull/999)
-  * Modernized the implementation and tests for `ranges::copy` [#956](https://github.com/microsoft/STL/pull/956), `ranges::copy_if` [#958](https://github.com/microsoft/STL/pull/958), `ranges::move` [#970](https://github.com/microsoft/STL/pull/970), `ranges::count` [#974](https://github.com/microsoft/STL/pull/974), `ranges::count_if` [#975](https://github.com/microsoft/STL/pull/975).
-  * Provided comparison operators for `map`, `multimap`, `set`, and `multiset` instead of their internal base class `_Tree`. [#1022](https://github.com/microsoft/STL/pull/1022)
-- Infrastructure improvements:
-  * Updated build compiler to VS 2019 16.7 Preview 3. [#1015](https://github.com/microsoft/STL/pull/1015)
-  * Updated vcpkg to 2020.06. [#1042](https://github.com/microsoft/STL/pull/1042)
-- Updated `_MSVC_STL_UPDATE`. [#989](https://github.com/microsoft/STL/pull/989)
-
-# VS 2019 16.8 Preview 1
-- Merged C++20 features:
-  * Completed [P0553R4](https://wg21.link/P0553R4) and [P0556R3](https://wg21.link/P0556R3) [#795](https://github.com/microsoft/STL/pull/795) by adding MSVC support for the functions in `<bit>` that were previously only supported when compiling with Clang (`bit_ceil`, `bit_floor`, `bit_width`, `countl_one`, `countl_zero`, `countr_one`, `countr_zero`, `has_single_bit`, `popcount`, `rotl`, and `rotr`).
-  * [P1032R1](https://wg21.link/P1032R1) [#491](https://github.com/microsoft/STL/pull/491) [#861](https://github.com/microsoft/STL/pull/861) Miscellaneous `constexpr`
-  * [P1065R2](https://wg21.link/P1065R2) [#703](https://github.com/microsoft/STL/pull/703) `constexpr` INVOKE
-- Merged **partial** C++20 features:
-  * [P0896R4](https://wg21.link/P0896R4) Ranges:
-    + [#888](https://github.com/microsoft/STL/pull/888) algorithm `ranges::move`
-    + [#892](https://github.com/microsoft/STL/pull/892) algorithm `ranges::is_permutation`
-    + [#896](https://github.com/microsoft/STL/pull/896) algorithm `ranges::search`
-    + [#904](https://github.com/microsoft/STL/pull/904) algorithms `ranges::fill` and `ranges::fill_n`
-    + [#914](https://github.com/microsoft/STL/pull/914) algorithm `ranges::search_n`
-    + [#915](https://github.com/microsoft/STL/pull/915) algorithms `ranges::is_sorted` and `ranges::is_sorted_until`
-    + [#916](https://github.com/microsoft/STL/pull/916) algorithms `ranges::min`, `ranges::max`, `ranges::minmax`, `ranges::clamp`, `ranges::min_element`, `ranges::max_element`, and `ranges::minmax_element`
-    + [#917](https://github.com/microsoft/STL/pull/917) algorithms `ranges::lower_bound`, `ranges::upper_bound`, `ranges::equal_range`, and `ranges::binary_search`
-    + [#918](https://github.com/microsoft/STL/pull/918) algorithm `ranges::swap_ranges`
-    + [#925](https://github.com/microsoft/STL/pull/925) concepts `std::permutable` and `std::sortable`
-    + [#930](https://github.com/microsoft/STL/pull/930) algorithms `ranges::is_heap`, `ranges::is_heap_until`, `ranges::make_heap`, `ranges::push_heap`, `ranges::pop_heap`, and `ranges::sort_heap`
-  * [P0912R5](https://wg21.link/P0912R5) [#894](https://github.com/microsoft/STL/pull/894) Library Support For Coroutines (missing symmetric transfer support)
-    + [#961](https://github.com/microsoft/STL/pull/961) `noop_coroutine()`
-- Merged LWG issue resolutions:
-  * [LWG-2597](https://wg21.link/lwg2597) [#884](https://github.com/microsoft/STL/pull/884) `std::log` misspecified for complex numbers
-  * [LWG-3070](https://wg21.link/lwg3070) [#923](https://github.com/microsoft/STL/pull/923) `path::lexically_relative` causes surprising results if a filename can also be a root-name
-- Fixed bugs:
-  * `variant` no longer emits warnings about narrowing/sign conversions when determining which alternative should be activated for a given initializer. (Warnings can still be emitted by the chosen initialization; that's intentional and desirable.) [#858](https://github.com/microsoft/STL/pull/858)
-  * `condition_variable_any` now correctly unlocks-and-relocks the lock argument to timed wait functions when given a non-positive relative timeout or absolute time in the past. [#685](https://github.com/microsoft/STL/pull/685)
-  * `std::pow` is now templated to handle integral and floating-point types as required by C++11 and later. For example, `std::pow(float, int)` previously returned `float` and now returns `double`. [#903](https://github.com/microsoft/STL/pull/903)
-- Improved performance:
-  * Extended `equal()`'s `memcmp()` optimization to `ranges::equal_to` and arbitrary contiguous iterators. [#831](https://github.com/microsoft/STL/pull/831)
-  * `optional` no longer unnecessarily zero-fills its storage when default constructed. [#878](https://github.com/microsoft/STL/pull/878)
-  * Improved `span`'s debug codegen by simplifying its representation (as `/std:c++latest` isn't ABI-frozen). [#877](https://github.com/microsoft/STL/pull/877)
-  * Use `__iso_volatile_store64` for relaxed atomics on x86, and use `__iso_volatile_store64` unconditionally [#694](https://github.com/microsoft/STL/pull/694)
-- Improved test coverage:
   * Added test cases for the large integer fallback in `<charconv>` `to_chars()` plain shortest round-trip. [#835](https://github.com/microsoft/STL/pull/835)
   * Future-proofed test code for the upcoming addition of C++20 `std::chrono::last`. [#837](https://github.com/microsoft/STL/pull/837)
   * Enabled more libcxx test coverage for `span`. [#839](https://github.com/microsoft/STL/pull/839)
@@ -297,6 +238,10 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Prevented failing tests from displaying assertion/crash dialog boxes. Also, the standard output streams of failing tests are no longer lost due to buffering. [#906](https://github.com/microsoft/STL/pull/906)
   * Increased test coverage in the ranges spaceship test by removing compiler bug workarounds. [#852](https://github.com/microsoft/STL/pull/852)
   * Improved ranges test machinery. [#959](https://github.com/microsoft/STL/pull/959)
+  * Enabled "multiple translation unit" tests which hadn't been running in the new test infrastructure. These tests detect problems like forgetting to mark header-only non-templated functions as `inline`. [#1109](https://github.com/microsoft/STL/pull/1109)
+  * Added a test to verify that `deque::erase(iter, iter)` no longer performs self-move-assignments when called with an empty range. [#1203](https://github.com/microsoft/STL/pull/1203)
+  * Removed experimental `/await` from test configurations, and re-enabled various tests now that compiler bugs have been fixed. [#1207](https://github.com/microsoft/STL/pull/1207)
+  * Added a test for `<coroutine>` "end-to-end" behavior. [#1215](https://github.com/microsoft/STL/pull/1215)
 - Code cleanups:
   * Updated comment to cite [LWG-3446](https://wg21.link/lwg3446). [#841](https://github.com/microsoft/STL/pull/841)
   * Renamed identifiers like `_R1` to `_Rx1`, avoiding any resemblance to macros. [#865](https://github.com/microsoft/STL/pull/865)
@@ -305,13 +250,39 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Cleaned up `stl/src`, changing C casts to C++ casts, `0` to `nullptr`, and more. [#900](https://github.com/microsoft/STL/pull/900) [#912](https://github.com/microsoft/STL/pull/912)
   * Added `ranges::_Ubegin` and `ranges::_Uend` internal helper functions to simplify getting "unwrapped" iterators from a range. [#901](https://github.com/microsoft/STL/pull/901)
   * Renamed internal headers to `.hpp` and adjusted `clang-format` to sort them last. [#902](https://github.com/microsoft/STL/pull/902)
+  * Simplified comments, as `using _Pred` and `using operator<` weren't necessary to mention. [#977](https://github.com/microsoft/STL/pull/977)
+  * Removed compiler workarounds and used braces to construct objects. [#978](https://github.com/microsoft/STL/pull/978) [#1020](https://github.com/microsoft/STL/pull/1020)
+  * Improved ranges test machinery to better tolerate `using`-directives. [#979](https://github.com/microsoft/STL/pull/979)
+  * Consistently formatted `requires`, preparing for when clang-format becomes aware of concepts. [#999](https://github.com/microsoft/STL/pull/999)
+  * Provided comparison operators for `map`, `multimap`, `set`, and `multiset` instead of their internal base class `_Tree`. [#1022](https://github.com/microsoft/STL/pull/1022)
+  * Updated the implementations of some of the oldest Range algorithms to match our current style:
+    + [#956](https://github.com/microsoft/STL/pull/956) `ranges::copy`
+    + [#958](https://github.com/microsoft/STL/pull/958) `ranges::copy_if`
+    + [#970](https://github.com/microsoft/STL/pull/970) `ranges::move`
+    + [#974](https://github.com/microsoft/STL/pull/974) `ranges::count`
+    + [#975](https://github.com/microsoft/STL/pull/975) `ranges::count_if`
+    + [#1058](https://github.com/microsoft/STL/pull/1058) the `ranges::find` family
+    + [#1060](https://github.com/microsoft/STL/pull/1060) the `ranges::for_each` family
+    + [#1061](https://github.com/microsoft/STL/pull/1061) the `ranges::all_of` family
+    + [#1062](https://github.com/microsoft/STL/pull/1062) `ranges::swap_ranges` and `ranges::distance`
+  * Took advantage of some of the clang-format changes in LLVM 10 to keep our codebase looking nice. [#1075](https://github.com/microsoft/STL/pull/1075)
+  * Removed unnecessary `std::` qualification from product and test code. [#1119](https://github.com/microsoft/STL/pull/1119)
+  * Cleaned up compiler bug workarounds, which will be possible to remove in the near future. [#1191](https://github.com/microsoft/STL/pull/1191)
+  * Worked around some IntelliSense bugs in the concepts-enabled C++20 parts of the STL. [#1216](https://github.com/microsoft/STL/pull/1216)
+  * Removed an unnecessary compiler option `/d2Zi+` from `CMakeLists.txt`. [#1218](https://github.com/microsoft/STL/pull/1218)
+  * Consistently use `conjunction_v` for short-circuiting in conditional `explicit` clauses. [#1241](https://github.com/microsoft/STL/pull/1241)
+  * Avoided null pointer constants masquerading as integers by replacing `0` with `nullptr` in a great many places. [#1250](https://github.com/microsoft/STL/pull/1250)
 - Infrastructure improvements:
   * Updated dependencies.
-    + Updated build compiler to VS 2019 16.7 Preview 2. [#851](https://github.com/microsoft/STL/pull/851) [#911](https://github.com/microsoft/STL/pull/911)
-- Updated `_MSVC_STL_UPDATE`. [#897](https://github.com/microsoft/STL/pull/897)
+    + Updated build compiler to VS 2019 16.8 Preview 1. [#851](https://github.com/microsoft/STL/pull/851) [#911](https://github.com/microsoft/STL/pull/911) [#1015](https://github.com/microsoft/STL/pull/1015) [#1153](https://github.com/microsoft/STL/pull/1153) [#1185](https://github.com/microsoft/STL/pull/1185)
+    + Updated vcpkg to 2020.06. [#1042](https://github.com/microsoft/STL/pull/1042)
+  * `CMakeLists.txt` now defaults to using our `vcpkg` submodule, simplifying our build process. [#1124](https://github.com/microsoft/STL/pull/1124)
+  * Removed a timing assumption from `test_atomic_wait.hpp` that was causing intermittent test failures.
+  * Added `/analyze` to PR/CI builds, and fixed the resulting warnings. [#1009](https://github.com/microsoft/STL/pull/1009)
+  * Enhanced our Code Format Validation check to detect lines exceeding 120 columns, and cleaned up a few occurrences in areas where clang-format had been suppressed. [#1214](https://github.com/microsoft/STL/pull/1214)
+- Updated `_MSVC_STL_UPDATE`. [#897](https://github.com/microsoft/STL/pull/897) [#989](https://github.com/microsoft/STL/pull/989) [#1144](https://github.com/microsoft/STL/pull/1144)
 
 # VS 2019 16.7
-
 - Merged C++20 features:
   * [P0415R1](https://wg21.link/P0415R1) [#367](https://github.com/microsoft/STL/pull/367) `constexpr` For `<complex>` (Again)
   * [P0476R2](https://wg21.link/P0476R2) [#583](https://github.com/microsoft/STL/pull/583) `<bit>` `bit_cast`
@@ -415,7 +386,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Removed redundant suppressions of warning C6294. [#794](https://github.com/microsoft/STL/pull/794)
   * Used more empty braces, added `_STD` to `system_category()` etc. calls, changed `<experimental/filesystem>` `error_code` handling to be consistent with Standard `<filesystem>`, removed an unnecessary `using`-directive in `<regex>`. [#827](https://github.com/microsoft/STL/pull/827)
 - Infrastructure improvements:
-  * Updated dependencies. [#620](https://github.com/microsoft/STL/pull/620), [#645](https://github.com/microsoft/STL/pull/645)
+  * Updated dependencies. [#620](https://github.com/microsoft/STL/pull/620) [#645](https://github.com/microsoft/STL/pull/645)
     + Updated build compiler to VS 2019 16.6 Preview 2.
     + Updated Clang to 10.0.0.
     + Updated CMake to 3.16.5.
