@@ -18,3 +18,4 @@ Toolset Version | Visual Studio | `_MSVC_STL_UPDATE`
 19.25 | VS 2019 16.5 | `201912L`
 19.26 | VS 2019 16.6 | `202002L`
 19.27 | VS 2019 16.7 | `202005L`
+19.28 | VS 2019 16.8 | `202008L`
