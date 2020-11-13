@@ -18,6 +18,11 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + Improved accuracy of `log()` when |z| ~= 1.
     + Fixed `log(complex<float>{1, 0})` for certain combinations of compile-time and run-time settings; now it correctly returns `0`.
     + These correctness fixes have a moderate performance cost, partially mitigated by using hardware FMA when available on x86/x64/arm64.
+- Code cleanups:
+  * Removed compiler bug workarounds. [#1451](https://github.com/microsoft/STL/pull/1451)
+- Infrastructure improvements:
+  * Updated dependencies.
+    + Updated build compiler to VS 2019 16.9 Preview 1. [#1451](https://github.com/microsoft/STL/pull/1451)
 
 # Expected in VS 2019 16.9 Preview 2
 - Merged C++20 features:
