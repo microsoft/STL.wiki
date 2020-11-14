@@ -18,6 +18,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + Improved accuracy of `log()` when |z| ~= 1.
     + Fixed `log(complex<float>{1, 0})` for certain combinations of compile-time and run-time settings; now it correctly returns `0`.
     + These correctness fixes have a moderate performance cost, partially mitigated by using hardware FMA when available on x86/x64/arm64.
+- Improved test coverage:
+  * Added `/analyze:autolog-` to `/analyze:only` test configurations; together, [these compiler options](https://docs.microsoft.com/en-us/cpp/build/reference/analyze-code-analysis?view=msvc-160) run code analysis without producing an object file (`/analyze:only`) and without writing detailed analyzer results to an XML file (`/analyze:autolog-`), as we're simply looking for any warnings from code analysis. [#1434](https://github.com/microsoft/STL/pull/1434)
 - Code cleanups:
   * Removed compiler bug workarounds. [#1451](https://github.com/microsoft/STL/pull/1451)
 - Infrastructure improvements:
