@@ -22,6 +22,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Added `llvm-project` and the `--progress` option to the README's instructions for the initial submodule sync. This takes longer (a lot longer), but it simplifies the testing instructions later. [#1441](https://github.com/microsoft/STL/pull/1441)
 - Improved test coverage:
   * Added `/analyze:autolog-` to `/analyze:only` test configurations; together, [these compiler options](https://docs.microsoft.com/en-us/cpp/build/reference/analyze-code-analysis?view=msvc-160) run code analysis without producing an object file (`/analyze:only`) and without writing detailed analyzer results to an XML file (`/analyze:autolog-`), as we're simply looking for any warnings from code analysis. [#1434](https://github.com/microsoft/STL/pull/1434)
+  * Skipped parts of `tests/std/tests/VSO_0226079_mutex` that could intermittently fail due to `system_clock` time adjustments on virtual machines. [#1473](https://github.com/microsoft/STL/pull/1473)
 - Code cleanups:
   * Removed compiler bug workarounds. [#1451](https://github.com/microsoft/STL/pull/1451)
   * Removed comments that were citing proposed resolutions for LWG issues, now that those issues have been officially resolved by the November 2020 virtual plenary meeting. [#1456](https://github.com/microsoft/STL/pull/1456)
