@@ -37,3 +37,4 @@ Compiler Work
 * EH overhaul possible? (Table-based x86?)
 * Fix Empty Base Class Optimization
 * Avoid ABI-breaking options (e.g. `/vd2`, `/vmg`, `/J`)
+* How do we detect/prevent mixing?
