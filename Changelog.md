@@ -33,6 +33,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Removed compiler bug workarounds. [#1451](https://github.com/microsoft/STL/pull/1451)
   * Removed comments that were citing proposed resolutions for LWG issues, now that those issues have been officially resolved by the November 2020 virtual plenary meeting. [#1456](https://github.com/microsoft/STL/pull/1456)
   * Unified internal machinery for floating-point type traits. [#1442](https://github.com/microsoft/STL/pull/1442)
+  * Fixed a comment that was mentioning a non-existent parameter. [#1476](https://github.com/microsoft/STL/pull/1476)
 - Infrastructure improvements:
   * Updated dependencies.
     + Updated build compiler to VS 2019 16.9 Preview 1. [#1451](https://github.com/microsoft/STL/pull/1451)
