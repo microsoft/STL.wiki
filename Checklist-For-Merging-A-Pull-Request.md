@@ -14,9 +14,9 @@
   + If a primary feature was implemented simultaneously with patch papers and/or LWG issue resolutions, list them as sub-bullets. The patch papers and LWG issues should have been mentioned in the GitHub issue for the primary feature; you can copy and modify the Markdown there.
 * Archive the PR's card which should now be in the "Done" column of the [Code Reviews](https://github.com/microsoft/STL/projects/1) project.
 
-# When Adding Features (Or LWG Issues)
+# When Adding Features
 
-* Microsoft-internal: Update [stl.xlsx](https://microsoft.sharepoint.com/:x:/t/DD_VC/EVoxm5Q8dsNKiQrmJx79VEcBn8TQMH2k5Lf9uSVj-kRWig?e=stjtv6) or [lwg.xlsx](https://microsoft.sharepoint.com/:x:/t/DD_VC/EY2TKWJxBGpAhbRrmQIRtmoB6jmz7tSWlSatScneQlwkoQ?e=nHdQqR). (Note to contributors: these spreadsheets contain the same information as our `cxx20` and `lwg` tagged issues; Excel simply provides an easy-to-scan dashboard.)
+* Microsoft-internal: Update [stl.xlsx](https://microsoft.sharepoint.com/:x:/t/DD_VC/EVoxm5Q8dsNKiQrmJx79VEcBn8TQMH2k5Lf9uSVj-kRWig?e=stjtv6). (Note to contributors: this spreadsheet contains the same information as our `cxx20` tagged issues; Excel simply provides an easy-to-scan dashboard.)
   + Change the `Status` filter to display `patch` papers; restore this when you're done.
   + Change the `Status` from `missing` to the release that this will ship in. (Note that we update the `Status` for `patch` papers, but leave their `Notes`, `Dev`, `GitHub`, and `User Story` columns as saying `patch`.)
   + Update the `Notes`. We use `[GH]` for GitHub contributors and `[14]` (sometimes `[17]`) for unconditional features.
