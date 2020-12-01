@@ -21,7 +21,7 @@ Toolset Update
 3. Run `$/azure-devops/create-vmss.ps1`. This should take approximately 20 minutes.
 4. On https://dev.azure.com/vclibs/STL/_settings/agentqueues, add a new Azure virtual machine scale set pool pointing to the scale set generated in the previous step.
     * Give the pool the same name as the generated resource group to make them easy to find.
-    * Choose a maximum number of 64 machines with 0 standby machines so as to not exceed our 2112 core quota. (This leaves enough room to create one (potentially larger) more VM for this update process. (32 + 2) VMs * 32 cores each = 2112 cores total.)
+    * Choose a maximum number of 64 machines with 0 standby machines so as to not exceed our 2112 core quota. (This leaves enough room to create one (potentially larger) more VM for this update process.  64 VMs * 32 cores each + 1 VM with potentially 64 cores = 2112 cores total.)
     * Set the "delay before deleting excess idle agents" to 10 minutes.
 5. Update `$/azure-pipelines.yml` to point to the new pool.
 6. Update `$/README.md` to mention any new toolset/dependency versions.
