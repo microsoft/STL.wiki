@@ -11,6 +11,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 
 # Expected in VS 2019 16.9 Preview 3
 - Merged LWG issue resolutions:
+  * [LWG-3170](https://wg21.link/lwg3170) [#1501](https://github.com/microsoft/STL/pull/1501) `is_always_equal` added to `std::allocator` makes the standard library treat derived types as always equal
   * [LWG-3211](https://wg21.link/lwg3211) [#1460](https://github.com/microsoft/STL/pull/1460) `std::tuple<>` should be trivially constructible
 - Fixed bugs:
   * Fixed several issues in `complex` `sqrt()` and `log()`: [#935](https://github.com/microsoft/STL/pull/935)
