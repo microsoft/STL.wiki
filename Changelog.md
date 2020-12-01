@@ -20,6 +20,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + Improved accuracy of `log()` when |z| ~= 1.
     + Fixed `log(complex<float>{1, 0})` for certain combinations of compile-time and run-time settings; now it correctly returns `0`.
     + These correctness fixes have a moderate performance cost, partially mitigated by using hardware FMA when available on x86/x64/arm64.
+- Enhanced behavior:
+  * Function objects for operators (`less`, `equal_to`, `greater`, `plus`, etc., and the recently-added `compare_three_way`) now emit `[[nodiscard]]` warnings. [#1474](https://github.com/microsoft/STL/pull/1474)
 - Improved documentation:
   * Added `llvm-project` and the `--progress` option to the README's instructions for the initial submodule sync. This takes longer (a lot longer), but it simplifies the testing instructions later. [#1441](https://github.com/microsoft/STL/pull/1441)
 - Improved test coverage:
