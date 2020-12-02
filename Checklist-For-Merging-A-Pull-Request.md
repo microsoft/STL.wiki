@@ -18,7 +18,7 @@
 
 * Microsoft-internal: Update [stl.xlsx](https://microsoft.sharepoint.com/:x:/t/DD_VC/EVoxm5Q8dsNKiQrmJx79VEcBn8TQMH2k5Lf9uSVj-kRWig?e=stjtv6). (Note to contributors: this spreadsheet contains the same information as our `cxx20` tagged issues; Excel simply provides an easy-to-scan dashboard.)
   + Change the `Status` filter to display `patch` papers; restore this when you're done.
-  + Change the `Status` from `missing` to the release that this will ship in. (Note that we update the `Status` for `patch` papers, but leave their `Notes`, `Dev`, `GitHub`, and `User Story` columns as saying `patch`.)
+  + Change the `Status` from `missing` to the release that this will ship in. (Note that we update the `Status` for `patch` papers, but leave their `Notes`, `Dev`, and `GitHub` columns as saying `patch`.)
   + Update the `Notes`. We use `[GH]` for GitHub contributors and `[14]` (sometimes `[17]`) for unconditional features.
   + Record the `Dev`. This is a GitHub or Microsoft username. It should be hyperlinked to the GitHub PR that was merged.
   + Cut and paste the updated rows to sort them by their updated `Status` (followed by `Paper`, except that we try to group patches by their primary paper, so this is a manual sort).
