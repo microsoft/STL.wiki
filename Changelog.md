@@ -26,6 +26,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + These correctness fixes have a moderate performance cost, partially mitigated by using hardware FMA when available on x86/x64/arm64.
   * Fixed an AddressSanitizer `new-delete-type-mismatch` issue in `valarray`. [#1496](https://github.com/microsoft/STL/pull/1496)
   * Fixed linker errors on ARM and ARM64 when using atomic waits. [#1507](https://github.com/microsoft/STL/pull/1507)
+  * Fixed the exception specification for `basic_string_view`'s (iterator, sentinel) constructor. [#1510](https://github.com/microsoft/STL/pull/1510)
 - Improved performance:
   * The spaceship customization point objects `strong_order` and `weak_order` now compare floating-point values without branching on the sign bit. [#1475](https://github.com/microsoft/STL/pull/1475)
 - Enhanced behavior:
