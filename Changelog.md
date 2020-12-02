@@ -24,6 +24,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + Improved accuracy of `log()` when |z| ~= 1.
     + Fixed `log(complex<float>{1, 0})` for certain combinations of compile-time and run-time settings; now it correctly returns `0`.
     + These correctness fixes have a moderate performance cost, partially mitigated by using hardware FMA when available on x86/x64/arm64.
+  * Fixed an AddressSanitizer `new-delete-type-mismatch` issue in `valarray`. [#1496](https://github.com/microsoft/STL/pull/1496)
 - Improved performance:
   * The spaceship customization point objects `strong_order` and `weak_order` now compare floating-point values without branching on the sign bit. [#1475](https://github.com/microsoft/STL/pull/1475)
 - Enhanced behavior:
