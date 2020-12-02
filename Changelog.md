@@ -13,6 +13,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Merged LWG issue resolutions:
   * [LWG-3170](https://wg21.link/lwg3170) [#1501](https://github.com/microsoft/STL/pull/1501) `is_always_equal` added to `std::allocator` makes the standard library treat derived types as always equal
   * [LWG-3211](https://wg21.link/lwg3211) [#1460](https://github.com/microsoft/STL/pull/1460) `std::tuple<>` should be trivially constructible
+  * [LWG-3460](https://wg21.link/lwg3460) [#1452](https://github.com/microsoft/STL/pull/1452) Unimplementable `noop_coroutine_handle` guarantees
 - Fixed bugs:
   * Fixed several issues in `complex` `sqrt()` and `log()`: [#935](https://github.com/microsoft/STL/pull/935)
     + Fixed `sqrt()` overflow for huge inputs.
