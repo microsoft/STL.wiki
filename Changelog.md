@@ -14,6 +14,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [P1771R1](https://wg21.link/P1771R1) [#1495](https://github.com/microsoft/STL/pull/1495) `[[nodiscard]]` For Constructors
 - Merged LWG issue resolutions:
   * [LWG-3036](https://wg21.link/lwg3036) [#1455](https://github.com/microsoft/STL/pull/1455) `polymorphic_allocator::destroy` is extraneous
+  * [LWG-3117](https://wg21.link/lwg3117) [#1493](https://github.com/microsoft/STL/pull/1493) Missing `packaged_task` deduction guides
   * [LWG-3170](https://wg21.link/lwg3170) [#1501](https://github.com/microsoft/STL/pull/1501) `is_always_equal` added to `std::allocator` makes the standard library treat derived types as always equal
   * [LWG-3211](https://wg21.link/lwg3211) [#1460](https://github.com/microsoft/STL/pull/1460) `std::tuple<>` should be trivially constructible
   * [LWG-3448](https://wg21.link/lwg3448) [#1458](https://github.com/microsoft/STL/pull/1458) `transform_view`'s *`sentinel`*`<false>` not comparable with *`iterator`*`<true>`
