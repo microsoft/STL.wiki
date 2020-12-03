@@ -34,6 +34,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * The spaceship customization point objects `strong_order` and `weak_order` now compare floating-point values without branching on the sign bit. [#1475](https://github.com/microsoft/STL/pull/1475)
 - Enhanced behavior:
   * Function objects for operators (`less`, `equal_to`, `greater`, `plus`, etc., and the recently-added `compare_three_way`) now emit `[[nodiscard]]` warnings. [#1474](https://github.com/microsoft/STL/pull/1474)
+- Improved throughput:
+  * Added `::std::` qualification to certain names, improving throughput for extremely large `tuple`s (noticeable with 50+ elements). [#1490](https://github.com/microsoft/STL/pull/1490)
 - Improved documentation:
   * Added `llvm-project` and the `--progress` option to the README's instructions for the initial submodule sync. This takes longer (a lot longer), but it simplifies the testing instructions later. [#1441](https://github.com/microsoft/STL/pull/1441)
 - Improved test coverage:
