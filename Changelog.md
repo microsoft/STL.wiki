@@ -16,6 +16,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [LWG-3036](https://wg21.link/lwg3036) [#1455](https://github.com/microsoft/STL/pull/1455) `polymorphic_allocator::destroy` is extraneous
   * [LWG-3170](https://wg21.link/lwg3170) [#1501](https://github.com/microsoft/STL/pull/1501) `is_always_equal` added to `std::allocator` makes the standard library treat derived types as always equal
   * [LWG-3211](https://wg21.link/lwg3211) [#1460](https://github.com/microsoft/STL/pull/1460) `std::tuple<>` should be trivially constructible
+  * [LWG-3448](https://wg21.link/lwg3448) [#1458](https://github.com/microsoft/STL/pull/1458) `transform_view`'s *`sentinel`*`<false>` not comparable with *`iterator`*`<true>`
   * [LWG-3460](https://wg21.link/lwg3460) [#1452](https://github.com/microsoft/STL/pull/1452) Unimplementable `noop_coroutine_handle` guarantees
 - Fixed bugs:
   * Fixed several issues in `complex` `sqrt()` and `log()`: [#935](https://github.com/microsoft/STL/pull/935)
