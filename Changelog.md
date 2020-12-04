@@ -33,6 +33,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Fixed the exception specification for `basic_string_view`'s (iterator, sentinel) constructor. [#1510](https://github.com/microsoft/STL/pull/1510)
   * Fixed `regex_traits::transform()` to accept arbitrary forward iterators instead of requiring raw pointers. [#1494](https://github.com/microsoft/STL/pull/1494)
   * Fixed a `static_assert` that was preventing `atomic_ref<const T>` from compiling. [#1500](https://github.com/microsoft/STL/pull/1500)
+  * Fixed a compiler error when compiling `<atomic>` in C++20 mode with Clang targeting ARM64. [#1509](https://github.com/microsoft/STL/pull/1509)
 - Improved performance:
   * The spaceship customization point objects `strong_order` and `weak_order` now compare floating-point values without branching on the sign bit. [#1475](https://github.com/microsoft/STL/pull/1475)
 - Enhanced behavior:
