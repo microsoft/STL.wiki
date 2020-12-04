@@ -11,7 +11,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 
 # Expected in VS 2019 16.9 Preview 3
 - Merged C++20 features:
-  * [P1771R1](https://wg21.link/P1771R1) [#1495](https://github.com/microsoft/STL/pull/1495) `[[nodiscard]]` For Constructors
+  * [P1771R1](https://wg21.link/P1771R1) [#1495](https://github.com/microsoft/STL/pull/1495) [#1514](https://github.com/microsoft/STL/pull/1514) `[[nodiscard]]` For Constructors
 - Merged LWG issue resolutions:
   * [LWG-3036](https://wg21.link/lwg3036) [#1455](https://github.com/microsoft/STL/pull/1455) `polymorphic_allocator::destroy` is extraneous
   * [LWG-3117](https://wg21.link/lwg3117) [#1493](https://github.com/microsoft/STL/pull/1493) Missing `packaged_task` deduction guides
