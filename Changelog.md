@@ -454,7 +454,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Deprecated `std::rel_ops`. [#402](https://github.com/microsoft/STL/pull/402)
 - Attended [WG21 Prague Meeting](https://wg21.link/n4817).
 - Merged C++20 features:
-  * [P0122R7](https://wg21.link/P0122R7) [#142](https://github.com/microsoft/STL/pull/142) `<span>`
+  * [P0122R7](https://wg21.link/P0122R7) [#142](https://github.com/microsoft/STL/pull/142) [#474](https://github.com/microsoft/STL/pull/474) `<span>`
     + [P1024R3](https://wg21.link/P1024R3) Enhancing `span` Usability
     + [P1085R2](https://wg21.link/P1085R2) Removing `span` Comparisons
     + [P1227R2](https://wg21.link/P1227R2) Unsigned `span::size()`
