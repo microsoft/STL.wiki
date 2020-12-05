@@ -514,6 +514,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Changed macro constants to `constexpr` variables. [#487](https://github.com/microsoft/STL/pull/487)
   * Cleaned up the implementation of `sort()`. [#449](https://github.com/microsoft/STL/pull/449)
   * Added `static_assert` `is_sorted()` for lookup tables. [#451](https://github.com/microsoft/STL/pull/451)
+  * Removed compiler workarounds. [#410](https://github.com/microsoft/STL/pull/410) [#452](https://github.com/microsoft/STL/pull/452) [#453](https://github.com/microsoft/STL/pull/453) [#454](https://github.com/microsoft/STL/pull/454)
+  * Added compiler workarounds. [#475](https://github.com/microsoft/STL/pull/475)
 - Updated `_MSVC_STL_UPDATE`. [#429](https://github.com/microsoft/STL/pull/429) [#486](https://github.com/microsoft/STL/pull/486)
 
 # VS 2019 16.5
