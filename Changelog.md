@@ -513,6 +513,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * `src/syserror.cpp` now uses range-for and `static_cast`. [#481](https://github.com/microsoft/STL/pull/481)
   * Changed macro constants to `constexpr` variables. [#487](https://github.com/microsoft/STL/pull/487)
   * Cleaned up the implementation of `sort()`. [#449](https://github.com/microsoft/STL/pull/449)
+  * Added `static_assert` `is_sorted()` for lookup tables. [#451](https://github.com/microsoft/STL/pull/451)
 - Updated `_MSVC_STL_UPDATE`. [#429](https://github.com/microsoft/STL/pull/429) [#486](https://github.com/microsoft/STL/pull/486)
 
 # VS 2019 16.5
