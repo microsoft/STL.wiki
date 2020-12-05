@@ -451,7 +451,6 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Updated `_MSVC_STL_UPDATE`. [#637](https://github.com/microsoft/STL/pull/637) [#676](https://github.com/microsoft/STL/pull/676) [#793](https://github.com/microsoft/STL/pull/793)
 
 # VS 2019 16.6
-- Attended [WG21 Prague Meeting](https://wg21.link/n4817).
 - Merged C++20 features:
   * [P0122R7](https://wg21.link/P0122R7) [#142](https://github.com/microsoft/STL/pull/142) [#474](https://github.com/microsoft/STL/pull/474) `<span>`
     + [P1024R3](https://wg21.link/P1024R3) Enhancing `span` Usability
@@ -535,7 +534,6 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Investigated test harness solutions, either building our own to more closely match the internal system in a reasonable way, or using libcxx's `lit`. (Chose to use `lit`.)
 - Began auditing test case source files from the `std` and `tr1` test suites.
 - Implemented [Custom Autolinks](https://github.com/microsoft/STL/wiki/Custom-Autolinks) in this repo.
-- Attended [WG21 Belfast Meeting](https://wg21.link/n4814).
 - Merged C++20 features:
   * [P0325R4](https://wg21.link/P0325R4) [#135](https://github.com/microsoft/STL/pull/135) `to_array()`
   * [P0340R3](https://wg21.link/P0340R3) [#284](https://github.com/microsoft/STL/pull/284) SFINAE-Friendly `underlying_type`
