@@ -359,7 +359,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [LWG-3329](https://wg21.link/lwg3329) [#512](https://github.com/microsoft/STL/pull/512) `totally_ordered_with` both directly and indirectly requires `common_reference_with`
   * [LWG-3330](https://wg21.link/lwg3330) [#513](https://github.com/microsoft/STL/pull/513) Include `<compare>` from most library headers
   * [LWG-3390](https://wg21.link/lwg3390) [#567](https://github.com/microsoft/STL/pull/567) `make_move_iterator()` cannot be used to construct a `move_iterator` for a move-only iterator
-- Merged **proposed** resolutions for LWG issues (not yet accepted for the C++ Working Draft, but we've chosen to implement this speculatively):
+- Merged **proposed** resolutions for LWG issues that were eventually accepted at the November 2020 virtual plenary meeting:
   * [LWG-3420](https://wg21.link/lwg3420) [#786](https://github.com/microsoft/STL/pull/786) _`cpp17-iterator`_ should check that the type looks like an iterator first
   * [LWG-3446](https://wg21.link/lwg3446) [#834](https://github.com/microsoft/STL/pull/834) `indirectly_readable_traits` ambiguity for types with both `value_type` and `element_type`
 - Fixed bugs:
