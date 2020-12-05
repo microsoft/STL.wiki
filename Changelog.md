@@ -484,6 +484,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Merged **partial** C++20 features:
   * [P0896R4](https://wg21.link/P0896R4) [#565](https://github.com/microsoft/STL/pull/565) Ranges; includes algorithms `ranges::all_of`, `ranges::any_of`, `ranges::copy`, `ranges::copy_if`, `ranges::copy_n`, `ranges::count`, `ranges::count_if`, `ranges::equal`, `ranges::find`, `ranges::find_if`, `ranges::find_if_not`, `ranges::for_each`, `ranges::for_each_n`, `ranges::mismatch`, and `ranges::none_of`.
   * [P0896R4](https://wg21.link/P0896R4) [#589](https://github.com/microsoft/STL/pull/589) more Ranges; includes changes to `std::back_insert_iterator`, `std::front_insert_iterator`, and `std::insert_iterator` necessary to model the Ranges iterator concepts.
+  * [P0896R4](https://wg21.link/P0896R4) [#389](https://github.com/microsoft/STL/pull/389) some Ranges concepts; includes [P1456R1](https://wg21.link/P1456R1) Move-Only Views and [P1870R1](https://wg21.link/P1870R1) `safe_range`.
 - Merged LWG issue resolutions:
   * [LWG-3194](https://wg21.link/lwg3194) [#565](https://github.com/microsoft/STL/pull/565) `ConvertibleTo` prose does not match code
   * [LWG-3326](https://wg21.link/lwg3326) [#588](https://github.com/microsoft/STL/pull/588) `enable_view` has false positives
