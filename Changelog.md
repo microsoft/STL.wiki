@@ -526,14 +526,15 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Updated `_MSVC_STL_UPDATE`. [#429](https://github.com/microsoft/STL/pull/429) [#486](https://github.com/microsoft/STL/pull/486)
 
 # VS 2019 16.5
-- Announced this repo at [CppCon 2019](https://cppcon.org/).
-- Added initial documentation: readme, license, and roadmap.
-- Added initial CMake build scripts for Desktop-only msvcp.
-- Investigated continuous integration options, like GitHub Actions or Azure Pipelines. (Chose Azure Pipelines.)
-- Automated builds running in PRs.
-- Investigated test harness solutions, either building our own to more closely match the internal system in a reasonable way, or using libcxx's `lit`. (Chose to use `lit`.)
-- Began auditing test case source files from the `std` and `tr1` test suites.
-- Implemented [Custom Autolinks](https://github.com/microsoft/STL/wiki/Custom-Autolinks) in this repo.
+- Hello, world!
+  * Announced this repo at [CppCon 2019](https://cppcon.org/).
+  * Added initial documentation: readme, license, and roadmap.
+  * Added initial CMake build scripts for Desktop-only msvcp.
+  * Investigated continuous integration options, like GitHub Actions or Azure Pipelines. (Chose Azure Pipelines.)
+  * Automated builds running in PRs.
+  * Investigated test harness solutions, either building our own to more closely match the internal system in a reasonable way, or using libcxx's `lit`. (Chose to use `lit`.)
+  * Began auditing test case source files from the `std` and `tr1` test suites.
+  * Implemented [Custom Autolinks](https://github.com/microsoft/STL/wiki/Custom-Autolinks) in this repo.
 - Merged C++20 features:
   * [P0325R4](https://wg21.link/P0325R4) [#135](https://github.com/microsoft/STL/pull/135) `to_array()`
   * [P0340R3](https://wg21.link/P0340R3) [#284](https://github.com/microsoft/STL/pull/284) SFINAE-Friendly `underlying_type`
