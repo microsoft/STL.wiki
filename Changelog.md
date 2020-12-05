@@ -488,6 +488,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [LWG-3194](https://wg21.link/lwg3194) [#565](https://github.com/microsoft/STL/pull/565) `ConvertibleTo` prose does not match code
   * [LWG-3326](https://wg21.link/lwg3326) [#588](https://github.com/microsoft/STL/pull/588) `enable_view` has false positives
   * [LWG-3335](https://wg21.link/lwg3335) [#514](https://github.com/microsoft/STL/pull/514) Addition of `range_size_t` to `<ranges>`
+  * [LWG-3356](https://wg21.link/lwg3356) [#404](https://github.com/microsoft/STL/pull/404) `__cpp_lib_nothrow_convertible` should be `__cpp_lib_is_nothrow_convertible`
   * [LWG-3379](https://wg21.link/lwg3379) [#565](https://github.com/microsoft/STL/pull/565) "`safe`" in several library names is misleading
 - Added test suites (not yet running):
   * `tests/libcxx` [#394](https://github.com/microsoft/STL/pull/394)
