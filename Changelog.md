@@ -503,6 +503,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Fixed `std::filesystem::remove()` on ReFS. [#407](https://github.com/microsoft/STL/pull/407)
   * Avoided using `iter[idx]` in all algorithms, because it's problematic with some unusual but Standard-conforming iterators. [#464](https://github.com/microsoft/STL/pull/464)
   * `<system_error>` now maps `ERROR_BROKEN_PIPE` to `errc::broken_pipe`. [#406](https://github.com/microsoft/STL/pull/406)
+  * Fixed a compiler error when compiling with the Intel C++ Compiler, because it hadn't implemented C++20 conditional `explicit` in C++14/17 mode. [#424](https://github.com/microsoft/STL/pull/424)
+    + *Note:* The Intel C++ Compiler remains unsupported by MSVC.
 - Improved performance:
   * Significantly improved performance of `string + null terminated` and `null terminated + string` `operator+` overloads in `<string>`. [#467](https://github.com/microsoft/STL/pull/467)
   * Reduced memory consumption of `system_category().message()`. [#457](https://github.com/microsoft/STL/pull/457)
