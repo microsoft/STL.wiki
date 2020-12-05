@@ -494,7 +494,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [LWG-3356](https://wg21.link/lwg3356) [#404](https://github.com/microsoft/STL/pull/404) `__cpp_lib_nothrow_convertible` should be `__cpp_lib_is_nothrow_convertible`
   * [LWG-3379](https://wg21.link/lwg3379) [#565](https://github.com/microsoft/STL/pull/565) "`safe`" in several library names is misleading
 - Added test suites (not yet running):
-  * `tests/libcxx` [#394](https://github.com/microsoft/STL/pull/394)
+  * `tests/libcxx` [#394](https://github.com/microsoft/STL/pull/394) [#446](https://github.com/microsoft/STL/pull/446)
   * `tests/std` [#498](https://github.com/microsoft/STL/pull/498)
   * `tests/tr1` [#485](https://github.com/microsoft/STL/pull/485)
 - Fixed bugs:
