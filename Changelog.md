@@ -519,6 +519,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Updated the STL's required compiler to MSVC 19.25. [#430](https://github.com/microsoft/STL/pull/430)
 - Infrastructure improvements:
   * Fixed errors when building the STL with Boost 1.72. [#447](https://github.com/microsoft/STL/pull/447) [#428](https://github.com/microsoft/STL/pull/428)
+  * Improved how the CI builds boost-math. [#450](https://github.com/microsoft/STL/pull/450)
 - Updated `_MSVC_STL_UPDATE`. [#429](https://github.com/microsoft/STL/pull/429) [#486](https://github.com/microsoft/STL/pull/486)
 
 # VS 2019 16.5
