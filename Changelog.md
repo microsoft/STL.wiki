@@ -517,6 +517,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Removed compiler workarounds. [#410](https://github.com/microsoft/STL/pull/410) [#452](https://github.com/microsoft/STL/pull/452) [#453](https://github.com/microsoft/STL/pull/453) [#454](https://github.com/microsoft/STL/pull/454)
   * Added compiler workarounds. [#475](https://github.com/microsoft/STL/pull/475)
   * Updated the STL's required compiler to MSVC 19.25. [#430](https://github.com/microsoft/STL/pull/430)
+  * Enabled clang-format for slightly more code. [#458](https://github.com/microsoft/STL/pull/458)
 - Infrastructure improvements:
   * Fixed errors when building the STL with Boost 1.72. [#447](https://github.com/microsoft/STL/pull/447) [#428](https://github.com/microsoft/STL/pull/428)
   * Improved how the CI builds boost-math. [#450](https://github.com/microsoft/STL/pull/450)
