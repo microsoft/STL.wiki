@@ -451,7 +451,6 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Updated `_MSVC_STL_UPDATE`. [#637](https://github.com/microsoft/STL/pull/637) [#676](https://github.com/microsoft/STL/pull/676) [#793](https://github.com/microsoft/STL/pull/793)
 
 # VS 2019 16.6
-- Deprecated `std::rel_ops`. [#402](https://github.com/microsoft/STL/pull/402)
 - Attended [WG21 Prague Meeting](https://wg21.link/n4817).
 - Merged C++20 features:
   * [P0122R7](https://wg21.link/P0122R7) [#142](https://github.com/microsoft/STL/pull/142) [#474](https://github.com/microsoft/STL/pull/474) `<span>`
@@ -482,6 +481,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [P2091R0](https://wg21.link/P2091R0) [#565](https://github.com/microsoft/STL/pull/565) Fixing Issues With Range Access CPOs
   * [P2102R0](https://wg21.link/P2102R0) [#565](https://github.com/microsoft/STL/pull/565) Making "Implicit Expression Variations" More Explicit
 - Merged **partial** C++20 features:
+  * [P0768R1](https://wg21.link/P0768R1) Library Support For The Spaceship Comparison Operator `<=>`
+    + [#402](https://github.com/microsoft/STL/pull/402) Deprecated `std::rel_ops`.
   * [P0896R4](https://wg21.link/P0896R4) Ranges:
     + [#389](https://github.com/microsoft/STL/pull/389) some Ranges concepts, including [P1456R1](https://wg21.link/P1456R1) Move-Only Views and [P1870R1](https://wg21.link/P1870R1) `safe_range`.
     + [#432](https://github.com/microsoft/STL/pull/432) [P2091R0](https://wg21.link/P2091R0) Issues With Range Access CPOs.
