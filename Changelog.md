@@ -564,6 +564,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [LWG-3199](https://wg21.link/lwg3199) [#353](https://github.com/microsoft/STL/pull/353) `istream >> bitset<0>` fails
   * [LWG-3257](https://wg21.link/lwg3257) [#353](https://github.com/microsoft/STL/pull/353) Missing feature testing macro update from P0858
   * [LWG-3266](https://wg21.link/lwg3266) [#353](https://github.com/microsoft/STL/pull/353) `to_chars(bool)` should be deleted
+- Merged **proposed** resolutions for LWG issues (not yet accepted for the C++ Working Draft, but we've chosen to implement this speculatively):
+  * [LWG-3268](https://wg21.link/lwg3268) [#151](https://github.com/microsoft/STL/pull/151) `memory_order::memory_order_meow` broken in C++20
 - Fixed bugs:
   * Restored `swap(unique_ptr&, unique_ptr&)` which was mistakenly removed. [#170](https://github.com/microsoft/STL/pull/170)
   * When erasing an empty range in a `vector`, avoided self-move-assigning all elements. [#228](https://github.com/microsoft/STL/pull/228)
