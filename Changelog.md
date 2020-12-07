@@ -559,6 +559,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [P1902R1](https://wg21.link/P1902R1) [#353](https://github.com/microsoft/STL/pull/353) Missing Feature-Test Macros 2017-2019
   * [P1959R0](https://wg21.link/P1959R0) [#381](https://github.com/microsoft/STL/pull/381) Removing `weak_equality` And `strong_equality`
 - Merged LWG issue resolutions:
+  * [LWG-2899](https://wg21.link/lwg2899) [#193](https://github.com/microsoft/STL/pull/193) `is_(nothrow_)move_constructible` and `tuple`, `optional`, and `unique_ptr`
   * [LWG-3199](https://wg21.link/lwg3199) [#353](https://github.com/microsoft/STL/pull/353) `istream >> bitset<0>` fails
   * [LWG-3257](https://wg21.link/lwg3257) [#353](https://github.com/microsoft/STL/pull/353) Missing feature testing macro update from P0858
   * [LWG-3266](https://wg21.link/lwg3266) [#353](https://github.com/microsoft/STL/pull/353) `to_chars(bool)` should be deleted
