@@ -505,6 +505,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * `<system_error>` now maps `ERROR_BROKEN_PIPE` to `errc::broken_pipe`. [#406](https://github.com/microsoft/STL/pull/406)
   * Fixed a compiler error when compiling with the Intel C++ Compiler, because it hadn't implemented C++20 conditional `explicit` in C++14/17 mode. [#424](https://github.com/microsoft/STL/pull/424)
     + *Note:* The Intel C++ Compiler remains unsupported by MSVC.
+  * Fixed the visualizers for `atomic` and `atomic_flag`. [#315](https://github.com/microsoft/STL/issues/315)
 - Improved performance:
   * Significantly improved performance of `string + null terminated` and `null terminated + string` `operator+` overloads in `<string>`. [#467](https://github.com/microsoft/STL/pull/467)
   * Reduced memory consumption of `system_category().message()`. [#457](https://github.com/microsoft/STL/pull/457)
