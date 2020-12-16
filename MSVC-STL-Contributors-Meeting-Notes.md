@@ -5,7 +5,106 @@ We are currently working on determining the best format, frequency, and method f
 # Meeting Notes
 _The meeting notes here were subject to interpretation by the notetaker (they are not verbatim quotes, but are instead summaries of what was said) and are biased in terms of the notetaker's opinions in what was noteworthy and what could be omitted._
 
-<u>Underlined</u> names indicate the speaker; **Bolded** text indicate actionable items
+<u>Underlined</u> names indicate the speaker; **Bolded** text indicate actionable items; _Italicized_ text indicate unspoken response/reaction (e.g., _No one volunteering answers_)
+
+## Meetup #2: 12.9.2020 9:00am-10:00am PT
+### Welcome & Introductions
+* <u>Mahmoud Saleh</u>: Welcome everybody!
+   * We had our first meeting like this in April this year, we plan to have these contributors meetups quarterly or maybe twice per year.  
+   * The meetup last time was found to be very valuable – we made many changes as a result of the first contributors meetup.  (e.g., we set up a discord, we’ve found new ways to streamline the CR process, etc.).
+   * We want to continue to improve our workflow and make other changes as a result of these meetings. 
+   * Thank you for making this a productive, successful open-source environment!  
+* _Introductions of each attendee_
+* <u>Steve Wishnousky</u>: Spends time on the VCRuntime and VCStartup parts of the library, both of which will be open sourced as well in the near(ish) future!  
+   * <u>Mahmoud</u>: VCRuntime, UCRT have been desirable to open source for a while, but it’s been difficult to do so up until now.    
+   * <u>Mahmoud</u>: The UCRT provides functionality for printf, etc. ; VCRuntime provides the glue for the compiler and Libs code
+* <u>Mahmoud</u>: Starting transcription now 😊 
+### Repo Status
+* <u>Mahmoud</u>: Throughout the last year and even before the first contributor’s meetup, after open-sourcing the STL, we learned that we need to do a lot of organization to help everybody be productive and increase communication [between maintainers and contributors].  
+* <u>Mahmoud</u>: A few things to highlight since the last meeting:
+   * GitHub discussions tab
+   * STL’s status chart showing the progress being made in the repo 
+      * https://microsoft.github.io/STL 
+      * Actually, it’s 3 status charts!  
+      * In particular, highlighting the L(E)WG issues line and line for C++20 features (ever since open-sourcing the repo, you can see the C++20 features line sloping downward nicely).  
+      * <u>STL</u>: The chart shows the total age of PRs with the black line; in particular we have a few older PRs (chrono, Optimize Random) that are bringing the combined age up significantly.  
+         * The red line tracks the combined amount of time that PRs have gone without a “changes requested” from a maintainer, so that is always equal to or below the black line.   
+      * <u>STL</u>: Monthly merged PRs chart logs how many PRs are merged every month.  It’s clearly showing vacation time, ramping up before CppCon, delays during CppCon, holidays, etc.;
+         * The lines aren’t weighted for lines of code changed or anything in each PR, but just considering all PRs as equal.  
+         * A good way to get a rough view of the level of activity in the repo at any time.  
+      * <u>STL</u>: If you have any ideas for what to add to the status chart, let us know – it’s all maintained by us, so we have complete control over what info is included.  
+* <u>Mahmoud</u>: We have also started using GitHub projects to track the progress on some of these large features that have a lot of pieces involved; trying to improve organization, communication, and workflow.  
+   * E.g., P1614R2 Spaceship, chrono, formatting
+   * Any ideas, references, etc. for what you’d like to change so we can make things better (including changes to projects, adding new projects, etc.) – please let us know!  
+### C++20 Features Status
+* <u>Mahmoud</u>: C++20 features project
+   * “Available” means that no one has touched except for creating the issues and linking papers, but otherwise are open for someone to claim and start working on!  
+   * We are very close to being done!  
+* <u>Mahmoud</u>: What is the best way to move forward to finishing the remaining C++20 features?  
+   * Anything we should change?  Any ways in which we can motivate people to move forward and help us finish implementing the few remaining pieces?  
+   * <u>Michael Schellenberger Costa (miscco)</u>: I’ve been trying to go through the list and work on what I feel I can, but otherwise I think it’s going fast and we’re making progress!  
+      * There were definitely a few things where I was like “variant?  NOPE”
+   * <u>Mahmoud</u>: Has there been anyone unaware of this project?  _No answers_ Good.
+* <u>Mahmoud</u>: STL has been working on modules and header units, Casey has been working on ranges…
+* <u>Casey Carter</u>: We’re almost done with ranges!  We have lots of things in PRs right now (`join_view` from Michael, allocating algorithms, `iota_view`, etc.)  – hopefully we’ll get everything done in time for 16.9, we are getting really close!  I don’t think I could have done as much as we have without Michael’s help – it would have taken me another year!  
+* <u>Mahmoud</u>: Ranges are the biggest feature C++20, hopefully can declare victory soon!  We will be one of the first libraries shipping a full implementation of ranges.  
+* <u>Mahmoud</u>: Miya has been working on the chrono feature.   
+* <u>Miya</u>: We are well on our way with chrono, another large C++20 feature.  
+   * We’ve had a very large PR contributed by SuperWig (GH-323) adding pretty much all of the calendar types plus more, and I think it’s over 2000 lines of code being added.  That’s currently on STL’s long list of PRs to review, so it is on its way to being checked in!  
+   * We’ve also had MattStephanson’s `duration` IO PR that has already been checked in since it had no dependencies on GH-323.  
+   * Most of what is left is chrono formatting things (we have some dependencies on `std::format` for that, so I’ve been talking with Charlie to make sure we have an idea of how everything is going to fit together there) and time zone things.  We have some tentative plans to look into some Windows system headers to get the actual time zone information.  We need to do a bit more investigation there, but we are on our way.  
+   * <u>Mahmoud</u>: chrono should be wrapped up sometime early next year.  Our plan is to get C++20 done in 16.10, our goal to get it done in the first few months of 2021.  
+* <u>Mahmoud</u>: We will be the first repo to complete C++20!  
+* <u>Mahmoud</u>: Charlie is working on `std::format`
+* <u>Charlie Barto</u>: We are “adopting” libfmt’s implementation – a lot of the structure of the code is the same, but we’re not copy&paste-ing or anything like that.  I’m going line-by-line and simplifying it, making it work with our repo, etc. libfmt is large (~10,000 lines), so it’s taking a while but the hope is to get some form of output working in the 16.9 time frame.  
+   * `std::fmt`, like spaceship, is being developed in its own branch; if anyone has extensive knowledge of libfmt, we would really appreciate that knowledge as PRs come up for review!
+### C++20 Feature-Complete Plan
+* <u>Mahmoud</u>: Lots more to do, but lots of progress been made!  
+* <u>Mahmoud</u>: Are there any obstacles to your progress?  How can we improve the experience of contributing to the repo?  
+   * Anyone here contributing to LLVM as well?
+      * <u>Michael</u>: I tried, but it wasn’t the best experience – after submitting changes, there was a lot of waiting.  
+         * I believe they’re hiring another maintainer so maybe things will improve, but the bottleneck right now is just waiting for reviews.  
+      * <u>Mahmoud</u>: Yes, I’ve been hearing the same sorts of reports.  Their success is our success; C++ is a community, we don’t view them as competitors…we want C++ developers to be able to have portable code and better code that will work everywhere.  We don’t contribute much to LLVM nowadays (mainly for the same reasons you mention – it often takes a while to get changes reviewed).  For example, STL has tried to contribute his charconv implementation in the past.  However, I think in the future we will also be increasing our contribution and participation in LLVM and other repos (not a priority right now, but perhaps in the future).   
+      * <u>Michael</u>: Organization/authentication is also a challenge when working with LLVM; you need to have a Phabricator account, etc. – it is a bit arcane.  Modern workflows (like in the GitHub repo) here have been much better.  
+* <u>Curtis</u>: Is there anything in the testing process, etc. that is painful for anyone, that I could maybe focus on addressing in the near future?  
+   * _No one volunteering complaints._
+   * <u>STL</u>: We’ve made a lot of progress recently in speeding up tests hugely, bringing more testing for arm64 online, quota increases for VMs.  
+      * Now it takes ~8-10 minutes for PR build, whereas before it took closer to 1h or even several hours if there were many PR runs queued.  
+      * We’re still looking for ways to make it even faster, but I think if anything we should try to improve clarity of test failures (currently it can be difficult to debug and understand why something is failing).  Between Azure pipelines and GitHub, we want to try to make it as easy as possible to understand why something is failing
+      * We already have one TODO to actually point out in the code format validator WHERE non-ASCII characters are, not just that they exist.  
+      * Please do let us know if there are other pain points we should address!  Fresh eyes can sometimes help point out things that are confusing or unclear.  
+* <u>Mahmoud</u>: Goal is to get everything C++20 done by Feb/March-ish!  
+   * Yes, we’re all going into vacation mode along with many others so last 2 weeks of December and first week or so of January will probably be slow (apologies).  
+### vNext Plan
+* <u>Mahmoud</u>: vNext is the name that we’ve given to the next release of Visual Studio, next version of compiler, libraries, etc.
+* <u>Mahmoud</u>: There is a vNext planning page on the GitHub wiki from STL.
+* <u>STL</u>: We had worked on a vNext branch back in our Team Foundation version control days back in 2017, but a TON has changed since then.  
+   * Once we finish C++20, the plan is to focus on vNext 
+   * Working on both C++20 features and a vNext branch simultaneously doesn’t seem advisable; a clean switchover seems best for everyone.  
+   * Once we begin a vNext branch, we’ll try to port over the changes that we had already implemented (e.g., Billy multithreading overhaul, iterator debugging overhaul, removing clr:pure)
+   * On the wiki page, we are trying to collect vNext ideas – that can be done in parallel with C++20 work, we just can’t actually make the changes right now!  
+   * If you think of other things that should be included in vNext, file an issue and we can make sure it has the vNext label – that is how we accumulating a list, then we will then need to prioritize.  
+   * We are still unsure of how long we will have to work on vNext before needing to move on to work on other things, so we’ll need to work out a prioritized list as we may not be able to fit in everything we would like.  
+   * In particular, we know that we definitely want to overhaul our regex implementation, so if anyone has particular interest there, let us know!  It’s a bit of an open question right now:
+      * Should we write something new from scratch?  Take inspiration from boost’s implementation?  Try to take libc++’s implementation?
+   * Overall idea for vNext: overhaul what we can/want to do that we can’t normally because of bincompat; we will have larger (though not infinite) resources for destabilizing (bin- and source-compat-affecting) issues.  
+   * We also want to remove extensions (e.g., `<hash_map>`, `<hash_set>`).  
+   * Note: we also don’t really know what the compiler will be working on because they’ll be working within the same vNext timeframe; let us know if you want us to bring up compiler issues or you can ping them directly on Discord, GitHub, etc. 😊 
+      * We do know that they’re going to do things like refine the empty base class optimization, and other potential layout things.  
+   * <u>Michael</u>: What about the C++ standard version targeted?  Who do we have to shout 20 at?  
+      * <u>STL</u>: That would be potentially very source-breaking…it could/would be very discouraging for people to also have to jump standards version along with vNext things (as much as we would like to be able to say default is C++17 or something).  
+* <u>Mahmoud</u>: We are in the middle of our vNext planning, but we won’t be doing any C++23 or vNext work until we finish C++20 ; please, if you have any ideas or things you’d like to see in vNext, please let us know.  
+* <u>STL</u>: When we switch over into working on vNext, I think we will be still able to merge C++23 PRs (lower priority than vNext because vNext is time-boxed).  
+   * Logistically, we just can’t accept any C++23 PRs right now because we don’t have a C++23 switch – once we finish C++20, that will have its own switch and C++latest will become c++23 – the timeline should work out where this will also be the start of work on vNext
+### Questions / Issues
+* <u>Hamid Arzaghi</u>: Suggestion (not about vNext): I prefer to have some suggestion or guidance from maintainers when fixing bugs/issues; it’s easier for me to contribute on issues that have some guidance/suggestion/ideas on the issues from maintainers on where to start.  
+   * <u>STL</u>: Would have some issues tagged “help wanted” help indicate what we think are reasonable fixes or are approachable to work on?  
+   * <u>Mahmoud</u>: We also have the high priority tag, those can be good clues for things to start with.  
+* <u>Matt Stephanson</u>: Regarding chrono – parsing, clocks…I have some work on these which are dependent on #323…just letting you know.  
+   * <u>STL</u>: Maybe you could comment on the issue or track it in project somehow to avoid having other contributors duplicate your work; unfortunately, GitHub doesn’t have a good way to stack PRs on top of each other…maybe it would have been a better idea to have a feature branch for chrono in retrospect.  That way we could have things checked in more frequently with just lightweight review and then when the entire feature branch is merged in, that’s when we have really rigorous review.  
+      * We typically only make feature branches for really large features that require multiple PRs to be completed (though this didn’t apply for ranges – there we really did want everything to be checked into master).   
+   * <u>Charlie</u>: having the feature branch allows us to have a lower bar for reviews before things get merged into the feature branch; can be nice to unblock you when you’re working on one of these multi-part features.  
+* <u>Mahmoud</u>: That’s all we have time for – thanks to everyone who participated in the meetup today, it has been a great discussion!  We’ll be posting some meeting notes, and we will have more of these meetings in the future, maybe every 1-2 quarters.   
 
 ## Meetup #1: 7.22.2020 9:00am-10:00am PT
 ### Introductions:
