@@ -13,6 +13,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 # Expected in VS 2019 16.10 Preview 1
 - Merged LWG issue resolutions:
   * [LWG-3449](https://wg21.link/lwg3449) [#1457](https://github.com/microsoft/STL/pull/1457) `take_view` and `take_while_view`'s *`sentinel`*`<false>` not comparable with their const iterator
+- Fixed bugs:
+  * Fixed regex character class behavior with `regex::icase`. [#1503](https://github.com/microsoft/STL/pull/1503)
 - Code cleanups:
   * Removed compiler bug workarounds. [#1521](https://github.com/microsoft/STL/pull/1521)
   * Improved formatting with clang-format 11. [#1521](https://github.com/microsoft/STL/pull/1521)
