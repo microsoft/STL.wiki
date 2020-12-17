@@ -19,6 +19,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + Updated build compiler to VS 2019 16.9 Preview 2.
     + Updated Clang to 11.0.0 (now required).
     + Updated vcpkg for Boost 1.74.0 (now required).
+  * Accelerated the CI with partial clones, shallow clones, and sparse checkouts. [#1513](https://github.com/microsoft/STL/pull/1513)
 
 # Expected in VS 2019 16.9 Preview 3
 - Merged C++20 features:
