@@ -16,7 +16,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Fixed bugs:
   * Fixed regex character class behavior with `regex::icase`. [#1503](https://github.com/microsoft/STL/pull/1503)
 - Improved test coverage:
-  * Added test coverage for CUDA 10.1 Update 2. [#1519](https://github.com/microsoft/STL/pull/1519)
+  * Added test coverage for CUDA 10.1 Update 2. [#1519](https://github.com/microsoft/STL/pull/1519) [#1539](https://github.com/microsoft/STL/pull/1539)
   * Accelerated the test for [P1502R1](https://wg21.link/P1502R1) Standard Library Header Units by building the header units in parallel, using `/MP`. [#1529](https://github.com/microsoft/STL/pull/1529)
 - Code cleanups:
   * Removed compiler bug workarounds. [#1521](https://github.com/microsoft/STL/pull/1521)
