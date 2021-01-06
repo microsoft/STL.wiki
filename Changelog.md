@@ -21,6 +21,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Code cleanups:
   * Removed compiler bug workarounds. [#1521](https://github.com/microsoft/STL/pull/1521)
   * Improved formatting with clang-format 11. [#1521](https://github.com/microsoft/STL/pull/1521)
+  * CUDA 10.1 Update 2 is now required, allowing the STL to unconditionally use `if constexpr` for compiler throughput and code clarity. [#1544](https://github.com/microsoft/STL/pull/1544)
 - Infrastructure improvements:
   * Updated dependencies. [#1521](https://github.com/microsoft/STL/pull/1521)
     + Updated build compiler to VS 2019 16.9 Preview 2.
