@@ -18,6 +18,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [LWG-3449](https://wg21.link/lwg3449) [#1457](https://github.com/microsoft/STL/pull/1457) `take_view` and `take_while_view`'s *`sentinel`*`<false>` not comparable with their const iterator
 - Fixed bugs:
   * Fixed regex character class behavior with `regex::icase`. [#1503](https://github.com/microsoft/STL/pull/1503)
+  * Fixed compiler errors when calling `std::equal()` with user-defined contiguous iterators. [#1527](https://github.com/microsoft/STL/pull/1527)
 - Improved test coverage:
   * Added test coverage for CUDA 10.1 Update 2. [#1519](https://github.com/microsoft/STL/pull/1519) [#1539](https://github.com/microsoft/STL/pull/1539)
   * Accelerated the test for [P1502R1](https://wg21.link/P1502R1) Standard Library Header Units by building the header units in parallel, using `/MP`. [#1529](https://github.com/microsoft/STL/pull/1529)
