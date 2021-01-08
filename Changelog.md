@@ -11,6 +11,9 @@
 C++20 features generally require the [`/std:c++latest` compiler option](https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=vs-2019).
 
 # Expected in VS 2019 16.10 Preview 1
+- Merged C++20 features:
+  * [P0784R7](https://wg21.link/P0784R7) [#1369](https://github.com/microsoft/STL/pull/1369) Library Support For More `constexpr` Containers
+    + Initially supported for Clang only; will be supported for MSVC in the near future.
 - Merged LWG issue resolutions:
   * [LWG-3449](https://wg21.link/lwg3449) [#1457](https://github.com/microsoft/STL/pull/1457) `take_view` and `take_while_view`'s *`sentinel`*`<false>` not comparable with their const iterator
 - Fixed bugs:
