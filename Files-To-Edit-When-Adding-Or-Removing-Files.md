@@ -20,6 +20,10 @@ Adds, renames, and deletes are handled identically, except that the IDE's list o
 
   When adding *public headers*, so that customers who are using this header as a way to test all the standard library headers are actually testing all the standard library headers.
 
+* **stl/inc/header-units.json**
+
+  (After [#1545](https://github.com/microsoft/STL/pull/1545) is merged.) When adding *headers*, so that the compiler's `/translateInclude` will automatically translate from `#include <meow>` to `import <meow>;`. (Both public headers and private headers should be listed here.)
+
 * **tests/std/tests/include_each_header_alone_matrix.lst**
 
   When adding *public headers*, this test makes sure each header can be included by itself and that we don't have any accidental internal dependencies.
