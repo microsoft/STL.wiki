@@ -27,6 +27,7 @@ More Work
 * `<variant>` changes:
   - Store `index() + 1` instead of `index()` to so the range of possible stored values is contiguous for minor codegen improvements.
   - The hash value of a variant should depend on its `index()` as well as the stored value so `variant<int, int>{in_place_index<0>, 42}` and `variant<int, int>{in_place_index<1>, 42}` don't collide.
+* P0408R7 Efficient Access To basic_stringbuf's Buffer can be significantly simplified
 
 Compiler Work
 ===
