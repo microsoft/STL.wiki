@@ -19,6 +19,7 @@ Major Overhauls
 More Work
 ===
 * [vNext Issues](https://github.com/microsoft/STL/issues?q=is%3Aopen+is%3Aissue+label%3AvNext)
+  - [#938](https://github.com/microsoft/STL/issues/938) P0408R7 Efficient Access To basic_stringbuf's Buffer can be significantly simplified
 * `TRANSITION, ABI` comments
 * Consolidate satellite DLL and import LIB code back into the main DLL
 * Drop Vista support; Win7 must be the minimum platform
@@ -27,7 +28,6 @@ More Work
 * `<variant>` changes:
   - Store `index() + 1` instead of `index()` to so the range of possible stored values is contiguous for minor codegen improvements.
   - The hash value of a variant should depend on its `index()` as well as the stored value so `variant<int, int>{in_place_index<0>, 42}` and `variant<int, int>{in_place_index<1>, 42}` don't collide.
-* P0408R7 Efficient Access To basic_stringbuf's Buffer can be significantly simplified
 
 Compiler Work
 ===
