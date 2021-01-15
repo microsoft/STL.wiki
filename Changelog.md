@@ -22,6 +22,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Fixed `boolalpha` extraction to be case-sensitive again. [#1543](https://github.com/microsoft/STL/pull/1543) (This was a regression in VS 2019 16.8 caused by [#1168](https://github.com/microsoft/STL/pull/1168).)
 - Improved performance:
   * `countr_zero()` and `countr_one()` in `<bit>` are now faster for `uint8_t` and `uint16_t`. [#1540](https://github.com/microsoft/STL/pull/1540)
+- Enhanced behavior:
+  * Added `header-units.json`, a file that will tell the compiler which headers are eligible to be automatically treated as header units at the user's request. (That is, there will be a compiler option allowing `#include <vector>` to be treated as `import <vector>;` without changing the source code.) [#1545](https://github.com/microsoft/STL/pull/1545)
 - Improved test coverage:
   * Added test coverage for CUDA 10.1 Update 2. [#1519](https://github.com/microsoft/STL/pull/1519) [#1539](https://github.com/microsoft/STL/pull/1539)
   * Accelerated the test for [P1502R1](https://wg21.link/P1502R1) Standard Library Header Units by building the header units in parallel, using `/MP`. [#1529](https://github.com/microsoft/STL/pull/1529)
