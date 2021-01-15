@@ -20,6 +20,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Fixed regex character class behavior with `regex::icase`. [#1503](https://github.com/microsoft/STL/pull/1503)
   * Fixed compiler errors when calling `std::equal()` with user-defined contiguous iterators. [#1527](https://github.com/microsoft/STL/pull/1527)
   * Fixed `boolalpha` extraction to be case-sensitive again. [#1543](https://github.com/microsoft/STL/pull/1543) (This was a regression in VS 2019 16.8 caused by [#1168](https://github.com/microsoft/STL/pull/1168).)
+  * Fixed a compiler error when calling `std::fill()` with `volatile byte*`. [#1557](https://github.com/microsoft/STL/pull/1557)
 - Improved performance:
   * `countr_zero()` and `countr_one()` in `<bit>` are now faster for `uint8_t` and `uint16_t`. [#1540](https://github.com/microsoft/STL/pull/1540)
 - Enhanced behavior:
