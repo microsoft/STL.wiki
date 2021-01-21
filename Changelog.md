@@ -1,7 +1,7 @@
 # Table of Contents
 * [Expected in VS 2019 16.10 Preview 1](#expected-in-vs-2019-1610-preview-1)
-* [Expected in VS 2019 16.9 Preview 3](#expected-in-vs-2019-169-preview-3)
-* [VS 2019 16.9 Preview 2](#vs-2019-169-preview-2) - current preview version, see the [VS 2019 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes-preview)
+* [VS 2019 16.9 Preview 3](#vs-2019-169-preview-3) - current preview version, see the [VS 2019 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes-preview)
+* [VS 2019 16.9 Preview 2](#vs-2019-169-preview-2)
 * [VS 2019 16.9 Preview 1](#vs-2019-169-preview-1)
 * [VS 2019 16.8](#vs-2019-168) - current production version, see the [VS 2019 Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes)
 * [VS 2019 16.7](#vs-2019-167)
@@ -42,7 +42,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Accelerated the CI with partial clones, shallow clones, and sparse checkouts. [#1513](https://github.com/microsoft/STL/pull/1513)
 - Updated `_MSVC_STL_UPDATE`. [#1535](https://github.com/microsoft/STL/pull/1535) [#1552](https://github.com/microsoft/STL/pull/1552)
 
-# Expected in VS 2019 16.9 Preview 3
+# VS 2019 16.9 Preview 3
 - Merged C++20 features:
   * [P1771R1](https://wg21.link/P1771R1) [#1495](https://github.com/microsoft/STL/pull/1495) [#1514](https://github.com/microsoft/STL/pull/1514) `[[nodiscard]]` For Constructors
 - Merged LWG issue resolutions:
