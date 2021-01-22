@@ -36,10 +36,13 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Improved formatting with clang-format 11. [#1521](https://github.com/microsoft/STL/pull/1521)
   * CUDA 10.1 Update 2 is now required, allowing the STL to unconditionally use `if constexpr` for compiler throughput and code clarity. [#1544](https://github.com/microsoft/STL/pull/1544)
 - Infrastructure improvements:
-  * Updated dependencies. [#1521](https://github.com/microsoft/STL/pull/1521)
-    + Updated build compiler to VS 2019 16.9 Preview 2.
+  * Updated dependencies. [#1521](https://github.com/microsoft/STL/pull/1521) [#1577](https://github.com/microsoft/STL/pull/1577)
+    + Updated build compiler to VS 2019 16.9 Preview 3.
     + Updated Clang to 11.0.0 (now required).
     + Updated vcpkg for Boost 1.74.0 (now required).
+    + Updated CMake to 3.19 (now required).
+    + Updated Ninja to 1.10.2.
+    + Updated Python to 3.9.1.
   * Accelerated the CI with partial clones, shallow clones, and sparse checkouts. [#1513](https://github.com/microsoft/STL/pull/1513)
 - Updated `_MSVC_STL_UPDATE`. [#1535](https://github.com/microsoft/STL/pull/1535) [#1552](https://github.com/microsoft/STL/pull/1552)
 
