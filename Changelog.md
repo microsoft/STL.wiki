@@ -17,6 +17,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + Initially supported for Clang only; will be supported for MSVC in the near future.
 - Merged LWG issue resolutions:
   * [LWG-3449](https://wg21.link/lwg3449) [#1457](https://github.com/microsoft/STL/pull/1457) `take_view` and `take_while_view`'s *`sentinel`*`<false>` not comparable with their const iterator
+  * [LWG-3466](https://wg21.link/lwg3466) [#1572](https://github.com/microsoft/STL/pull/1572) Specify the requirements for `promise`/`future`/`shared_future` consistently
 - Fixed bugs:
   * Fixed regex character class behavior with `regex::icase`. [#1503](https://github.com/microsoft/STL/pull/1503)
   * Fixed compiler errors when calling `std::equal()` with user-defined contiguous iterators. [#1527](https://github.com/microsoft/STL/pull/1527)
