@@ -30,6 +30,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * `atomic` locks on x86/x64 now use the `_mm_pause` intrinsic with increasing back-off. [#1146](https://github.com/microsoft/STL/pull/1146)
 - Enhanced behavior:
   * Added `header-units.json`, a file that will tell the compiler which headers are eligible to be automatically treated as header units at the user's request. (That is, there will be a compiler option allowing `#include <vector>` to be treated as `import <vector>;` without changing the source code.) [#1545](https://github.com/microsoft/STL/pull/1545)
+  * Added `[[nodiscard]]` to several member functions in `<hash_map>` and `<hash_set>`, even though these non-Standard headers are deprecated and will be removed soon. [#1574](https://github.com/microsoft/STL/pull/1574)
 - Improved test coverage:
   * Added test coverage for CUDA 10.1 Update 2. [#1519](https://github.com/microsoft/STL/pull/1519) [#1539](https://github.com/microsoft/STL/pull/1539)
   * Accelerated the test for [P1502R1](https://wg21.link/P1502R1) Standard Library Header Units by building the header units in parallel, using `/MP`. [#1529](https://github.com/microsoft/STL/pull/1529)
