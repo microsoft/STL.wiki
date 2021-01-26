@@ -16,6 +16,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [P0784R7](https://wg21.link/P0784R7) [#1369](https://github.com/microsoft/STL/pull/1369) Library Support For More `constexpr` Containers
     + Initially supported for Clang only; will be supported for MSVC in the near future.
 - Merged LWG issue resolutions:
+  * [LWG-3171](https://wg21.link/lwg3171) [#1573](https://github.com/microsoft/STL/pull/1573) LWG-2989 breaks `directory_entry` stream insertion
   * [LWG-3449](https://wg21.link/lwg3449) [#1457](https://github.com/microsoft/STL/pull/1457) `take_view` and `take_while_view`'s *`sentinel`*`<false>` not comparable with their const iterator
   * [LWG-3466](https://wg21.link/lwg3466) [#1572](https://github.com/microsoft/STL/pull/1572) Specify the requirements for `promise`/`future`/`shared_future` consistently
 - Fixed bugs:
