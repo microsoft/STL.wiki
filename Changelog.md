@@ -28,6 +28,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Fixed `boolalpha` extraction to be case-sensitive again. [#1543](https://github.com/microsoft/STL/pull/1543) [#1570](https://github.com/microsoft/STL/pull/1570) (This was a regression in VS 2019 16.8 caused by [#1168](https://github.com/microsoft/STL/pull/1168).)
   * Fixed a compiler error when calling `std::fill()` with `volatile byte*`. [#1557](https://github.com/microsoft/STL/pull/1557)
   * Fixed `ranges::unique` to correctly handle inputs that are already unique. [#1561](https://github.com/microsoft/STL/pull/1561)
+  * Fixed compiler errors, specific to Clang targeting ARM64, in `<atomic>` and `<bit>`, related to compiler intrinsics. [#1505](https://github.com/microsoft/STL/pull/1505)
 - Improved performance:
   * `countr_zero()` and `countr_one()` in `<bit>` are now faster for `uint8_t` and `uint16_t`. [#1540](https://github.com/microsoft/STL/pull/1540)
   * `atomic` locks on x86/x64 now use the `_mm_pause` intrinsic with increasing back-off. [#1146](https://github.com/microsoft/STL/pull/1146)
@@ -37,6 +38,9 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Improved test coverage:
   * Added test coverage for CUDA 10.1 Update 2. [#1519](https://github.com/microsoft/STL/pull/1519) [#1539](https://github.com/microsoft/STL/pull/1539)
   * Accelerated the test for [P1502R1](https://wg21.link/P1502R1) Standard Library Header Units by building the header units in parallel, using `/MP`. [#1529](https://github.com/microsoft/STL/pull/1529)
+  * The test harness now builds all tests for ARM and ARM64. [#1505](https://github.com/microsoft/STL/pull/1505)
+    + This is build-only; the goal of running tests on ARM and ARM64 is tracked by [#820](https://github.com/microsoft/STL/issues/820).
+    + Clang is supported for ARM64 only, not ARM.
 - Code cleanups:
   * Removed compiler bug workarounds. [#1521](https://github.com/microsoft/STL/pull/1521)
   * Improved formatting with clang-format 11. [#1521](https://github.com/microsoft/STL/pull/1521)
