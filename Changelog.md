@@ -15,6 +15,9 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [P0408R7](https://wg21.link/P0408R7) [#919](https://github.com/microsoft/STL/pull/919) Efficient Access To `basic_stringbuf`'s Buffer
   * [P0784R7](https://wg21.link/P0784R7) [#1369](https://github.com/microsoft/STL/pull/1369) Library Support For More `constexpr` Containers
     + Initially supported for Clang only; will be supported for MSVC in the near future.
+- Merged **partial** C++20 features:
+  * [P0896R4](https://wg21.link/P0896R4) Ranges:
+    + [#1383](https://github.com/microsoft/STL/pull/1383) algorithms `inplace_merge`, `stable_partition`, `stable_sort`
 - Merged LWG issue resolutions:
   * [LWG-3171](https://wg21.link/lwg3171) [#1573](https://github.com/microsoft/STL/pull/1573) LWG-2989 breaks `directory_entry` stream insertion
   * [LWG-3449](https://wg21.link/lwg3449) [#1457](https://github.com/microsoft/STL/pull/1457) `take_view` and `take_while_view`'s *`sentinel`*`<false>` not comparable with their const iterator
