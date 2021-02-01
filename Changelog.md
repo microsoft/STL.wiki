@@ -18,6 +18,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [P0784R7](https://wg21.link/P0784R7) [#1369](https://github.com/microsoft/STL/pull/1369) Library Support For More `constexpr` Containers
     + Initially supported for Clang only; will be supported for MSVC in the near future.
 - Merged **partial** C++20 features:
+  * [P0355R7](https://wg21.link/P0355R7) `<chrono>` Calendars And Time Zones:
+    + [#323](https://github.com/microsoft/STL/pull/323) implemented most of this feature. New clocks, time zones, formatting, and parsing are not yet implemented.
   * [P0896R4](https://wg21.link/P0896R4) Ranges:
     + [#1383](https://github.com/microsoft/STL/pull/1383) algorithms `inplace_merge`, `stable_partition`, `stable_sort`
 - Merged LWG issue resolutions:
