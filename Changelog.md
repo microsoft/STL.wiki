@@ -33,6 +33,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Fixed a compiler error when calling `std::fill()` with `volatile byte*`. [#1557](https://github.com/microsoft/STL/pull/1557)
   * Fixed `ranges::unique` to correctly handle inputs that are already unique. [#1561](https://github.com/microsoft/STL/pull/1561)
   * Fixed compiler errors, specific to Clang targeting ARM64, in `<atomic>` and `<bit>`, related to compiler intrinsics. [#1505](https://github.com/microsoft/STL/pull/1505)
+  * Fixed C++20 mode to remove old `std::allocator` members that were deprecated in C++17. (As usual, fine-grained and coarse-grained escape hatches are available for this removal.) [#1585](https://github.com/microsoft/STL/pull/1585)
 - Improved performance:
   * `countr_zero()` and `countr_one()` in `<bit>` are now faster for `uint8_t` and `uint16_t`. [#1540](https://github.com/microsoft/STL/pull/1540)
   * `atomic` locks on x86/x64 now use the `_mm_pause` intrinsic with increasing back-off. [#1146](https://github.com/microsoft/STL/pull/1146)
