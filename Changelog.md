@@ -46,6 +46,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * The test harness now builds all tests for ARM and ARM64. [#1505](https://github.com/microsoft/STL/pull/1505)
     + This is build-only; the goal of running tests on ARM and ARM64 is tracked by [#820](https://github.com/microsoft/STL/issues/820).
     + Clang is supported for ARM64 only, not ARM.
+  * Updated the `libcxx` test suite. [#1594](https://github.com/microsoft/STL/pull/1594)
 - Code cleanups:
   * Removed compiler bug workarounds. [#1521](https://github.com/microsoft/STL/pull/1521)
   * Improved formatting with clang-format 11. [#1521](https://github.com/microsoft/STL/pull/1521)
