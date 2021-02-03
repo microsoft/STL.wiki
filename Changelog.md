@@ -15,8 +15,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [P0408R7](https://wg21.link/P0408R7) [#919](https://github.com/microsoft/STL/pull/919) Efficient Access To `basic_stringbuf`'s Buffer
   * [P0466R5](https://wg21.link/P0466R5) [#1575](https://github.com/microsoft/STL/pull/1575) Layout-Compatibility And Pointer-Interconvertibility Traits
     + Initially supported for MSVC only; will be supported for Clang after [LLVM-48860](https://bugs.llvm.org/show_bug.cgi?id=48860) is resolved.
-  * [P0784R7](https://wg21.link/P0784R7) [#1369](https://github.com/microsoft/STL/pull/1369) Library Support For More `constexpr` Containers
-    + Initially supported for Clang only; will be supported for MSVC in the near future.
+  * [P0784R7](https://wg21.link/P0784R7) [#1369](https://github.com/microsoft/STL/pull/1369) [#1546](https://github.com/microsoft/STL/pull/1546) Library Support For More `constexpr` Containers
 - Merged **partial** C++20 features:
   * [P0355R7](https://wg21.link/P0355R7) `<chrono>` Calendars And Time Zones:
     + [#323](https://github.com/microsoft/STL/pull/323) implemented most of this feature. New clocks, time zones, formatting, and parsing are not yet implemented.
