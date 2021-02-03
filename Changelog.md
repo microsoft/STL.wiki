@@ -59,7 +59,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + Updated CMake to 3.19 (now required).
     + Updated Ninja to 1.10.2.
     + Updated Python to 3.9.1.
-  * Accelerated the CI with partial clones, shallow clones, and sparse checkouts. [#1513](https://github.com/microsoft/STL/pull/1513)
+  * Accelerated the CI with partial clones, shallow clones, and sparse checkouts. [#1513](https://github.com/microsoft/STL/pull/1513) [#1605](https://github.com/microsoft/STL/pull/1605)
 - Updated `_MSVC_STL_UPDATE`. [#1535](https://github.com/microsoft/STL/pull/1535) [#1552](https://github.com/microsoft/STL/pull/1552)
 
 # VS 2019 16.9 Preview 3
