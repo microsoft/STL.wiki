@@ -102,7 +102,7 @@ _The meeting notes here were subject to interpretation by the notetaker (they ar
    * <u>Mahmoud</u>: We also have the high priority tag, those can be good clues for things to start with.  
 * <u>Matt Stephanson</u>: Regarding chrono – parsing, clocks…I have some work on these which are dependent on #323…just letting you know.  
    * <u>STL</u>: Maybe you could comment on the issue or track it in project somehow to avoid having other contributors duplicate your work; unfortunately, GitHub doesn’t have a good way to stack PRs on top of each other…maybe it would have been a better idea to have a feature branch for chrono in retrospect.  That way we could have things checked in more frequently with just lightweight review and then when the entire feature branch is merged in, that’s when we have really rigorous review.  
-      * We typically only make feature branches for really large features that require multiple PRs to be completed (though this didn’t apply for ranges – there we really did want everything to be checked into master).   
+      * We typically only make feature branches for really large features that require multiple PRs to be completed (though this didn’t apply for ranges – there we really did want everything to be checked into main).   
    * <u>Charlie</u>: having the feature branch allows us to have a lower bar for reviews before things get merged into the feature branch; can be nice to unblock you when you’re working on one of these multi-part features.  
 * <u>Mahmoud</u>: That’s all we have time for – thanks to everyone who participated in the meetup today, it has been a great discussion!  We’ll be posting some meeting notes, and we will have more of these meetings in the future, maybe every 1-2 quarters.   
 
