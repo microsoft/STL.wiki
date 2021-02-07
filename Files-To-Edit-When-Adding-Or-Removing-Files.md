@@ -22,7 +22,7 @@ Adds, renames, and deletes are handled identically, except that the IDE's list o
 
 * **stl/inc/header-units.json**
 
-  (After [#1545](https://github.com/microsoft/STL/pull/1545) is merged.) When adding *headers*, so that the compiler's `/translateInclude` will automatically translate from `#include <meow>` to `import <meow>;`. (Both public headers and private headers should be listed here.)
+  When adding *headers*, so that the compiler's `/translateInclude` will automatically translate from `#include <meow>` to `import <meow>;`. (Both public headers and private headers should be listed here.)
 
 * **tests/std/tests/include_each_header_alone_matrix.lst**
 
