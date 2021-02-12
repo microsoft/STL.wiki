@@ -17,6 +17,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Fixed an inaccurate approximation in `binomial_distribution`. [#1531](https://github.com/microsoft/STL/pull/1531)
   * Fixed incorrect `min`/`max` values for several `<random>` distributions. [#1601](https://github.com/microsoft/STL/pull/1601)
   * Fixed incorrect behavior in `gamma_distribution::param_type::operator==`. [#1601](https://github.com/microsoft/STL/pull/1601)
+- Improved test coverage:
+  * Added more test coverage for the `default_initializable` concept. [#1604](https://github.com/microsoft/STL/pull/1604)
 - Infrastructure improvements:
   * Updated dependencies. [#1636](https://github.com/microsoft/STL/pull/1636)
     + Updated build compiler to VS 2019 16.9 Preview 4.
