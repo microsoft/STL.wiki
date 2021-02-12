@@ -13,6 +13,8 @@
 C++20 features generally require the [`/std:c++latest` compiler option](https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=vs-2019).
 
 # Expected in VS 2019 16.10 Preview 2
+- Fixed bugs:
+  * Fixed an inaccurate approximation in `binomial_distribution`. [#1531](https://github.com/microsoft/STL/pull/1531)
 - Infrastructure improvements:
   * Updated dependencies. [#1636](https://github.com/microsoft/STL/pull/1636)
     + Updated build compiler to VS 2019 16.9 Preview 4.
