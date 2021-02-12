@@ -19,6 +19,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Fixed incorrect behavior in `gamma_distribution::param_type::operator==`. [#1601](https://github.com/microsoft/STL/pull/1601)
 - Improved performance:
   * Slightly optimized `<charconv>`'s integer `to_chars()` for the bases 3, 5, 6, 7, and 9. [#1622](https://github.com/microsoft/STL/pull/1622)
+  * Significantly optimized `<chrono>`'s conversions between `year_month_day` and `sys_days`. [#1634](https://github.com/microsoft/STL/pull/1634)
 - Improved test coverage:
   * Added more test coverage for the `default_initializable` concept. [#1604](https://github.com/microsoft/STL/pull/1604)
 - Infrastructure improvements:
