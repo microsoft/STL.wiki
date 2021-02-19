@@ -17,6 +17,9 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [P0608R3](https://wg21.link/P0608R3) [#1629](https://github.com/microsoft/STL/pull/1629) Improving `variant`'s Converting Constructor/Assignment
   * [P1004R2](https://wg21.link/P1004R2) [#1407](https://github.com/microsoft/STL/pull/1407) `constexpr` `std::vector`
     + Initially supported for MSVC only; will be supported for Clang after [LLVM-48606](https://bugs.llvm.org/show_bug.cgi?id=48606) is resolved.
+- Merged **partial** C++20 features:
+  * [P1614R2](https://wg21.link/P1614R2) Adding Spaceship `<=>` To The Library:
+    + [#1602](https://github.com/microsoft/STL/pull/1602) `duration` and `time_point`
 - Fixed bugs:
   * Fixed an inaccurate approximation in `binomial_distribution`. [#1531](https://github.com/microsoft/STL/pull/1531)
   * Fixed incorrect `min`/`max` values for several `<random>` distributions. [#1601](https://github.com/microsoft/STL/pull/1601)
