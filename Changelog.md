@@ -14,6 +14,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 
 # Expected in VS 2019 16.10 Preview 2
 - Merged C++20 features:
+  * [P0053R7](https://wg21.link/P0053R7) [#1564](https://github.com/microsoft/STL/pull/1564) `<syncstream>`
+    + [P0753R2](https://wg21.link/P0753R2) `osyncstream` Manipulators
   * [P0608R3](https://wg21.link/P0608R3) [#1629](https://github.com/microsoft/STL/pull/1629) Improving `variant`'s Converting Constructor/Assignment
   * [P1004R2](https://wg21.link/P1004R2) [#1407](https://github.com/microsoft/STL/pull/1407) `constexpr` `std::vector`
     + Initially supported for MSVC only; will be supported for Clang after [LLVM-48606](https://bugs.llvm.org/show_bug.cgi?id=48606) is resolved.
