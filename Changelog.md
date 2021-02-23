@@ -1,7 +1,8 @@
 # Table of Contents
 * [Expected in VS 2019 16.10 Preview 2](#expected-in-vs-2019-1610-preview-2)
 * [Expected in VS 2019 16.10 Preview 1](#expected-in-vs-2019-1610-preview-1)
-* [VS 2019 16.9 Preview 4](#vs-2019-169-preview-4) - current preview version, see the [VS 2019 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes-preview)
+* [VS 2019 16.9 Preview 5](#vs-2019-169-preview-5) - current preview version, see the [VS 2019 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes-preview)
+* [VS 2019 16.9 Preview 4](#vs-2019-169-preview-4)
 * [VS 2019 16.9 Preview 3](#vs-2019-169-preview-3)
 * [VS 2019 16.9 Preview 2](#vs-2019-169-preview-2)
 * [VS 2019 16.9 Preview 1](#vs-2019-169-preview-1)
@@ -89,6 +90,9 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + Updated Python to 3.9.1.
   * Accelerated the CI with partial clones, shallow clones, and sparse checkouts. [#1513](https://github.com/microsoft/STL/pull/1513) [#1605](https://github.com/microsoft/STL/pull/1605)
 - Updated `_MSVC_STL_UPDATE`. [#1535](https://github.com/microsoft/STL/pull/1535) [#1552](https://github.com/microsoft/STL/pull/1552)
+
+# VS 2019 16.9 Preview 5
+- No changes.
 
 # VS 2019 16.9 Preview 4
 - No changes.
