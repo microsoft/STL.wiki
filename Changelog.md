@@ -22,9 +22,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + Initially supported for MSVC only; will be supported for Clang after [LLVM-48606](https://bugs.llvm.org/show_bug.cgi?id=48606) is resolved.
   * [P1502R1](https://wg21.link/P1502R1) [#1567](https://github.com/microsoft/STL/pull/1567) Standard Library Header Units
     + Initially supported for MSVC only; will be supported for Clang after it implements C++20 modules (see [Clang's C++20 status](https://clang.llvm.org/cxx_status.html#cxx20)).
-- Merged **partial** C++20 features:
-  * [P1614R2](https://wg21.link/P1614R2) Adding Spaceship `<=>` To The Library:
-    + [#1602](https://github.com/microsoft/STL/pull/1602) `duration` and `time_point`
+  * [P1614R2](https://wg21.link/P1614R2) [#1602](https://github.com/microsoft/STL/pull/1602) [#1678](https://github.com/microsoft/STL/pull/1678) Adding Spaceship `<=>` To The Library
 - Fixed bugs:
   * Fixed an inaccurate approximation in `binomial_distribution`. [#1531](https://github.com/microsoft/STL/pull/1531)
   * Fixed incorrect `min`/`max` values for several `<random>` distributions. [#1601](https://github.com/microsoft/STL/pull/1601)
