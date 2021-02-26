@@ -35,6 +35,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Fixed a regression in VS 2019 16.6 caused by [#423](https://github.com/microsoft/STL/pull/423), where `__declspec(dllexport)`ing a class derived from `unordered_map` or `unordered_set` would fail to compile with a `static_assert`. [#1639](https://github.com/microsoft/STL/pull/1639)
   * Fixed compiler errors in `ranges::uninitialized_copy`, `ranges::uninitialized_copy_n`, `ranges::uninitialized_move`, and `ranges::uninitialized_move_n` when attempting to use `memcpy` for efficiency. [#1548](https://github.com/microsoft/STL/pull/1548)
   * Fixed `year_month_day_last::day()` to return a valid-but-unspecified value for `!ok()` dates, as required by the Standard. [#1663](https://github.com/microsoft/STL/pull/1663)
+  * Fixed a regression in VS 2019 16.7 caused by [#309](https://github.com/microsoft/STL/pull/309), where `<memory>` would fail to compile with `/std:c++latest` [`/Zc:alignedNew-`](https://docs.microsoft.com/en-us/cpp/build/reference/zc-alignednew?view=msvc-160). [#1689](https://github.com/microsoft/STL/pull/1689)
 - Improved performance:
   * Slightly optimized `<charconv>`'s integer `to_chars()` for the bases 3, 5, 6, 7, and 9. [#1622](https://github.com/microsoft/STL/pull/1622)
   * Significantly optimized `<chrono>`'s conversions between `year_month_day` and `sys_days`. [#1634](https://github.com/microsoft/STL/pull/1634) [#1646](https://github.com/microsoft/STL/pull/1646)
