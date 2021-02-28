@@ -18,7 +18,7 @@ Adds, renames, and deletes are handled identically, except that the IDE's list o
 
 * **stl/inc/__msvc_all_public_headers.hpp**
 
-  When adding *public headers*, so that customers who are using this header as a way to test all the standard library headers are actually testing all the standard library headers.
+  When adding *public headers*, so that customers who are using this header as a way to test all the standard library headers are actually testing all the standard library headers. Note that this has separate sections for [core and non-core headers](https://github.com/microsoft/STL/wiki/The-Difference-Between-Core-And-Non-Core-Headers).
 
 * **stl/inc/header-units.json**
 
@@ -38,7 +38,7 @@ Adds, renames, and deletes are handled identically, except that the IDE's list o
 
 Ask an STL maintainer to do this for you if you change the set of files in a pull request.
 
-When editing any installers related files, we need to remember to notify the **vctowner** alias. The folks on that alias are responsible for editing the mechanism by which Visual Studio is built with new bits.
+* When editing any installer-related files, notify the **vctowner** alias; they're responsible for editing the mechanism by which Visual Studio is built with new bits.
 
 * **src/vctools/crt/lkgsync/updatelkgmanifest.cmd**
 
