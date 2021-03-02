@@ -59,6 +59,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Added more test coverage for the `default_initializable` concept. [#1604](https://github.com/microsoft/STL/pull/1604)
 - Code cleanups:
   * Updated `<charconv>`'s product/test code to be more compatible with libc++. [#1670](https://github.com/microsoft/STL/pull/1670)
+  * Rearranged `[[nodiscard]]` attributes to appear before `__declspec` specifications for functions (otherwise, `[[nodiscard]]` is ignored). [#1703](https://github.com/microsoft/STL/pull/1703)
 - Infrastructure improvements:
   * Updated dependencies. [#1636](https://github.com/microsoft/STL/pull/1636)
     + Updated build compiler to VS 2019 16.9 Preview 4.
