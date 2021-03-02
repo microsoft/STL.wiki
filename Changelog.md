@@ -65,7 +65,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + Updated build compiler to VS 2019 16.9 Preview 4.
   * Fixed reliability issues in the `parallelize` tool, which is used to run `clang-format` on all files in the codebase. [#1632](https://github.com/microsoft/STL/pull/1632)
   * Skipped a flaky test in the legacy `tr1` test suite. [#1697](https://github.com/microsoft/STL/pull/1697)
-- Updated `_MSVC_STL_UPDATE`. [#1626](https://github.com/microsoft/STL/pull/1626)
+- Updated `_MSVC_STL_UPDATE`. [#1626](https://github.com/microsoft/STL/pull/1626) [#1708](https://github.com/microsoft/STL/pull/1708)
 
 # Expected in VS 2019 16.10 Preview 1
 - Merged C++20 features:
