@@ -52,6 +52,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Improved performance:
   * Slightly optimized `<charconv>`'s integer `to_chars()` for the bases 3, 5, 6, 7, and 9. [#1622](https://github.com/microsoft/STL/pull/1622)
   * Significantly optimized `<chrono>`'s conversions between `year_month_day` and `sys_days`. [#1634](https://github.com/microsoft/STL/pull/1634) [#1646](https://github.com/microsoft/STL/pull/1646)
+- Enhanced behavior:
+  * Added `static_assert(is_clock_v<Clock>);` as required by [N4878](https://wg21.link/N4878) [thread.req.paramname]/1. [#1687](https://github.com/microsoft/STL/pull/1687)
 - Improved test coverage:
   * Added more test coverage for the `default_initializable` concept. [#1604](https://github.com/microsoft/STL/pull/1604)
 - Code cleanups:
