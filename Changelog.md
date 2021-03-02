@@ -43,6 +43,12 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Fixed compiler errors in `ranges::uninitialized_copy`, `ranges::uninitialized_copy_n`, `ranges::uninitialized_move`, and `ranges::uninitialized_move_n` when attempting to use `memcpy` for efficiency. [#1548](https://github.com/microsoft/STL/pull/1548)
   * Fixed `year_month_day_last::day()` to return a valid-but-unspecified value for `!ok()` dates, as required by the Standard. [#1663](https://github.com/microsoft/STL/pull/1663)
   * Fixed a regression in VS 2019 16.7 caused by [#309](https://github.com/microsoft/STL/pull/309), where `<memory>` would fail to compile with `/std:c++latest` [`/Zc:alignedNew-`](https://docs.microsoft.com/en-us/cpp/build/reference/zc-alignednew?view=msvc-160). [#1689](https://github.com/microsoft/STL/pull/1689)
+  * Fixed incorrect behavior in `get_time()`. [#1620](https://github.com/microsoft/STL/pull/1620)
+    + Format specifications without delimiters are now correctly handled, even when a field is all-zero. For example, `"19700405T000006"` can now be parsed with `"%Y%m%dT%H%M%S"`.
+    + Literal matching (outside of `'%'` conversion specifications) is now case-insensitive.
+    + If the stream ends during literal matching, `ios_base::eofbit | ios_base::failbit` is now set.
+    + Incomplete conversion specifications (e.g. `'%'` appearing as the last character of a format specification) now result in `ios_base::failbit` instead of literal matching.
+    + The seconds field now permits `60` to handle leap seconds.
 - Improved performance:
   * Slightly optimized `<charconv>`'s integer `to_chars()` for the bases 3, 5, 6, 7, and 9. [#1622](https://github.com/microsoft/STL/pull/1622)
   * Significantly optimized `<chrono>`'s conversions between `year_month_day` and `sys_days`. [#1634](https://github.com/microsoft/STL/pull/1634) [#1646](https://github.com/microsoft/STL/pull/1646)
@@ -199,6 +205,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Fixed a compiler error when compiling `<experimental/generator>` in `/kernel` mode. [#1373](https://github.com/microsoft/STL/pull/1373)
   * Fixed `std::atomic_init`; C++20 deprecated it (which we previously implemented) and changed its effects to be equivalent to a relaxed store (which we previously missed). [#1090](https://github.com/microsoft/STL/pull/1090)
   * Fixed `get_time()` to correctly handle format specifications without delimiters; for example, `"20201029"` can now be parsed with `"%Y%m%d"`. [#1280](https://github.com/microsoft/STL/pull/1280)
+    + This fix was incomplete; it was completed by [#1620](https://github.com/microsoft/STL/pull/1620) in VS 2019 16.10.
   * Fixed the ordered associative containers (`map`, `multimap`, `set`, `multiset`) so that their move constructors and move assignment operators don't attempt to swap their comparators (which could fail to compile, especially for lambdas which aren't assignable). [#1357](https://github.com/microsoft/STL/pull/1357)
   * Fixed a crash when a user-defined class, deriving from `streambuf`, threw an exception from its constructor. [#1358](https://github.com/microsoft/STL/pull/1358)
   * Fixed two lines in ranges machinery that mistakenly said `noexcept(noexcept(is_nothrow_v))` (which is always `noexcept(true)`). Now they say `noexcept(is_nothrow_v)` as intended. [#1417](https://github.com/microsoft/STL/pull/1417)
