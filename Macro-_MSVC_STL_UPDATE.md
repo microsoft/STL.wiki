@@ -19,4 +19,4 @@ Toolset Version | Visual Studio | `_MSVC_STL_UPDATE` | Notes
 19.26 | VS 2019 16.6 | `202002L`
 19.27 | VS 2019 16.7 | `202005L`
 19.28 | VS 2019 16.8 | `202008L`
-19.28 | VS 2019 16.9 | `202011L` | `_MSC_VER` remained `1928`, `_MSC_FULL_VER` increased
+19.28 | VS 2019 16.9 | `202011L` | `_MSC_VER` remained `1928`
