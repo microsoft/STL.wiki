@@ -2,8 +2,8 @@ We've implemented the Standard's feature-test macros, which are the best way to 
 
 Here are the historical values of this macro, verified from actual installations of released (non-preview) Visual Studio updates:
 
-Toolset Version | Visual Studio | `_MSVC_STL_UPDATE`
------:|:-----|:-----
+Toolset Version | Visual Studio | `_MSVC_STL_UPDATE` | Notes
+-----:|:-----|:-----|:-----
 19.11 and earlier | earlier | none
 19.12 | VS 2017 15.5 | `201709`
 19.13 | VS 2017 15.6 | `201711`
@@ -19,3 +19,4 @@ Toolset Version | Visual Studio | `_MSVC_STL_UPDATE`
 19.26 | VS 2019 16.6 | `202002L`
 19.27 | VS 2019 16.7 | `202005L`
 19.28 | VS 2019 16.8 | `202008L`
+19.28 | VS 2019 16.9 | `202011L` | `_MSC_VER` remained `1928`, `_MSC_FULL_VER` increased
