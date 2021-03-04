@@ -12,6 +12,9 @@
 C++20 features generally require the [`/std:c++latest` compiler option](https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=msvc-160).
 
 # Expected in "Dev17" 17.0 Preview 1
+<!--
+MSVC-PR-308390: GH-1711, GH-1713
+-->
 - Fixed bugs:
   * Fixed compiler errors in `ranges::uninitialized_copy` and `ranges::uninitialized_move` when attempting to use `memcpy` for efficiency. [#1713](https://github.com/microsoft/STL/pull/1713)
 - Code cleanups:
