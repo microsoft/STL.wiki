@@ -12,7 +12,13 @@
 C++20 features generally require the [`/std:c++latest` compiler option](https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=msvc-160).
 
 # Expected in "Dev17" 17.0 Preview 1
-- No changes yet.
+- Code cleanups:
+  * Removed compiler bug workarounds. [#1711](https://github.com/microsoft/STL/pull/1711)
+- Infrastructure improvements:
+  * Updated dependencies. [#1711](https://github.com/microsoft/STL/pull/1711)
+    + Updated build compiler to VS 2019 16.10 Preview 1 (now required).
+    + Updated vcpkg for Boost 1.75.0 (now required).
+    + Updated Python to 3.9.2.
 
 # Expected in VS 2019 16.10 Preview 3
 - No changes yet.
