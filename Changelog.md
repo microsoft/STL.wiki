@@ -1,12 +1,8 @@
 # Table of Contents
 * [Expected in VS 2019 16.10 Preview 2](#expected-in-vs-2019-1610-preview-2)
-* [Expected in VS 2019 16.10 Preview 1](#expected-in-vs-2019-1610-preview-1)
-* [VS 2019 16.9 Preview 5](#vs-2019-169-preview-5) - current preview version, see the [VS 2019 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes-preview)
-* [VS 2019 16.9 Preview 4](#vs-2019-169-preview-4)
-* [VS 2019 16.9 Preview 3](#vs-2019-169-preview-3)
-* [VS 2019 16.9 Preview 2](#vs-2019-169-preview-2)
-* [VS 2019 16.9 Preview 1](#vs-2019-169-preview-1)
-* [VS 2019 16.8](#vs-2019-168) - current production version, see the [VS 2019 Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes)
+* [VS 2019 16.10 Preview 1](#vs-2019-1610-preview-1) - current preview version, see the [VS 2019 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes-preview)
+* [VS 2019 16.9](#vs-2019-169) - current production version, see the [VS 2019 Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes)
+* [VS 2019 16.8](#vs-2019-168)
 * [VS 2019 16.7](#vs-2019-167)
 * [VS 2019 16.6](#vs-2019-166)
 * [VS 2019 16.5](#vs-2019-165)
@@ -67,7 +63,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Skipped a flaky test in the legacy `tr1` test suite. [#1697](https://github.com/microsoft/STL/pull/1697)
 - Updated `_MSVC_STL_UPDATE`. [#1626](https://github.com/microsoft/STL/pull/1626) [#1708](https://github.com/microsoft/STL/pull/1708)
 
-# Expected in VS 2019 16.10 Preview 1
+# VS 2019 16.10 Preview 1
 - Merged C++20 features:
   * [P0408R7](https://wg21.link/P0408R7) [#919](https://github.com/microsoft/STL/pull/919) Efficient Access To `basic_stringbuf`'s Buffer
   * [P0466R5](https://wg21.link/P0466R5) [#1575](https://github.com/microsoft/STL/pull/1575) Layout-Compatibility And Pointer-Interconvertibility Traits
@@ -118,13 +114,9 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Accelerated the CI with partial clones, shallow clones, and sparse checkouts. [#1513](https://github.com/microsoft/STL/pull/1513) [#1605](https://github.com/microsoft/STL/pull/1605)
 - Updated `_MSVC_STL_UPDATE`. [#1535](https://github.com/microsoft/STL/pull/1535) [#1552](https://github.com/microsoft/STL/pull/1552)
 
-# VS 2019 16.9 Preview 5
-- No changes.
+# VS 2019 16.9
 
-# VS 2019 16.9 Preview 4
-- No changes.
-
-# VS 2019 16.9 Preview 3
+## Preview 3
 - Merged C++20 features:
   * [P1771R1](https://wg21.link/P1771R1) [#1495](https://github.com/microsoft/STL/pull/1495) [#1514](https://github.com/microsoft/STL/pull/1514) `[[nodiscard]]` For Constructors
 - Merged LWG issue resolutions:
@@ -170,7 +162,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + Updated build compiler to VS 2019 16.9 Preview 1. [#1451](https://github.com/microsoft/STL/pull/1451)
 - Updated `_MSVC_STL_UPDATE`. [#1439](https://github.com/microsoft/STL/pull/1439)
 
-# VS 2019 16.9 Preview 2
+## Preview 2
 - Merged C++20 features:
   * [P0339R6](https://wg21.link/P0339R6) [#1311](https://github.com/microsoft/STL/pull/1311) `polymorphic_allocator<>`
   * [P0660R10](https://wg21.link/P0660R10) [#1196](https://github.com/microsoft/STL/pull/1196) `<stop_token>` And `jthread`
@@ -254,7 +246,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + Updated Python to 3.9.0. [#1371](https://github.com/microsoft/STL/pull/1371)
 - Updated `_MSVC_STL_UPDATE`. [#1340](https://github.com/microsoft/STL/pull/1340)
 
-# VS 2019 16.9 Preview 1
+## Preview 1
 - Merged **partial** C++20 features:
   * [P0896R4](https://wg21.link/P0896R4) Ranges:
     + [#1268](https://github.com/microsoft/STL/pull/1268) `common_iterator` (Which was originally merged in [#1092](https://github.com/microsoft/STL/pull/1092) but had to be reverted in [#1265](https://github.com/microsoft/STL/pull/1265) due to a logistical error.)
