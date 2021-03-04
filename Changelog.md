@@ -115,54 +115,6 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Updated `_MSVC_STL_UPDATE`. [#1535](https://github.com/microsoft/STL/pull/1535) [#1552](https://github.com/microsoft/STL/pull/1552)
 
 # VS 2019 16.9
-
-## Preview 3
-- Merged C++20 features:
-  * [P1771R1](https://wg21.link/P1771R1) [#1495](https://github.com/microsoft/STL/pull/1495) [#1514](https://github.com/microsoft/STL/pull/1514) `[[nodiscard]]` For Constructors
-- Merged LWG issue resolutions:
-  * [LWG-3036](https://wg21.link/lwg3036) [#1455](https://github.com/microsoft/STL/pull/1455) `polymorphic_allocator::destroy` is extraneous
-  * [LWG-3117](https://wg21.link/lwg3117) [#1493](https://github.com/microsoft/STL/pull/1493) Missing `packaged_task` deduction guides
-  * [LWG-3170](https://wg21.link/lwg3170) [#1501](https://github.com/microsoft/STL/pull/1501) `is_always_equal` added to `std::allocator` makes the standard library treat derived types as always equal
-  * [LWG-3211](https://wg21.link/lwg3211) [#1460](https://github.com/microsoft/STL/pull/1460) `std::tuple<>` should be trivially constructible
-  * [LWG-3448](https://wg21.link/lwg3448) [#1458](https://github.com/microsoft/STL/pull/1458) `transform_view`'s *`sentinel`*`<false>` not comparable with *`iterator`*`<true>`
-  * [LWG-3460](https://wg21.link/lwg3460) [#1452](https://github.com/microsoft/STL/pull/1452) Unimplementable `noop_coroutine_handle` guarantees
-  * [LWG-3464](https://wg21.link/lwg3464) [#1483](https://github.com/microsoft/STL/pull/1483) `istream::gcount()` can overflow
-- Fixed bugs:
-  * Fixed several issues in `complex` `sqrt()` and `log()`: [#935](https://github.com/microsoft/STL/pull/935)
-    + Fixed `sqrt()` overflow for huge inputs.
-    + Fixed `sqrt()` inaccuracy for tiny inputs, due to internal underflow.
-    + Fixed `log()` inaccuracy for tiny inputs, due to internal underflow.
-    + Improved accuracy of `log()` when |z| ~= 1.
-    + Fixed `log(complex<float>{1, 0})` for certain combinations of compile-time and run-time settings; now it correctly returns `0`.
-    + These correctness fixes have a moderate performance cost, partially mitigated by using hardware FMA when available on x86/x64/arm64.
-  * Fixed an AddressSanitizer `new-delete-type-mismatch` issue in `valarray`. [#1496](https://github.com/microsoft/STL/pull/1496)
-  * Fixed linker errors on ARM and ARM64 when using atomic waits. [#1507](https://github.com/microsoft/STL/pull/1507)
-  * Fixed the exception specification for `basic_string_view`'s (iterator, sentinel) constructor. [#1510](https://github.com/microsoft/STL/pull/1510)
-  * Fixed `regex_traits::transform()` to accept arbitrary forward iterators instead of requiring raw pointers. [#1494](https://github.com/microsoft/STL/pull/1494)
-  * Fixed a `static_assert` that was preventing `atomic_ref<const T>` from compiling. [#1500](https://github.com/microsoft/STL/pull/1500)
-  * Fixed a compiler error when compiling `<atomic>` in C++20 mode with Clang targeting ARM64. [#1509](https://github.com/microsoft/STL/pull/1509)
-- Improved performance:
-  * The spaceship customization point objects `strong_order` and `weak_order` now compare floating-point values without branching on the sign bit. [#1475](https://github.com/microsoft/STL/pull/1475)
-- Enhanced behavior:
-  * Function objects for operators (`less`, `equal_to`, `greater`, `plus`, etc., and the recently-added `compare_three_way`) now emit `[[nodiscard]]` warnings. [#1474](https://github.com/microsoft/STL/pull/1474)
-- Improved throughput:
-  * Added `::std::` qualification to certain names, improving throughput for extremely large `tuple`s (noticeable with 50+ elements). [#1490](https://github.com/microsoft/STL/pull/1490)
-- Improved documentation:
-  * Added `llvm-project` and the `--progress` option to the README's instructions for the initial submodule sync. This takes longer (a lot longer), but it simplifies the testing instructions later. [#1441](https://github.com/microsoft/STL/pull/1441)
-- Improved test coverage:
-  * Added `/analyze:autolog-` to `/analyze:only` test configurations; together, [these compiler options](https://docs.microsoft.com/en-us/cpp/build/reference/analyze-code-analysis?view=msvc-160) run code analysis without producing an object file (`/analyze:only`) and without writing detailed analyzer results to an XML file (`/analyze:autolog-`), as we're simply looking for any warnings from code analysis. [#1434](https://github.com/microsoft/STL/pull/1434)
-  * Skipped parts of `tests/std/tests/VSO_0226079_mutex` that could intermittently fail due to `system_clock` time adjustments on virtual machines. [#1473](https://github.com/microsoft/STL/pull/1473)
-- Code cleanups:
-  * Removed compiler bug workarounds. [#1451](https://github.com/microsoft/STL/pull/1451)
-  * Removed comments that were citing proposed resolutions for LWG issues, now that those issues have been officially resolved by the November 2020 virtual plenary meeting. [#1456](https://github.com/microsoft/STL/pull/1456)
-  * Unified internal machinery for floating-point type traits. [#1442](https://github.com/microsoft/STL/pull/1442)
-  * Fixed a comment that was mentioning a non-existent parameter. [#1476](https://github.com/microsoft/STL/pull/1476)
-- Infrastructure improvements:
-  * Updated dependencies.
-    + Updated build compiler to VS 2019 16.9 Preview 1. [#1451](https://github.com/microsoft/STL/pull/1451)
-- Updated `_MSVC_STL_UPDATE`. [#1439](https://github.com/microsoft/STL/pull/1439)
-
-## Preview 2
 - Merged C++20 features:
   * [P0339R6](https://wg21.link/P0339R6) [#1311](https://github.com/microsoft/STL/pull/1311) `polymorphic_allocator<>`
   * [P0660R10](https://wg21.link/P0660R10) [#1196](https://github.com/microsoft/STL/pull/1196) `<stop_token>` And `jthread`
@@ -170,10 +122,13 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + This feature was mostly implemented in VS 2019 16.0; it's now complete with the addition of the spaceship customization point objects `strong_order`, `weak_order`, `partial_order`, `compare_strong_order_fallback`, `compare_weak_order_fallback`, and `compare_partial_order_fallback`.
   * [P1007R3](https://wg21.link/P1007R3) [#1306](https://github.com/microsoft/STL/pull/1306) `assume_aligned()`
   * [P1020R1](https://wg21.link/P1020R1) [#1315](https://github.com/microsoft/STL/pull/1315) Smart Pointer Creation With Default Initialization
+  * [P1771R1](https://wg21.link/P1771R1) [#1495](https://github.com/microsoft/STL/pull/1495) [#1514](https://github.com/microsoft/STL/pull/1514) `[[nodiscard]]` For Constructors
 - Merged **partial** C++20 features:
   * [P0355R7](https://wg21.link/P0355R7) `<chrono>` Calendars And Time Zones:
     + [#1341](https://github.com/microsoft/STL/pull/1341) `operator<<(basic_ostream&, const duration&)`
   * [P0896R4](https://wg21.link/P0896R4) Ranges:
+    + [#1092](https://github.com/microsoft/STL/pull/1092) [#1265](https://github.com/microsoft/STL/pull/1265) [#1268](https://github.com/microsoft/STL/pull/1268) `common_iterator`
+    + [#1271](https://github.com/microsoft/STL/pull/1271) `views::take` and `views::drop` now handle `basic_string_view` as specified in [P1739R4](https://wg21.link/P1739R4).
     + [#1313](https://github.com/microsoft/STL/pull/1313) `ranges::construct_at` and `ranges::destroy_at`
     + [#1164](https://github.com/microsoft/STL/pull/1164) algorithms `ranges::uninitialized_default_construct`, `ranges::uninitialized_default_construct_n`, `ranges::uninitialized_value_construct`, `ranges::uninitialized_value_construct_n`, `ranges::uninitialized_fill`, `ranges::uninitialized_fill_n`, `ranges::uninitialized_copy`, `ranges::uninitialized_copy_n`, `ranges::uninitialized_move_n`
     + [#1281](https://github.com/microsoft/STL/pull/1281) Changes to the stream iterators (`istream_iterator`, `ostream_iterator`, `istreambuf_iterator`, and `ostreambuf_iterator`) to model the C++20 iterator concepts
@@ -184,7 +139,15 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + [#1305](https://github.com/microsoft/STL/pull/1305) `views::common`
     + [#1375](https://github.com/microsoft/STL/pull/1375) `views::counted`
   * [P1502R1](https://wg21.link/P1502R1) Standard Library Header Units:
-    + [#1388](https://github.com/microsoft/STL/pull/1388) [#1396](https://github.com/microsoft/STL/pull/1396) Added test coverage. This found blocking compiler bugs that are being fixed; see [#60](https://github.com/microsoft/STL/issues/60) for their current status.
+    + [#1388](https://github.com/microsoft/STL/pull/1388) [#1396](https://github.com/microsoft/STL/pull/1396) Added test coverage. This found blocking compiler bugs that are being fixed; see [#1694](https://github.com/microsoft/STL/issues/1694) for their current status.
+- Merged LWG issue resolutions:
+  * [LWG-3036](https://wg21.link/lwg3036) [#1455](https://github.com/microsoft/STL/pull/1455) `polymorphic_allocator::destroy` is extraneous
+  * [LWG-3117](https://wg21.link/lwg3117) [#1493](https://github.com/microsoft/STL/pull/1493) Missing `packaged_task` deduction guides
+  * [LWG-3170](https://wg21.link/lwg3170) [#1501](https://github.com/microsoft/STL/pull/1501) `is_always_equal` added to `std::allocator` makes the standard library treat derived types as always equal
+  * [LWG-3211](https://wg21.link/lwg3211) [#1460](https://github.com/microsoft/STL/pull/1460) `std::tuple<>` should be trivially constructible
+  * [LWG-3448](https://wg21.link/lwg3448) [#1458](https://github.com/microsoft/STL/pull/1458) `transform_view`'s *`sentinel`*`<false>` not comparable with *`iterator`*`<true>`
+  * [LWG-3460](https://wg21.link/lwg3460) [#1452](https://github.com/microsoft/STL/pull/1452) Unimplementable `noop_coroutine_handle` guarantees
+  * [LWG-3464](https://wg21.link/lwg3464) [#1483](https://github.com/microsoft/STL/pull/1483) `istream::gcount()` can overflow
 - Fixed bugs:
   * Fixed the `invocable_r` family of type traits to handle C++17 deferred temporary materialization. [#1282](https://github.com/microsoft/STL/pull/1282)
   * Fixed a compiler error in `atomic_ref<[u]int8_t>::operator--(int)`. [#1303](https://github.com/microsoft/STL/pull/1303)
@@ -206,6 +169,19 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Fixed a crash when a user-defined class, deriving from `streambuf`, threw an exception from its constructor. [#1358](https://github.com/microsoft/STL/pull/1358)
   * Fixed two lines in ranges machinery that mistakenly said `noexcept(noexcept(is_nothrow_v))` (which is always `noexcept(true)`). Now they say `noexcept(is_nothrow_v)` as intended. [#1417](https://github.com/microsoft/STL/pull/1417)
   * Marked `hash<coroutine_handle<>>::operator()` as `const`, required by the Standard. [#1423](https://github.com/microsoft/STL/pull/1423)
+  * Fixed several issues in `complex` `sqrt()` and `log()`: [#935](https://github.com/microsoft/STL/pull/935)
+    + Fixed `sqrt()` overflow for huge inputs.
+    + Fixed `sqrt()` inaccuracy for tiny inputs, due to internal underflow.
+    + Fixed `log()` inaccuracy for tiny inputs, due to internal underflow.
+    + Improved accuracy of `log()` when |z| ~= 1.
+    + Fixed `log(complex<float>{1, 0})` for certain combinations of compile-time and run-time settings; now it correctly returns `0`.
+    + These correctness fixes have a moderate performance cost, partially mitigated by using hardware FMA when available on x86/x64/arm64.
+  * Fixed an AddressSanitizer `new-delete-type-mismatch` issue in `valarray`. [#1496](https://github.com/microsoft/STL/pull/1496)
+  * Fixed linker errors on ARM and ARM64 when using atomic waits. [#1507](https://github.com/microsoft/STL/pull/1507)
+  * Fixed the exception specification for `basic_string_view`'s (iterator, sentinel) constructor. [#1510](https://github.com/microsoft/STL/pull/1510)
+  * Fixed `regex_traits::transform()` to accept arbitrary forward iterators instead of requiring raw pointers. [#1494](https://github.com/microsoft/STL/pull/1494)
+  * Fixed a `static_assert` that was preventing `atomic_ref<const T>` from compiling. [#1500](https://github.com/microsoft/STL/pull/1500)
+  * Fixed a compiler error when compiling `<atomic>` in C++20 mode with Clang targeting ARM64. [#1509](https://github.com/microsoft/STL/pull/1509)
 - Improved performance:
   * Removed unused code for Windows XP (and Server 2003) support, slightly improving runtime performance and decreasing the size of the STL's DLL by 3%. [#1194](https://github.com/microsoft/STL/pull/1194) [#1325](https://github.com/microsoft/STL/pull/1325) [#1397](https://github.com/microsoft/STL/pull/1397)
   * Optimized `<charconv>` `from_chars()` by simplifying how it assembles floating-point values, and by using the branchless rounding technique that was originally invented for `hex` precision `to_chars()`. [#1220](https://github.com/microsoft/STL/pull/1220)
@@ -213,22 +189,29 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Optimized the `fill` family of algorithms (including `fill_n`, the `uninitialized_` forms, and the `ranges::` forms) to use `memset` when setting scalars to all-bits-zero. [#1273](https://github.com/microsoft/STL/pull/1273)
   * Used new compiler intrinsics in `<cmath>`'s `float` and `long double` overloads of `ceil`, `copysign`, `floor`, `round`, and `trunc`. [#1336](https://github.com/microsoft/STL/pull/1336)
   * The range adaptor closure objects for `views::filter` and `views::transform` now properly move from their stashed function objects when possible. [#1410](https://github.com/microsoft/STL/pull/1410)
+  * The spaceship customization point objects `strong_order` and `weak_order` now compare floating-point values without branching on the sign bit. [#1475](https://github.com/microsoft/STL/pull/1475)
 - Enhanced behavior:
   * Changed `_Execute_once()`, an internal helper function, to be compatible with XFG, an enhanced version of the Control Flow Guard feature. [#1318](https://github.com/microsoft/STL/pull/1318) [#1356](https://github.com/microsoft/STL/pull/1356)
   * Added checks to `optional::operator*` and `optional::operator->` that fire when called on an empty `optional` when `_CONTAINER_DEBUG_LEVEL > 0` (which is implied by `_ITERATOR_DEBUG_LEVEL != 0`). [#1362](https://github.com/microsoft/STL/pull/1362)
   * Header improvements: [#1405](https://github.com/microsoft/STL/pull/1405)
     + `<tuple>` no longer includes `<new>`.
     + Changed most (but not all) C wrapper headers to be ["core headers"](https://github.com/microsoft/STL/wiki/The-Difference-Between-Core-And-Non-Core-Headers).
+  * Function objects for operators (`less`, `equal_to`, `greater`, `plus`, etc., and the recently-added `compare_three_way`) now emit `[[nodiscard]]` warnings. [#1474](https://github.com/microsoft/STL/pull/1474)
 - Improved throughput:
   * Replaced one use of tag dispatch with `if constexpr`, and changed several uses of type trait structs to variable templates (which the MSVC compiler recognizes and efficiently handles). [#1413](https://github.com/microsoft/STL/pull/1413)
+  * Added `::std::` qualification to certain names, improving throughput for extremely large `tuple`s (noticeable with 50+ elements). [#1490](https://github.com/microsoft/STL/pull/1490)
+- Improved documentation:
+  * Added `llvm-project` and the `--progress` option to the README's instructions for the initial submodule sync. This takes longer (a lot longer), but it simplifies the testing instructions later. [#1441](https://github.com/microsoft/STL/pull/1441)
 - Improved test coverage:
   * Added more `<charconv>` `to_chars()` test cases. [#1278](https://github.com/microsoft/STL/pull/1278)
   * Added tests for `get_time()` being called with a format specification that's longer than the stream's contents. [#1326](https://github.com/microsoft/STL/pull/1326)
   * Updated the `libcxx` test suite. [#1090](https://github.com/microsoft/STL/pull/1090)
   * Fixed the range adaptor tests to properly test `const` rvalues. [#1393](https://github.com/microsoft/STL/pull/1393)
   * Overhauled the test harness, improving its performance for both manual and CI runs. (For example, on one machine, testing time decreased from 75 minutes to 60 minutes.) [#1394](https://github.com/microsoft/STL/pull/1394)
+  * Added `/analyze:autolog-` to `/analyze:only` test configurations; together, [these compiler options](https://docs.microsoft.com/en-us/cpp/build/reference/analyze-code-analysis?view=msvc-160) run code analysis without producing an object file (`/analyze:only`) and without writing detailed analyzer results to an XML file (`/analyze:autolog-`), as we're simply looking for any warnings from code analysis. [#1434](https://github.com/microsoft/STL/pull/1434)
+  * Skipped parts of `tests/std/tests/VSO_0226079_mutex` that could intermittently fail due to `system_clock` time adjustments on virtual machines. [#1473](https://github.com/microsoft/STL/pull/1473)
 - Code cleanups:
-  * Removed compiler bug workarounds. [#1291](https://github.com/microsoft/STL/pull/1291) [#1327](https://github.com/microsoft/STL/pull/1327)
+  * Removed compiler bug workarounds. [#1291](https://github.com/microsoft/STL/pull/1291) [#1327](https://github.com/microsoft/STL/pull/1327) [#1451](https://github.com/microsoft/STL/pull/1451)
   * Removed unused `#include` directives from `stl/src` files, and changed inclusions from `<meow.h>` to `<cmeow>`. [#1270](https://github.com/microsoft/STL/pull/1270)
   * Removed unnecessary macros and a compiler bug workaround. [#1307](https://github.com/microsoft/STL/pull/1307)
   * Removed unnecessary code in `ranges::uninitialized_default_construct_n`. [#1377](https://github.com/microsoft/STL/pull/1377)
@@ -238,22 +221,16 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Changed test code to always `remove_cvref_t` the argument to `enable_borrowed_range` (because the library doesn't allow user specializations for cv-qualified types or reference types). [#1415](https://github.com/microsoft/STL/pull/1415)
   * Renamed internal `<ranges>` machinery to `_Category_base`, which avoids shadowing the internal `_Iterator_base` used throughout the STL. [#1420](https://github.com/microsoft/STL/pull/1420)
   * Improved the readability of the `<ranges>` "expression-equivalent" machinery by extracting a `constexpr` "strategy" variable. [#1426](https://github.com/microsoft/STL/pull/1426)
+  * Removed comments that were citing proposed resolutions for LWG issues, now that those issues have been officially resolved by the November 2020 virtual plenary meeting. [#1456](https://github.com/microsoft/STL/pull/1456)
+  * Unified internal machinery for floating-point type traits. [#1442](https://github.com/microsoft/STL/pull/1442)
+  * Fixed a comment that was mentioning a non-existent parameter. [#1476](https://github.com/microsoft/STL/pull/1476)
 - Infrastructure improvements:
   * Our pre-build code checks ("validate" and "clang-format") now both run even if one fails, and the tests are now skipped when the build fails. (Certainly one of our most leet contributions.) [#1337](https://github.com/microsoft/STL/pull/1337)
   * Accelerated CI tests by dividing them into shards across many machines. [#1414](https://github.com/microsoft/STL/pull/1414)
   * Updated dependencies.
-    + Updated build compiler to VS 2019 16.8 Preview 5. [#1399](https://github.com/microsoft/STL/pull/1399)
+    + Updated build compiler to VS 2019 16.9 Preview 1. [#1290](https://github.com/microsoft/STL/pull/1290) [#1399](https://github.com/microsoft/STL/pull/1399) [#1451](https://github.com/microsoft/STL/pull/1451)
     + Updated Python to 3.9.0. [#1371](https://github.com/microsoft/STL/pull/1371)
-- Updated `_MSVC_STL_UPDATE`. [#1340](https://github.com/microsoft/STL/pull/1340)
-
-## Preview 1
-- Merged **partial** C++20 features:
-  * [P0896R4](https://wg21.link/P0896R4) Ranges:
-    + [#1268](https://github.com/microsoft/STL/pull/1268) `common_iterator` (Which was originally merged in [#1092](https://github.com/microsoft/STL/pull/1092) but had to be reverted in [#1265](https://github.com/microsoft/STL/pull/1265) due to a logistical error.)
-    + [#1271](https://github.com/microsoft/STL/pull/1271) `views::take` and `views::drop` now handle `basic_string_view` as specified in [P1739R4](https://wg21.link/P1739R4).
-- Infrastructure improvements:
-  * Updated build compiler to VS 2019 16.8 Preview 3. [#1290](https://github.com/microsoft/STL/pull/1290)
-- Updated `_MSVC_STL_UPDATE`. [#1272](https://github.com/microsoft/STL/pull/1272)
+- Updated `_MSVC_STL_UPDATE`. [#1272](https://github.com/microsoft/STL/pull/1272) [#1340](https://github.com/microsoft/STL/pull/1340) [#1439](https://github.com/microsoft/STL/pull/1439)
 
 # VS 2019 16.8
 - Merged C++20 features:
