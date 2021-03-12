@@ -14,9 +14,13 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 # Expected in "Dev17" 17.0 Preview 1
 <!--
 MSVC-PR-308390: GH-1711, GH-1713
+MSVC-PR-309095: GH-1730 (downlevel coroutines; expected to be ported to 16.10 Preview 2, confirm and move)
 -->
 - Fixed bugs:
   * Fixed compiler errors in `ranges::uninitialized_copy` and `ranges::uninitialized_move` when attempting to use `memcpy` for efficiency. [#1713](https://github.com/microsoft/STL/pull/1713)
+- Enhanced behavior:
+  * `<coroutine>` is now supported in C++14 mode and C++17 mode; the new `/await:strict` compiler option activates this "downlevel" support. [#1730](https://github.com/microsoft/STL/pull/1730)
+    + `<coroutine>` remains supported in C++20 mode with no additional compiler options.
 - Code cleanups:
   * Removed compiler bug workarounds. [#1711](https://github.com/microsoft/STL/pull/1711)
 - Infrastructure improvements:
