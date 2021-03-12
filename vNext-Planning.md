@@ -21,7 +21,7 @@ More Work
 * [vNext Issues](https://github.com/microsoft/STL/issues?q=is%3Aopen+is%3Aissue+label%3AvNext)
   - [#938](https://github.com/microsoft/STL/issues/938) P0408R7 Efficient Access To basic_stringbuf's Buffer can be significantly simplified
 * `TRANSITION, ABI` comments
-* Consolidate satellite DLL and import LIB code back into the main DLL
+* Consolidate satellite DLL and import LIB code back into the main DLL (and API loading code like for ICU); make sure to keep `vector`/`string` etc. out of the DLL/import LIB.
 * Drop Vista support; Win7 must be the minimum platform
 * Remove `_app` DLLs
 * Increase x86 to `/arch:SSE2`?
