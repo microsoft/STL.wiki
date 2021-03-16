@@ -15,6 +15,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 <!--
 MSVC-PR-308390: GH-1711, GH-1713
 MSVC-PR-309095: GH-1730 (downlevel coroutines; expected to be ported to 16.10 Preview 2, confirm and move)
+MSVC-PR-310951: GH-1747 (module attributes; expected to be ported to 16.10 Preview 2, confirm and move)
 -->
 - Fixed bugs:
   * Fixed compiler errors in `ranges::uninitialized_copy` and `ranges::uninitialized_move` when attempting to use `memcpy` for efficiency. [#1713](https://github.com/microsoft/STL/pull/1713)
@@ -23,6 +24,7 @@ MSVC-PR-309095: GH-1730 (downlevel coroutines; expected to be ported to 16.10 Pr
     + `<coroutine>` remains supported in C++20 mode with no additional compiler options.
 - Code cleanups:
   * Removed compiler bug workarounds. [#1711](https://github.com/microsoft/STL/pull/1711)
+  * Updated the Standard Library Header Units test now that the compiler supports attributes in modules. [#1747](https://github.com/microsoft/STL/pull/1747)
 - Infrastructure improvements:
   * Updated dependencies. [#1711](https://github.com/microsoft/STL/pull/1711)
     + Updated build compiler to VS 2019 16.10 Preview 1 (now required).
