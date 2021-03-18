@@ -49,6 +49,7 @@ MSVC-PR-310951: GH-1747 (module attributes; expected to be ported to 16.10 Previ
     + [#1436](https://github.com/microsoft/STL/pull/1436) view `ranges::join_view`
     + [#1731](https://github.com/microsoft/STL/pull/1731) view `ranges::split_view`
     + [#1748](https://github.com/microsoft/STL/pull/1748) Define `__cpp_lib_ranges` and declare victory!
+    
     which also completes support for the 23 proposals and 35 LWG issues listed in https://github.com/microsoft/STL/issues/39#issue-490091723.
   * [P0980R1](https://wg21.link/P0980R1) [#1502](https://github.com/microsoft/STL/pull/1502) `constexpr` `std::string`
     + Initially supported for MSVC only; will be supported for Clang after [LLVM-48606](https://bugs.llvm.org/show_bug.cgi?id=48606) is resolved.
