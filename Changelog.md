@@ -56,6 +56,7 @@ MSVC-PR-310951: GH-1747 (module attributes; expected to be ported to 16.10 Previ
 - Merged **partial** C++20 features:
   * [P0896R4](https://wg21.link/P0896R4) Ranges:
     + [#1693](https://github.com/microsoft/STL/pull/1693) view `ranges::iota_view`
+    + [#1436](https://github.com/microsoft/STL/pull/1436) view `ranges::join_view`
 - Fixed bugs:
   * Fixed an inaccurate approximation in `binomial_distribution`. [#1531](https://github.com/microsoft/STL/pull/1531)
   * Fixed incorrect `min`/`max` values for several `<random>` distributions. [#1601](https://github.com/microsoft/STL/pull/1601)
