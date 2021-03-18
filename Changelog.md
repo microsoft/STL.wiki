@@ -44,6 +44,12 @@ MSVC-PR-310951: GH-1747 (module attributes; expected to be ported to 16.10 Previ
     + [LWG-3187](https://wg21.link/lwg3187) P0591R4 reverted LWG-2586 fixes to `scoped_allocator_adaptor::construct()`
     + [LWG-3321](https://wg21.link/lwg3321) `uninitialized_construct_using_allocator` should use `construct_at`
   * [P0608R3](https://wg21.link/P0608R3) [#1629](https://github.com/microsoft/STL/pull/1629) Improving `variant`'s Converting Constructor/Assignment
+  * [P0896R4](https://wg21.link/P0896R4) Ranges, completed with the final PRs:
+    + [#1693](https://github.com/microsoft/STL/pull/1693) view `ranges::iota_view`
+    + [#1436](https://github.com/microsoft/STL/pull/1436) view `ranges::join_view`
+    + [#1731](https://github.com/microsoft/STL/pull/1731) view `ranges::split_view`
+    + [#1748](https://github.com/microsoft/STL/pull/1748) Define `__cpp_lib_ranges` and declare victory!
+    which also completes support for the 23 proposals and 35 LWG issues listed in https://github.com/microsoft/STL/issues/39#issue-490091723.
   * [P0980R1](https://wg21.link/P0980R1) [#1502](https://github.com/microsoft/STL/pull/1502) `constexpr` `std::string`
     + Initially supported for MSVC only; will be supported for Clang after [LLVM-48606](https://bugs.llvm.org/show_bug.cgi?id=48606) is resolved.
   * [P1004R2](https://wg21.link/P1004R2) [#1407](https://github.com/microsoft/STL/pull/1407) [#1690](https://github.com/microsoft/STL/pull/1690) [#1698](https://github.com/microsoft/STL/pull/1698) `constexpr` `std::vector`
@@ -53,11 +59,6 @@ MSVC-PR-310951: GH-1747 (module attributes; expected to be ported to 16.10 Previ
   * [P1502R1](https://wg21.link/P1502R1) [#1567](https://github.com/microsoft/STL/pull/1567) [#1692](https://github.com/microsoft/STL/pull/1692) Standard Library Header Units
     + Initially supported for MSVC only; will be supported for Clang after it implements C++20 modules (see [Clang's C++20 status](https://clang.llvm.org/cxx_status.html#cxx20)).
   * [P1614R2](https://wg21.link/P1614R2) [#1602](https://github.com/microsoft/STL/pull/1602) [#1678](https://github.com/microsoft/STL/pull/1678) Adding Spaceship `<=>` To The Library
-- Merged **partial** C++20 features:
-  * [P0896R4](https://wg21.link/P0896R4) Ranges:
-    + [#1693](https://github.com/microsoft/STL/pull/1693) view `ranges::iota_view`
-    + [#1436](https://github.com/microsoft/STL/pull/1436) view `ranges::join_view`
-    + [#1731](https://github.com/microsoft/STL/pull/1731) view `ranges::split_view`
 - Fixed bugs:
   * Fixed an inaccurate approximation in `binomial_distribution`. [#1531](https://github.com/microsoft/STL/pull/1531)
   * Fixed incorrect `min`/`max` values for several `<random>` distributions. [#1601](https://github.com/microsoft/STL/pull/1601)
