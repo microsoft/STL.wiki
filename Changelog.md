@@ -35,6 +35,9 @@ MSVC-PR-310951: GH-1747 (module attributes; expected to be ported to 16.10 Previ
 - No changes yet.
 
 # Expected in VS 2019 16.10 Preview 2
+<!--
+MSVC-PR-311312: GH-1436, GH-1731, GH-1748 (ranges) ported by MSVC-PR-311605
+-->
 - Merged C++20 features:
   * [P0053R7](https://wg21.link/P0053R7) [#1564](https://github.com/microsoft/STL/pull/1564) `<syncstream>`
     + [P0753R2](https://wg21.link/P0753R2) `osyncstream` Manipulators
@@ -49,8 +52,7 @@ MSVC-PR-310951: GH-1747 (module attributes; expected to be ported to 16.10 Previ
     + [#1436](https://github.com/microsoft/STL/pull/1436) view `ranges::join_view`
     + [#1731](https://github.com/microsoft/STL/pull/1731) view `ranges::split_view`
     + [#1748](https://github.com/microsoft/STL/pull/1748) Define `__cpp_lib_ranges` and declare victory!
-    
-    Completes support for the 23 proposals and 35 LWG issues listed in [this GH issue comment](https://github.com/microsoft/STL/issues/39#issue-490091723).
+    + Completes support for the 23 proposals and 35 LWG issues listed in [this GH issue comment](https://github.com/microsoft/STL/issues/39#issue-490091723).
   * [P0980R1](https://wg21.link/P0980R1) [#1502](https://github.com/microsoft/STL/pull/1502) `constexpr` `std::string`
     + Initially supported for MSVC only; will be supported for Clang after [LLVM-48606](https://bugs.llvm.org/show_bug.cgi?id=48606) is resolved.
   * [P1004R2](https://wg21.link/P1004R2) [#1407](https://github.com/microsoft/STL/pull/1407) [#1690](https://github.com/microsoft/STL/pull/1690) [#1698](https://github.com/microsoft/STL/pull/1698) `constexpr` `std::vector`
