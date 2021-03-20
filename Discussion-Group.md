@@ -1,1 +1,0 @@
-For general STL related topics, please feel free to join this discussion group at: https://discord.gg/XWanNww
