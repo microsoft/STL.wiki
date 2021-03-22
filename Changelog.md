@@ -17,6 +17,7 @@ MSVC-PR-308390: GH-1711, GH-1713 (toolset update, fix uninitialized_meow, remove
 MSVC-PR-309095: GH-1730 (downlevel coroutines; expected to be ported to 16.10 Preview 2 by MSVC-PR-311536, confirm and move)
 MSVC-PR-310951: GH-1747 (module attributes; expected to be ported to 16.10 Preview 2 by MSVC-PR-311320, confirm and move)
 MSVC-PR-311353: GH-1759 (remove compiler bug workarounds)
+MSVC-PR-311897: GH-1762 (compiler backend changes to complex and stl/msbuild)
 -->
 - Fixed bugs:
   * Fixed compiler errors in `ranges::uninitialized_copy` and `ranges::uninitialized_move` when attempting to use `memcpy` for efficiency. [#1713](https://github.com/microsoft/STL/pull/1713)
