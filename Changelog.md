@@ -34,6 +34,7 @@ MSVC-PR-312158: GH-1720, GH-1722, GH-1728, GH-1736, GH-1743, GH-1744, GH-1749, G
   * Removed compiler bug workarounds. [#1711](https://github.com/microsoft/STL/pull/1711) [#1759](https://github.com/microsoft/STL/pull/1759)
   * Updated the Standard Library Header Units test now that the compiler supports attributes in modules. [#1747](https://github.com/microsoft/STL/pull/1747)
   * Renamed a few internal identifiers to be `_Ugly`, following the Standard's strict requirements. [#1743](https://github.com/microsoft/STL/pull/1743)
+  * The STL now consistently uses SFINAE instead of concepts when `__cpp_lib_concepts` isn't defined. [#1749](https://github.com/microsoft/STL/pull/1749)
 - Infrastructure improvements:
   * Updated dependencies. [#1711](https://github.com/microsoft/STL/pull/1711)
     + Updated build compiler to VS 2019 16.10 Preview 1 (now required).
