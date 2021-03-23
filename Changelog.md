@@ -19,11 +19,14 @@ MSVC-PR-310951: GH-1747 (module attributes; expected to be ported to 16.10 Previ
 MSVC-PR-311353: GH-1759 (remove compiler bug workarounds)
 MSVC-PR-311897: GH-1762 (compiler backend changes to complex and stl/msbuild)
 MSVC-PR-312158: GH-1720, GH-1722, GH-1728, GH-1736, GH-1743, GH-1744, GH-1749, GH-1750
+MSVC-PR-312335: GH-1433 (optimizations for contiguous iterators)
 -->
 - Fixed bugs:
   * Fixed compiler errors in `ranges::uninitialized_copy` and `ranges::uninitialized_move` when attempting to use `memcpy` for efficiency. [#1713](https://github.com/microsoft/STL/pull/1713)
   * Fixed an off-by-default truncation warning in `<complex>` (warning C5219: implicit conversion from `'const int'` to `'const float'`, possible loss of data). [#1722](https://github.com/microsoft/STL/pull/1722)
   * Fixed compiler errors in `make_shared` and `allocate_shared` with `noexcept(false)` destructors. [#1736](https://github.com/microsoft/STL/pull/1736)
+- Improved performance:
+  * Extended `std` algorithm optimizations to `std::ranges` algorithms and generalized those optimizations from pointers to contiguous iterators. [#1433](https://github.com/microsoft/STL/pull/1433)
 - Enhanced behavior:
   * `<coroutine>` is now supported in C++14 mode and C++17 mode; the new `/await:strict` compiler option activates this "downlevel" support. [#1730](https://github.com/microsoft/STL/pull/1730)
     + `<coroutine>` remains supported in C++20 mode with no additional compiler options.
