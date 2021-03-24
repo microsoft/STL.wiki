@@ -21,6 +21,7 @@ MSVC-PR-311897: GH-1762 (compiler backend changes to complex and stl/msbuild)
 MSVC-PR-312158: GH-1720, GH-1722, GH-1728, GH-1736, GH-1743, GH-1744, GH-1749, GH-1750
 MSVC-PR-312335: GH-1433 (optimizations for contiguous iterators)
 MSVC-PR-312388: GH-1751 (_USE_STD_VECTOR_ALGORITHMS escape hatch)
+MSVC-PR-301193: GH-1611 (constinit warning in test code)
 -->
 - Fixed bugs:
   * Fixed compiler errors in `ranges::uninitialized_copy` and `ranges::uninitialized_move` when attempting to use `memcpy` for efficiency. [#1713](https://github.com/microsoft/STL/pull/1713)
@@ -39,6 +40,7 @@ MSVC-PR-312388: GH-1751 (_USE_STD_VECTOR_ALGORITHMS escape hatch)
   * Updated the Standard Library Header Units test now that the compiler supports attributes in modules. [#1747](https://github.com/microsoft/STL/pull/1747)
   * Renamed a few internal identifiers to be `_Ugly`, following the Standard's strict requirements. [#1743](https://github.com/microsoft/STL/pull/1743)
   * The STL now consistently uses SFINAE instead of concepts when `__cpp_lib_concepts` isn't defined. [#1749](https://github.com/microsoft/STL/pull/1749)
+  * Suppressed a harmless warning in test code after MSVC implemented `constinit`. [#1611](https://github.com/microsoft/STL/pull/1611)
 - Infrastructure improvements:
   * Updated dependencies. [#1711](https://github.com/microsoft/STL/pull/1711)
     + Updated build compiler to VS 2019 16.10 Preview 1 (now required).
