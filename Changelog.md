@@ -23,6 +23,7 @@ MSVC-PR-312158: GH-1720, GH-1722, GH-1728, GH-1736, GH-1743, GH-1744, GH-1749, G
 MSVC-PR-312335: GH-1433 (optimizations for contiguous iterators)
 MSVC-PR-312388: GH-1751 (_USE_STD_VECTOR_ALGORITHMS escape hatch)
 MSVC-PR-301193: GH-1611 (constinit warning in test code, confirm that this was ported to 16.10 Preview 2)
+MSVC-PR-313410: GH-1785 (coroutine_handle visualizer)
 -->
 - Fixed bugs:
   * Fixed compiler errors in `ranges::uninitialized_copy` and `ranges::uninitialized_move` when attempting to use `memcpy` for efficiency. [#1713](https://github.com/microsoft/STL/pull/1713)
@@ -34,6 +35,7 @@ MSVC-PR-301193: GH-1611 (constinit warning in test code, confirm that this was p
   * `<coroutine>` is now supported in C++14 mode and C++17 mode; the new `/await:strict` compiler option activates this "downlevel" support. [#1730](https://github.com/microsoft/STL/pull/1730)
     + `<coroutine>` remains supported in C++20 mode with no additional compiler options.
   * Added the STL's visualizers to this repo, see `stl/debugger/STL.natvis`. [#1720](https://github.com/microsoft/STL/pull/1720)
+  * Significantly improved `coroutine_handle`'s visualizer. [#1785](https://github.com/microsoft/STL/pull/1785)
   * Generalized `<complex>`'s 80-bit `long double` detection logic to work with Clang in addition to the Intel C++ Compiler. [#1728](https://github.com/microsoft/STL/pull/1728)
     + *Note:* 80-bit `long double` remains unsupported by MSVC.
 - Code cleanups:
