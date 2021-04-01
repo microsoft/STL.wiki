@@ -14,7 +14,6 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 # Expected in "Dev17" 17.0 Preview 1
 <!--
 MSVC-PR-308390: GH-1711, GH-1713 (toolset update, fix uninitialized_meow, remove _IS_LAYOUT_COMPATIBLE_SUPPORTED)
-MSVC-PR-310951: GH-1747 (module attributes; expected to be ported to 16.10 Preview 2 by MSVC-PR-311320, confirm and move)
 MSVC-PR-311353: GH-1759 (remove compiler bug workarounds part 1, expected to be ported to 16.9.x, confirm and move)
 MSVC-PR-312852: GH-1778 (remove compiler bug workarounds part 2, expected to be ported to 16.9.x, confirm and move)
 MSVC-PR-311897: GH-1762 (compiler backend changes to complex and stl/msbuild)
@@ -37,7 +36,6 @@ MSVC-PR-313410: GH-1785 (coroutine_handle visualizer)
     + *Note:* 80-bit `long double` remains unsupported by MSVC.
 - Code cleanups:
   * Removed compiler bug workarounds. [#1711](https://github.com/microsoft/STL/pull/1711) [#1759](https://github.com/microsoft/STL/pull/1759) [#1778](https://github.com/microsoft/STL/pull/1778)
-  * Updated the Standard Library Header Units test now that the compiler supports attributes in modules. [#1747](https://github.com/microsoft/STL/pull/1747)
   * Renamed a few internal identifiers to be `_Ugly`, following the Standard's strict requirements. [#1743](https://github.com/microsoft/STL/pull/1743)
   * The STL now consistently uses SFINAE instead of concepts when `__cpp_lib_concepts` isn't defined. [#1749](https://github.com/microsoft/STL/pull/1749)
   * Suppressed a harmless warning in test code after MSVC implemented `constinit`. [#1611](https://github.com/microsoft/STL/pull/1611)
@@ -54,6 +52,7 @@ MSVC-PR-313410: GH-1785 (coroutine_handle visualizer)
 <!--
 MSVC-PR-311312: GH-1436, GH-1731, GH-1748 (ranges) ported by MSVC-PR-311605
 MSVC-PR-309095: GH-1730 (downlevel coroutines) ported by MSVC-PR-311536
+MSVC-PR-310951: GH-1747 (module attributes) ported by MSVC-PR-311320
 -->
 - Merged C++20 features:
   * [P0053R7](https://wg21.link/P0053R7) [#1564](https://github.com/microsoft/STL/pull/1564) `<syncstream>`
@@ -106,6 +105,7 @@ MSVC-PR-309095: GH-1730 (downlevel coroutines) ported by MSVC-PR-311536
 - Code cleanups:
   * Updated `<charconv>`'s product/test code to be more compatible with libc++. [#1670](https://github.com/microsoft/STL/pull/1670)
   * Rearranged `[[nodiscard]]` attributes to appear before `__declspec` specifications for functions (otherwise, `[[nodiscard]]` is ignored). [#1703](https://github.com/microsoft/STL/pull/1703)
+  * Updated the Standard Library Header Units test now that the compiler supports attributes in modules. [#1747](https://github.com/microsoft/STL/pull/1747)
 - Infrastructure improvements:
   * Updated dependencies. [#1636](https://github.com/microsoft/STL/pull/1636)
     + Updated build compiler to VS 2019 16.9 Preview 4.
