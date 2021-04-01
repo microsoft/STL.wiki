@@ -20,7 +20,6 @@ MSVC-PR-311897: GH-1762 (compiler backend changes to complex and stl/msbuild)
 MSVC-PR-312158: GH-1720, GH-1722, GH-1728, GH-1736, GH-1743, GH-1744, GH-1749, GH-1750
 MSVC-PR-312335: GH-1433 (optimizations for contiguous iterators)
 MSVC-PR-312388: GH-1751 (_USE_STD_VECTOR_ALGORITHMS escape hatch)
-MSVC-PR-301193: GH-1611 (constinit warning in test code, confirm that this was ported to 16.10 Preview 2)
 MSVC-PR-313410: GH-1785 (coroutine_handle visualizer)
 -->
 - Fixed bugs:
@@ -38,7 +37,6 @@ MSVC-PR-313410: GH-1785 (coroutine_handle visualizer)
   * Removed compiler bug workarounds. [#1711](https://github.com/microsoft/STL/pull/1711) [#1759](https://github.com/microsoft/STL/pull/1759) [#1778](https://github.com/microsoft/STL/pull/1778)
   * Renamed a few internal identifiers to be `_Ugly`, following the Standard's strict requirements. [#1743](https://github.com/microsoft/STL/pull/1743)
   * The STL now consistently uses SFINAE instead of concepts when `__cpp_lib_concepts` isn't defined. [#1749](https://github.com/microsoft/STL/pull/1749)
-  * Suppressed a harmless warning in test code after MSVC implemented `constinit`. [#1611](https://github.com/microsoft/STL/pull/1611)
 - Infrastructure improvements:
   * Updated dependencies. [#1711](https://github.com/microsoft/STL/pull/1711)
     + Updated build compiler to VS 2019 16.10 Preview 1 (now required).
@@ -53,6 +51,7 @@ MSVC-PR-313410: GH-1785 (coroutine_handle visualizer)
 MSVC-PR-311312: GH-1436, GH-1731, GH-1748 (ranges) ported by MSVC-PR-311605
 MSVC-PR-309095: GH-1730 (downlevel coroutines) ported by MSVC-PR-311536
 MSVC-PR-310951: GH-1747 (module attributes) ported by MSVC-PR-311320
+MSVC-PR-301193: GH-1611 (constinit warning in test code) ported by MSVC-PR-312771
 -->
 - Merged C++20 features:
   * [P0053R7](https://wg21.link/P0053R7) [#1564](https://github.com/microsoft/STL/pull/1564) `<syncstream>`
@@ -106,6 +105,7 @@ MSVC-PR-310951: GH-1747 (module attributes) ported by MSVC-PR-311320
   * Updated `<charconv>`'s product/test code to be more compatible with libc++. [#1670](https://github.com/microsoft/STL/pull/1670)
   * Rearranged `[[nodiscard]]` attributes to appear before `__declspec` specifications for functions (otherwise, `[[nodiscard]]` is ignored). [#1703](https://github.com/microsoft/STL/pull/1703)
   * Updated the Standard Library Header Units test now that the compiler supports attributes in modules. [#1747](https://github.com/microsoft/STL/pull/1747)
+  * Suppressed a harmless warning in test code after MSVC implemented `constinit`. [#1611](https://github.com/microsoft/STL/pull/1611)
 - Infrastructure improvements:
   * Updated dependencies. [#1636](https://github.com/microsoft/STL/pull/1636)
     + Updated build compiler to VS 2019 16.9 Preview 4.
