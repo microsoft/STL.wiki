@@ -14,7 +14,6 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 # Expected in "Dev17" 17.0 Preview 1
 <!--
 MSVC-PR-308390: GH-1711, GH-1713 (toolset update, fix uninitialized_meow, remove _IS_LAYOUT_COMPATIBLE_SUPPORTED)
-MSVC-PR-309095: GH-1730 (downlevel coroutines; expected to be ported to 16.10 Preview 2 by MSVC-PR-311536, confirm and move)
 MSVC-PR-310951: GH-1747 (module attributes; expected to be ported to 16.10 Preview 2 by MSVC-PR-311320, confirm and move)
 MSVC-PR-311353: GH-1759 (remove compiler bug workarounds part 1, expected to be ported to 16.9.x, confirm and move)
 MSVC-PR-312852: GH-1778 (remove compiler bug workarounds part 2, expected to be ported to 16.9.x, confirm and move)
@@ -32,8 +31,6 @@ MSVC-PR-313410: GH-1785 (coroutine_handle visualizer)
 - Improved performance:
   * Extended `std` algorithm optimizations to `std::ranges` algorithms and generalized those optimizations from pointers to contiguous iterators. [#1433](https://github.com/microsoft/STL/pull/1433)
 - Enhanced behavior:
-  * `<coroutine>` is now supported in C++14 mode and C++17 mode; the new `/await:strict` compiler option activates this "downlevel" support. [#1730](https://github.com/microsoft/STL/pull/1730)
-    + `<coroutine>` remains supported in C++20 mode with no additional compiler options.
   * Added the STL's visualizers to this repo, see `stl/debugger/STL.natvis`. [#1720](https://github.com/microsoft/STL/pull/1720)
   * Significantly improved `coroutine_handle`'s visualizer. [#1785](https://github.com/microsoft/STL/pull/1785)
   * Generalized `<complex>`'s 80-bit `long double` detection logic to work with Clang in addition to the Intel C++ Compiler. [#1728](https://github.com/microsoft/STL/pull/1728)
@@ -56,6 +53,7 @@ MSVC-PR-313410: GH-1785 (coroutine_handle visualizer)
 # Expected in VS 2019 16.10 Preview 2
 <!--
 MSVC-PR-311312: GH-1436, GH-1731, GH-1748 (ranges) ported by MSVC-PR-311605
+MSVC-PR-309095: GH-1730 (downlevel coroutines) ported by MSVC-PR-311536
 -->
 - Merged C++20 features:
   * [P0053R7](https://wg21.link/P0053R7) [#1564](https://github.com/microsoft/STL/pull/1564) `<syncstream>`
@@ -101,6 +99,8 @@ MSVC-PR-311312: GH-1436, GH-1731, GH-1748 (ranges) ported by MSVC-PR-311605
   * Significantly optimized `<chrono>`'s conversions between `year_month_day` and `sys_days`. [#1634](https://github.com/microsoft/STL/pull/1634) [#1646](https://github.com/microsoft/STL/pull/1646)
 - Enhanced behavior:
   * Added `static_assert(is_clock_v<Clock>);` as required by [N4878](https://wg21.link/N4878) [thread.req.paramname]/1. [#1687](https://github.com/microsoft/STL/pull/1687)
+  * `<coroutine>` is now supported in C++14 mode and C++17 mode; the new `/await:strict` compiler option activates this "downlevel" support. [#1730](https://github.com/microsoft/STL/pull/1730)
+    + `<coroutine>` remains supported in C++20 mode with no additional compiler options.
 - Improved test coverage:
   * Added more test coverage for the `default_initializable` concept. [#1604](https://github.com/microsoft/STL/pull/1604)
 - Code cleanups:
