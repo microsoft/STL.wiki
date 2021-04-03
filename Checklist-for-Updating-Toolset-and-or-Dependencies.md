@@ -3,16 +3,37 @@ Initial Setup
 This is a one-time process on your development machine:
 1. [Install PowerShell 7.x.](https://github.com/PowerShell/PowerShell/releases/latest) This installs `pwsh.exe`.
 2. [Install Azure PowerShell.](https://docs.microsoft.com/en-us/powershell/azure/install-az-ps) Run `Connect-AzAccount` to sign in.
-
-To check the installed versions of Azure PowerShell:
-```pwsh
-Get-InstalledModule -Name Az -AllVersions | Select-Object -Property Name, Version
-```
-
-To update Azure PowerShell:
-```pwsh
-Update-Module -Name Az -Scope CurrentUser
-```
+   * To check the installed versions of Azure PowerShell:
+     ```pwsh
+     Get-InstalledModule -Name Az -AllVersions | Select-Object -Property Name, Version
+     ```
+   * To update Azure PowerShell:
+     ```pwsh
+     Update-Module -Name Az -Scope CurrentUser
+     ```
+3. [Install Azure CLI.](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli-windows?tabs=azure-cli) Then in PowerShell, in the `azure-devops` directory:
+   * `az login`
+   * `az account set --subscription CPP_STL_GitHub`
+   * **Skip these steps**, unless the Resource Group and Storage Account for diagnostic logging need to be recreated:
+     + `az group create --location westus2 --name StlVmssDiagLogsRG`
+     + `az storage account create --name stlvmssdiaglogssa --resource-group StlVmssDiagLogsRG --location westus2 --sku Standard_LRS --kind StorageV2 --access-tier Cool`
+   * `az vmss diagnostics get-default-config --is-windows-os > vmss-config.json`
+   * `az storage account generate-sas --account-name stlvmssdiaglogssa --expiry (Get-Date -AsUTC).AddYears(1).ToString("yyyy-MM-ddTHH:mmZ") --permissions acdlpruw --resource-types sco --services bfqt --output tsv`
+     + This will print a long string, which is your SAS token.
+   * Create `vmss-protected.json` containing:
+     ```json
+     {
+         "storageAccountName": "stlvmssdiaglogssa",
+         "storageAccountSasToken": "__SAS_TOKEN_WITH_LEADING_QUESTION_MARK__"
+     }
+     ```
+   * As the placeholder indicates, replace it with a question mark `?` followed by your SAS token. It should look like this:
+     ```json
+     {
+         "storageAccountName": "stlvmssdiaglogssa",
+         "storageAccountSasToken": "?long-secret-string"
+     }
+     ```
 
 Toolset Update
 ===
