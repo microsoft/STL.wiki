@@ -56,6 +56,11 @@ Ask an STL maintainer to do this for you if you change the set of files in a pul
 
   When adding *headers*, this is used by parts of the build that consume the "live" headers.
 
+* **src/qa/VC/FE/compiler/tests/cxx/modules/dependency-scanning/header-units/deps.cpp**
+* **src/qa/VC/FE/compiler/tests/cxx/modules/dependency-scanning/header-units/test.cpp**
+
+  When adding *headers* to `header-units.json`, this provides test coverage.
+
 * **src/vctools/StdIfc/modules/core.cpp**
 
   When adding **Standard** *public headers*, add to this list to ensure they're included in the 'experimental modules' support.
