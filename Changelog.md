@@ -45,6 +45,7 @@ MSVC-PR-315195: GH-1686, GH-1769, GH-1772, GH-1776, GH-1781, GH-1783, GH-1788, G
     + Updated build compiler to VS 2019 16.10 Preview 1 (now required).
     + Updated vcpkg for Boost 1.75.0 (now required).
     + Updated Python to 3.9.2.
+  * We now use GitHub Actions to update the [Status Chart](https://microsoft.github.io/STL/) every day. [#1769](https://github.com/microsoft/STL/pull/1769)
 
 # Expected in VS 2019 16.10 Preview 3
 - No changes yet.
