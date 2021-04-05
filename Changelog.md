@@ -29,7 +29,7 @@ MSVC-PR-315195: GH-1686, GH-1769, GH-1772, GH-1776, GH-1781, GH-1783, GH-1788, G
   * Fixed an off-by-default truncation warning in `<complex>` (warning C5219: implicit conversion from `'const int'` to `'const float'`, possible loss of data). [#1722](https://github.com/microsoft/STL/pull/1722)
   * Fixed compiler errors in `make_shared` and `allocate_shared` with `noexcept(false)` destructors. [#1736](https://github.com/microsoft/STL/pull/1736)
 - Improved performance:
-  * Extended `std` algorithm optimizations to `std::ranges` algorithms and generalized those optimizations from pointers to contiguous iterators. [#1433](https://github.com/microsoft/STL/pull/1433)
+  * Extended `std` algorithm optimizations to `std::ranges` algorithms and generalized those optimizations from pointers to contiguous iterators. [#1433](https://github.com/microsoft/STL/pull/1433) [#1772](https://github.com/microsoft/STL/pull/1772)
 - Enhanced behavior:
   * Added the STL's visualizers to this repo, see `stl/debugger/STL.natvis`. [#1720](https://github.com/microsoft/STL/pull/1720)
   * Significantly improved `coroutine_handle`'s visualizer. [#1785](https://github.com/microsoft/STL/pull/1785)
