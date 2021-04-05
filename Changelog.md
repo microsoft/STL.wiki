@@ -39,6 +39,7 @@ MSVC-PR-315195: GH-1686, GH-1769, GH-1772, GH-1776, GH-1781, GH-1783, GH-1788, G
   * Removed compiler bug workarounds. [#1711](https://github.com/microsoft/STL/pull/1711) [#1759](https://github.com/microsoft/STL/pull/1759) [#1778](https://github.com/microsoft/STL/pull/1778)
   * Renamed a few internal identifiers to be `_Ugly`, following the Standard's strict requirements. [#1743](https://github.com/microsoft/STL/pull/1743)
   * The STL now consistently uses SFINAE instead of concepts when `__cpp_lib_concepts` isn't defined. [#1749](https://github.com/microsoft/STL/pull/1749)
+  * Removed comments that were citing proposed resolutions for LWG issues, now that those issues have been officially resolved by the February 2021 virtual plenary meeting. [#1686](https://github.com/microsoft/STL/pull/1686)
 - Infrastructure improvements:
   * Updated dependencies. [#1711](https://github.com/microsoft/STL/pull/1711)
     + Updated build compiler to VS 2019 16.10 Preview 1 (now required).
