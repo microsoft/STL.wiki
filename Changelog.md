@@ -23,7 +23,11 @@ MSVC-PR-312388: GH-1751 (_USE_STD_VECTOR_ALGORITHMS escape hatch)
 MSVC-PR-313410: GH-1785 (coroutine_handle visualizer)
 MSVC-PR-314800: GH-1798 (ARM64EC vectorized algorithms)
 MSVC-PR-315195: GH-1686, GH-1769, GH-1772, GH-1776, GH-1781, GH-1783, GH-1788, GH-1801
+MSVC-PR-314411: GH-1789 ([time.zone], [time.clock], [time.parse])
 -->
+- Merged **partial** C++20 features:
+  * [P0355R7](https://wg21.link/P0355R7) `<chrono>` Calendars And Time Zones:
+    + [#1789](https://github.com/microsoft/STL/pull/1789) implemented new clocks, time zones, leap seconds, and parsing. (Formatting is the only part that remains to be implemented.)
 - Fixed bugs:
   * Fixed compiler errors in `ranges::uninitialized_copy` and `ranges::uninitialized_move` when attempting to use `memcpy` for efficiency. [#1713](https://github.com/microsoft/STL/pull/1713)
   * Fixed an off-by-default truncation warning in `<complex>` (warning C5219: implicit conversion from `'const int'` to `'const float'`, possible loss of data). [#1722](https://github.com/microsoft/STL/pull/1722)
