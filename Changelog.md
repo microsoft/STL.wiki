@@ -27,7 +27,8 @@ MSVC-PR-314411: GH-1789 ([time.zone], [time.clock], [time.parse])
 -->
 - Merged **partial** C++20 features:
   * [P0355R7](https://wg21.link/P0355R7) `<chrono>` Calendars And Time Zones:
-    + [#1789](https://github.com/microsoft/STL/pull/1789) implemented new clocks, time zones, leap seconds, and parsing. (Formatting is the only part that remains to be implemented.)
+    + [#1789](https://github.com/microsoft/STL/pull/1789) implemented new clocks, leap seconds, time zones, and parsing. (Formatting is the only part that remains to be implemented.)
+    + While the STL generally provides all features on all supported versions of Windows, leap seconds and time zones (which change over time) require OS support that was added to Windows 10. Specifically, leap seconds require Windows 10 version 1809 or later, and time zones require `icu.dll` which is provided by Windows 10 version 1903/19H1 or later. This applies to both client and server OSes; note that Windows Server 2019 is based on Windows 10 version 1809.
 - Fixed bugs:
   * Fixed compiler errors in `ranges::uninitialized_copy` and `ranges::uninitialized_move` when attempting to use `memcpy` for efficiency. [#1713](https://github.com/microsoft/STL/pull/1713)
   * Fixed an off-by-default truncation warning in `<complex>` (warning C5219: implicit conversion from `'const int'` to `'const float'`, possible loss of data). [#1722](https://github.com/microsoft/STL/pull/1722)
