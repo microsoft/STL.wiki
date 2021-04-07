@@ -14,14 +14,14 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 # Expected in "Dev17" 17.0 Preview 1
 <!--
 MSVC-PR-308390: GH-1711, GH-1713 (toolset update, fix uninitialized_meow, remove _IS_LAYOUT_COMPATIBLE_SUPPORTED)
-MSVC-PR-311353: GH-1759 (remove compiler bug workarounds part 1, expected to be ported to 16.9.x, confirm and move)
-MSVC-PR-312852: GH-1778 (remove compiler bug workarounds part 2, expected to be ported to 16.9.x, confirm and move)
-MSVC-PR-311897: GH-1762 (compiler backend changes to complex and stl/msbuild)
+Dev17: MSVC-PR-311353: GH-1759 (remove compiler bug workarounds part 1)
+Dev17: MSVC-PR-312852: GH-1778 (remove compiler bug workarounds part 2)
+Dev17: MSVC-PR-311897: GH-1762 (compiler backend changes to complex and stl/msbuild)
 MSVC-PR-312158: GH-1720, GH-1722, GH-1728, GH-1736, GH-1743, GH-1744, GH-1749, GH-1750
 MSVC-PR-312335: GH-1433 (optimizations for contiguous iterators)
 MSVC-PR-312388: GH-1751 (_USE_STD_VECTOR_ALGORITHMS escape hatch)
 MSVC-PR-313410: GH-1785 (coroutine_handle visualizer)
-MSVC-PR-314800: GH-1798 (ARM64EC vectorized algorithms)
+Dev17: MSVC-PR-314800: GH-1798 (ARM64EC vectorized algorithms)
 MSVC-PR-315195: GH-1686, GH-1769, GH-1772, GH-1776, GH-1781, GH-1783, GH-1788, GH-1801
 MSVC-PR-314411: GH-1789 ([time.zone], [time.clock], [time.parse])
 -->
