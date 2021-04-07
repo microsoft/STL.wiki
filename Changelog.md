@@ -13,14 +13,19 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 
 # Expected in "Dev17" 17.0 Preview 1
 <!--
-Dev17, not backporting:
+Not backporting:
 MSVC-PR-311353: GH-1759 (remove compiler bug workarounds part 1)
 MSVC-PR-312852: GH-1778 (remove compiler bug workarounds part 2)
 
-Dev17, not backporting, not Changelogged:
+Not backporting, not Changelogged:
 MSVC-PR-311897: GH-1762 (compiler backend changes to complex and stl/msbuild)
 MSVC-PR-314800: GH-1798 (ARM64EC vectorized algorithms)
+
+Should backport:
+MSVC-PR-314143: GH-1774 (span visualizer)
 -->
+- Enhanced behavior:
+  * Added a visualizer for `span`. [#1774](https://github.com/microsoft/STL/pull/1774)
 - Code cleanups:
   * Removed compiler bug workarounds. [#1759](https://github.com/microsoft/STL/pull/1759) [#1778](https://github.com/microsoft/STL/pull/1778)
 
