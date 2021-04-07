@@ -13,15 +13,25 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 
 # Expected in "Dev17" 17.0 Preview 1
 <!--
+Dev17, not backporting:
+MSVC-PR-311353: GH-1759 (remove compiler bug workarounds part 1)
+MSVC-PR-312852: GH-1778 (remove compiler bug workarounds part 2)
+
+Dev17, not backporting, not Changelogged:
+MSVC-PR-311897: GH-1762 (compiler backend changes to complex and stl/msbuild)
+MSVC-PR-314800: GH-1798 (ARM64EC vectorized algorithms)
+-->
+- Code cleanups:
+  * Removed compiler bug workarounds. [#1759](https://github.com/microsoft/STL/pull/1759) [#1778](https://github.com/microsoft/STL/pull/1778)
+
+# Expected in VS 2019 16.10 Preview 3
+<!--
+Ported to staging/fe-16.10 by MSVC-PR-316080:
 MSVC-PR-308390: GH-1711, GH-1713 (toolset update, fix uninitialized_meow, remove _IS_LAYOUT_COMPATIBLE_SUPPORTED)
-Dev17: MSVC-PR-311353: GH-1759 (remove compiler bug workarounds part 1)
-Dev17: MSVC-PR-312852: GH-1778 (remove compiler bug workarounds part 2)
-Dev17: MSVC-PR-311897: GH-1762 (compiler backend changes to complex and stl/msbuild)
 MSVC-PR-312158: GH-1720, GH-1722, GH-1728, GH-1736, GH-1743, GH-1744, GH-1749, GH-1750
 MSVC-PR-312335: GH-1433 (optimizations for contiguous iterators)
 MSVC-PR-312388: GH-1751 (_USE_STD_VECTOR_ALGORITHMS escape hatch)
 MSVC-PR-313410: GH-1785 (coroutine_handle visualizer)
-Dev17: MSVC-PR-314800: GH-1798 (ARM64EC vectorized algorithms)
 MSVC-PR-315195: GH-1686, GH-1769, GH-1772, GH-1776, GH-1781, GH-1783, GH-1788, GH-1801
 MSVC-PR-314411: GH-1789 ([time.zone], [time.clock], [time.parse])
 -->
@@ -42,7 +52,7 @@ MSVC-PR-314411: GH-1789 ([time.zone], [time.clock], [time.parse])
   * Generalized `<complex>`'s 80-bit `long double` detection logic to work with Clang in addition to the Intel C++ Compiler. [#1728](https://github.com/microsoft/STL/pull/1728)
     + *Note:* 80-bit `long double` remains unsupported by MSVC.
 - Code cleanups:
-  * Removed compiler bug workarounds. [#1711](https://github.com/microsoft/STL/pull/1711) [#1759](https://github.com/microsoft/STL/pull/1759) [#1778](https://github.com/microsoft/STL/pull/1778)
+  * Removed compiler bug workarounds. [#1711](https://github.com/microsoft/STL/pull/1711)
   * Renamed a few internal identifiers to be `_Ugly`, following the Standard's strict requirements. [#1743](https://github.com/microsoft/STL/pull/1743)
   * The STL now consistently uses SFINAE instead of concepts when `__cpp_lib_concepts` isn't defined. [#1749](https://github.com/microsoft/STL/pull/1749)
   * Removed comments that were citing proposed resolutions for LWG issues, now that those issues have been officially resolved by the February 2021 virtual plenary meeting. [#1686](https://github.com/microsoft/STL/pull/1686)
@@ -55,9 +65,6 @@ MSVC-PR-314411: GH-1789 ([time.zone], [time.clock], [time.parse])
   * We now use GitHub Actions to update the [Status Chart](https://microsoft.github.io/STL/) every day. [#1769](https://github.com/microsoft/STL/pull/1769)
   * The test harness now runs the Standard Library Header Units test in a "parallelism group", which should make the CI system more reliable. [#1776](https://github.com/microsoft/STL/pull/1776)
 - Updated `_MSVC_STL_UPDATE`. [#1801](https://github.com/microsoft/STL/pull/1801)
-
-# Expected in VS 2019 16.10 Preview 3
-- No changes yet.
 
 # Expected in VS 2019 16.10 Preview 2
 <!--
