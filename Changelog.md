@@ -21,11 +21,10 @@ Not backporting, not Changelogged:
 MSVC-PR-311897: GH-1762 (compiler backend changes to complex and stl/msbuild)
 MSVC-PR-314800: GH-1798 (ARM64EC vectorized algorithms)
 
-Should backport:
+Should backport to MSVC 16.10p3, already Changelogged for VS 16.10p3:
 MSVC-PR-314143: GH-1774 (span visualizer)
+MSVC-PR-315510: GH-1773 (chrono visualizers)
 -->
-- Enhanced behavior:
-  * Added a visualizer for `span`. [#1774](https://github.com/microsoft/STL/pull/1774)
 - Code cleanups:
   * Removed compiler bug workarounds. [#1759](https://github.com/microsoft/STL/pull/1759) [#1778](https://github.com/microsoft/STL/pull/1778)
 
@@ -54,6 +53,8 @@ MSVC-PR-314411: GH-1789 ([time.zone], [time.clock], [time.parse])
 - Enhanced behavior:
   * Added the STL's visualizers to this repo, see `stl/debugger/STL.natvis`. [#1720](https://github.com/microsoft/STL/pull/1720)
   * Significantly improved `coroutine_handle`'s visualizer. [#1785](https://github.com/microsoft/STL/pull/1785)
+  * Added a visualizer for `span`. [#1774](https://github.com/microsoft/STL/pull/1774)
+  * Added visualizers for new `<chrono>` types. [#1773](https://github.com/microsoft/STL/pull/1773)
   * Generalized `<complex>`'s 80-bit `long double` detection logic to work with Clang in addition to the Intel C++ Compiler. [#1728](https://github.com/microsoft/STL/pull/1728)
     + *Note:* 80-bit `long double` remains unsupported by MSVC.
 - Code cleanups:
