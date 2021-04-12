@@ -1,5 +1,5 @@
 # Table of Contents
-* [Expected in "Dev17" 17.0 Preview 1](#expected-in-dev17-170-preview-1)
+* [Expected in "Dev17" 17.0 Preview 2](#expected-in-dev17-170-preview-2)
 * [Expected in VS 2019 16.10 Preview 3](#expected-in-vs-2019-1610-preview-3)
 * [Expected in VS 2019 16.10 Preview 2](#expected-in-vs-2019-1610-preview-2)
 * [VS 2019 16.10 Preview 1](#vs-2019-1610-preview-1) - current preview version, see the [VS 2019 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes-preview)
@@ -11,7 +11,7 @@
 
 C++20 features generally require the [`/std:c++latest` compiler option](https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=msvc-160).
 
-# Expected in "Dev17" 17.0 Preview 1
+# Expected in "Dev17" 17.0 Preview 2
 <!--
 Not backporting:
 MSVC-PR-311353: GH-1759 (remove compiler bug workarounds part 1)
@@ -21,7 +21,7 @@ Not backporting, not Changelogged:
 MSVC-PR-311897: GH-1762 (compiler backend changes to complex and stl/msbuild)
 MSVC-PR-314800: GH-1798 (ARM64EC vectorized algorithms)
 
-Should backport to MSVC 16.10p3, already Changelogged for VS 16.10p3:
+Not backporting to MSVC, already Changelogged for VS 16.10p3:
 MSVC-PR-314143: GH-1774 (span visualizer)
 MSVC-PR-315510: GH-1773 (chrono visualizers)
 -->
