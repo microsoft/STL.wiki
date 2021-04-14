@@ -29,7 +29,7 @@ Should backport:
 MSVC-PR-317433: GH-1832 (move _Rewrap_iterator)
 -->
 - Fixed bugs:
-  * Fixed compiler errors when calling `ranges::uninitialized_meow()` algorithms after including `<memory>` (where they're defined) without including `<algorithm>` (which should be unnecessary). [#1832](https://github.com/microsoft/STL/pull/1832)
+  * Fixed compiler errors where the `ranges::uninitialized_meow()` algorithms assumed that `<algorithm>` was included; now they can be called after including only `<memory>`. [#1832](https://github.com/microsoft/STL/pull/1832)
 - Code cleanups:
   * Removed compiler bug workarounds. [#1759](https://github.com/microsoft/STL/pull/1759) [#1778](https://github.com/microsoft/STL/pull/1778)
 
