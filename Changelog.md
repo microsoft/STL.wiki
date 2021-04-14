@@ -24,7 +24,12 @@ MSVC-PR-314800: GH-1798 (ARM64EC vectorized algorithms)
 Not backporting to MSVC, already Changelogged for VS 16.10p3:
 MSVC-PR-314143: GH-1774 (span visualizer)
 MSVC-PR-315510: GH-1773 (chrono visualizers)
+
+Should backport:
+MSVC-PR-317433: GH-1832 (move _Rewrap_iterator)
 -->
+- Fixed bugs:
+  * Fixed compiler errors when calling `ranges::uninitialized_meow()` algorithms after including `<memory>` (where they're defined) without including `<algorithm>` (which should be unnecessary). [#1832](https://github.com/microsoft/STL/pull/1832)
 - Code cleanups:
   * Removed compiler bug workarounds. [#1759](https://github.com/microsoft/STL/pull/1759) [#1778](https://github.com/microsoft/STL/pull/1778)
 
