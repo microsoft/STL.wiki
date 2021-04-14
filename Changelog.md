@@ -1,8 +1,8 @@
 # Table of Contents
 * [Expected in "Dev17" 17.0 Preview 2](#expected-in-dev17-170-preview-2)
 * [Expected in VS 2019 16.10 Preview 3](#expected-in-vs-2019-1610-preview-3)
-* [Expected in VS 2019 16.10 Preview 2](#expected-in-vs-2019-1610-preview-2)
-* [VS 2019 16.10 Preview 1](#vs-2019-1610-preview-1) - current preview version, see the [VS 2019 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes-preview)
+* [VS 2019 16.10 Preview 2](#vs-2019-1610-preview-2) - current preview version, see the [VS 2019 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes-preview)
+* [VS 2019 16.10 Preview 1](#vs-2019-1610-preview-1)
 * [VS 2019 16.9](#vs-2019-169) - current production version, see the [VS 2019 Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes)
 * [VS 2019 16.8](#vs-2019-168)
 * [VS 2019 16.7](#vs-2019-167)
@@ -72,7 +72,7 @@ MSVC-PR-314411: GH-1789 ([time.zone], [time.clock], [time.parse])
   * The test harness now runs the Standard Library Header Units test in a "parallelism group", which should make the CI system more reliable. [#1776](https://github.com/microsoft/STL/pull/1776)
 - Updated `_MSVC_STL_UPDATE`. [#1801](https://github.com/microsoft/STL/pull/1801)
 
-# Expected in VS 2019 16.10 Preview 2
+# VS 2019 16.10 Preview 2
 <!--
 MSVC-PR-311312: GH-1436, GH-1731, GH-1748 (ranges) ported by MSVC-PR-311605
 MSVC-PR-309095: GH-1730 (downlevel coroutines) ported by MSVC-PR-311536
