@@ -27,7 +27,10 @@ MSVC-PR-315510: GH-1773 (chrono visualizers)
 
 Should backport:
 MSVC-PR-317433: GH-1832 (move _Rewrap_iterator)
+MSVC-PR-316826: GH-1821 (format)
 -->
+- Merged C++20 features:
+  * [P0645R10](https://wg21.link/P0645R10) [#1821](https://github.com/microsoft/STL/pull/1821) `<format>` Text Formatting
 - Fixed bugs:
   * Fixed compiler errors where the `ranges::uninitialized_meow()` algorithms assumed that `<algorithm>` was included; now they can be called after including only `<memory>`. [#1832](https://github.com/microsoft/STL/pull/1832)
 - Code cleanups:
