@@ -44,11 +44,11 @@ Ask an STL maintainer to do this for you if you change the set of files in a pul
 
   When adding *headers* or *sources*, run this to update scripts used for synchronizing libraries team code into the Windows tree.
 
-* **src/SetupPackages/swix/VisualCpp/crt.headers/files.swr**
+* **src/SetupPackages/swix/crt.headers/files.base.swr**
 
   Update this list to get new *headers* picked up by the Visual Studio installers.
 
-* **src/SetupPackages/swix/VisualCpp/crt.source/files.swr**
+* **src/SetupPackages/swix/crt.source/files.base.swr**
 
   Update this list to get new *sources* picked up by the Visual Studio installers (for example, `C:\Program Files (x86)\Microsoft Visual Studio\2019\Enterprise\VC\Tools\MSVC\14.24.28314\crt\src`).
 
