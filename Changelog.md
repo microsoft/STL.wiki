@@ -28,13 +28,16 @@ MSVC-PR-315510: GH-1773 (chrono visualizers)
 Should backport:
 MSVC-PR-317433: GH-1832 (move _Rewrap_iterator)
 MSVC-PR-316826: GH-1821 (format)
+
+Expected to be backported by the compiler team:
+MSVC-PR-317846: GH-1841 (compiler fix for deduction guides with header units)
 -->
 - Merged C++20 features:
   * [P0645R10](https://wg21.link/P0645R10) [#1821](https://github.com/microsoft/STL/pull/1821) `<format>` Text Formatting
 - Fixed bugs:
   * Fixed compiler errors where the `ranges::uninitialized_meow()` algorithms assumed that `<algorithm>` was included; now they can be called after including only `<memory>`. [#1832](https://github.com/microsoft/STL/pull/1832)
 - Code cleanups:
-  * Removed compiler bug workarounds. [#1759](https://github.com/microsoft/STL/pull/1759) [#1778](https://github.com/microsoft/STL/pull/1778)
+  * Removed compiler bug workarounds. [#1759](https://github.com/microsoft/STL/pull/1759) [#1778](https://github.com/microsoft/STL/pull/1778) [#1841](https://github.com/microsoft/STL/pull/1841)
 
 # Expected in VS 2019 16.10 Preview 3
 <!--
