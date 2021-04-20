@@ -30,16 +30,14 @@ MSVC-PR-315510: GH-1773 (chrono visualizers)
 Should backport:
 MSVC-PR-317433: GH-1832 (move _Rewrap_iterator)
 MSVC-PR-316826: GH-1821 (format)
-
-Expected to be backported by the compiler team:
-MSVC-PR-317846: GH-1841 (compiler fix for deduction guides with header units)
+MSVC-PR-317860: GH-1834 (format codepages)
 -->
 - Merged C++20 features:
-  * [P0645R10](https://wg21.link/P0645R10) [#1821](https://github.com/microsoft/STL/pull/1821) `<format>` Text Formatting
+  * [P0645R10](https://wg21.link/P0645R10) [#1821](https://github.com/microsoft/STL/pull/1821) [#1834](https://github.com/microsoft/STL/pull/1834) `<format>` Text Formatting
 - Fixed bugs:
   * Fixed compiler errors where the `ranges::uninitialized_meow()` algorithms assumed that `<algorithm>` was included; now they can be called after including only `<memory>`. [#1832](https://github.com/microsoft/STL/pull/1832)
 - Code cleanups:
-  * Removed compiler bug workarounds. [#1759](https://github.com/microsoft/STL/pull/1759) [#1778](https://github.com/microsoft/STL/pull/1778) [#1841](https://github.com/microsoft/STL/pull/1841)
+  * Removed compiler bug workarounds. [#1759](https://github.com/microsoft/STL/pull/1759) [#1778](https://github.com/microsoft/STL/pull/1778)
 
 # Expected in VS 2019 16.10 Preview 3
 <!--
@@ -51,6 +49,9 @@ MSVC-PR-312388: GH-1751 (_USE_STD_VECTOR_ALGORITHMS escape hatch)
 MSVC-PR-313410: GH-1785 (coroutine_handle visualizer)
 MSVC-PR-315195: GH-1686, GH-1769, GH-1772, GH-1776, GH-1781, GH-1783, GH-1788, GH-1801
 MSVC-PR-314411: GH-1789 ([time.zone], [time.clock], [time.parse])
+
+Ported to rel/16.10 by MSVC-PR-318112:
+MSVC-PR-317846: GH-1841 (compiler fix for deduction guides with header units)
 -->
 - Merged **partial** C++20 features:
   * [P0355R7](https://wg21.link/P0355R7) `<chrono>` Calendars And Time Zones:
@@ -71,7 +72,7 @@ MSVC-PR-314411: GH-1789 ([time.zone], [time.clock], [time.parse])
   * Generalized `<complex>`'s 80-bit `long double` detection logic to work with Clang in addition to the Intel C++ Compiler. [#1728](https://github.com/microsoft/STL/pull/1728)
     + *Note:* 80-bit `long double` remains unsupported by MSVC.
 - Code cleanups:
-  * Removed compiler bug workarounds. [#1711](https://github.com/microsoft/STL/pull/1711)
+  * Removed compiler bug workarounds. [#1711](https://github.com/microsoft/STL/pull/1711) [#1841](https://github.com/microsoft/STL/pull/1841)
   * Renamed a few internal identifiers to be `_Ugly`, following the Standard's strict requirements. [#1743](https://github.com/microsoft/STL/pull/1743)
   * The STL now consistently uses SFINAE instead of concepts when `__cpp_lib_concepts` isn't defined. [#1749](https://github.com/microsoft/STL/pull/1749)
   * Removed comments that were citing proposed resolutions for LWG issues, now that those issues have been officially resolved by the February 2021 virtual plenary meeting. [#1686](https://github.com/microsoft/STL/pull/1686)
