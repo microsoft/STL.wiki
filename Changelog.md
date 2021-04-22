@@ -9,7 +9,7 @@
 * [VS 2019 16.6](#vs-2019-166)
 * [VS 2019 16.5](#vs-2019-165)
 
-C++20 features generally require the [`/std:c++latest` compiler option](https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=msvc-160).
+C++20 features generally require the [`/std:c++20` or `/std:c++latest` compiler options](https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=msvc-160).
 
 <!-- Avoid breaking links for a while. -->
 <a name="expected-in-dev17-170-preview-2"></a>
