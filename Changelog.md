@@ -34,7 +34,7 @@ MSVC-PR-317860: GH-1834 (format codepages)
 MSVC-PR-319202: GH-1803, GH-1851, GH-1853, GH-1862, GH-1867, GH-1870 (chrono format PRs)
 -->
 - Merged C++20 features:
-  * [P0645R10](https://wg21.link/P0645R10) [#1821](https://github.com/microsoft/STL/pull/1821) [#1834](https://github.com/microsoft/STL/pull/1834) [#1803](https://github.com/microsoft/STL/pull/1803) [#1853](https://github.com/microsoft/STL/pull/1853) [#1862](https://github.com/microsoft/STL/pull/1862) `<format>` Text Formatting
+  * [P0645R10](https://wg21.link/P0645R10) [#1821](https://github.com/microsoft/STL/pull/1821) [#1834](https://github.com/microsoft/STL/pull/1834) [#1803](https://github.com/microsoft/STL/pull/1803) [#1853](https://github.com/microsoft/STL/pull/1853) [#1862](https://github.com/microsoft/STL/pull/1862) [#1867](https://github.com/microsoft/STL/pull/1867) `<format>` Text Formatting
 - Fixed bugs:
   * Fixed compiler errors where the `ranges::uninitialized_meow()` algorithms assumed that `<algorithm>` was included; now they can be called after including only `<memory>`. [#1832](https://github.com/microsoft/STL/pull/1832)
 - Code cleanups:
