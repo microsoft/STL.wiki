@@ -16,54 +16,47 @@ C++20 features generally require the [`/std:c++20` or `/std:c++latest` compiler 
 # Expected in VS 2022 17.0 Preview 2
 <!--
 Not backporting:
-MSVC-PR-311353: GH-1759 (remove compiler bug workarounds part 1)
-MSVC-PR-312852: GH-1778 (remove compiler bug workarounds part 2)
-
+  MSVC-PR-311353: GH-1759 (remove compiler bug workarounds part 1)
+  MSVC-PR-312852: GH-1778 (remove compiler bug workarounds part 2)
 Not backporting, not Changelogged:
-MSVC-PR-311897: GH-1762 (compiler backend changes to complex and stl/msbuild)
-MSVC-PR-314800: GH-1798 (ARM64EC vectorized algorithms)
-
+  MSVC-PR-311897: GH-1762 (compiler backend changes to complex and stl/msbuild)
+  MSVC-PR-314800: GH-1798 (ARM64EC vectorized algorithms)
 Not backporting to MSVC, already Changelogged for VS 16.10p3:
-MSVC-PR-314143: GH-1774 (span visualizer)
-MSVC-PR-315510: GH-1773 (chrono visualizers)
-
-Should backport:
-MSVC-PR-317433: GH-1832 (move _Rewrap_iterator)
-MSVC-PR-316826: GH-1821 (format)
-MSVC-PR-317860: GH-1834 (format codepages)
-MSVC-PR-319202: GH-1803, GH-1851, GH-1853, GH-1862, GH-1867, GH-1870 (chrono format PRs)
-MSVC-PR-319587: GH-1875 (format in_range)
+  MSVC-PR-314143: GH-1774 (span visualizer)
+  MSVC-PR-315510: GH-1773 (chrono visualizers)
 -->
-- The STL is **C++20 feature complete**.
-- Merged C++20 features:
-  * [P0355R7](https://wg21.link/P0355R7) `<chrono>` Calendars And Time Zones:
-    + [#1870](https://github.com/microsoft/STL/pull/1870) implemented `<chrono>`'s `format()` support (via `formatter` specializations) and remaining `operator<<()` overloads, completing this feature.
-  * [P0645R10](https://wg21.link/P0645R10) [#1821](https://github.com/microsoft/STL/pull/1821) [#1834](https://github.com/microsoft/STL/pull/1834) [#1803](https://github.com/microsoft/STL/pull/1803) [#1853](https://github.com/microsoft/STL/pull/1853) [#1862](https://github.com/microsoft/STL/pull/1862) [#1867](https://github.com/microsoft/STL/pull/1867) [#1851](https://github.com/microsoft/STL/pull/1851) [#1875](https://github.com/microsoft/STL/pull/1875) `<format>` Text Formatting
-- Fixed bugs:
-  * Fixed compiler errors where the `ranges::uninitialized_meow()` algorithms assumed that `<algorithm>` was included; now they can be called after including only `<memory>`. [#1832](https://github.com/microsoft/STL/pull/1832)
 - Code cleanups:
   * Removed compiler bug workarounds. [#1759](https://github.com/microsoft/STL/pull/1759) [#1778](https://github.com/microsoft/STL/pull/1778)
 
 # Expected in VS 2019 16.10 Preview 3
 <!--
 Ported to staging/fe-16.10 by MSVC-PR-316080:
-MSVC-PR-308390: GH-1711, GH-1713 (toolset update, fix uninitialized_meow, remove _IS_LAYOUT_COMPATIBLE_SUPPORTED)
-MSVC-PR-312158: GH-1720, GH-1722, GH-1728, GH-1736, GH-1743, GH-1744, GH-1749, GH-1750
-MSVC-PR-312335: GH-1433 (optimizations for contiguous iterators)
-MSVC-PR-312388: GH-1751 (_USE_STD_VECTOR_ALGORITHMS escape hatch)
-MSVC-PR-313410: GH-1785 (coroutine_handle visualizer)
-MSVC-PR-315195: GH-1686, GH-1769, GH-1772, GH-1776, GH-1781, GH-1783, GH-1788, GH-1801
-MSVC-PR-314411: GH-1789 ([time.zone], [time.clock], [time.parse])
-
+  MSVC-PR-308390: GH-1711, GH-1713 (toolset update, fix uninitialized_meow, remove _IS_LAYOUT_COMPATIBLE_SUPPORTED)
+  MSVC-PR-312158: GH-1720, GH-1722, GH-1728, GH-1736, GH-1743, GH-1744, GH-1749, GH-1750
+  MSVC-PR-312335: GH-1433 (optimizations for contiguous iterators)
+  MSVC-PR-312388: GH-1751 (_USE_STD_VECTOR_ALGORITHMS escape hatch)
+  MSVC-PR-313410: GH-1785 (coroutine_handle visualizer)
+  MSVC-PR-315195: GH-1686, GH-1769, GH-1772, GH-1776, GH-1781, GH-1783, GH-1788, GH-1801
+  MSVC-PR-314411: GH-1789 ([time.zone], [time.clock], [time.parse])
 Ported to rel/16.10 by MSVC-PR-318112:
-MSVC-PR-317846: GH-1841 (compiler fix for deduction guides with header units)
+  MSVC-PR-317846: GH-1841 (compiler fix for deduction guides with header units)
+Ported to rel/16.10 by MSVC-PR-319655:
+  MSVC-PR-317433: GH-1832 (move _Rewrap_iterator)
+  MSVC-PR-316826: GH-1821 (format)
+  MSVC-PR-317860: GH-1834 (format codepages)
+  MSVC-PR-319202: GH-1803, GH-1851, GH-1853, GH-1862, GH-1867, GH-1870 (chrono format PRs)
+  MSVC-PR-319587: GH-1875 (format in_range)
 -->
-- Merged **partial** C++20 features:
+- The STL is **C++20 feature complete**.
+- Merged C++20 features:
   * [P0355R7](https://wg21.link/P0355R7) `<chrono>` Calendars And Time Zones:
-    + [#1789](https://github.com/microsoft/STL/pull/1789) implemented new clocks, leap seconds, time zones, and parsing. (Formatting is the only part that remains to be implemented.)
+    + [#1789](https://github.com/microsoft/STL/pull/1789) implemented new clocks, leap seconds, time zones, and parsing.
+    + [#1870](https://github.com/microsoft/STL/pull/1870) implemented `<chrono>`'s `format()` support (via `formatter` specializations) and remaining `operator<<()` overloads, completing this feature.
     + While the STL generally provides all features on all supported versions of Windows, leap seconds and time zones (which change over time) require OS support that was added to Windows 10. Specifically, leap seconds require Windows 10 version 1809 or later, and time zones require `icu.dll` which is provided by Windows 10 version 1903/19H1 or later. This applies to both client and server OSes; note that Windows Server 2019 is based on Windows 10 version 1809.
+  * [P0645R10](https://wg21.link/P0645R10) [#1821](https://github.com/microsoft/STL/pull/1821) [#1834](https://github.com/microsoft/STL/pull/1834) [#1803](https://github.com/microsoft/STL/pull/1803) [#1853](https://github.com/microsoft/STL/pull/1853) [#1862](https://github.com/microsoft/STL/pull/1862) [#1867](https://github.com/microsoft/STL/pull/1867) [#1851](https://github.com/microsoft/STL/pull/1851) [#1875](https://github.com/microsoft/STL/pull/1875) `<format>` Text Formatting
 - Fixed bugs:
   * Fixed compiler errors in `ranges::uninitialized_copy` and `ranges::uninitialized_move` when attempting to use `memcpy` for efficiency. [#1713](https://github.com/microsoft/STL/pull/1713)
+  * Fixed compiler errors where the `ranges::uninitialized_meow()` algorithms assumed that `<algorithm>` was included; now they can be called after including only `<memory>`. [#1832](https://github.com/microsoft/STL/pull/1832)
   * Fixed an off-by-default truncation warning in `<complex>` (warning C5219: implicit conversion from `'const int'` to `'const float'`, possible loss of data). [#1722](https://github.com/microsoft/STL/pull/1722)
   * Fixed compiler errors in `make_shared` and `allocate_shared` with `noexcept(false)` destructors. [#1736](https://github.com/microsoft/STL/pull/1736)
   * Fixed compiler errors in an advanced scenario for Standard Library Header Units: using the IDE's build system to perform "dependency scanning" in addition to automatic translation of `#include` to `import`. [#1781](https://github.com/microsoft/STL/pull/1781)
