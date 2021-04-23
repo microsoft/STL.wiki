@@ -32,12 +32,13 @@ MSVC-PR-317433: GH-1832 (move _Rewrap_iterator)
 MSVC-PR-316826: GH-1821 (format)
 MSVC-PR-317860: GH-1834 (format codepages)
 MSVC-PR-319202: GH-1803, GH-1851, GH-1853, GH-1862, GH-1867, GH-1870 (chrono format PRs)
+MSVC-PR-319587: GH-1875 (format in_range)
 -->
 - The STL is **C++20 feature complete**.
 - Merged C++20 features:
   * [P0355R7](https://wg21.link/P0355R7) `<chrono>` Calendars And Time Zones:
     + [#1870](https://github.com/microsoft/STL/pull/1870) implemented `<chrono>`'s `format()` support (via `formatter` specializations) and remaining `operator<<()` overloads, completing this feature.
-  * [P0645R10](https://wg21.link/P0645R10) [#1821](https://github.com/microsoft/STL/pull/1821) [#1834](https://github.com/microsoft/STL/pull/1834) [#1803](https://github.com/microsoft/STL/pull/1803) [#1853](https://github.com/microsoft/STL/pull/1853) [#1862](https://github.com/microsoft/STL/pull/1862) [#1867](https://github.com/microsoft/STL/pull/1867) [#1851](https://github.com/microsoft/STL/pull/1851) `<format>` Text Formatting
+  * [P0645R10](https://wg21.link/P0645R10) [#1821](https://github.com/microsoft/STL/pull/1821) [#1834](https://github.com/microsoft/STL/pull/1834) [#1803](https://github.com/microsoft/STL/pull/1803) [#1853](https://github.com/microsoft/STL/pull/1853) [#1862](https://github.com/microsoft/STL/pull/1862) [#1867](https://github.com/microsoft/STL/pull/1867) [#1851](https://github.com/microsoft/STL/pull/1851) [#1875](https://github.com/microsoft/STL/pull/1875) `<format>` Text Formatting
 - Fixed bugs:
   * Fixed compiler errors where the `ranges::uninitialized_meow()` algorithms assumed that `<algorithm>` was included; now they can be called after including only `<memory>`. [#1832](https://github.com/microsoft/STL/pull/1832)
 - Code cleanups:
