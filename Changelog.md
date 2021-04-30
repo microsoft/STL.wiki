@@ -27,10 +27,14 @@ Not backporting to MSVC, already Changelogged for VS 16.10p3:
 
 Should backport to 16.9 and 16.10:
   MSVC-PR-321278: GH-1886 (cmath intrinsics for CUDA)
+
+Not backporting:
+  MSVC-PR-321279: GH-1563, GH-1836, GH-1843, GH-1844, GH-1874, GH-1878, GH-1884
 -->
 - Fixed bugs:
   * Fixed a regression in VS 2019 16.9 caused by [#1336](https://github.com/microsoft/STL/pull/1336), where `<cmath>`'s usage of new compiler intrinsics in `ceil`, `copysign`, `floor`, `round`, and `trunc` would fail to compile with CUDA and the Intel C++ Compiler. [#1886](https://github.com/microsoft/STL/pull/1886)
     + *Note:* The Intel C++ Compiler remains unsupported by MSVC.
+  * Fixed `time_put::do_put` to avoid crashing when the invalid parameter handler has been changed to not end execution. [#1563](https://github.com/microsoft/STL/pull/1563)
 - Code cleanups:
   * Removed compiler bug workarounds. [#1759](https://github.com/microsoft/STL/pull/1759) [#1778](https://github.com/microsoft/STL/pull/1778)
 
