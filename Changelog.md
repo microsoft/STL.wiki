@@ -24,7 +24,13 @@ Not backporting, not Changelogged:
 Not backporting to MSVC, already Changelogged for VS 16.10p3:
   MSVC-PR-314143: GH-1774 (span visualizer)
   MSVC-PR-315510: GH-1773 (chrono visualizers)
+
+Should backport to 16.9 and 16.10:
+  MSVC-PR-321278: GH-1886 (cmath intrinsics for CUDA)
 -->
+- Fixed bugs:
+  * Fixed a regression in VS 2019 16.9 caused by [#1336](https://github.com/microsoft/STL/pull/1336), where `<cmath>`'s usage of new compiler intrinsics in `ceil`, `copysign`, `floor`, `round`, and `trunc` would fail to compile with CUDA and the Intel C++ Compiler. [#1886](https://github.com/microsoft/STL/pull/1886)
+    + *Note:* The Intel C++ Compiler remains unsupported by MSVC.
 - Code cleanups:
   * Removed compiler bug workarounds. [#1759](https://github.com/microsoft/STL/pull/1759) [#1778](https://github.com/microsoft/STL/pull/1778)
 
