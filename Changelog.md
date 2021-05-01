@@ -31,6 +31,8 @@ Should backport to 16.9 and 16.10:
 Not backporting:
   MSVC-PR-321279: GH-1563, GH-1836, GH-1843, GH-1844, GH-1874, GH-1878, GH-1884
 -->
+- Merged LWG issue resolutions:
+  * [LWG-3502](https://wg21.link/lwg3502) [#1878](https://github.com/microsoft/STL/pull/1878) `elements_view` should not be allowed to return dangling references
 - Fixed bugs:
   * Fixed a regression in VS 2019 16.9 caused by [#1336](https://github.com/microsoft/STL/pull/1336), where `<cmath>`'s usage of new compiler intrinsics in `ceil`, `copysign`, `floor`, `round`, and `trunc` would fail to compile with CUDA and the Intel C++ Compiler. [#1886](https://github.com/microsoft/STL/pull/1886)
     + *Note:* The Intel C++ Compiler remains unsupported by MSVC.
