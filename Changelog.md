@@ -44,6 +44,11 @@ Not backporting:
 - Code cleanups:
   * Removed compiler bug workarounds. [#1759](https://github.com/microsoft/STL/pull/1759) [#1778](https://github.com/microsoft/STL/pull/1778)
   * Removed unnecessary C casts. [#1843](https://github.com/microsoft/STL/pull/1843)
+- Infrastructure improvements:
+  * Updated dependencies. [#1884](https://github.com/microsoft/STL/pull/1884)
+    + Updated build compiler to VS 2019 16.10 Preview 2.
+    + Updated CMake to 3.20 (now required).
+    + Updated Python to 3.9.4.
 
 # Expected in VS 2019 16.10 Preview 3
 <!--
