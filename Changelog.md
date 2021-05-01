@@ -39,6 +39,7 @@ Not backporting:
   * Slightly improved debug codegen for `vector<bool>`, `basic_string`, and `map`/`multimap`/`set`/`multiset`'s `empty()` member functions. [#1836](https://github.com/microsoft/STL/pull/1836)
 - Code cleanups:
   * Removed compiler bug workarounds. [#1759](https://github.com/microsoft/STL/pull/1759) [#1778](https://github.com/microsoft/STL/pull/1778)
+  * Removed unnecessary C casts. [#1843](https://github.com/microsoft/STL/pull/1843)
 
 # Expected in VS 2019 16.10 Preview 3
 <!--
