@@ -38,6 +38,7 @@ Not backporting:
   * Fixed a compiler error in `ranges::take_view`. [#1844](https://github.com/microsoft/STL/pull/1844)
 - Improved performance:
   * Slightly improved debug codegen for `vector<bool>`, `basic_string`, and `map`/`multimap`/`set`/`multiset`'s `empty()` member functions. [#1836](https://github.com/microsoft/STL/pull/1836)
+  * Fixed bloated codegen for `<format>`. [#1874](https://github.com/microsoft/STL/pull/1874)
 - Code cleanups:
   * Removed compiler bug workarounds. [#1759](https://github.com/microsoft/STL/pull/1759) [#1778](https://github.com/microsoft/STL/pull/1778)
   * Removed unnecessary C casts. [#1843](https://github.com/microsoft/STL/pull/1843)
