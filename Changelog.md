@@ -35,6 +35,7 @@ Not backporting:
   * Fixed a regression in VS 2019 16.9 caused by [#1336](https://github.com/microsoft/STL/pull/1336), where `<cmath>`'s usage of new compiler intrinsics in `ceil`, `copysign`, `floor`, `round`, and `trunc` would fail to compile with CUDA and the Intel C++ Compiler. [#1886](https://github.com/microsoft/STL/pull/1886)
     + *Note:* The Intel C++ Compiler remains unsupported by MSVC.
   * Fixed `time_put::do_put` to avoid crashing when the invalid parameter handler has been changed to not end execution. [#1563](https://github.com/microsoft/STL/pull/1563)
+  * Fixed a compiler error in `ranges::take_view`. [#1844](https://github.com/microsoft/STL/pull/1844)
 - Improved performance:
   * Slightly improved debug codegen for `vector<bool>`, `basic_string`, and `map`/`multimap`/`set`/`multiset`'s `empty()` member functions. [#1836](https://github.com/microsoft/STL/pull/1836)
 - Code cleanups:
