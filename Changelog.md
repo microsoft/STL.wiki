@@ -1,5 +1,6 @@
 # Table of Contents
 * [Expected in VS 2022 17.0 Preview 2](#expected-in-vs-2022-170-preview-2)
+* [Expected in VS 2019 16.10 Preview 4](#expected-in-vs-2019-1610-preview-4)
 * [Expected in VS 2019 16.10 Preview 3](#expected-in-vs-2019-1610-preview-3)
 * [VS 2019 16.10 Preview 2](#vs-2019-1610-preview-2) - current preview version, see the [VS 2019 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes-preview)
 * [VS 2019 16.10 Preview 1](#vs-2019-1610-preview-1)
@@ -24,7 +25,8 @@ Not backporting, not Changelogged:
 Not backporting to MSVC, already Changelogged for VS 16.10p3:
   MSVC-PR-314143: GH-1774 (span visualizer)
   MSVC-PR-315510: GH-1773 (chrono visualizers)
-
+Not backporting to MSVC, already Changelogged for VS 16.10p4 (NEED TO CONFIRM):
+  MSVC-PR-319334, VS-PR-319336: GH-1855 (spaceship visualizers)
 Should backport to 16.9 and 16.10:
   MSVC-PR-321278: GH-1886 (cmath intrinsics for CUDA)
 
@@ -49,6 +51,10 @@ Not backporting:
     + Updated build compiler to VS 2019 16.10 Preview 2.
     + Updated CMake to 3.20 (now required).
     + Updated Python to 3.9.4.
+
+# Expected in VS 2019 16.10 Preview 4
+- Enhanced behavior:
+  * Added visualizers for `strong_ordering`, `weak_ordering`, and `partial_ordering`. [#1855](https://github.com/microsoft/STL/pull/1855)
 
 # Expected in VS 2019 16.10 Preview 3
 <!--
