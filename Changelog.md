@@ -27,17 +27,12 @@ Not backporting to MSVC, already Changelogged for VS 16.10p3:
   MSVC-PR-315510: GH-1773 (chrono visualizers)
 Not backporting to MSVC, already Changelogged for VS 16.10p4 (NEED TO CONFIRM):
   MSVC-PR-319334, VS-PR-319336: GH-1855 (spaceship visualizers)
-Should backport to 16.9 and 16.10:
-  MSVC-PR-321278: GH-1886 (cmath intrinsics for CUDA)
-
 Not backporting:
   MSVC-PR-321279: GH-1563, GH-1836, GH-1843, GH-1844, GH-1874, GH-1878, GH-1884
 -->
 - Merged LWG issue resolutions:
   * [LWG-3502](https://wg21.link/lwg3502) [#1878](https://github.com/microsoft/STL/pull/1878) `elements_view` should not be allowed to return dangling references
 - Fixed bugs:
-  * Fixed a regression in VS 2019 16.9 caused by [#1336](https://github.com/microsoft/STL/pull/1336), where `<cmath>`'s usage of new compiler intrinsics in `ceil`, `copysign`, `floor`, `round`, and `trunc` would fail to compile with CUDA and the Intel C++ Compiler. [#1886](https://github.com/microsoft/STL/pull/1886)
-    + *Note:* The Intel C++ Compiler remains unsupported by MSVC.
   * Fixed `time_put::do_put` to avoid crashing when the invalid parameter handler has been changed to not end execution. [#1563](https://github.com/microsoft/STL/pull/1563)
   * Fixed a compiler error in `ranges::take_view`. [#1844](https://github.com/microsoft/STL/pull/1844)
 - Improved performance:
@@ -52,7 +47,14 @@ Not backporting:
     + Updated CMake to 3.20 (now required).
     + Updated Python to 3.9.4.
 
+<!--
+Ported to rel/16.10 by MSVC-PR-321782: (STILL ACTIVE: rel/16.9 MSVC-PR-321780)
+  MSVC-PR-321278: GH-1886 (cmath intrinsics for CUDA)
+-->
 # Expected in VS 2019 16.10 Preview 4
+- Fixed bugs:
+  * Fixed a regression in VS 2019 16.9 caused by [#1336](https://github.com/microsoft/STL/pull/1336), where `<cmath>`'s usage of new compiler intrinsics in `ceil`, `copysign`, `floor`, `round`, and `trunc` would fail to compile with CUDA and the Intel C++ Compiler. [#1886](https://github.com/microsoft/STL/pull/1886)
+    + *Note:* The Intel C++ Compiler remains unsupported by MSVC.
 - Enhanced behavior:
   * Added visualizers for `strong_ordering`, `weak_ordering`, and `partial_ordering`. [#1855](https://github.com/microsoft/STL/pull/1855)
 
