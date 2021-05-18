@@ -29,6 +29,7 @@ Not backporting to MSVC, already Changelogged for VS 16.10p4 (NEED TO CONFIRM):
   MSVC-PR-319334, VS-PR-319336: GH-1855 (spaceship visualizers)
 Not backporting:
   MSVC-PR-321279: GH-1563, GH-1836, GH-1843, GH-1844, GH-1874, GH-1878, GH-1884
+  MSVC-PR-323231, VS-PR-323226: GH-1837 (source_location)
 -->
 - Merged LWG issue resolutions:
   * [LWG-3502](https://wg21.link/lwg3502) [#1878](https://github.com/microsoft/STL/pull/1878) `elements_view` should not be allowed to return dangling references
@@ -38,6 +39,8 @@ Not backporting:
 - Improved performance:
   * Slightly improved debug codegen for `vector<bool>`, `basic_string`, and `map`/`multimap`/`set`/`multiset`'s `empty()` member functions. [#1836](https://github.com/microsoft/STL/pull/1836)
   * Fixed bloated codegen for `<format>`. [#1874](https://github.com/microsoft/STL/pull/1874)
+- Enhanced behavior:
+  * Added a visualizer for `source_location`. [#1837](https://github.com/microsoft/STL/pull/1837)
 - Code cleanups:
   * Removed compiler bug workarounds. [#1759](https://github.com/microsoft/STL/pull/1759) [#1778](https://github.com/microsoft/STL/pull/1778)
   * Removed unnecessary C casts. [#1843](https://github.com/microsoft/STL/pull/1843)
