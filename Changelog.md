@@ -1,7 +1,7 @@
 # Table of Contents
 * [Expected in VS 2022 17.0 Preview 2](#expected-in-vs-2022-170-preview-2)
-* [Expected in VS 2019 16.10 Preview 4](#expected-in-vs-2019-1610-preview-4)
-* [VS 2019 16.10 Preview 3](#vs-2019-1610-preview-3) - current preview version, see the [VS 2019 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes-preview)
+* [VS 2019 16.10 Preview 4](#vs-2019-1610-preview-4) - current preview version, see the [VS 2019 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes-preview)
+* [VS 2019 16.10 Preview 3](#vs-2019-1610-preview-3)
 * [VS 2019 16.10 Preview 2](#vs-2019-1610-preview-2)
 * [VS 2019 16.10 Preview 1](#vs-2019-1610-preview-1)
 * [VS 2019 16.9](#vs-2019-169) - current production version, see the [VS 2019 Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes)
@@ -50,11 +50,13 @@ Not backporting:
     + Updated CMake to 3.20 (now required).
     + Updated Python to 3.9.4.
 
+<!-- Avoid breaking links for a while. -->
+<a name="expected-in-vs-2019-1610-preview-4"></a>
+# VS 2019 16.10 Preview 4
 <!--
 Ported to rel/16.10 by MSVC-PR-321782: (STILL ACTIVE: rel/16.9 MSVC-PR-321780)
   MSVC-PR-321278: GH-1886 (cmath intrinsics for CUDA)
 -->
-# Expected in VS 2019 16.10 Preview 4
 - Fixed bugs:
   * Fixed a regression in VS 2019 16.9 caused by [#1336](https://github.com/microsoft/STL/pull/1336), where `<cmath>`'s usage of new compiler intrinsics in `ceil`, `copysign`, `floor`, `round`, and `trunc` would fail to compile with CUDA and the Intel C++ Compiler. [#1886](https://github.com/microsoft/STL/pull/1886)
     + *Note:* The Intel C++ Compiler remains unsupported by MSVC.
