@@ -58,11 +58,12 @@ Not backporting:
 <a name="expected-in-vs-2019-1610-preview-4"></a>
 # VS 2019 16.10 Preview 4
 <!--
-Ported to rel/16.10 by MSVC-PR-321782: (STILL ACTIVE: rel/16.9 MSVC-PR-321780)
+Ported to rel/16.10 by MSVC-PR-321782 and rel/16.9 by MSVC-PR-321780:
   MSVC-PR-321278: GH-1886 (cmath intrinsics for CUDA)
 -->
 - Fixed bugs:
   * Fixed a regression in VS 2019 16.9 caused by [#1336](https://github.com/microsoft/STL/pull/1336), where `<cmath>`'s usage of new compiler intrinsics in `ceil`, `copysign`, `floor`, `round`, and `trunc` would fail to compile with CUDA and the Intel C++ Compiler. [#1886](https://github.com/microsoft/STL/pull/1886)
+    + Also backported to VS 2019 16.9.7.
     + *Note:* The Intel C++ Compiler remains unsupported by MSVC.
 - Enhanced behavior:
   * Added visualizers for `strong_ordering`, `weak_ordering`, and `partial_ordering`. [#1855](https://github.com/microsoft/STL/pull/1855)
