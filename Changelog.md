@@ -64,6 +64,7 @@ Ported to rel/16.10 by MSVC-PR-321782 and rel/16.9 by MSVC-PR-321780:
 - Fixed bugs:
   * Fixed a regression in VS 2019 16.9 caused by [#1336](https://github.com/microsoft/STL/pull/1336), where `<cmath>`'s usage of new compiler intrinsics in `ceil`, `copysign`, `floor`, `round`, and `trunc` would fail to compile with CUDA and the Intel C++ Compiler. [#1886](https://github.com/microsoft/STL/pull/1886)
     + Also backported to VS 2019 16.9.7.
+    + Will appear in VS 2019 16.11 Preview 2 (but not 16.11 Preview 1).
     + *Note:* The Intel C++ Compiler remains unsupported by MSVC.
 - Enhanced behavior:
   * Added visualizers for `strong_ordering`, `weak_ordering`, and `partial_ordering`. [#1855](https://github.com/microsoft/STL/pull/1855)
