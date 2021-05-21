@@ -20,6 +20,7 @@ MSVC-PR-325574: GH-1920, GH-1342, GH-1809, GH-1877, GH-1897
 -->
 - Code cleanups:
   * Removed compiler bug workarounds. [#1920](https://github.com/microsoft/STL/pull/1920)
+  * The STL now uses Standard `_Pragma` instead of non-Standard `__pragma` (when possible) to internally suppress warnings. [#1342](https://github.com/microsoft/STL/pull/1342)
 - Infrastructure improvements:
   * Updated dependencies. [#1920](https://github.com/microsoft/STL/pull/1920)
     + Updated build compiler to VS 2019 16.10 Preview 4.
