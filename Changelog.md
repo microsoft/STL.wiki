@@ -14,7 +14,16 @@
 C++20 features generally require the [`/std:c++latest` compiler option](https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=msvc-160).
 
 # Expected in VS 2022 17.0 Preview 3
-- No changes yet.
+<!--
+Not backporting:
+MSVC-PR-325574: GH-1920, GH-1342, GH-1809, GH-1877, GH-1897
+-->
+- Code cleanups:
+  * Removed compiler bug workarounds. [#1920](https://github.com/microsoft/STL/pull/1920)
+- Infrastructure improvements:
+  * Updated dependencies. [#1920](https://github.com/microsoft/STL/pull/1920)
+    + Updated build compiler to VS 2019 16.10 Preview 4.
+    + Updated Python to 3.9.5.
 
 <!-- Avoid breaking links for a while. -->
 <a name="expected-in-dev17-170-preview-2"></a>
