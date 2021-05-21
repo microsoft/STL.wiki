@@ -18,6 +18,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 Not backporting:
 MSVC-PR-325574: GH-1920, GH-1342, GH-1809, GH-1877, GH-1897
 -->
+- Merged LWG issue resolutions:
+  * [LWG-3494](https://wg21.link/lwg3494) [#1877](https://github.com/microsoft/STL/pull/1877) Allow ranges to be conditionally borrowed
 - Enhanced behavior:
   * Added `[[nodiscard]]` to the `stoi()` family of functions in `<string>` and to various functions in `<locale>` (`collate` member functions, `has_facet()`, and the `isalnum()` and `tolower()` families). [#1809](https://github.com/microsoft/STL/pull/1809)
 - Code cleanups:
