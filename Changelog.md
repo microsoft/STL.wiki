@@ -29,6 +29,7 @@ MSVC-PR-325574: GH-1920, GH-1342, GH-1809, GH-1877, GH-1897
   * Updated dependencies. [#1920](https://github.com/microsoft/STL/pull/1920)
     + Updated build compiler to VS 2019 16.10 Preview 4.
     + Updated Python to 3.9.5.
+- Updated `_MSVC_STL_UPDATE`. [#1897](https://github.com/microsoft/STL/pull/1897)
 
 <!-- Avoid breaking links for a while. -->
 <a name="expected-in-dev17-170-preview-2"></a>
