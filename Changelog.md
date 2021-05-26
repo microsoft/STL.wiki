@@ -1,23 +1,18 @@
 # Table of Contents
-* [Expected in VS 2022 17.0 Preview 3](#expected-in-vs-2022-170-preview-3)
-* [Expected in VS 2022 17.0 Preview 2](#expected-in-vs-2022-170-preview-2)
-* [VS 2019 16.10 Preview 4](#vs-2019-1610-preview-4) - current preview version, see the [VS 2019 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes-preview)
-* [VS 2019 16.10 Preview 3](#vs-2019-1610-preview-3)
-* [VS 2019 16.10 Preview 2](#vs-2019-1610-preview-2)
-* [VS 2019 16.10 Preview 1](#vs-2019-1610-preview-1)
-* [VS 2019 16.9](#vs-2019-169) - current production version, see the [VS 2019 Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes)
-* [VS 2019 16.8](#vs-2019-168)
-* [VS 2019 16.7](#vs-2019-167)
-* [VS 2019 16.6](#vs-2019-166)
-* [VS 2019 16.5](#vs-2019-165)
+- [Expected in VS 2022 17.0 Preview 3](#expected-in-vs-2022-170-preview-3)
+- [Expected in VS 2022 17.0 Preview 2](#expected-in-vs-2022-170-preview-2)
+- [Expected in VS 2019 16.11 Preview 2](#expected-in-vs-2019-1611-preview-2)
+- [VS 2019 16.11 Preview 1](#vs-2019-1611-preview-1) - current preview version, see the [VS 2019 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes-preview)
+- [VS 2019 16.10](#vs-2019-1610) - current production version, see the [VS 2019 Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes)
+- [VS 2019 16.9](#vs-2019-169)
+- [VS 2019 16.8](#vs-2019-168)
+- [VS 2019 16.7](#vs-2019-167)
+- [VS 2019 16.6](#vs-2019-166)
+- [VS 2019 16.5](#vs-2019-165)
 
 C++20 features generally require the [`/std:c++latest` compiler option](https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=msvc-160).
 
 # Expected in VS 2022 17.0 Preview 3
-<!--
-Not backporting:
-MSVC-PR-325574: GH-1920, GH-1342, GH-1809, GH-1877, GH-1897
--->
 - Merged LWG issue resolutions:
   * [LWG-3494](https://wg21.link/lwg3494) [#1877](https://github.com/microsoft/STL/pull/1877) Allow ranges to be conditionally borrowed
 - Enhanced behavior:
@@ -33,23 +28,8 @@ MSVC-PR-325574: GH-1920, GH-1342, GH-1809, GH-1877, GH-1897
 
 <!-- Avoid breaking links for a while. -->
 <a name="expected-in-dev17-170-preview-2"></a>
+
 # Expected in VS 2022 17.0 Preview 2
-<!--
-Not backporting:
-  MSVC-PR-311353: GH-1759 (remove compiler bug workarounds part 1)
-  MSVC-PR-312852: GH-1778 (remove compiler bug workarounds part 2)
-Not backporting, not Changelogged:
-  MSVC-PR-311897: GH-1762 (compiler backend changes to complex and stl/msbuild)
-  MSVC-PR-314800: GH-1798 (ARM64EC vectorized algorithms)
-Not backporting to MSVC, already Changelogged for VS 16.10p3:
-  MSVC-PR-314143: GH-1774 (span visualizer)
-  MSVC-PR-315510: GH-1773 (chrono visualizers)
-Not backporting to MSVC, already Changelogged for VS 16.10p4 (NEED TO CONFIRM):
-  MSVC-PR-319334, VS-PR-319336: GH-1855 (spaceship visualizers)
-Not backporting:
-  MSVC-PR-321279: GH-1563, GH-1836, GH-1843, GH-1844, GH-1874, GH-1878, GH-1884
-  MSVC-PR-323231, VS-PR-323226: GH-1837 (source_location)
--->
 - Merged LWG issue resolutions:
   * [LWG-3502](https://wg21.link/lwg3502) [#1878](https://github.com/microsoft/STL/pull/1878) `elements_view` should not be allowed to return dangling references
 - Fixed bugs:
@@ -69,96 +49,45 @@ Not backporting:
     + Updated CMake to 3.20 (now required).
     + Updated Python to 3.9.4.
 
+# Expected in VS 2019 16.11 Preview 2
+- No changes yet.
+
+# VS 2019 16.11 Preview 1
+- No changes.
+
 <!-- Avoid breaking links for a while. -->
 <a name="expected-in-vs-2019-1610-preview-4"></a>
-# VS 2019 16.10 Preview 4
-<!--
-Ported to rel/16.10 by MSVC-PR-321782 and rel/16.9 by MSVC-PR-321780:
-  MSVC-PR-321278: GH-1886 (cmath intrinsics for CUDA)
--->
-- Fixed bugs:
-  * Fixed a regression in VS 2019 16.9 caused by [#1336](https://github.com/microsoft/STL/pull/1336), where `<cmath>`'s usage of new compiler intrinsics in `ceil`, `copysign`, `floor`, `round`, and `trunc` would fail to compile with CUDA and the Intel C++ Compiler. [#1886](https://github.com/microsoft/STL/pull/1886)
-    + Also backported to VS 2019 16.9.7.
-    + Will appear in VS 2019 16.11 Preview 2 (but not 16.11 Preview 1).
-    + *Note:* The Intel C++ Compiler remains unsupported by MSVC.
-- Enhanced behavior:
-  * Added visualizers for `strong_ordering`, `weak_ordering`, and `partial_ordering`. [#1855](https://github.com/microsoft/STL/pull/1855)
-
-<!-- Avoid breaking links for a while. -->
 <a name="expected-in-vs-2019-1610-preview-3"></a>
-# VS 2019 16.10 Preview 3
-<!--
-Ported to staging/fe-16.10 by MSVC-PR-316080:
-  MSVC-PR-308390: GH-1711, GH-1713 (toolset update, fix uninitialized_meow, remove _IS_LAYOUT_COMPATIBLE_SUPPORTED)
-  MSVC-PR-312158: GH-1720, GH-1722, GH-1728, GH-1736, GH-1743, GH-1744, GH-1749, GH-1750
-  MSVC-PR-312335: GH-1433 (optimizations for contiguous iterators)
-  MSVC-PR-312388: GH-1751 (_USE_STD_VECTOR_ALGORITHMS escape hatch)
-  MSVC-PR-313410: GH-1785 (coroutine_handle visualizer)
-  MSVC-PR-315195: GH-1686, GH-1769, GH-1772, GH-1776, GH-1781, GH-1783, GH-1788, GH-1801
-  MSVC-PR-314411: GH-1789 ([time.zone], [time.clock], [time.parse])
-Ported to rel/16.10 by MSVC-PR-318112:
-  MSVC-PR-317846: GH-1841 (compiler fix for deduction guides with header units)
-Ported to rel/16.10 by MSVC-PR-319655:
-  MSVC-PR-317433: GH-1832 (move _Rewrap_iterator)
-  MSVC-PR-316826: GH-1821 (format)
-  MSVC-PR-317860: GH-1834 (format codepages)
-  MSVC-PR-319202: GH-1803, GH-1851, GH-1853, GH-1862, GH-1867, GH-1870 (chrono format PRs)
-  MSVC-PR-319587: GH-1875 (format in_range)
--->
-- The STL is **C++20 feature complete**.
-- Merged C++20 features:
-  * [P0355R7](https://wg21.link/P0355R7) `<chrono>` Calendars And Time Zones:
-    + [#1789](https://github.com/microsoft/STL/pull/1789) implemented new clocks, leap seconds, time zones, and parsing.
-    + [#1870](https://github.com/microsoft/STL/pull/1870) implemented `<chrono>`'s `format()` support (via `formatter` specializations) and remaining `operator<<()` overloads, completing this feature.
-    + While the STL generally provides all features on all supported versions of Windows, leap seconds and time zones (which change over time) require OS support that was added to Windows 10. Specifically, updating the leap second database requires Windows 10 version 1809 or later, and time zones require `icu.dll` which is provided by Windows 10 version 1903/19H1 or later. This applies to both client and server OSes; note that Windows Server 2019 is based on Windows 10 version 1809.
-  * [P0645R10](https://wg21.link/P0645R10) [#1821](https://github.com/microsoft/STL/pull/1821) [#1834](https://github.com/microsoft/STL/pull/1834) [#1803](https://github.com/microsoft/STL/pull/1803) [#1853](https://github.com/microsoft/STL/pull/1853) [#1862](https://github.com/microsoft/STL/pull/1862) [#1867](https://github.com/microsoft/STL/pull/1867) [#1851](https://github.com/microsoft/STL/pull/1851) [#1875](https://github.com/microsoft/STL/pull/1875) `<format>` Text Formatting
-- Fixed bugs:
-  * Fixed compiler errors in `ranges::uninitialized_copy` and `ranges::uninitialized_move` when attempting to use `memcpy` for efficiency. [#1713](https://github.com/microsoft/STL/pull/1713)
-  * Fixed compiler errors where the `ranges::uninitialized_meow()` algorithms assumed that `<algorithm>` was included; now they can be called after including only `<memory>`. [#1832](https://github.com/microsoft/STL/pull/1832)
-  * Fixed an off-by-default truncation warning in `<complex>` (warning C5219: implicit conversion from `'const int'` to `'const float'`, possible loss of data). [#1722](https://github.com/microsoft/STL/pull/1722)
-  * Fixed compiler errors in `make_shared` and `allocate_shared` with `noexcept(false)` destructors. [#1736](https://github.com/microsoft/STL/pull/1736)
-  * Fixed compiler errors in an advanced scenario for Standard Library Header Units: using the IDE's build system to perform "dependency scanning" in addition to automatic translation of `#include` to `import`. [#1781](https://github.com/microsoft/STL/pull/1781)
-- Improved performance:
-  * Extended `std` algorithm optimizations to `std::ranges` algorithms and generalized those optimizations from pointers to contiguous iterators. [#1433](https://github.com/microsoft/STL/pull/1433) [#1772](https://github.com/microsoft/STL/pull/1772)
-- Enhanced behavior:
-  * Added the STL's visualizers to this repo, see `stl/debugger/STL.natvis`. [#1720](https://github.com/microsoft/STL/pull/1720)
-  * Significantly improved `coroutine_handle`'s visualizer. [#1785](https://github.com/microsoft/STL/pull/1785)
-  * Added a visualizer for `span`. [#1774](https://github.com/microsoft/STL/pull/1774)
-  * Added visualizers for new `<chrono>` types. [#1773](https://github.com/microsoft/STL/pull/1773)
-  * Generalized `<complex>`'s 80-bit `long double` detection logic to work with Clang in addition to the Intel C++ Compiler. [#1728](https://github.com/microsoft/STL/pull/1728)
-    + *Note:* 80-bit `long double` remains unsupported by MSVC.
-- Code cleanups:
-  * Removed compiler bug workarounds. [#1711](https://github.com/microsoft/STL/pull/1711) [#1841](https://github.com/microsoft/STL/pull/1841)
-  * Renamed a few internal identifiers to be `_Ugly`, following the Standard's strict requirements. [#1743](https://github.com/microsoft/STL/pull/1743)
-  * The STL now consistently uses SFINAE instead of concepts when `__cpp_lib_concepts` isn't defined. [#1749](https://github.com/microsoft/STL/pull/1749)
-  * Removed comments that were citing proposed resolutions for LWG issues, now that those issues have been officially resolved by the February 2021 virtual plenary meeting. [#1686](https://github.com/microsoft/STL/pull/1686)
-  * Fixed mysterious LWG issue citations in `<optional>`. [#1788](https://github.com/microsoft/STL/pull/1788)
-- Infrastructure improvements:
-  * Updated dependencies. [#1711](https://github.com/microsoft/STL/pull/1711)
-    + Updated build compiler to VS 2019 16.10 Preview 1 (now required).
-    + Updated vcpkg for Boost 1.75.0 (now required).
-    + Updated Python to 3.9.2.
-  * We now use GitHub Actions to update the [Status Chart](https://microsoft.github.io/STL/) every day. [#1769](https://github.com/microsoft/STL/pull/1769)
-  * The test harness now runs the Standard Library Header Units test in a "parallelism group", which should make the CI system more reliable. [#1776](https://github.com/microsoft/STL/pull/1776)
-- Updated `_MSVC_STL_UPDATE`. [#1801](https://github.com/microsoft/STL/pull/1801)
+<a name="expected-in-vs-2019-1610-preview-2"></a>
+<a name="expected-in-vs-2019-1610-preview-1"></a>
+<a name="vs-2019-1610-preview-4"></a>
+<a name="vs-2019-1610-preview-3"></a>
+<a name="vs-2019-1610-preview-2"></a>
+<a name="vs-2019-1610-preview-1"></a>
 
-# VS 2019 16.10 Preview 2
-<!--
-MSVC-PR-311312: GH-1436, GH-1731, GH-1748 (ranges) ported by MSVC-PR-311605
-MSVC-PR-309095: GH-1730 (downlevel coroutines) ported by MSVC-PR-311536
-MSVC-PR-310951: GH-1747 (module attributes) ported by MSVC-PR-311320
-MSVC-PR-301193: GH-1611 (constinit warning in test code) ported by MSVC-PR-312771
--->
+# VS 2019 16.10
+- The STL is **C++20 feature complete**.
 - Merged C++20 features:
   * [P0053R7](https://wg21.link/P0053R7) [#1564](https://github.com/microsoft/STL/pull/1564) `<syncstream>`
     + [P0753R2](https://wg21.link/P0753R2) `osyncstream` Manipulators
+  * [P0355R7](https://wg21.link/P0355R7) `<chrono>` Calendars And Time Zones:
+    + [#323](https://github.com/microsoft/STL/pull/323) implemented calendars.
+    + [#1789](https://github.com/microsoft/STL/pull/1789) implemented new clocks, leap seconds, time zones, and parsing.
+    + [#1870](https://github.com/microsoft/STL/pull/1870) implemented `<chrono>`'s `format()` support (via `formatter` specializations) and remaining `operator<<()` overloads, completing this feature.
+    + While the STL generally provides all features on all supported versions of Windows, leap seconds and time zones (which change over time) require OS support that was added to Windows 10. Specifically, updating the leap second database requires Windows 10 version 1809 or later, and time zones require `icu.dll` which is provided by Windows 10 version 1903/19H1 or later. This applies to both client and server OSes; note that Windows Server 2019 is based on Windows 10 version 1809.
+  * [P0408R7](https://wg21.link/P0408R7) [#919](https://github.com/microsoft/STL/pull/919) Efficient Access To `basic_stringbuf`'s Buffer
+  * [P0466R5](https://wg21.link/P0466R5) [#1575](https://github.com/microsoft/STL/pull/1575) Layout-Compatibility And Pointer-Interconvertibility Traits
+    + Initially supported for MSVC only; will be supported for Clang after [LLVM-48860](https://bugs.llvm.org/show_bug.cgi?id=48860) is resolved.
   * [P0475R1](https://wg21.link/P0475R1) [#1668](https://github.com/microsoft/STL/pull/1668) Guaranteed Copy Elision For Piecewise Construction
   * [P0591R4](https://wg21.link/P0591R4) [#1668](https://github.com/microsoft/STL/pull/1668) Utility Functions For Uses-Allocator Construction
     + [LWG-3185](https://wg21.link/lwg3185) Uses-allocator construction functions missing `constexpr` and `noexcept`
     + [LWG-3187](https://wg21.link/lwg3187) P0591R4 reverted LWG-2586 fixes to `scoped_allocator_adaptor::construct()`
     + [LWG-3321](https://wg21.link/lwg3321) `uninitialized_construct_using_allocator` should use `construct_at`
   * [P0608R3](https://wg21.link/P0608R3) [#1629](https://github.com/microsoft/STL/pull/1629) Improving `variant`'s Converting Constructor/Assignment
+  * [P0645R10](https://wg21.link/P0645R10) [#1821](https://github.com/microsoft/STL/pull/1821) [#1834](https://github.com/microsoft/STL/pull/1834) [#1803](https://github.com/microsoft/STL/pull/1803) [#1853](https://github.com/microsoft/STL/pull/1853) [#1862](https://github.com/microsoft/STL/pull/1862) [#1867](https://github.com/microsoft/STL/pull/1867) [#1851](https://github.com/microsoft/STL/pull/1851) [#1875](https://github.com/microsoft/STL/pull/1875) `<format>` Text Formatting
+  * [P0784R7](https://wg21.link/P0784R7) [#1369](https://github.com/microsoft/STL/pull/1369) [#1546](https://github.com/microsoft/STL/pull/1546) Library Support For More `constexpr` Containers
   * [P0896R4](https://wg21.link/P0896R4) Ranges, completed with the final PRs:
+    + [#1383](https://github.com/microsoft/STL/pull/1383) algorithms `inplace_merge`, `stable_partition`, `stable_sort`
     + [#1693](https://github.com/microsoft/STL/pull/1693) view `ranges::iota_view`
     + [#1436](https://github.com/microsoft/STL/pull/1436) view `ranges::join_view`
     + [#1731](https://github.com/microsoft/STL/pull/1731) view `ranges::split_view`
@@ -173,7 +102,18 @@ MSVC-PR-301193: GH-1611 (constinit warning in test code) ported by MSVC-PR-31277
   * [P1502R1](https://wg21.link/P1502R1) [#1567](https://github.com/microsoft/STL/pull/1567) [#1692](https://github.com/microsoft/STL/pull/1692) Standard Library Header Units
     + Initially supported for MSVC only; will be supported for Clang after it implements C++20 modules (see [Clang's C++20 status](https://clang.llvm.org/cxx_status.html#cxx20)).
   * [P1614R2](https://wg21.link/P1614R2) [#1602](https://github.com/microsoft/STL/pull/1602) [#1678](https://github.com/microsoft/STL/pull/1678) Adding Spaceship `<=>` To The Library
+- Merged LWG issue resolutions:
+  * [LWG-3171](https://wg21.link/lwg3171) [#1573](https://github.com/microsoft/STL/pull/1573) LWG-2989 breaks `directory_entry` stream insertion
+  * [LWG-3449](https://wg21.link/lwg3449) [#1457](https://github.com/microsoft/STL/pull/1457) `take_view` and `take_while_view`'s *`sentinel`*`<false>` not comparable with their const iterator
+  * [LWG-3466](https://wg21.link/lwg3466) [#1572](https://github.com/microsoft/STL/pull/1572) Specify the requirements for `promise`/`future`/`shared_future` consistently
 - Fixed bugs:
+  * Fixed regex character class behavior with `regex::icase`. [#1503](https://github.com/microsoft/STL/pull/1503)
+  * Fixed compiler errors when calling `std::equal()` with user-defined contiguous iterators. [#1527](https://github.com/microsoft/STL/pull/1527)
+  * Fixed `boolalpha` extraction to be case-sensitive again. [#1543](https://github.com/microsoft/STL/pull/1543) [#1570](https://github.com/microsoft/STL/pull/1570) (This was a regression in VS 2019 16.8 caused by [#1168](https://github.com/microsoft/STL/pull/1168).)
+  * Fixed a compiler error when calling `std::fill()` with `volatile byte*`. [#1557](https://github.com/microsoft/STL/pull/1557)
+  * Fixed `ranges::unique` to correctly handle inputs that are already unique. [#1561](https://github.com/microsoft/STL/pull/1561)
+  * Fixed compiler errors, specific to Clang targeting ARM64, in `<atomic>` and `<bit>`, related to compiler intrinsics. [#1505](https://github.com/microsoft/STL/pull/1505)
+  * Fixed C++20 mode to remove old `std::allocator` members that were deprecated in C++17. (As usual, fine-grained and coarse-grained escape hatches are available for this removal.) [#1585](https://github.com/microsoft/STL/pull/1585)
   * Fixed an inaccurate approximation in `binomial_distribution`. [#1531](https://github.com/microsoft/STL/pull/1531)
   * Fixed incorrect `min`/`max` values for several `<random>` distributions. [#1601](https://github.com/microsoft/STL/pull/1601)
   * Fixed incorrect behavior in `gamma_distribution::param_type::operator==`. [#1601](https://github.com/microsoft/STL/pull/1601)
@@ -188,56 +128,34 @@ MSVC-PR-301193: GH-1611 (constinit warning in test code) ported by MSVC-PR-31277
     + If the stream ends during literal matching, `ios_base::eofbit | ios_base::failbit` is now set.
     + Incomplete conversion specifications (e.g. `'%'` appearing as the last character of a format specification) now result in `ios_base::failbit` instead of literal matching.
     + The seconds field now permits `60` to handle leap seconds.
-- Improved performance:
-  * Slightly optimized `<charconv>`'s integer `to_chars()` for the bases 3, 5, 6, 7, and 9. [#1622](https://github.com/microsoft/STL/pull/1622)
-  * Significantly optimized `<chrono>`'s conversions between `year_month_day` and `sys_days`. [#1634](https://github.com/microsoft/STL/pull/1634) [#1646](https://github.com/microsoft/STL/pull/1646)
-- Enhanced behavior:
-  * Added `static_assert(is_clock_v<Clock>);` as required by [N4878](https://wg21.link/N4878) [thread.req.paramname]/1. [#1687](https://github.com/microsoft/STL/pull/1687)
-  * `<coroutine>` is now supported in C++14 mode and C++17 mode; the new `/await:strict` compiler option activates this "downlevel" support. [#1730](https://github.com/microsoft/STL/pull/1730)
-    + `<coroutine>` remains supported in C++20 mode with no additional compiler options.
-- Improved test coverage:
-  * Added more test coverage for the `default_initializable` concept. [#1604](https://github.com/microsoft/STL/pull/1604)
-- Code cleanups:
-  * Updated `<charconv>`'s product/test code to be more compatible with libc++. [#1670](https://github.com/microsoft/STL/pull/1670)
-  * Rearranged `[[nodiscard]]` attributes to appear before `__declspec` specifications for functions (otherwise, `[[nodiscard]]` is ignored). [#1703](https://github.com/microsoft/STL/pull/1703)
-  * Updated the Standard Library Header Units test now that the compiler supports attributes in modules. [#1747](https://github.com/microsoft/STL/pull/1747)
-  * Suppressed a harmless warning in test code after MSVC implemented `constinit`. [#1611](https://github.com/microsoft/STL/pull/1611)
-- Infrastructure improvements:
-  * Updated dependencies. [#1636](https://github.com/microsoft/STL/pull/1636)
-    + Updated build compiler to VS 2019 16.9 Preview 4.
-  * Fixed reliability issues in the `parallelize` tool, which is used to run `clang-format` on all files in the codebase. [#1632](https://github.com/microsoft/STL/pull/1632)
-  * Skipped a flaky test in the legacy `tr1` test suite. [#1697](https://github.com/microsoft/STL/pull/1697)
-- Updated `_MSVC_STL_UPDATE`. [#1626](https://github.com/microsoft/STL/pull/1626) [#1708](https://github.com/microsoft/STL/pull/1708)
-
-# VS 2019 16.10 Preview 1
-- Merged C++20 features:
-  * [P0408R7](https://wg21.link/P0408R7) [#919](https://github.com/microsoft/STL/pull/919) Efficient Access To `basic_stringbuf`'s Buffer
-  * [P0466R5](https://wg21.link/P0466R5) [#1575](https://github.com/microsoft/STL/pull/1575) Layout-Compatibility And Pointer-Interconvertibility Traits
-    + Initially supported for MSVC only; will be supported for Clang after [LLVM-48860](https://bugs.llvm.org/show_bug.cgi?id=48860) is resolved.
-  * [P0784R7](https://wg21.link/P0784R7) [#1369](https://github.com/microsoft/STL/pull/1369) [#1546](https://github.com/microsoft/STL/pull/1546) Library Support For More `constexpr` Containers
-- Merged **partial** C++20 features:
-  * [P0355R7](https://wg21.link/P0355R7) `<chrono>` Calendars And Time Zones:
-    + [#323](https://github.com/microsoft/STL/pull/323) implemented most of this feature. New clocks, time zones, formatting, and parsing are not yet implemented.
-  * [P0896R4](https://wg21.link/P0896R4) Ranges:
-    + [#1383](https://github.com/microsoft/STL/pull/1383) algorithms `inplace_merge`, `stable_partition`, `stable_sort`
-- Merged LWG issue resolutions:
-  * [LWG-3171](https://wg21.link/lwg3171) [#1573](https://github.com/microsoft/STL/pull/1573) LWG-2989 breaks `directory_entry` stream insertion
-  * [LWG-3449](https://wg21.link/lwg3449) [#1457](https://github.com/microsoft/STL/pull/1457) `take_view` and `take_while_view`'s *`sentinel`*`<false>` not comparable with their const iterator
-  * [LWG-3466](https://wg21.link/lwg3466) [#1572](https://github.com/microsoft/STL/pull/1572) Specify the requirements for `promise`/`future`/`shared_future` consistently
-- Fixed bugs:
-  * Fixed regex character class behavior with `regex::icase`. [#1503](https://github.com/microsoft/STL/pull/1503)
-  * Fixed compiler errors when calling `std::equal()` with user-defined contiguous iterators. [#1527](https://github.com/microsoft/STL/pull/1527)
-  * Fixed `boolalpha` extraction to be case-sensitive again. [#1543](https://github.com/microsoft/STL/pull/1543) [#1570](https://github.com/microsoft/STL/pull/1570) (This was a regression in VS 2019 16.8 caused by [#1168](https://github.com/microsoft/STL/pull/1168).)
-  * Fixed a compiler error when calling `std::fill()` with `volatile byte*`. [#1557](https://github.com/microsoft/STL/pull/1557)
-  * Fixed `ranges::unique` to correctly handle inputs that are already unique. [#1561](https://github.com/microsoft/STL/pull/1561)
-  * Fixed compiler errors, specific to Clang targeting ARM64, in `<atomic>` and `<bit>`, related to compiler intrinsics. [#1505](https://github.com/microsoft/STL/pull/1505)
-  * Fixed C++20 mode to remove old `std::allocator` members that were deprecated in C++17. (As usual, fine-grained and coarse-grained escape hatches are available for this removal.) [#1585](https://github.com/microsoft/STL/pull/1585)
+  * Fixed compiler errors in `ranges::uninitialized_copy` and `ranges::uninitialized_move` when attempting to use `memcpy` for efficiency. [#1713](https://github.com/microsoft/STL/pull/1713)
+  * Fixed compiler errors where the `ranges::uninitialized_meow()` algorithms assumed that `<algorithm>` was included; now they can be called after including only `<memory>`. [#1832](https://github.com/microsoft/STL/pull/1832)
+  * Fixed an off-by-default truncation warning in `<complex>` (warning C5219: implicit conversion from `'const int'` to `'const float'`, possible loss of data). [#1722](https://github.com/microsoft/STL/pull/1722)
+  * Fixed compiler errors in `make_shared` and `allocate_shared` with `noexcept(false)` destructors. [#1736](https://github.com/microsoft/STL/pull/1736)
+  * Fixed compiler errors in an advanced scenario for Standard Library Header Units: using the IDE's build system to perform "dependency scanning" in addition to automatic translation of `#include` to `import`. [#1781](https://github.com/microsoft/STL/pull/1781)
+  * Fixed a regression in VS 2019 16.9 caused by [#1336](https://github.com/microsoft/STL/pull/1336), where `<cmath>`'s usage of new compiler intrinsics in `ceil`, `copysign`, `floor`, `round`, and `trunc` would fail to compile with CUDA and the Intel C++ Compiler. [#1886](https://github.com/microsoft/STL/pull/1886)
+    + Also backported to VS 2019 16.9.7.
+    + Will appear in VS 2019 16.11 Preview 2 (but not 16.11 Preview 1).
+    + *Note:* The Intel C++ Compiler remains unsupported by MSVC.
 - Improved performance:
   * `countr_zero()` and `countr_one()` in `<bit>` are now faster for `uint8_t` and `uint16_t`. [#1540](https://github.com/microsoft/STL/pull/1540)
   * `atomic` locks on x86/x64 now use the `_mm_pause` intrinsic with increasing back-off. [#1146](https://github.com/microsoft/STL/pull/1146)
+  * Slightly optimized `<charconv>`'s integer `to_chars()` for the bases 3, 5, 6, 7, and 9. [#1622](https://github.com/microsoft/STL/pull/1622)
+  * Significantly optimized `<chrono>`'s conversions between `year_month_day` and `sys_days`. [#1634](https://github.com/microsoft/STL/pull/1634) [#1646](https://github.com/microsoft/STL/pull/1646)
+  * Extended `std` algorithm optimizations to `std::ranges` algorithms and generalized those optimizations from pointers to contiguous iterators. [#1433](https://github.com/microsoft/STL/pull/1433) [#1772](https://github.com/microsoft/STL/pull/1772)
 - Enhanced behavior:
   * Added `header-units.json`, a file that will tell the compiler which headers are eligible to be automatically treated as header units at the user's request. (That is, there will be a compiler option allowing `#include <vector>` to be treated as `import <vector>;` without changing the source code.) [#1545](https://github.com/microsoft/STL/pull/1545)
   * Added `[[nodiscard]]` to several member functions in `<hash_map>` and `<hash_set>`, even though these non-Standard headers are deprecated and will be removed soon. [#1574](https://github.com/microsoft/STL/pull/1574)
+  * Added `static_assert(is_clock_v<Clock>);` as required by [N4878](https://wg21.link/N4878) [thread.req.paramname]/1. [#1687](https://github.com/microsoft/STL/pull/1687)
+  * `<coroutine>` is now supported in C++14 mode and C++17 mode; the new `/await:strict` compiler option activates this "downlevel" support. [#1730](https://github.com/microsoft/STL/pull/1730)
+    + `<coroutine>` remains supported in C++20 mode with no additional compiler options.
+  * Added the STL's visualizers to this repo, see `stl/debugger/STL.natvis`. [#1720](https://github.com/microsoft/STL/pull/1720)
+    + Significantly improved the visualizer for `coroutine_handle`. [#1785](https://github.com/microsoft/STL/pull/1785)
+    + Added a visualizer for `span`. [#1774](https://github.com/microsoft/STL/pull/1774)
+    + Added visualizers for new `<chrono>` types. [#1773](https://github.com/microsoft/STL/pull/1773)
+    + Added visualizers for `strong_ordering`, `weak_ordering`, and `partial_ordering`. [#1855](https://github.com/microsoft/STL/pull/1855)
+  * Generalized `<complex>`'s 80-bit `long double` detection logic to work with Clang in addition to the Intel C++ Compiler. [#1728](https://github.com/microsoft/STL/pull/1728)
+    + *Note:* 80-bit `long double` remains unsupported by MSVC.
 - Improved test coverage:
   * Added test coverage for CUDA 10.1 Update 2. [#1519](https://github.com/microsoft/STL/pull/1519) [#1539](https://github.com/microsoft/STL/pull/1539)
   * Accelerated the test for [P1502R1](https://wg21.link/P1502R1) Standard Library Header Units by building the header units in parallel, using `/MP`. [#1529](https://github.com/microsoft/STL/pull/1529)
@@ -245,20 +163,33 @@ MSVC-PR-301193: GH-1611 (constinit warning in test code) ported by MSVC-PR-31277
     + This is build-only; the goal of running tests on ARM and ARM64 is tracked by [#820](https://github.com/microsoft/STL/issues/820).
     + Clang is supported for ARM64 only, not ARM.
   * Updated the `libcxx` test suite. [#1594](https://github.com/microsoft/STL/pull/1594)
+  * Added more test coverage for the `default_initializable` concept. [#1604](https://github.com/microsoft/STL/pull/1604)
 - Code cleanups:
-  * Removed compiler bug workarounds. [#1521](https://github.com/microsoft/STL/pull/1521)
+  * Removed compiler bug workarounds. [#1521](https://github.com/microsoft/STL/pull/1521) [#1711](https://github.com/microsoft/STL/pull/1711) [#1841](https://github.com/microsoft/STL/pull/1841)
   * Improved formatting with clang-format 11. [#1521](https://github.com/microsoft/STL/pull/1521)
   * CUDA 10.1 Update 2 is now required, allowing the STL to unconditionally use `if constexpr` for compiler throughput and code clarity. [#1544](https://github.com/microsoft/STL/pull/1544)
+  * Updated `<charconv>`'s product/test code to be more compatible with libc++. [#1670](https://github.com/microsoft/STL/pull/1670)
+  * Rearranged `[[nodiscard]]` attributes to appear before `__declspec` specifications for functions (otherwise, `[[nodiscard]]` is ignored). [#1703](https://github.com/microsoft/STL/pull/1703)
+  * Updated the Standard Library Header Units test now that the compiler supports attributes in modules. [#1747](https://github.com/microsoft/STL/pull/1747)
+  * Suppressed a harmless warning in test code after MSVC implemented `constinit`. [#1611](https://github.com/microsoft/STL/pull/1611)
+  * Renamed a few internal identifiers to be `_Ugly`, following the Standard's strict requirements. [#1743](https://github.com/microsoft/STL/pull/1743)
+  * The STL now consistently uses SFINAE instead of concepts when `__cpp_lib_concepts` isn't defined. [#1749](https://github.com/microsoft/STL/pull/1749)
+  * Removed comments that were citing proposed resolutions for LWG issues, now that those issues have been officially resolved by the February 2021 virtual plenary meeting. [#1686](https://github.com/microsoft/STL/pull/1686)
+  * Fixed mysterious LWG issue citations in `<optional>`. [#1788](https://github.com/microsoft/STL/pull/1788)
 - Infrastructure improvements:
-  * Updated dependencies. [#1521](https://github.com/microsoft/STL/pull/1521) [#1577](https://github.com/microsoft/STL/pull/1577)
-    + Updated build compiler to VS 2019 16.9 Preview 3.
+  * Updated dependencies. [#1521](https://github.com/microsoft/STL/pull/1521) [#1577](https://github.com/microsoft/STL/pull/1577) [#1636](https://github.com/microsoft/STL/pull/1636) [#1711](https://github.com/microsoft/STL/pull/1711)
+    + Updated build compiler to VS 2019 16.10 Preview 1 (now required).
     + Updated Clang to 11.0.0 (now required).
-    + Updated vcpkg for Boost 1.74.0 (now required).
+    + Updated vcpkg for Boost 1.75.0 (now required).
     + Updated CMake to 3.19 (now required).
     + Updated Ninja to 1.10.2.
-    + Updated Python to 3.9.1.
+    + Updated Python to 3.9.2.
   * Accelerated the CI with partial clones, shallow clones, and sparse checkouts. [#1513](https://github.com/microsoft/STL/pull/1513) [#1605](https://github.com/microsoft/STL/pull/1605)
-- Updated `_MSVC_STL_UPDATE`. [#1535](https://github.com/microsoft/STL/pull/1535) [#1552](https://github.com/microsoft/STL/pull/1552)
+  * Fixed reliability issues in the `parallelize` tool, which is used to run `clang-format` on all files in the codebase. [#1632](https://github.com/microsoft/STL/pull/1632)
+  * Skipped a flaky test in the legacy `tr1` test suite. [#1697](https://github.com/microsoft/STL/pull/1697)
+  * We now use GitHub Actions to update the [Status Chart](https://microsoft.github.io/STL/) every day. [#1769](https://github.com/microsoft/STL/pull/1769)
+  * The test harness now runs the Standard Library Header Units test in a "parallelism group", which should make the CI system more reliable. [#1776](https://github.com/microsoft/STL/pull/1776)
+- Updated `_MSVC_STL_UPDATE`. [#1535](https://github.com/microsoft/STL/pull/1535) [#1552](https://github.com/microsoft/STL/pull/1552) [#1626](https://github.com/microsoft/STL/pull/1626) [#1708](https://github.com/microsoft/STL/pull/1708) [#1801](https://github.com/microsoft/STL/pull/1801)
 
 # VS 2019 16.9
 - Merged C++20 features:
