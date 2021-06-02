@@ -12,14 +12,26 @@ This is a one-time process on your development machine:
      Update-Module -Name Az -Scope CurrentUser
      ```
 3. [Install Azure CLI.](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli-windows?tabs=azure-cli) Then in PowerShell, in the `azure-devops` directory:
-   * `az login`
-   * `az account set --subscription CPP_STL_GitHub`
+   * ```pwsh
+     az login
+     ```
+   * ```pwsh
+     az account set --subscription CPP_STL_GitHub
+     ```
    * **Skip these steps**, unless the Resource Group and Storage Account for diagnostic logging need to be recreated:
-     + `az group create --location westus2 --name StlVmssDiagLogsRG`
-     + `az storage account create --name stlvmssdiaglogssa --resource-group StlVmssDiagLogsRG --location westus2 --sku Standard_LRS --kind StorageV2 --access-tier Cool`
-   * `az vmss diagnostics get-default-config --is-windows-os > vmss-config.json`
-   * `az storage account generate-sas --account-name stlvmssdiaglogssa --expiry (Get-Date -AsUTC).AddYears(1).ToString("yyyy-MM-ddTHH:mmZ") --permissions acdlpruw --resource-types sco --services bfqt --output tsv`
-     + This will print a long string, which is your SAS token.
+     + ```pwsh
+       az group create --location westus2 --name StlVmssDiagLogsRG
+       ```
+     + ```pwsh
+       az storage account create --name stlvmssdiaglogssa --resource-group StlVmssDiagLogsRG --location westus2 --sku Standard_LRS --kind StorageV2 --access-tier Cool
+       ```
+   * ```pwsh
+     az vmss diagnostics get-default-config --is-windows-os > vmss-config.json
+     ```
+   * This will print a long string, which is your SAS token:
+     ```pwsh
+     az storage account generate-sas --account-name stlvmssdiaglogssa --expiry (Get-Date -AsUTC).AddYears(1).ToString("yyyy-MM-ddTHH:mmZ") --permissions acdlpruw --resource-types sco --services bfqt --output tsv
+     ```
    * Create `vmss-protected.json` containing:
      ```json
      {
