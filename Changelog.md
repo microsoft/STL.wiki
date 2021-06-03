@@ -38,6 +38,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + Updated CMake to 3.20 (now required).
     + Updated Python to 3.9.5.
 - Updated `_MSVC_STL_UPDATE`. [#1897](https://github.com/microsoft/STL/pull/1897)
+- Build system improvements:
+  * The STL is now built with [MSVC's `/ZH:SHA_256` switch](https://docs.microsoft.com/en-us/cpp/build/reference/zh?view=msvc-160) to improve supply chain integrity. [#1829](https://github.com/microsoft/STL/pull/1829)
 
 # Expected in VS 2019 16.11 Preview 2
 - No changes yet.
