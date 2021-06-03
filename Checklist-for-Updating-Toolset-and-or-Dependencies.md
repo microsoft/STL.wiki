@@ -51,7 +51,10 @@ Toolset Update
 ===
 1. Create a new branch in your own fork.
 2. Edit `$/azure-devops/create-vmss.ps1` and `$/azure-devops/provision-image.ps1` to make the changes/updates you want to make. Most changes will be merely updating version numbers which happens in `provision-image.ps1`.
-    * To find new SKUs: `az vm image list-skus --location westus2 --publisher MicrosoftWindowsDesktop --offer Windows-10`
+    * To find new SKUs:
+      ```pwsh
+      az vm image list-skus --location westus2 --publisher MicrosoftWindowsDesktop --offer Windows-10
+      ```
 3. Run `$/azure-devops/create-vmss.ps1`. This should take approximately 20 minutes.
 4. On https://dev.azure.com/vclibs/STL/_settings/agentqueues, add a new Azure virtual machine scale set pool pointing to the scale set generated in the previous step.
     * Give the pool the same name as the generated resource group to make them easy to find.
