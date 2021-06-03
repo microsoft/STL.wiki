@@ -1,5 +1,4 @@
 # Table of Contents
-- [Expected in VS 2022 17.0 Preview 3](#expected-in-vs-2022-170-preview-3)
 - [Expected in VS 2022 17.0 Preview 2](#expected-in-vs-2022-170-preview-2)
 - [Expected in VS 2019 16.11 Preview 2](#expected-in-vs-2019-1611-preview-2)
 - [VS 2019 16.11 Preview 1](#vs-2019-1611-preview-1) - current preview version, see the [VS 2019 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes-preview)
@@ -12,26 +11,13 @@
 
 C++20 features generally require the [`/std:c++latest` compiler option](https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=msvc-160).
 
-# Expected in VS 2022 17.0 Preview 3
-- Implement our plan for partial C++20 ABI freeze (see [#1814](https://github.com/microsoft/STL/issues/1814)). Effectively this means that `<format>`, the formatting parts of `<chrono>` (which rely on `<format>`), and the range factories and range adaptors from `<ranges>` (basically everything that needs the `view` concept) will be available only under `/std:c++latest`. We will make those final C++20 features available under `/std:c++20` only after reaching agreement with WG21 that no further ABI-breaking changes will be necessary. [#1929](https://github.com/microsoft/STL/pull/1929)
-- Merged LWG issue resolutions:
-  * [LWG-3494](https://wg21.link/lwg3494) [#1877](https://github.com/microsoft/STL/pull/1877) Allow ranges to be conditionally borrowed
-- Enhanced behavior:
-  * Added `[[nodiscard]]` to the `stoi()` family of functions in `<string>` and to various functions in `<locale>` (`collate` member functions, `has_facet()`, and the `isalnum()` and `tolower()` families). [#1809](https://github.com/microsoft/STL/pull/1809)
-- Code cleanups:
-  * Removed compiler bug workarounds. [#1920](https://github.com/microsoft/STL/pull/1920)
-  * The STL now uses Standard `_Pragma` instead of non-Standard `__pragma` (when possible) to internally suppress warnings. [#1342](https://github.com/microsoft/STL/pull/1342)
-- Infrastructure improvements:
-  * Updated dependencies. [#1920](https://github.com/microsoft/STL/pull/1920)
-    + Updated build compiler to VS 2019 16.10 Preview 4.
-    + Updated Python to 3.9.5.
-- Updated `_MSVC_STL_UPDATE`. [#1897](https://github.com/microsoft/STL/pull/1897)
-
 <!-- Avoid breaking links for a while. -->
 <a name="expected-in-dev17-170-preview-2"></a>
 
 # Expected in VS 2022 17.0 Preview 2
+- Implement our plan for partial C++20 ABI freeze (see [#1814](https://github.com/microsoft/STL/issues/1814)). Effectively this means that `<format>`, the formatting parts of `<chrono>` (which rely on `<format>`), and the range factories and range adaptors from `<ranges>` (basically everything that needs the `view` concept) will be available only under `/std:c++latest`. We will make those final C++20 features available under `/std:c++20` only after reaching agreement with WG21 that no further ABI-breaking changes will be necessary. [#1929](https://github.com/microsoft/STL/pull/1929)
 - Merged LWG issue resolutions:
+  * [LWG-3494](https://wg21.link/lwg3494) [#1877](https://github.com/microsoft/STL/pull/1877) Allow ranges to be conditionally borrowed
   * [LWG-3502](https://wg21.link/lwg3502) [#1878](https://github.com/microsoft/STL/pull/1878) `elements_view` should not be allowed to return dangling references
 - Fixed bugs:
   * Fixed `time_put::do_put` to avoid crashing when the invalid parameter handler has been changed to not end execution. [#1563](https://github.com/microsoft/STL/pull/1563)
@@ -41,14 +27,17 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Fixed bloated codegen for `<format>`. [#1874](https://github.com/microsoft/STL/pull/1874)
 - Enhanced behavior:
   * Added a visualizer for `source_location`. [#1837](https://github.com/microsoft/STL/pull/1837)
+  * Added `[[nodiscard]]` to the `stoi()` family of functions in `<string>` and to various functions in `<locale>` (`collate` member functions, `has_facet()`, and the `isalnum()` and `tolower()` families). [#1809](https://github.com/microsoft/STL/pull/1809)
 - Code cleanups:
-  * Removed compiler bug workarounds. [#1759](https://github.com/microsoft/STL/pull/1759) [#1778](https://github.com/microsoft/STL/pull/1778)
+  * Removed compiler bug workarounds. [#1759](https://github.com/microsoft/STL/pull/1759) [#1778](https://github.com/microsoft/STL/pull/1778) [#1920](https://github.com/microsoft/STL/pull/1920)
   * Removed unnecessary C casts. [#1843](https://github.com/microsoft/STL/pull/1843)
+  * The STL now uses Standard `_Pragma` instead of non-Standard `__pragma` (when possible) to internally suppress warnings. [#1342](https://github.com/microsoft/STL/pull/1342)
 - Infrastructure improvements:
-  * Updated dependencies. [#1884](https://github.com/microsoft/STL/pull/1884)
-    + Updated build compiler to VS 2019 16.10 Preview 2.
+  * Updated dependencies. [#1884](https://github.com/microsoft/STL/pull/1884) [#1920](https://github.com/microsoft/STL/pull/1920)
+    + Updated build compiler to VS 2019 16.10 Preview 4.
     + Updated CMake to 3.20 (now required).
-    + Updated Python to 3.9.4.
+    + Updated Python to 3.9.5.
+- Updated `_MSVC_STL_UPDATE`. [#1897](https://github.com/microsoft/STL/pull/1897)
 
 # Expected in VS 2019 16.11 Preview 2
 - No changes yet.
