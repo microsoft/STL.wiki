@@ -23,8 +23,9 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Fixed `time_put::do_put` to avoid crashing when the invalid parameter handler has been changed to not end execution. [#1563](https://github.com/microsoft/STL/pull/1563)
   * Fixed a compiler error in `ranges::take_view`. [#1844](https://github.com/microsoft/STL/pull/1844)
   * Fixed improper partitioning of forward ranges in the parallel algorithms. [#1753](https://github.com/microsoft/STL/pull/1753)
-  * Fixed an unintentionally exported symbol in the import library.  [#1927](https://github.com/microsoft/STL/pull/1927)
+  * Fixed an unintentionally exported symbol in the import library. [#1927](https://github.com/microsoft/STL/pull/1927)
   * Fixed a bug in which `ranges::unique_copy` would fail to compile with a non-input output iterator. [#1933](https://github.com/microsoft/STL/pull/1933)
+  * Fixed a compiler error when calling `format_to()` in a specialization of `formatter` (see [#1961](https://github.com/microsoft/STL/issues/1961) for an example). [#1874](https://github.com/microsoft/STL/pull/1874)
 - Improved performance:
   * Slightly improved debug codegen for `vector<bool>`, `basic_string`, and `map`/`multimap`/`set`/`multiset`'s `empty()` member functions. [#1836](https://github.com/microsoft/STL/pull/1836)
   * Fixed bloated codegen for `<format>`. [#1874](https://github.com/microsoft/STL/pull/1874)
