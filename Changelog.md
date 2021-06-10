@@ -1,5 +1,6 @@
 # Table of Contents
 - [Expected in VS 2022 17.0 Preview 2](#expected-in-vs-2022-170-preview-2)
+- [Expected in VS 2019 16.11 Preview 3](#expected-in-vs-2019-1611-preview-3)
 - [Expected in VS 2019 16.11 Preview 2](#expected-in-vs-2019-1611-preview-2)
 - [VS 2019 16.11 Preview 1](#vs-2019-1611-preview-1) - current preview version, see the [VS 2019 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes-preview)
 - [VS 2019 16.10](#vs-2019-1610) - current production version, see the [VS 2019 Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes)
@@ -15,7 +16,6 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 <a name="expected-in-dev17-170-preview-2"></a>
 
 # Expected in VS 2022 17.0 Preview 2
-- Implemented our plan for a partial C++20 ABI freeze (see [#1814](https://github.com/microsoft/STL/issues/1814)). Effectively this means that `<format>`, the formatting parts of `<chrono>` (which rely on `<format>`), and the range factories and range adaptors from `<ranges>` (basically everything that needs the `view` concept) will be available only under `/std:c++latest`. We will make those final C++20 features available under `/std:c++20` only after reaching agreement with WG21 that no further ABI-breaking changes will be necessary. [#1929](https://github.com/microsoft/STL/pull/1929)
 - Merged LWG issue resolutions:
   * [LWG-3494](https://wg21.link/lwg3494) [#1877](https://github.com/microsoft/STL/pull/1877) Allow ranges to be conditionally borrowed
   * [LWG-3502](https://wg21.link/lwg3502) [#1878](https://github.com/microsoft/STL/pull/1878) `elements_view` should not be allowed to return dangling references
@@ -44,6 +44,10 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Updated `_MSVC_STL_UPDATE`. [#1897](https://github.com/microsoft/STL/pull/1897)
 - Build system improvements:
   * The STL is now built with [MSVC's `/ZH:SHA_256` switch](https://docs.microsoft.com/en-us/cpp/build/reference/zh?view=msvc-160) to improve supply chain integrity. [#1829](https://github.com/microsoft/STL/pull/1829)
+
+# Expected in VS 2019 16.11 Preview 3
+<!-- MSVC-PR-328046 backported GH-1929 to rel/16.11. -->
+- Implemented our plan for a partial C++20 ABI freeze (see [#1814](https://github.com/microsoft/STL/issues/1814)). Effectively this means that `<format>`, the formatting parts of `<chrono>` (which rely on `<format>`), and the range factories and range adaptors from `<ranges>` (basically everything that needs the `view` concept) will be available only under `/std:c++latest`. We will make those final C++20 features available under `/std:c++20` only after reaching agreement with WG21 that no further ABI-breaking changes will be necessary. [#1929](https://github.com/microsoft/STL/pull/1929)
 
 # Expected in VS 2019 16.11 Preview 2
 - No changes yet.
