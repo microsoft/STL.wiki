@@ -55,6 +55,10 @@ Toolset Update
       ```pwsh
       az vm image list-skus --location westus2 --publisher MicrosoftWindowsDesktop --offer Windows-10
       ```
+    * To compare [Windows 10 update history](https://support.microsoft.com/en-us/topic/windows-10-update-history-1b6aac92-bf01-42b5-b158-f80c6d93eb11) with the latest available version:
+      ```pwsh
+      Get-AzVMImage -Location westus2 -PublisherName MicrosoftWindowsDesktop -Offer Windows-10 -Skus 21h1-ent-g2
+      ```
 3. Run `$/azure-devops/create-vmss.ps1`. This should take approximately 20 minutes.
 4. On https://dev.azure.com/vclibs/STL/_settings/agentqueues, add a new Azure virtual machine scale set pool pointing to the scale set generated in the previous step.
     * Give the pool the same name as the generated resource group to make them easy to find.
