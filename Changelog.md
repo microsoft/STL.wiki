@@ -40,6 +40,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Removed compiler bug workarounds. [#1759](https://github.com/microsoft/STL/pull/1759) [#1778](https://github.com/microsoft/STL/pull/1778) [#1920](https://github.com/microsoft/STL/pull/1920)
   * Removed unnecessary C casts. [#1843](https://github.com/microsoft/STL/pull/1843)
   * The STL now uses Standard `_Pragma` instead of non-Standard `__pragma` (when possible) to internally suppress warnings. [#1342](https://github.com/microsoft/STL/pull/1342)
+  * `<format>` now uses `_First`/`_Last` parameter names (instead of `_Begin`/`_End`) to be consistent with the rest of the STL. (The connotations are that first/last refers to an arbitrary range that might be a subrange, while begin/end refers to an entire container/view.) [#1951](https://github.com/microsoft/STL/pull/1951)
 - Infrastructure improvements:
   * Updated dependencies. [#1884](https://github.com/microsoft/STL/pull/1884) [#1920](https://github.com/microsoft/STL/pull/1920) [#1953](https://github.com/microsoft/STL/pull/1953)
     + Updated build compiler to VS 2019 16.11 Preview 1.
