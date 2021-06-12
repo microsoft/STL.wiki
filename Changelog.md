@@ -16,6 +16,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 <a name="expected-in-dev17-170-preview-2"></a>
 
 # Expected in VS 2022 17.0 Preview 2
+- Merged C++23 features:
+  * [P1048R1](https://wg21.link/P1048R1) [#1950](https://github.com/microsoft/STL/pull/1950) `is_scoped_enum`
 - Merged LWG issue resolutions:
   * [LWG-3494](https://wg21.link/lwg3494) [#1877](https://github.com/microsoft/STL/pull/1877) Allow ranges to be conditionally borrowed
   * [LWG-3502](https://wg21.link/lwg3502) [#1878](https://github.com/microsoft/STL/pull/1878) `elements_view` should not be allowed to return dangling references
