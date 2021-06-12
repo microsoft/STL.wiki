@@ -28,6 +28,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Fixed an unintentionally exported symbol in the import library. [#1927](https://github.com/microsoft/STL/pull/1927)
   * Fixed a bug in which `ranges::unique_copy` would fail to compile with a non-input output iterator. [#1933](https://github.com/microsoft/STL/pull/1933)
   * Fixed a compiler error when calling `format_to()` in a specialization of `formatter` (see [#1961](https://github.com/microsoft/STL/issues/1961) for an example). [#1874](https://github.com/microsoft/STL/pull/1874)
+  * Fixed compiler errors when calling `views::drop` and `views::take` with types that aren't integers, but are convertible to integers (e.g. `integral_constant`). [#1958](https://github.com/microsoft/STL/pull/1958)
 - Improved performance:
   * Slightly improved debug codegen for `vector<bool>`, `basic_string`, and `map`/`multimap`/`set`/`multiset`'s `empty()` member functions. [#1836](https://github.com/microsoft/STL/pull/1836)
   * Fixed bloated codegen for `<format>`. [#1874](https://github.com/microsoft/STL/pull/1874)
