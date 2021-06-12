@@ -30,6 +30,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Slightly improved debug codegen for `vector<bool>`, `basic_string`, and `map`/`multimap`/`set`/`multiset`'s `empty()` member functions. [#1836](https://github.com/microsoft/STL/pull/1836)
   * Fixed bloated codegen for `<format>`. [#1874](https://github.com/microsoft/STL/pull/1874)
   * Dramatically improved the performance of `std::find()` and `std::count()` for `vector<bool>`, with measured speedups between 19x and 26x (times, not percent). [#1131](https://github.com/microsoft/STL/pull/1131)
+  * Extended our `memcmp`/`memcpy`/`memchr` optimizations to ranges with contiguous iterators and unreachable sentinels. [#1810](https://github.com/microsoft/STL/pull/1810)
 - Enhanced behavior:
   * Added a visualizer for `source_location`. [#1837](https://github.com/microsoft/STL/pull/1837)
   * Added `[[nodiscard]]` to the `stoi()` family of functions in `<string>` and to various functions in `<locale>` (`collate` member functions, `has_facet()`, and the `isalnum()` and `tolower()` families). [#1809](https://github.com/microsoft/STL/pull/1809)
