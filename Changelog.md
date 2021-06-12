@@ -37,8 +37,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Removed unnecessary C casts. [#1843](https://github.com/microsoft/STL/pull/1843)
   * The STL now uses Standard `_Pragma` instead of non-Standard `__pragma` (when possible) to internally suppress warnings. [#1342](https://github.com/microsoft/STL/pull/1342)
 - Infrastructure improvements:
-  * Updated dependencies. [#1884](https://github.com/microsoft/STL/pull/1884) [#1920](https://github.com/microsoft/STL/pull/1920)
-    + Updated build compiler to VS 2019 16.10 Preview 4.
+  * Updated dependencies. [#1884](https://github.com/microsoft/STL/pull/1884) [#1920](https://github.com/microsoft/STL/pull/1920) [#1953](https://github.com/microsoft/STL/pull/1953)
+    + Updated build compiler to VS 2019 16.11 Preview 1.
     + Updated CMake to 3.20 (now required).
     + Updated Python to 3.9.5.
 - Updated `_MSVC_STL_UPDATE`. [#1897](https://github.com/microsoft/STL/pull/1897)
