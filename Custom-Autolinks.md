@@ -13,6 +13,25 @@ This repo supports [custom autolinks](https://docs.github.com/en/github/writing-
 
 Note that GitHub's custom autolink syntax doesn't support R-numbered revisions, so you'll need to use https://wg21.link manually if you want to cite [P0896R0](https://wg21.link/P0896R0) versus [P0896R4](https://wg21.link/P0896R4).
 
+# Search Engines
+
+You can add custom "search engines" to your browser settings for quickly accessing cited issues.
+
+| Search Engine       | Keyword   | Query URL                                           |
+|---------------------|-----------|-----------------------------------------------------|
+| Developer Community | `devcom`  | `https://developercommunity2.visualstudio.com/t/%s` |
+| LLVM Bugs           | `llvm`    | `https://bugs.llvm.org/show_bug.cgi?id=%s`          |
+| LWG Issues          | `lwg`     | `https://cplusplus.github.io/LWG/issue%s`           |
+| microsoft/STL       | `gh`      | `https://github.com/microsoft/STL/issues/%s`        |
+| WG21 Papers         | `wg21`    | `https://wg21.link/%s`                              |
+
+Then you can type `lwg 3080` into your address bar. You can choose arbitrary Search Engine and Keyword names; e.g. you might want to use `stl` instead of `gh`.
+
 # Microsoft-internal
 
 We also have custom autolinks to Microsoft-internal bugs and pull requests, like VSO-&lt;num&gt;, MSVC-PR-&lt;num&gt;, VS-PR-&lt;num&gt;, OS-&lt;num&gt;, and ArchivedOS-&lt;num&gt;.
+
+| Search Engine | Keyword   | Query URL                                                         |
+|---------------|-----------|-------------------------------------------------------------------|
+| MSVC PRs      | `msvc-pr` | `https://devdiv.visualstudio.com/DevDiv/_git/msvc/pullrequest/%s` |
+| VSO Bugs      | `vso`     | `https://devdiv.visualstudio.com/DevDiv/_workitems/edit/%s`       |
