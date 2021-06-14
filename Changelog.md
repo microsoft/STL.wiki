@@ -63,7 +63,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Implemented our plan for a partial C++20 ABI freeze (see [#1814](https://github.com/microsoft/STL/issues/1814)). Effectively this means that `<format>`, the formatting parts of `<chrono>` (which rely on `<format>`), and the range factories and range adaptors from `<ranges>` (basically everything that needs the `view` concept) will be available only under `/std:c++latest`. We will make those final C++20 features available under `/std:c++20` only after reaching agreement with WG21 that no further ABI-breaking changes will be necessary. [#1929](https://github.com/microsoft/STL/pull/1929)
 
 # Expected in VS 2019 16.11 Preview 2
-- No changes yet.
+- No changes.
 
 # VS 2019 16.11 Preview 1
 - No changes.
