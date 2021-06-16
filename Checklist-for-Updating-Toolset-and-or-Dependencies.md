@@ -2,7 +2,15 @@ Initial Setup
 ===
 This is a one-time process on your development machine:
 1. [Install PowerShell 7.x.](https://github.com/PowerShell/PowerShell/releases/latest) This installs `pwsh.exe`.
-2. [Install Azure PowerShell.](https://docs.microsoft.com/en-us/powershell/azure/install-az-ps) Run `Connect-AzAccount` to sign in.
+2. [Install Azure PowerShell.](https://docs.microsoft.com/en-us/powershell/azure/install-az-ps)
+   * Specifically install 6.0.0, as it appears that 6.1.0 doesn't work with our scripts:
+     ```pwsh
+     Install-Module -Name Az -Scope CurrentUser -Repository PSGallery -Force -RequiredVersion 6.0.0
+     ```
+   * To sign in:
+     ```pwsh
+     Connect-AzAccount
+     ```
    * To check the installed versions of Azure PowerShell:
      ```pwsh
      Get-InstalledModule -Name Az -AllVersions | Select-Object -Property Name, Version
