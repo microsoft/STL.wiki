@@ -24,12 +24,12 @@ Running this command will make the changes in each of the repos.
 * _**`<path>`**_ is where the stl.natvis is stored for vs it will be _**`src/vc/CppEE/src/Visualizers`**_ and for msvc it will be _**`src/vctools/crt/github/stl/debugger`**_
 * _**`<file>`**_ is the name of the file created in the previous step, I highly recommend coping the file to root of each repo.
 
-### Requesting tests and bulds on VS repo ###
+### Requesting tests and builds on VS repo ###
 
  Finally after pushing your changes in each repo is required to run some additional builds and tests on the vs repo. On the overview page you will see a message that says _**`View <n> checks`**_ click on it and a list of tests and builds should pop up. Hit the button for queue in Request _**`GlassTests (Debugger)`**_ and _**`Request Perf DDRITs`**_. After some time the  GlassTests could fail. To check if the reason of this is our changes and fix the errors follow the next steps:
 * Open the Failure details menu and open the log for each test. 
 * If the test mentions the stl.natvis the error was caused by us otherwise ignore the failure.
-* The most common error to see is that a specific visualizers is expected on a specific line. To fix this my recommendation is to poen VS code in the next directory _**`src/vc/CppEE/tests/NativeEE/NatCustomVisualizer`**_
+* The most common error to see is that a specific visualizers is expected on a specific line. To fix this my recommendation is to open VS code in the next directory _**`src/vc/CppEE/tests/NativeEE/NatCustomVisualizer`**_
 * Once opened use the find tool to found the mismatched piece of code reported in the error.
 * Once you found it fix to the new correct matching line.
 
