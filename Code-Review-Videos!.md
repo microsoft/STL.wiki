@@ -8,3 +8,4 @@ We've received some feedback from contributors that there is a desire for live c
 These recordings will be posted on YouTube on the [Microsoft Visual Studio official channel](https://www.youtube.com/user/VisualStudio), and can be found in [this playlist](https://youtube.com/playlist?list=PLReL099Y5nRffygixwNJhENbYxhuJL6Ei).  The individual videos are linked here as well: 
 * Review of #1546: https://youtu.be/FUzrnHEiFI0
 * Review of #1564: https://youtu.be/dajUiLUeIas
+* Review (part 2) of #1564: https://youtu.be/bVi1xjo5RbY
