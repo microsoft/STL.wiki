@@ -35,6 +35,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Fixed `<chrono>` to adjust for leap seconds when formatting `file_time`. [#1879](https://github.com/microsoft/STL/pull/1879)
   * Fixed `chrono::from_stream()` to allow a year and a day-of-year to be parsed to a `time_point`. [#1940](https://github.com/microsoft/STL/pull/1940)
   * Fixed `filesystem::u8path()` to accept `char8_t` sources. [#1943](https://github.com/microsoft/STL/pull/1943)
+  * Fixed `<chrono>` to parse subseconds for `time_point`s. [#1987](https://github.com/microsoft/STL/pull/1987)
+    + Also fixed the parsing of `local_time` with a UTC offset.
 - Improved performance:
   * `<format>` now detects when it's writing to a `back_insert_iterator` for a `basic_string` or a `vector`, and performs a faster call to `insert()` at the `end()` of the container. [#1894](https://github.com/microsoft/STL/pull/1894)
 - Code cleanups:
