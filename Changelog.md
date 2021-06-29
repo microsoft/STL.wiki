@@ -24,6 +24,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + Fixed the engine's behavior when `m == n` or `n == 1`. (This is a compile-time special case, which doesn't affect `mt19937` and `mt19937_64` at all.)
     + Fixed `operator<<()` to avoid printing a trailing space after the engine's textual representation.
   * Fixed `<chrono>` to adjust for leap seconds when formatting `file_time`. [#1879](https://github.com/microsoft/STL/pull/1879)
+- Improved performance:
+  * `<format>` now detects when it's writing to a `back_insert_iterator` for a `basic_string` or a `vector`, and performs a faster call to `insert()` at the `end()` of the container. [#1894](https://github.com/microsoft/STL/pull/1894)
 - Code cleanups:
   * Improved `vector`'s implementation, also using `if constexpr` to simplify code. [#1771](https://github.com/microsoft/STL/pull/1771)
 - Infrastructure improvements:
