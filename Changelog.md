@@ -13,6 +13,8 @@
 C++20 features generally require the [`/std:c++latest` compiler option](https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=msvc-160).
 
 # Expected in VS 2022 17.0 Preview 3
+- Merged C++20 Defect Reports:
+  * [P2325R3](https://wg21.link/P2325R3) [#2012](https://github.com/microsoft/STL/pull/2012) Views Should Not Be Required To Be Default Constructible
 - Infrastructure improvements:
   * Updated dependencies. [#2014](https://github.com/microsoft/STL/pull/2014)
     + Updated build compiler to VS 2019 16.11 Preview 2.
