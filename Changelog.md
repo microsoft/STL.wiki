@@ -20,6 +20,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [P1682R3](https://wg21.link/P1682R3) [#1828](https://github.com/microsoft/STL/pull/1828) `to_underlying()` For Enumerations
 - Merged LWG issue resolutions:
   * [LWG-3430](https://wg21.link/lwg3430) [#1968](https://github.com/microsoft/STL/pull/1968) `std::fstream` & co. should be constructible from `string_view`
+  * [LWG-3548](https://wg21.link/lwg3548) [#2007](https://github.com/microsoft/STL/pull/2007) `shared_ptr` construction from `unique_ptr` should move (not copy) the deleter
   * [LWG-3553](https://wg21.link/lwg3553) [#1990](https://github.com/microsoft/STL/pull/1990) Useless constraint in `split_view::`*`outer-iterator`*`::value_type::begin()`
   * [LWG-3555](https://wg21.link/lwg3555) [#1989](https://github.com/microsoft/STL/pull/1989) `{transform,elements}_view::`*`iterator`*`::iterator_concept` should consider `const`-qualification of the underlying range
 - Merged **partial** LWG issue resolutions:
