@@ -19,6 +19,10 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [P1679R3](https://wg21.link/P1679R3) [#1478](https://github.com/microsoft/STL/pull/1478) `contains()` For `basic_string`/`basic_string_view`
 - Fixed bugs:
   * Fixed `filesystem::remove()` to delete read-only files, as required by the Standard. [#1559](https://github.com/microsoft/STL/pull/1559)
+  * Fixed `mersenne_twister_engine`: [#1631](https://github.com/microsoft/STL/pull/1631)
+    + Fixed the seeding algorithm to follow [N4892](https://wg21.link/N4892) [rand.eng.mers]/8, avoiding an all-zero state. (This is a runtime special case.)
+    + Fixed the engine's behavior when `m == n` or `n == 1`. (This is a compile-time special case, which doesn't affect `mt19937` and `mt19937_64` at all.)
+    + Fixed `operator<<()` to avoid printing a trailing space after the engine's textual representation.
 - Infrastructure improvements:
   * Updated dependencies. [#2014](https://github.com/microsoft/STL/pull/2014)
     + Updated build compiler to VS 2019 16.11 Preview 2.
