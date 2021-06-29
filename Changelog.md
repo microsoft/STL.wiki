@@ -49,6 +49,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Code cleanups:
   * Improved `vector`'s implementation, also using `if constexpr` to simplify code. [#1771](https://github.com/microsoft/STL/pull/1771)
   * Simplified `<format>`'s implementation of type-erased argument storage. [#1907](https://github.com/microsoft/STL/pull/1907)
+  * Filed [LWG-3566](https://wg21.link/lwg3566) "Constraint recursion for `operator<=>(optional<T>, U)`" and updated our implementation's comment accordingly. [#2011](https://github.com/microsoft/STL/pull/2011)
 - Infrastructure improvements:
   * Updated dependencies. [#2014](https://github.com/microsoft/STL/pull/2014)
     + Updated build compiler to VS 2019 16.11 Preview 2.
