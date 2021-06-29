@@ -18,6 +18,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Merged C++23 features:
   * [P1679R3](https://wg21.link/P1679R3) [#1478](https://github.com/microsoft/STL/pull/1478) `contains()` For `basic_string`/`basic_string_view`
   * [P1682R3](https://wg21.link/P1682R3) [#1828](https://github.com/microsoft/STL/pull/1828) `to_underlying()` For Enumerations
+- Merged LWG issue resolutions:
+  * [LWG-3430](https://wg21.link/lwg3430) [#1968](https://github.com/microsoft/STL/pull/1968) `std::fstream` & co. should be constructible from `string_view`
 - Fixed bugs:
   * Fixed `filesystem::remove()` to delete read-only files, as required by the Standard. [#1559](https://github.com/microsoft/STL/pull/1559)
   * Fixed `mersenne_twister_engine`: [#1631](https://github.com/microsoft/STL/pull/1631)
