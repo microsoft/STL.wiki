@@ -17,6 +17,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [P2325R3](https://wg21.link/P2325R3) [#2012](https://github.com/microsoft/STL/pull/2012) Views Should Not Be Required To Be Default Constructible
 - Merged C++23 features:
   * [P1679R3](https://wg21.link/P1679R3) [#1478](https://github.com/microsoft/STL/pull/1478) `contains()` For `basic_string`/`basic_string_view`
+- Fixed bugs:
+  * Fixed `filesystem::remove()` to delete read-only files, as required by the Standard. [#1559](https://github.com/microsoft/STL/pull/1559)
 - Infrastructure improvements:
   * Updated dependencies. [#2014](https://github.com/microsoft/STL/pull/2014)
     + Updated build compiler to VS 2019 16.11 Preview 2.
