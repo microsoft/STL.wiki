@@ -23,6 +23,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + Fixed the seeding algorithm to follow [N4892](https://wg21.link/N4892) [rand.eng.mers]/8, avoiding an all-zero state. (This is a runtime special case.)
     + Fixed the engine's behavior when `m == n` or `n == 1`. (This is a compile-time special case, which doesn't affect `mt19937` and `mt19937_64` at all.)
     + Fixed `operator<<()` to avoid printing a trailing space after the engine's textual representation.
+- Code cleanups:
+  * Improved `vector`'s implementation, also using `if constexpr` to simplify code. [#1771](https://github.com/microsoft/STL/pull/1771)
 - Infrastructure improvements:
   * Updated dependencies. [#2014](https://github.com/microsoft/STL/pull/2014)
     + Updated build compiler to VS 2019 16.11 Preview 2.
