@@ -41,6 +41,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + Also fixed the parsing of `local_time` with a UTC offset.
 - Improved performance:
   * `<format>` now detects when it's writing to a `back_insert_iterator` for a `basic_string` or a `vector`, and performs a faster call to `insert()` at the `end()` of the container. [#1894](https://github.com/microsoft/STL/pull/1894)
+- Improved test coverage:
+  * Added test coverage for our implementation-specific guarantees that `span` and `basic_string_view` are trivially copyable; [P2251](https://wg21.link/P2251) may eventually Standardize these guarantees. [#2015](https://github.com/microsoft/STL/pull/2015)
 - Code cleanups:
   * Improved `vector`'s implementation, also using `if constexpr` to simplify code. [#1771](https://github.com/microsoft/STL/pull/1771)
   * Simplified `<format>`'s implementation of type-erased argument storage. [#1907](https://github.com/microsoft/STL/pull/1907)
