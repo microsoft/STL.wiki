@@ -47,6 +47,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + Updated build compiler to VS 2019 16.11 Preview 2.
 <!-- Not changelogging:
 GH-2016 Update cgmanifest for 16.11
+GH-2018 Update working draft revision to N4892
 -->
 
 <!-- Avoid breaking links for a while. -->
