@@ -20,6 +20,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [P1682R3](https://wg21.link/P1682R3) [#1828](https://github.com/microsoft/STL/pull/1828) `to_underlying()` For Enumerations
 - Merged LWG issue resolutions:
   * [LWG-3430](https://wg21.link/lwg3430) [#1968](https://github.com/microsoft/STL/pull/1968) `std::fstream` & co. should be constructible from `string_view`
+  * [LWG-3555](https://wg21.link/lwg3555) [#1989](https://github.com/microsoft/STL/pull/1989) `{transform,elements}_view::`*`iterator`*`::iterator_concept` should consider `const`-qualification of the underlying range
 - Merged **partial** LWG issue resolutions:
   * [P2259R1](https://wg21.link/P2259R1) [#1939](https://github.com/microsoft/STL/pull/1939) Repairing Input Range Adaptors And `counted_iterator`
     + The `counted_iterator` part is implemented; the input range adaptors part is not yet implemented.
