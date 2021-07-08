@@ -1,4 +1,5 @@
 # Table of Contents
+- [Expected in VS 2022 17.1 Preview 1](#expected-in-vs-2022-171-preview-1)
 - [Expected in VS 2022 17.0 Preview 3](#expected-in-vs-2022-170-preview-3)
 - [Expected in VS 2022 17.0 Preview 2](#expected-in-vs-2022-170-preview-2)
 - [Expected in VS 2019 16.11 Preview 3](#expected-in-vs-2019-1611-preview-3)
@@ -11,6 +12,9 @@
 - [VS 2019 16.5](#vs-2019-165)
 
 C++20 features generally require the [`/std:c++latest` compiler option](https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=msvc-160).
+
+# Expected in VS 2022 17.1 Preview 1
+- No changes yet.
 
 # Expected in VS 2022 17.0 Preview 3
 - Merged C++20 Defect Reports:
