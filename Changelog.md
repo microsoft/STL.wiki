@@ -21,6 +21,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [P1989R2](https://wg21.link/P1989R2) [#2000](https://github.com/microsoft/STL/pull/2000) Range Constructor For `string_view`
   * [P2162R2](https://wg21.link/P2162R2) [#2006](https://github.com/microsoft/STL/pull/2006) Inheriting From `variant`
   * [P2166R1](https://wg21.link/P2166R1) [#1995](https://github.com/microsoft/STL/pull/1995) Prohibiting `basic_string` And `basic_string_view` Construction From `nullptr`
+    + This is a common **source-breaking change** - code that previously had undefined behavior at runtime will now be rejected with compiler errors.
   * [P2186R2](https://wg21.link/P2186R2) [#2010](https://github.com/microsoft/STL/pull/2010) Removing Garbage Collection Support
 - Merged LWG issue resolutions:
   * [LWG-3430](https://wg21.link/lwg3430) [#1968](https://github.com/microsoft/STL/pull/1968) `std::fstream` & co. should be constructible from `string_view`
