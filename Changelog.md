@@ -2,8 +2,7 @@
 - [Expected in VS 2022 17.1 Preview 1](#expected-in-vs-2022-171-preview-1)
 - [Expected in VS 2022 17.0 Preview 3](#expected-in-vs-2022-170-preview-3)
 - [Expected in VS 2022 17.0 Preview 2](#expected-in-vs-2022-170-preview-2)
-- [Expected in VS 2019 16.11 Preview 3](#expected-in-vs-2019-1611-preview-3)
-- [VS 2019 16.11 Preview 2](#vs-2019-1611-preview-2)  - current preview version, see the [VS 2019 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes-preview)
+- [VS 2019 16.11 Preview 3](#vs-2019-1611-preview-3) - current preview version, see the [VS 2019 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes-preview)
 - [VS 2019 16.10](#vs-2019-1610) - current production version, see the [VS 2019 Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes)
 - [VS 2019 16.9](#vs-2019-169)
 - [VS 2019 16.8](#vs-2019-168)
@@ -103,12 +102,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * The STL is now built with [MSVC's `/ZH:SHA_256` switch](https://docs.microsoft.com/en-us/cpp/build/reference/zh?view=msvc-160) to improve supply chain integrity. [#1829](https://github.com/microsoft/STL/pull/1829)
 - Updated `_MSVC_STL_UPDATE`. [#1897](https://github.com/microsoft/STL/pull/1897) [#1955](https://github.com/microsoft/STL/pull/1955)
 
-# Expected in VS 2019 16.11 Preview 3
-<!-- MSVC-PR-328046 backported GH-1929 to rel/16.11. -->
+# VS 2019 16.11 Preview 3
 - Implemented our plan for a partial C++20 ABI freeze (see [#1814](https://github.com/microsoft/STL/issues/1814)). Effectively this means that `<format>`, the formatting parts of `<chrono>` (which rely on `<format>`), and the range factories and range adaptors from `<ranges>` (basically everything that needs the `view` concept) will be available only under `/std:c++latest`. We will make those final C++20 features available under `/std:c++20` only after reaching agreement with WG21 that no further ABI-breaking changes will be necessary. [#1929](https://github.com/microsoft/STL/pull/1929)
-
-# VS 2019 16.11 Preview 2
-- No changes.
 
 <!-- Avoid breaking links for a while. -->
 <a name="expected-in-vs-2019-1610-preview-4"></a>
