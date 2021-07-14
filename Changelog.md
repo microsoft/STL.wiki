@@ -1,7 +1,7 @@
 # Table of Contents
 - [Expected in VS 2022 17.1 Preview 1](#expected-in-vs-2022-171-preview-1)
 - [Expected in VS 2022 17.0 Preview 3](#expected-in-vs-2022-170-preview-3)
-- [Expected in VS 2022 17.0 Preview 2](#expected-in-vs-2022-170-preview-2)
+- [VS 2022 17.0 Preview 2](#vs-2022-170-preview-2) - current preview version, see the [VS 2022 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview)
 - [VS 2019 16.11 Preview 3](#vs-2019-1611-preview-3) - current preview version, see the [VS 2019 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes-preview)
 - [VS 2019 16.10](#vs-2019-1610) - current production version, see the [VS 2019 Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes)
 - [VS 2019 16.9](#vs-2019-169)
@@ -63,7 +63,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 <!-- Avoid breaking links for a while. -->
 <a name="expected-in-dev17-170-preview-2"></a>
 
-# Expected in VS 2022 17.0 Preview 2
+# VS 2022 17.0 Preview 2
 - Merged C++23 features:
   * [P1048R1](https://wg21.link/P1048R1) [#1950](https://github.com/microsoft/STL/pull/1950) `is_scoped_enum`
 - Merged LWG issue resolutions:
