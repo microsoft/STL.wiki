@@ -60,9 +60,6 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Updated dependencies. [#2014](https://github.com/microsoft/STL/pull/2014)
     + Updated build compiler to VS 2019 16.11 Preview 2.
 
-<!-- Avoid breaking links for a while. -->
-<a name="expected-in-dev17-170-preview-2"></a>
-
 # VS 2022 17.0 Preview 2
 - Merged C++23 features:
   * [P1048R1](https://wg21.link/P1048R1) [#1950](https://github.com/microsoft/STL/pull/1950) `is_scoped_enum`
@@ -104,16 +101,6 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 
 # VS 2019 16.11 Preview 3
 - Implemented our plan for a partial C++20 ABI freeze (see [#1814](https://github.com/microsoft/STL/issues/1814)). Effectively this means that `<format>`, the formatting parts of `<chrono>` (which rely on `<format>`), and the range factories and range adaptors from `<ranges>` (basically everything that needs the `view` concept) will be available only under `/std:c++latest`. We will make those final C++20 features available under `/std:c++20` only after reaching agreement with WG21 that no further ABI-breaking changes will be necessary. [#1929](https://github.com/microsoft/STL/pull/1929)
-
-<!-- Avoid breaking links for a while. -->
-<a name="expected-in-vs-2019-1610-preview-4"></a>
-<a name="expected-in-vs-2019-1610-preview-3"></a>
-<a name="expected-in-vs-2019-1610-preview-2"></a>
-<a name="expected-in-vs-2019-1610-preview-1"></a>
-<a name="vs-2019-1610-preview-4"></a>
-<a name="vs-2019-1610-preview-3"></a>
-<a name="vs-2019-1610-preview-2"></a>
-<a name="vs-2019-1610-preview-1"></a>
 
 # VS 2019 16.10
 - The STL is **C++20 feature complete**.
