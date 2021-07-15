@@ -12,3 +12,4 @@ These recordings will be posted on YouTube on the [Microsoft Visual Studio offic
 * Review of #1629: https://youtu.be/OyJVxNSyp70
 * Review of #1502: https://youtu.be/cwES3Keg58s
 * Review of #1671: https://youtu.be/WX3OmVu4lAs
+* Review of #1723: https://youtu.be/MODhhr7m-5s
