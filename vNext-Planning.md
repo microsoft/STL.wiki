@@ -3,6 +3,7 @@ Salvage The Old vNext Branch
 * Multithreading overhaul
 * Iterator debugging overhaul (doubly-linked iterator chains, no proxy allocations)
   + Still need to overhaul `deque` and `vector<bool>`
+  + Also simplifies checked/unchecked and modifiable/const, avoiding inheritance (which is non-standard)
 * Remove `/clr:pure`
 * Flat C exports
 * Remove `<hash_map>`, `<hash_set>`
