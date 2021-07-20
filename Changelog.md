@@ -21,6 +21,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Fixed compiler errors in `basic_string`'s `getline()` and `operator>>()` caused by the source-breaking change C++23 [P2266R1](https://wg21.link/P2266R1) "Simpler Implicit Move", first implemented in Clang 13. [#2025](https://github.com/microsoft/STL/pull/2025)
 - Improved throughput:
   * `<format>` and `<chrono>` now avoid including `<array>`. [#2031](https://github.com/microsoft/STL/pull/2031)
+- Code cleanups:
+  * Simplified the backwards loop in `char_traits::move()`. [#2055](https://github.com/microsoft/STL/pull/2055)
 - Infrastructure improvements:
   * Updated dependencies. [#2064](https://github.com/microsoft/STL/pull/2064)
     + Updated build compiler to VS 2022 17.0 Preview 2 (now required).
