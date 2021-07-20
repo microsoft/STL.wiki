@@ -26,6 +26,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + Updated build compiler to VS 2022 17.0 Preview 2 (now required).
     + Updated Clang to 12.0.0 (now required).
     + Updated Python to 3.9.6.
+- Updated `_MSVC_STL_UPDATE`. [#2035](https://github.com/microsoft/STL/pull/2035)
 
 # Expected in VS 2022 17.0 Preview 3
 - Merged C++20 Defect Reports:
