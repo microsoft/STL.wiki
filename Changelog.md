@@ -16,6 +16,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Enabled C++20 features for Clang: [#2064](https://github.com/microsoft/STL/pull/2064)
   * [P0980R1](https://wg21.link/P0980R1) `constexpr` `std::string`
   * [P1004R2](https://wg21.link/P1004R2) `constexpr` `std::vector`
+- Fixed bugs:
+  * Fixed a compiler error in `pmr::map<K, pair<A, B>>::operator[]`. [#2023](https://github.com/microsoft/STL/pull/2023)
 - Infrastructure improvements:
   * Updated dependencies. [#2064](https://github.com/microsoft/STL/pull/2064)
     + Updated build compiler to VS 2022 17.0 Preview 2 (now required).
