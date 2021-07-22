@@ -32,7 +32,7 @@ Adds, renames, and deletes are handled identically, except that the IDE's list o
 * **tests/std/tests/P1502R1_standard_library_header_units/custombuild.pl**
 * **tests/std/tests/P1502R1_standard_library_header_units/test.cpp**
 
-  When adding **Standard** *public headers*, add test coverage for Standard Library Header Units.
+  When adding **Standard** *public headers*, add test coverage for Standard Library Header Units. `test.cpp` should `import` the new header, and then add a small example of usage below, in sorted order.
 
 ## Edits in the MSVC team's internal repository
 
