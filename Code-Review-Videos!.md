@@ -6,11 +6,13 @@ We've received some feedback from contributors that there is a desire for live c
 
 # Videos
 These recordings will be posted on YouTube on the [Microsoft Visual Studio official channel](https://www.youtube.com/user/VisualStudio), and can be found in [this playlist](https://youtube.com/playlist?list=PLReL099Y5nRffygixwNJhENbYxhuJL6Ei).  The individual videos are linked here as well: 
-* Review of #1546: https://youtu.be/FUzrnHEiFI0
-* Review of #1564: https://youtu.be/dajUiLUeIas
-* Review (part 2) of #1564: https://youtu.be/bVi1xjo5RbY
-* Review of #1629: https://youtu.be/OyJVxNSyp70
-* Review of #1502: https://youtu.be/cwES3Keg58s
-* Review of #1671: https://youtu.be/WX3OmVu4lAs
-* Review of #1723: https://youtu.be/MODhhr7m-5s
-* Review of #1772: https://youtu.be/mxD76vhsbkA
+| Pull Request for Review | Review Date | YouTube Video Link |
+|           :-:           |     :-:     |        :-:         |
+| [#1546](https://github.com/microsoft/STL/pull/1546) | Jan 14, 2021 | https://youtu.be/FUzrnHEiFI0 | 
+| [#1564](https://github.com/microsoft/STL/pull/1564) | Jan 28, 2021 | https://youtu.be/dajUiLUeIas |
+| [#1564 (part 2)](https://github.com/microsoft/STL/pull/1564) | Feb 4, 2021 | https://youtu.be/bVi1xjo5RbY |
+| [#1629](https://github.com/microsoft/STL/pull/1629) | Feb 11, 2021 | https://youtu.be/OyJVxNSyp70 |
+| [#1502](https://github.com/microsoft/STL/pull/1502) | Feb 18, 2021 | https://youtu.be/cwES3Keg58s |
+| [#1671](https://github.com/microsoft/STL/pull/1671) | Mar 4, 2021 | https://youtu.be/WX3OmVu4lAs |
+| [#1723](https://github.com/microsoft/STL/pull/1723) | Mar 11, 2021 | https://youtu.be/MODhhr7m-5s |
+| [#1772](https://github.com/microsoft/STL/pull/1772) | Mar 25, 2021 | https://youtu.be/mxD76vhsbkA |
