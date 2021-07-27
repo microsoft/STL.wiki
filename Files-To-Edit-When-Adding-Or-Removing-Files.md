@@ -39,6 +39,7 @@ Adds, renames, and deletes are handled identically, except that the IDE's list o
 Ask an STL maintainer to do this for you if you change the set of files in a pull request.
 
 * When editing any installer-related files, notify the **vctowner** alias; they're responsible for editing the mechanism by which Visual Studio is built with new bits.
+  + Note: We need to notify them with a **new email** so it can be properly noticed and acted upon. Don't CC them on an existing email thread, and don't ping them in a code review - those can easily be missed.
 
 * **src/vctools/crt/lkgsync/updatelkgmanifest.cmd**
 
