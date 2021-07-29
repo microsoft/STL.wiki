@@ -16,3 +16,4 @@ These recordings will be posted on YouTube on the [Microsoft Visual Studio offic
 | [#1671](https://github.com/microsoft/STL/pull/1671) | Mar 4, 2021 | https://youtu.be/WX3OmVu4lAs |
 | [#1723](https://github.com/microsoft/STL/pull/1723) | Mar 11, 2021 | https://youtu.be/MODhhr7m-5s |
 | [#1772](https://github.com/microsoft/STL/pull/1772) | Mar 25, 2021 | https://youtu.be/mxD76vhsbkA |
+| [#1834](https://github.com/microsoft/STL/pull/1834) | Apr 15, 2021 | https://youtu.be/T4uzpkjMJX4 |
