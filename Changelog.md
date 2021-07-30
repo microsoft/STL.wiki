@@ -26,6 +26,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Fixed a compiler error in `pmr::map<K, pair<A, B>>::operator[]`. [#2023](https://github.com/microsoft/STL/pull/2023)
   * Fixed compiler errors in `basic_string`'s `getline()` and `operator>>()` caused by the source-breaking change C++23 [P2266R1](https://wg21.link/P2266R1) "Simpler Implicit Move", first implemented in Clang 13. [#2025](https://github.com/microsoft/STL/pull/2025)
   * `bit_ceil()` now enforces its precondition during `constexpr` evaluation, as required by the Standard. [#2041](https://github.com/microsoft/STL/pull/2041)
+- Improved performance:
+  * `std::byte` now activates the "trivially swappable" optimization in `reverse()` and `variant::swap()`, so it'll have the same performance as `unsigned char`. [#2044](https://github.com/microsoft/STL/pull/2044)
 - Improved throughput:
   * `<format>` and `<chrono>` now avoid including `<array>`. [#2031](https://github.com/microsoft/STL/pull/2031)
 - Code cleanups:
