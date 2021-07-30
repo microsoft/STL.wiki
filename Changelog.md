@@ -23,6 +23,9 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Merged LWG issue resolutions:
   * [LWG-3533](https://wg21.link/lwg3533) [#1993](https://github.com/microsoft/STL/pull/1993) Make `base() const &` consistent across iterator wrappers that support `input_iterator`s
 - Fixed bugs:
+  * Fixed a major regression in the `_ITERATOR_DEBUG_LEVEL == 2` machinery, where a multithreaded program in debug mode could crash when one thread is modifying a container and another thread is destroying iterators. [#2060](https://github.com/microsoft/STL/pull/2060)
+    + This regression affected all Standard modes (C++14/17/20/23) and was introduced by [#1546](https://github.com/microsoft/STL/pull/1546) in VS 2019 16.10.
+    + We're planning to port this fix to a VS 2019 16.11.x servicing release.
   * Fixed a compiler error in `pmr::map<K, pair<A, B>>::operator[]`. [#2023](https://github.com/microsoft/STL/pull/2023)
   * Fixed compiler errors in `basic_string`'s `getline()` and `operator>>()` caused by the source-breaking change C++23 [P2266R1](https://wg21.link/P2266R1) "Simpler Implicit Move", first implemented in Clang 13. [#2025](https://github.com/microsoft/STL/pull/2025)
   * `bit_ceil()` now enforces its precondition during `constexpr` evaluation, as required by the Standard. [#2041](https://github.com/microsoft/STL/pull/2041)
