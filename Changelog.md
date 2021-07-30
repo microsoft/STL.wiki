@@ -16,6 +16,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Enabled C++20 features for Clang: [#2064](https://github.com/microsoft/STL/pull/2064)
   * [P0980R1](https://wg21.link/P0980R1) `constexpr` `std::string`
   * [P1004R2](https://wg21.link/P1004R2) `constexpr` `std::vector`
+- Merged LWG issue resolutions:
+  * [LWG-3533](https://wg21.link/lwg3533) [#1993](https://github.com/microsoft/STL/pull/1993) Make `base() const &` consistent across iterator wrappers that support `input_iterator`s
 - Fixed bugs:
   * Fixed a compiler error in `pmr::map<K, pair<A, B>>::operator[]`. [#2023](https://github.com/microsoft/STL/pull/2023)
   * Fixed compiler errors in `basic_string`'s `getline()` and `operator>>()` caused by the source-breaking change C++23 [P2266R1](https://wg21.link/P2266R1) "Simpler Implicit Move", first implemented in Clang 13. [#2025](https://github.com/microsoft/STL/pull/2025)
