@@ -21,6 +21,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [P1132R7](https://wg21.link/P1132R7) [#1998](https://github.com/microsoft/STL/pull/1998) `out_ptr()`, `inout_ptr()`
   * [P1951R1](https://wg21.link/P1951R1) [#2009](https://github.com/microsoft/STL/pull/2009) Default Template Arguments For `pair`'s Forwarding Constructor
 - Merged LWG issue resolutions:
+  * [LWG-3518](https://wg21.link/lwg3518) [#2080](https://github.com/microsoft/STL/pull/2080) Exception requirements on char trait operations unclear
   * [LWG-3533](https://wg21.link/lwg3533) [#1993](https://github.com/microsoft/STL/pull/1993) Make `base() const &` consistent across iterator wrappers that support `input_iterator`s
 - Fixed bugs:
   * Fixed a major regression in the `_ITERATOR_DEBUG_LEVEL == 2` machinery, where a multithreaded program in debug mode could crash when one thread is modifying a container and another thread is destroying iterators. [#2060](https://github.com/microsoft/STL/pull/2060)
