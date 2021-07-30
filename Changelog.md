@@ -17,6 +17,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [P0980R1](https://wg21.link/P0980R1) `constexpr` `std::string`
   * [P1004R2](https://wg21.link/P1004R2) `constexpr` `std::vector`
 - Merged C++23 features:
+  * [P0401R6](https://wg21.link/P0401R6) [#2036](https://github.com/microsoft/STL/pull/2036) Providing Size Feedback In The Allocator Interface
   * [P1132R7](https://wg21.link/P1132R7) [#1998](https://github.com/microsoft/STL/pull/1998) `out_ptr()`, `inout_ptr()`
   * [P1951R1](https://wg21.link/P1951R1) [#2009](https://github.com/microsoft/STL/pull/2009) Default Template Arguments For `pair`'s Forwarding Constructor
 - Merged LWG issue resolutions:
