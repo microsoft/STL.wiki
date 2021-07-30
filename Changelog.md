@@ -16,6 +16,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Enabled C++20 features for Clang: [#2064](https://github.com/microsoft/STL/pull/2064)
   * [P0980R1](https://wg21.link/P0980R1) `constexpr` `std::string`
   * [P1004R2](https://wg21.link/P1004R2) `constexpr` `std::vector`
+- Merged C++23 features:
+  * [P1132R7](https://wg21.link/P1132R7) [#1998](https://github.com/microsoft/STL/pull/1998) `out_ptr()`, `inout_ptr()`
 - Merged LWG issue resolutions:
   * [LWG-3533](https://wg21.link/lwg3533) [#1993](https://github.com/microsoft/STL/pull/1993) Make `base() const &` consistent across iterator wrappers that support `input_iterator`s
 - Fixed bugs:
