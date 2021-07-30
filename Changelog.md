@@ -31,6 +31,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Extended the vectorization optimization in `std::swap_ranges()` to `ranges::swap_ranges()`, and enhanced it to work for arbitrary contiguous iterators. [#2048](https://github.com/microsoft/STL/pull/2048)
 - Improved throughput:
   * `<format>` and `<chrono>` now avoid including `<array>`. [#2031](https://github.com/microsoft/STL/pull/2031)
+- Enhanced behavior:
+  * Added a debug mode precondition check to `forward_list::splice_after()`. [#2057](https://github.com/microsoft/STL/pull/2057)
 - Code cleanups:
   * Simplified the backwards loop in `char_traits::move()`. [#2055](https://github.com/microsoft/STL/pull/2055)
 - Infrastructure improvements:
