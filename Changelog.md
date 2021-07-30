@@ -28,6 +28,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * `bit_ceil()` now enforces its precondition during `constexpr` evaluation, as required by the Standard. [#2041](https://github.com/microsoft/STL/pull/2041)
 - Improved performance:
   * `std::byte` now activates the "trivially swappable" optimization in `reverse()` and `variant::swap()`, so it'll have the same performance as `unsigned char`. [#2044](https://github.com/microsoft/STL/pull/2044)
+  * Extended the vectorization optimization in `std::swap_ranges()` to `ranges::swap_ranges()`, and enhanced it to work for arbitrary contiguous iterators. [#2048](https://github.com/microsoft/STL/pull/2048)
 - Improved throughput:
   * `<format>` and `<chrono>` now avoid including `<array>`. [#2031](https://github.com/microsoft/STL/pull/2031)
 - Code cleanups:
