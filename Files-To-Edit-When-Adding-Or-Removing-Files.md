@@ -58,7 +58,7 @@ Ask an STL maintainer to do this for you if you change the set of files in a pul
   When adding *headers*, this is used by parts of the build that consume the "live" headers.
 
 * **src/qa/VC/FE/compiler/tests/cxx/modules/dependency-scanning/header-units/deps.cpp**
-* **src/qa/VC/FE/compiler/tests/cxx/modules/dependency-scanning/header-units/test.cpp**
+* **src/qa/VC/FE/compiler/tests/cxx/modules/dependency-scanning/header-units/stl-header-units.dat**
 
   When adding *headers* to `header-units.json`, this provides test coverage.
 
