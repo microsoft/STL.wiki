@@ -46,6 +46,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Code cleanups:
   * Simplified the backwards loop in `char_traits::move()`. [#2055](https://github.com/microsoft/STL/pull/2055)
   * Marked all overriding functions with `override`, and removed redundant `virtual` keywords. [#2069](https://github.com/microsoft/STL/pull/2069)
+  * REMOVED THE "SHOUTY COMMENT BANNERS" LIKE `// CLASS TEMPLATE vector`; SEE [#306](https://github.com/microsoft/STL/issues/306) FOR THE RATIONALE. [#2074](https://github.com/microsoft/STL/pull/2074)
 - Infrastructure improvements:
   * Updated dependencies. [#2064](https://github.com/microsoft/STL/pull/2064) [#2081](https://github.com/microsoft/STL/pull/2081)
     + Updated build compiler to VS 2022 17.0 Preview 2 (now required).
