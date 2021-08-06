@@ -45,6 +45,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Fixed a test (for the `abs()` overloads in `<cmath>` and `<cstdlib>`) that unintentionally hadn't been running in our new GitHub test harness. [#2070](https://github.com/microsoft/STL/pull/2070)
 - Code cleanups:
   * Simplified the backwards loop in `char_traits::move()`. [#2055](https://github.com/microsoft/STL/pull/2055)
+  * Marked all overriding functions with `override`, and removed redundant `virtual` keywords. [#2069](https://github.com/microsoft/STL/pull/2069)
 - Infrastructure improvements:
   * Updated dependencies. [#2064](https://github.com/microsoft/STL/pull/2064) [#2081](https://github.com/microsoft/STL/pull/2081)
     + Updated build compiler to VS 2022 17.0 Preview 2 (now required).
