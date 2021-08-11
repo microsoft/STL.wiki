@@ -15,6 +15,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 # Expected in VS 2022 17.0 Preview 4
 - Merged C++20 Defect Reports:
   * [P2328R1](https://wg21.link/P2328R1) [#2038](https://github.com/microsoft/STL/pull/2038) `join_view` Should Join All `view`s Of `range`s
+  * [P2367R0](https://wg21.link/P2367R0) [#2026](https://github.com/microsoft/STL/pull/2026) Remove Misuses Of List-Initialization From Clause 24 Ranges
 - Enabled C++20 features for Clang: [#2064](https://github.com/microsoft/STL/pull/2064)
   * [P0980R1](https://wg21.link/P0980R1) `constexpr` `std::string`
   * [P1004R2](https://wg21.link/P1004R2) `constexpr` `std::vector`
