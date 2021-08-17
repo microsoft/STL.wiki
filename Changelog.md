@@ -31,6 +31,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Attempting to actually call `declval()` now emits a `static_assert` citing the paragraph of the Standard that forbids this. (Previously, `declval()` was declared but not defined, which was too permissive.) [#2101](https://github.com/microsoft/STL/pull/2101)
 - Improved performance:
   * Optimized `steady_clock::now()` when `QueryPerformanceFrequency()` is exactly 10 MHz, which is very common for modern PCs. [#2086](https://github.com/microsoft/STL/pull/2086)
+- Improved test coverage:
+  * Removed a `constructible_from` test case that was invalidated by recent changes to the Core Language. [#2107](https://github.com/microsoft/STL/pull/2107)
 - Infrastructure improvements:
   * Updated dependencies. [#2115](https://github.com/microsoft/STL/pull/2115)
     + Updated build compiler to VS 2022 17.0 Preview 3.
