@@ -34,6 +34,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Improved codegen for x86 atomic loads. [#2110](https://github.com/microsoft/STL/pull/2110)
 - Improved test coverage:
   * Removed a `constructible_from` test case that was invalidated by recent changes to the Core Language. [#2107](https://github.com/microsoft/STL/pull/2107)
+- Code cleanups:
+  * Moved a helper `struct` from a central internal header to `<optional>`. [#2117](https://github.com/microsoft/STL/pull/2117)
 - Infrastructure improvements:
   * Updated dependencies. [#2115](https://github.com/microsoft/STL/pull/2115)
     + Updated build compiler to VS 2022 17.0 Preview 3.
