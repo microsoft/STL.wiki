@@ -28,6 +28,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Fixed bugs:
   * Fixed `<complex>` `exp()` and `polar()` for infinity and NaN inputs. [#1584](https://github.com/microsoft/STL/pull/1584)
   * Fixed compiler errors when comparing `common_iterator`s of different types for equality. [#2066](https://github.com/microsoft/STL/pull/2066)
+- Improved performance:
+  * Optimized `steady_clock::now()` when `QueryPerformanceFrequency()` is exactly 10 MHz, which is very common for modern PCs. [#2086](https://github.com/microsoft/STL/pull/2086)
 - Infrastructure improvements:
   * Updated dependencies. [#2115](https://github.com/microsoft/STL/pull/2115)
     + Updated build compiler to VS 2022 17.0 Preview 3.
