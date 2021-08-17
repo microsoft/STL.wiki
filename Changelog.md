@@ -27,6 +27,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [LWG-3536](https://wg21.link/lwg3536) [#2037](https://github.com/microsoft/STL/pull/2037) Should `chrono::from_stream()` assign zero to `duration` for failure?
 - Fixed bugs:
   * Fixed `<complex>` `exp()` and `polar()` for infinity and NaN inputs. [#1584](https://github.com/microsoft/STL/pull/1584)
+  * Fixed compiler errors when comparing `common_iterator`s of different types for equality. [#2066](https://github.com/microsoft/STL/pull/2066)
 - Infrastructure improvements:
   * Updated dependencies. [#2115](https://github.com/microsoft/STL/pull/2115)
     + Updated build compiler to VS 2022 17.0 Preview 3.
