@@ -20,6 +20,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [P1425R4](https://wg21.link/P1425R4) [#1994](https://github.com/microsoft/STL/pull/1994) Iterator Pair Constructors For `stack` And `queue`
   * [P2136R3](https://wg21.link/P2136R3) [#2019](https://github.com/microsoft/STL/pull/2019) `invoke_r()`
 - Merged LWG issue resolutions:
+  * [P2259R1](https://wg21.link/P2259R1) [#2059](https://github.com/microsoft/STL/pull/2059) Repairing Input Range Adaptors And `counted_iterator`
+    + Completed by implementing the input range adaptors part.
   * [LWG-3506](https://wg21.link/lwg3506) [#1994](https://github.com/microsoft/STL/pull/1994) Missing allocator-extended constructors for `priority_queue`
   * [LWG-3522](https://wg21.link/lwg3522) [#1994](https://github.com/microsoft/STL/pull/1994) Missing requirement on `InputIterator` template parameter for `priority_queue` constructors
   * [LWG-3536](https://wg21.link/lwg3536) [#2037](https://github.com/microsoft/STL/pull/2037) Should `chrono::from_stream()` assign zero to `duration` for failure?
