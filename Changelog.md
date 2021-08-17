@@ -22,6 +22,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Merged LWG issue resolutions:
   * [LWG-3506](https://wg21.link/lwg3506) [#1994](https://github.com/microsoft/STL/pull/1994) Missing allocator-extended constructors for `priority_queue`
   * [LWG-3522](https://wg21.link/lwg3522) [#1994](https://github.com/microsoft/STL/pull/1994) Missing requirement on `InputIterator` template parameter for `priority_queue` constructors
+  * [LWG-3536](https://wg21.link/lwg3536) [#2037](https://github.com/microsoft/STL/pull/2037) Should `chrono::from_stream()` assign zero to `duration` for failure?
 - Fixed bugs:
   * Fixed `<complex>` `exp()` and `polar()` for infinity and NaN inputs. [#1584](https://github.com/microsoft/STL/pull/1584)
 - Infrastructure improvements:
