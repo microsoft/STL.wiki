@@ -17,4 +17,5 @@ These recordings will be posted on YouTube on the [Microsoft Visual Studio offic
 | [#1723](https://github.com/microsoft/STL/pull/1723): Loading `time_zone` and `time_zone_link` names | Mar 11, 2021 | https://youtu.be/MODhhr7m-5s |
 | [#1772](https://github.com/microsoft/STL/pull/1772): More optimizations for contiguous iterators | Mar 25, 2021 | https://youtu.be/mxD76vhsbkA |
 | [#1834](https://github.com/microsoft/STL/pull/1834): `<format>` assumes strings are encoded in the active code page | Apr 15, 2021 | https://youtu.be/T4uzpkjMJX4 |
-| [#1771](https://github.com/microsoft/STL/pull/1771): Cleanup vector a bit | Apr 29, 2021| https://youtu.be/lN21eGSJfdU |
+| [#1771](https://github.com/microsoft/STL/pull/1771): Cleanup vector a bit | Apr 29, 2021 | https://youtu.be/lN21eGSJfdU |
+| [#1877](https://github.com/microsoft/STL/pull/1877): Conditionally Borrowed Ranges | May 13, 2021 | https://youtu.be/kuW9IB63MDU |
