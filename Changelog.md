@@ -35,6 +35,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Fixed `basic_streambuf::seekoff()` and `basic_streambuf::seekpos()` to work with custom `pos_type`s. [#2121](https://github.com/microsoft/STL/pull/2121)
   * Restored our guarantee beyond the Standard that `string_view` is trivially move constructible. [#2128](https://github.com/microsoft/STL/pull/2128)
     + This fixed a regression that was introduced by [#2000](https://github.com/microsoft/STL/pull/2000) implementing [P1989R2](https://wg21.link/P1989R2) Range Constructor For `string_view` in VS 2022 17.0.
+  * Fixed a bug where `vector` and `string` would terminate via `noexcept` instead of throwing `length_error` as desired when a `size_t` would be truncated to an allocator's narrower `size_type`. [#2139](https://github.com/microsoft/STL/pull/2139)
 - Improved performance:
   * Optimized `steady_clock::now()` when `QueryPerformanceFrequency()` is exactly 10 MHz, which is very common for modern PCs. [#2086](https://github.com/microsoft/STL/pull/2086)
   * Improved codegen for x86 atomic loads. [#2110](https://github.com/microsoft/STL/pull/2110)
