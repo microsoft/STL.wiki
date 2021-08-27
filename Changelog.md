@@ -51,6 +51,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Cleaned up comments and clang-formatting. [#2136](https://github.com/microsoft/STL/pull/2136)
   * Removed a spurious overload of `operator>>(basic_istream&&, basic_string&)`. This didn't affect correctness, but it was neither necessary nor depicted by the Standard. [#2138](https://github.com/microsoft/STL/pull/2138)
   * Cleaned up various things, notably simplifying `exception_ptr`'s operators for C++20 and emitting a clear error message when compiling `<stdatomic.h>` as C. [#2140](https://github.com/microsoft/STL/pull/2140)
+  * Removed unnecessary code in `<cctype>` that was attempting to defend against macroized `isalnum` etc. [#2147](https://github.com/microsoft/STL/pull/2147)
 - Infrastructure improvements:
   * Updated dependencies. [#2115](https://github.com/microsoft/STL/pull/2115)
     + Updated build compiler to VS 2022 17.0 Preview 3.
