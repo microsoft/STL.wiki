@@ -47,6 +47,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Code cleanups:
   * Moved a helper `struct` from a central internal header to `<optional>`. [#2117](https://github.com/microsoft/STL/pull/2117)
   * Cleaned up comments and clang-formatting. [#2136](https://github.com/microsoft/STL/pull/2136)
+  * Removed a spurious overload of `operator>>(basic_istream&&, basic_string&)`. This didn't affect correctness, but it was neither necessary nor depicted by the Standard. [#2138](https://github.com/microsoft/STL/pull/2138)
 - Infrastructure improvements:
   * Updated dependencies. [#2115](https://github.com/microsoft/STL/pull/2115)
     + Updated build compiler to VS 2022 17.0 Preview 3.
