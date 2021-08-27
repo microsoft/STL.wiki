@@ -35,6 +35,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Improved performance:
   * Optimized `steady_clock::now()` when `QueryPerformanceFrequency()` is exactly 10 MHz, which is very common for modern PCs. [#2086](https://github.com/microsoft/STL/pull/2086)
   * Improved codegen for x86 atomic loads. [#2110](https://github.com/microsoft/STL/pull/2110)
+  * Optimized the fallback implementation of `popcount()`, which is used when compiler intrinsics are unavailable (and is also used at compile time). [#2079](https://github.com/microsoft/STL/pull/2079)
 - Improved test coverage:
   * Removed a `constructible_from` test case that was invalidated by recent changes to the Core Language. [#2107](https://github.com/microsoft/STL/pull/2107)
 - Code cleanups:
