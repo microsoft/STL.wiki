@@ -45,6 +45,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Improved test coverage:
   * Removed a `constructible_from` test case that was invalidated by recent changes to the Core Language. [#2107](https://github.com/microsoft/STL/pull/2107)
   * Fixed a test for `next_permutation()` and `prev_permutation()`; the algorithms were fine, but the test never worked and was never called. [#2137](https://github.com/microsoft/STL/pull/2137)
+  * Fixed the test harness to handle non-English Visual Studio installations running on Windows with non-UTF-8 encodings. [#2145](https://github.com/microsoft/STL/pull/2145)
 - Code cleanups:
   * Moved a helper `struct` from a central internal header to `<optional>`. [#2117](https://github.com/microsoft/STL/pull/2117)
   * Cleaned up comments and clang-formatting. [#2136](https://github.com/microsoft/STL/pull/2136)
