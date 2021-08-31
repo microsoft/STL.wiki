@@ -45,6 +45,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Enhanced behavior:
   * Changed `numeric_limits<long double>::max_digits10` to handle both 64-bit and 80-bit `long double`, by restoring the original logic that was used before VS 2017 15.8.
     + *Note:* 80-bit `long double` remains unsupported by MSVC.
+  * C++ headers now emit clear `#error` messages when they're compiled as C. [#2148](https://github.com/microsoft/STL/pull/2148)
+    + This applies to both the "C++ library headers" like `<vector>` and the "C++ headers for C library facilities" like `<cstdio>`.
 - Improved test coverage:
   * Removed a `constructible_from` test case that was invalidated by recent changes to the Core Language. [#2107](https://github.com/microsoft/STL/pull/2107)
   * Fixed a test for `next_permutation()` and `prev_permutation()`; the algorithms were fine, but the test never worked and was never called. [#2137](https://github.com/microsoft/STL/pull/2137)
