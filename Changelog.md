@@ -15,6 +15,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 
 # Expected in VS 2022 17.1 Preview 1
 - Merged C++20 Defect Reports:
+  * [P2210R2](https://wg21.link/P2210R2) [#2042](https://github.com/microsoft/STL/pull/2042) Superior String Splitting
   * [P2231R1](https://wg21.link/P2231R1) [#2005](https://github.com/microsoft/STL/pull/2005) Completing `constexpr` In `optional` And `variant`
 - Merged C++23 features:
   * [P0943R6](https://wg21.link/P0943R6) [#2008](https://github.com/microsoft/STL/pull/2008) Supporting C Atomics In C++
