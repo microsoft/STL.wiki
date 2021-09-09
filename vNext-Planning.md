@@ -29,6 +29,7 @@ More Work
 * `<variant>` changes:
   - Store `index() + 1` instead of `index()` to so the range of possible stored values is contiguous for minor codegen improvements.
   - The hash value of a variant should depend on its `index()` as well as the stored value so `variant<int, int>{in_place_index<0>, 42}` and `variant<int, int>{in_place_index<1>, 42}` don't collide.
+* `[[no_unique_address]]` will be [unconditionally available](https://devblogs.microsoft.com/cppblog/msvc-cpp20-and-the-std-cpp20-switch/#c20-no_unique_address), allowing us to replace `_Compressed_pair` and improve the representations of more types.
 
 Compiler Work
 ===
