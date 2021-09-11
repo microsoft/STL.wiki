@@ -18,6 +18,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [P2210R2](https://wg21.link/P2210R2) [#2042](https://github.com/microsoft/STL/pull/2042) Superior String Splitting
   * [P2231R1](https://wg21.link/P2231R1) [#2005](https://github.com/microsoft/STL/pull/2005) Completing `constexpr` In `optional` And `variant`
 - Merged C++23 features:
+  * [P0448R4](https://wg21.link/P0448R4) [#2029](https://github.com/microsoft/STL/pull/2029) `<spanstream>`
   * [P0943R6](https://wg21.link/P0943R6) [#2008](https://github.com/microsoft/STL/pull/2008) Supporting C Atomics In C++
     + *Note:* `<stdatomic.h>` is currently supported when compiling as C++ (`/std:c++latest`). It is not yet supported when compiling as C (`/std:c11` and `/std:c17`), but support for C atomics is planned for a future release. For more info, see the September 2020 blog post ["C11 and C17 Standard Support Arriving in MSVC"](https://devblogs.microsoft.com/cppblog/c11-and-c17-standard-support-arriving-in-msvc/).
   * [P1425R4](https://wg21.link/P1425R4) [#1994](https://github.com/microsoft/STL/pull/1994) Iterator Pair Constructors For `stack` And `queue`
