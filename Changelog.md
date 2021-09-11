@@ -41,6 +41,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Fixed a bug where `vector` and `string` would terminate via `noexcept` instead of throwing `length_error` as desired when a `size_t` would be truncated to an allocator's narrower `size_type`. [#2139](https://github.com/microsoft/STL/pull/2139)
   * `<istream>` and `<ostream>` now properly catch and rethrow internal IO exceptions. [#2033](https://github.com/microsoft/STL/pull/2033)
   * Fixed `<format>` to correctly print hexfloats with large precisions. [#2157](https://github.com/microsoft/STL/pull/2157)
+  * Fixed compiler errors when using `constexpr` `vector`s with certain user-defined allocators. [#2161](https://github.com/microsoft/STL/pull/2161)
 - Improved performance:
   * Optimized `steady_clock::now()` when `QueryPerformanceFrequency()` is exactly 10 MHz, which is very common for modern PCs. [#2086](https://github.com/microsoft/STL/pull/2086)
   * Improved codegen for x86 atomic loads. [#2110](https://github.com/microsoft/STL/pull/2110)
