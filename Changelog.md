@@ -56,6 +56,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + This applies to both the "C++ library headers" like `<vector>` and the "C++ headers for C library facilities" like `<cstdio>`.
 - Improved documentation:
   * Cited [LWG-3581](https://wg21.link/lwg3581) "The range constructor makes `basic_string_view` not trivially move constructible" in our implementation of its proposed resolution. [#2175](https://github.com/microsoft/STL/pull/2175)
+  * Removed comments that were citing [GH-489](https://github.com/microsoft/STL/issues/489), now that [LWG-3530](https://wg21.link/lwg3530) "*`BUILTIN-PTR-MEOW`* should not opt the type out of syntactic checks" has been officially resolved by the June 2021 virtual plenary meeting. [#2186](https://github.com/microsoft/STL/pull/2186)
 - Improved test coverage:
   * Removed a `constructible_from` test case that was invalidated by recent changes to the Core Language. [#2107](https://github.com/microsoft/STL/pull/2107)
   * Fixed a test for `next_permutation()` and `prev_permutation()`; the algorithms were fine, but the test never worked and was never called. [#2137](https://github.com/microsoft/STL/pull/2137)
