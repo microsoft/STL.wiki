@@ -46,6 +46,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Optimized the fallback implementation of `popcount()`, which is used when compiler intrinsics are unavailable (and is also used at compile time). [#2079](https://github.com/microsoft/STL/pull/2079)
   * Slightly improved codegen when `<format>` prints a pointer in hexadecimal. [#2097](https://github.com/microsoft/STL/pull/2097)
   * Optimized `<ranges>` *`non-propagating-cache`* for trivially destructible types. [#2118](https://github.com/microsoft/STL/pull/2118)
+  * Improved ARM64 codegen for `popcount()`, using compiler intrinsics. [#2127](https://github.com/microsoft/STL/pull/2127)
 - Enhanced behavior:
   * Changed `numeric_limits<long double>::max_digits10` to handle both 64-bit and 80-bit `long double`, by restoring the original logic that was used before VS 2017 15.8.
     + *Note:* 80-bit `long double` remains unsupported by MSVC.
