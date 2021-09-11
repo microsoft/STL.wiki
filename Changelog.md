@@ -29,6 +29,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + Completed by implementing the input range adaptors part.
   * [LWG-3506](https://wg21.link/lwg3506) [#1994](https://github.com/microsoft/STL/pull/1994) Missing allocator-extended constructors for `priority_queue`
   * [LWG-3522](https://wg21.link/lwg3522) [#1994](https://github.com/microsoft/STL/pull/1994) Missing requirement on `InputIterator` template parameter for `priority_queue` constructors
+  * [LWG-3527](https://wg21.link/lwg3527) [#2194](https://github.com/microsoft/STL/pull/2194) `uses_allocator_construction_args` handles rvalue pairs of rvalue references incorrectly
   * [LWG-3528](https://wg21.link/lwg3528) [#2160](https://github.com/microsoft/STL/pull/2160) `make_from_tuple` can perform (the equivalent of) a C-style cast
   * [LWG-3536](https://wg21.link/lwg3536) [#2037](https://github.com/microsoft/STL/pull/2037) Should `chrono::from_stream()` assign zero to `duration` for failure?
 - Fixed bugs:
