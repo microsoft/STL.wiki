@@ -71,6 +71,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Updated dependencies. [#2115](https://github.com/microsoft/STL/pull/2115)
     + Updated build compiler to VS 2022 17.0 Preview 3.
   * Replaced vcpkg with [boostorg/math](https://github.com/boostorg/math) 1.77 in standalone mode. [#2151](https://github.com/microsoft/STL/pull/2151)
+- Updated `_MSVC_STL_UPDATE`. [#2183](https://github.com/microsoft/STL/pull/2183)
 
 # Expected in VS 2022 17.0 Preview 4
 - Merged C++20 Defect Reports:
