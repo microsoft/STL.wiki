@@ -26,17 +26,19 @@ This is a one-time process on your development machine:
    * ```pwsh
      az account set --subscription CPP_STL_GitHub
      ```
-   * **Skip these steps**, unless the Resource Group and Storage Account for diagnostic logging need to be recreated:
+   * <details><summary>Normally, you should skip this bullet point. Click to expand if the Resource Group and Storage Account for diagnostic logging need to be recreated.</summary>
+
      + ```pwsh
        az group create --location westus2 --name StlVmssDiagLogsRG
        ```
      + ```pwsh
        az storage account create --name stlvmssdiaglogssa --resource-group StlVmssDiagLogsRG --location westus2 --sku Standard_LRS --kind StorageV2 --access-tier Cool
        ```
+     </details>
    * ```pwsh
      az vmss diagnostics get-default-config --is-windows-os > vmss-config.json
      ```
-   * This will print a long string, which is your SAS token:
+   * Print your SAS token, which is a long string:
      ```pwsh
      az storage account generate-sas --account-name stlvmssdiaglogssa --expiry (Get-Date -AsUTC).AddYears(1).ToString("yyyy-MM-ddTHH:mmZ") --permissions acdlpruw --resource-types sco --services bfqt --output tsv
      ```
