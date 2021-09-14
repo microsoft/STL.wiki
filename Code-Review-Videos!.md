@@ -20,3 +20,4 @@ These recordings will be posted on YouTube on the [Microsoft Visual Studio offic
 | [#1771](https://github.com/microsoft/STL/pull/1771): Cleanup vector a bit | Apr 29, 2021 | https://youtu.be/lN21eGSJfdU |
 | [#1877](https://github.com/microsoft/STL/pull/1877): Conditionally Borrowed Ranges | May 13, 2021 | https://youtu.be/kuW9IB63MDU |
 | [#1810](https://github.com/microsoft/STL/pull/1810): Optimizations for unreachable sentinels | May 20, 2021 | https://youtu.be/QwAuibCoxmg |
+| [#1131](https://github.com/microsoft/STL/pull/1131): Specialize find and count for vector\<bool\> | June 3, 2021 | https://youtu.be/AFQsXKL5pEY |
