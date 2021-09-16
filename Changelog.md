@@ -1,7 +1,7 @@
 # Table of Contents
 - [Expected in VS 2022 17.1 Preview 1](#expected-in-vs-2022-171-preview-1)
-- [Expected in VS 2022 17.0 Preview 4](#expected-in-vs-2022-170-preview-4)
-- [VS 2022 17.0 Preview 3](#vs-2022-170-preview-3) - current preview version, see the [VS 2022 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview)
+- [VS 2022 17.0 Preview 4](#vs-2022-170-preview-4) - current preview version, see the [VS 2022 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview)
+- [VS 2022 17.0 Preview 3](#vs-2022-170-preview-3)
 - [VS 2022 17.0 Preview 2](#vs-2022-170-preview-2)
 - [VS 2019 16.11](#vs-2019-1611) - current production version, see the [VS 2019 Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes)
 - [VS 2019 16.10](#vs-2019-1610)
@@ -77,7 +77,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Replaced vcpkg with [boostorg/math](https://github.com/boostorg/math) 1.77 in standalone mode. [#2151](https://github.com/microsoft/STL/pull/2151)
 - Updated `_MSVC_STL_UPDATE`. [#2183](https://github.com/microsoft/STL/pull/2183)
 
-# Expected in VS 2022 17.0 Preview 4
+# VS 2022 17.0 Preview 4
 - Merged C++20 Defect Reports:
   * [P2328R1](https://wg21.link/P2328R1) [#2038](https://github.com/microsoft/STL/pull/2038) `join_view` Should Join All `view`s Of `range`s
   * [P2367R0](https://wg21.link/P2367R0) [#2026](https://github.com/microsoft/STL/pull/2026) Remove Misuses Of List-Initialization From Clause 24 Ranges
