@@ -7,7 +7,7 @@ _The meeting notes here were subject to interpretation by the notetaker (they ar
 
 <u>Underlined</u> names indicate the speaker; **Bolded** text indicate actionable items; _Italicized_ text indicate unspoken response/reaction (e.g., _No one volunteering answers_)
 
-## Meetup #2: 12.9.2020 9:00am-10:00am PT
+## Meetup #2: 2021-12-09 9:00am-10:00am Pacific Time
 ### Welcome & Introductions
 * <u>Mahmoud Saleh</u>: Welcome everybody!
    * We had our first meeting like this in April this year, we plan to have these contributors meetups quarterly or maybe twice per year.  
@@ -106,7 +106,7 @@ _The meeting notes here were subject to interpretation by the notetaker (they ar
    * <u>Charlie</u>: having the feature branch allows us to have a lower bar for reviews before things get merged into the feature branch; can be nice to unblock you when you’re working on one of these multi-part features.  
 * <u>Mahmoud</u>: That’s all we have time for – thanks to everyone who participated in the meetup today, it has been a great discussion!  We’ll be posting some meeting notes, and we will have more of these meetings in the future, maybe every 1-2 quarters.   
 
-## Meetup #1: 7.22.2020 9:00am-10:00am PT
+## Meetup #1: 2020-07-22 9:00am-10:00am Pacific Time
 ### Introductions:
 * Starting recording 
 * <u>Mahmoud</u>: Rules: 
