@@ -7,6 +7,146 @@ _The meeting notes here were subject to interpretation by the notetaker (they ar
 
 <u>Underlined</u> names indicate the speaker; **Bolded** text indicate actionable items; _Italicized_ text indicate unspoken response/reaction (e.g., _No one volunteering answers_)
 
+## Meetup #3: 2021-09-15 9:00am-10:00am Pacific Time
+### Welcome & Introductions
+* <u>Mahmoud Saleh</u>: Welcome! Let’s do short intros 😊 
+* _Introductions of each attendee_
+### Thanks from Mahmoud
+* Thank you all so much for all of your work!  
+* I’ve been really happy with the repo.  
+* We recently had an external survey go around to get an understanding of how happy our contributors were for all of C++ and Developer Division, and our repo has been ranked the best in all areas of the survey!  
+   * High satisfaction among contributors.  
+   * Positive feedback on interaction between contributors and maintainers, among many other areas.  
+### Clarifying current priorities and focus areas for the repo
+* <u>Mahmoud</u>: Our focus is generally on Standards compliance! 
+   * C++20 defect reports (DRs) – We need to implement these as soon as possible and have them backported.  
+   * C++23 work – We’ve already had amazing progress here!  
+* <u>Mahmoud</u>: vNext
+   * The name for the ABI-breaking toolset and libraries
+   * Unfortunately, we’re not able to focus on it right now, but we know that many really want it to happen.  
+      * We’ll need to wait for “the stars to align”; essentially we need several things to be in place in order to embark on vNext.  
+      * In particular, we need to make sure that the compiler front-end (FE) team is also ready for vNext.  
+      * Additionally, we currently have other higher-priority work that needs to be completed.  
+* <u>[Alex G](https://github.com/AlexGuteniev)</u>: So vNext is not a priority right now, but when it is finally time to start vNext work, there will be a lot of work to do since we’ve been waiting for so long.  
+   * So maybe it’s a good idea to really focus on other work right now and try to make progress there, because there won’t be time for it once we start in on vNext.  
+* <u>Curtis Bezault</u>: _Restating Alex’s comments._
+   * Because we’re sort of waiting on a few things right now (we’re waiting for vNext, C++23 isn’t completely standardized yet, etc.), maybe we should try to clear out some of the backlog of old but useful-looking PRs that may be somewhat low priority but are still worthwhile and we would still like to check in.  
+* <u>Mahmoud</u>: Yes, definitely.  We actually have OSS meetings every week where we try to prioritize PRs and review work because we know there is a PR backlog
+* <u>Stephan T. Lavavej (STL)</u>: We tend to work through PRs in sort of reverse chronological order.  If newer PRs are close to being ready to check in and perhaps just need a small amount of work, we tend to try to get those over the finish line as often as we can.  
+   * However, this can lead to PRs languishing and sitting for months at a time.  
+   * Note that we do need to have some level of prioritization, especially for C++20 DRs and C++23 feature work.  
+   * We’re also always looking at our status chart for tracking the PR backlog – we are aware of the fact that some PRs have gotten stuck and haven’t made progress in a while.  
+   * When contributors review each others’ PRs, it is incredibly helpful in helping us make progress and requiring fewer iterations of maintainer reviews.  
+* <u>Mahmoud</u>: Yes, we definitely have some work to do in this area.  
+   * I believe that a few PRs have maybe been sitting because we’re not sure what we want to do about them.  
+      * Perhaps we should mark those as “blocked” or something to indicate this?  
+   * STL, do you know of any PRs that should be marked like that? 
+* <u>STL</u>: All PRs that are open are ones we would ideally like to merge.  
+   * There are a few PRs where we don’t want to merge it, but we need some time to back up this decision with reasoning and/or documentation.  
+   * At this point, there are just so many tasks on our plate that some lower-priority PRs have been starved for attention.  
+   * The one that is actually blocked is blocked by waiting for WG21 to finish fiddling with the `chrono`/`format` specification.  
+* <u>Charlie Barto</u>: There are a few `format`-related PRs that are waiting in the backlog that have been reviewed and are ready to go, but there are some things that haven’t made it through some of the committees yet and haven’t been voted into the Standard, so they’re just sitting until they’ve been Standardized.  
+   * Because anything we check into main will flow into new versions of VS, these PRs just have to wait until things are officially Standardized.  
+   * We do understand that authors of those PRs may be frustrated seeing no progress on them for so long.  
+* <u>[Michael Schellenberger Costa](https://github.com/miscco)</u>: Perhaps using P0, P1, … labels could help communicate these priorities to contributors and organize work?  
+   * Right now, you only know that your PR is “in the queue” but perhaps using these labels would help authors better understand when their work might be addressed.  
+* <u>Mahmoud</u>: That idea sounds promising. 
+* <u>Curtis</u>: I’m skeptical regarding the usefulness of adding yet more labels to our system.  I’d prefer to simply be stricter in our prioritization: If something is high-priority, then work on it. 
+   * Otherwise, we should just sign up for what we think we can actually get done. 
+   * Maybe maintainers just need to work on keeping track of what needs to get done before others.  
+* <u>Mahmoud</u>: Maybe we can find a compromise or brainstorm more ideas…
+   * It sounds like this warrants more discussion, and we won’t be able to make an absolute decision this very second.  
+### ABI-Stability timeline for C++20 in VS 2019 16.11.x and VS 2022 17.x
+* <u>Mahmoud</u>: We are currently maintaining GH-1814 regarding our ABI stability timeline.  
+   * To summarize: 
+      * For things that are still “undergoing work”, they remain under the `/std:c++latest` switch until those features have been stabilized.  
+      * Once that happens, we will move them under `/std:c++20`
+      * Currently this applies to chronat (`chrono`/`format` intersection), format, and <ranges> -- these features are still under `/std:c++latest`.  
+   * Charlie and Casey have been very vocal among the WG21 committees regarding this unfortunate situation and have made it known that we can’t continue to accept retroactively-breaking changes this way.  
+* <u>Charlie</u>: We implemented these new features quickly, but we were also able to rely on already-existing implementations as we did our work.  
+   * We were fast and as a result, the committees were caught off guard – they thought they had more time to fiddle with things.  
+* <u>Casey Carter</u>: If people don’t have an implementation to look at early on, they don’t realize that there are things to fix until after that implementation has been finished.  
+   * Either you’re an early implementer or a late implementer.  
+   * If you’re the former, you get punished by being broken by changing specifications.  
+* <u>Charlie</u>: Unfortunately, all of the implementers can’t just wait for an entire year – someone has to be the guinea pig.  
+   * The current status quo: a feature is proposed, people wait for it to be standardized before using it, then people use it and have changes they want to make.  
+* <u>[Guy Davidson](https://github.com/hatcat)</u>: In LEWG at least, these “time machine” proposals are at minimum viewed in contempt by many (including myself).  
+   * People do want to fix things, but there is a process to follow.  
+   * I am very grateful that you’ve been so prompt in releasing features, but I agree with Casey, you’re now getting punished.  
+* <u>Curtis</u>: So Guy dislikes time machine proposals...but is also suggesting that we shouldn't feel the need to go so fast? 
+* <u>Guy</u>: Yes it’s a bit of a contradiction…
+   * But if you weren’t immediately stuffing everything into `/std:c++latest`, it wouldn’t be the end of the world and you probably wouldn’t be in this situation.  
+* <u>STL</u>: The issue is not that we stuffed things under `/std:c++latest`.  
+   * The issue is more that we were about to add the `/std:c++20` switch and then realized that we were going to have these breaking changes coming from WG21.  
+   * If we’d had more foresight, we would have just held things under `/std:c++latest` and there would have been a “feature-complete” stage and an “ABI-stable” stage.  
+   * We can continue to implement features as they come in (under `/std:c++latest`) to keep up and provide that early implementation, since ABI is not locked under `/std:c++latest`.  
+   * For C++23, I imagine we’ll hold off on adding the `/std:c++23` switch for a while to make sure things have actually settled before locking ABI.  
+   * Maybe C++23 will not have backports and we’ll be more confident in adding `/std:c++26`, but since we’ve been burned once (with C++20), I think we should be cautious.  
+* <u>Charlie</u>: Yeah, if you really need ABI stability, it’s probably not the worst idea to wait a release or two just to be safe.  
+* <u>Guy</u>: Is there a difference between implementing and shipping to you all? 
+* <u>STL</u>: To us, there isn’t really a difference.  
+   * We should be fairly stable; we’ve been “ready to ship” for like a decade; as far as we’re concerned, once it’s checked into the repo, it’s “shipped.”  
+   * VS releases are essentially a “snapshot” of what we have at that particular moment.  
+   * The distinction I’m making here is between putting things under `/std:c++latest` vs. `/std:c++xx`.  
+* <u>Guy</u>: That makes sense, thank you. 
+* <u>Guy</u>: I really do appreciate the long-standing ABI stability that you’ve been able to provide.  
+* <u>Mahmoud</u>: Once we have received those finalized changes from WG21, we’ll move those features under `/std:c++20`.  
+### Where are we with vNext plans
+* <u>Mahmoud</u>: We need to make sure that ABI remains stable for as long as we can.  
+   * Once we have enough agreement from parties and see enough value in proceeding with vNext, we’ll be able to go ahead and start work on vNext features.  
+      * We may even be able to start a little early.  
+      * However, currently it’s not a priority.  
+### Process for providing reference and early implementations for C++ features in the repo
+* <u>Mahmoud</u>: This seems like it would be really helpful! 
+   * This is also related to the ABI-stability issue actually – if people writing proposals were able to actually implement them before they’re voted in, there would probably be fewer changes made after the fact.  
+   * I believe we can’t merge early implementations of non-Standard features into the repo, but what does everyone else think? 
+* <u>STL</u>: It makes sense for someone to fork the repo and start their own implementation and maintain it.  
+   * Then, once it’s accepted by the committee, they can create a PR into our main.  
+   * We’ve been burned before with things like this, which is why we are really hesitant to go beyond the Standard unless the Standard has contained unimplementable or obviously contradictory wording.  
+      * Once we ship something we expect to be voted in, people depend on it whether it gets voted in or is rejected.  
+* <u>Guy</u>: This is of particular interest to me because of the linear algebra proposal.  
+   * If I can develop in a fork and build and everything, I’d like to have it in shape for you to accept pretty easily once it is voted into the Standard.  
+* <u>Mahmoud</u>: As things are defined now in the STL, it would allow you to test and verify your proposal in your fork.  
+* <u>Guy</u>: I haven’t started it yet, but I expect to be able to around the end of the year.   
+   * I may need a little support from you all for style, etc. 
+* <u>Mahmoud</u>: The “Getting Started” section of the README will be particularly helpful to you!  
+* <u>Charlie</u>: If goal is for the linear algebra work to actually land in the msvc repo eventually, we could probably give it some maintainer time.  Sometimes we’re able to review stuff that may not yet be ready to merge if the target is for it to be eventually checked in.  
+### How to improve process/resources for first-timer contribution experience
+* <u>Miya Natsuhara</u>: Main idea that I think could be helpful without a huge amount of time investment is the idea of “meta-documentation.”  
+   * It can be very overwhelming for newcomers to encounter the repo, and there is a lot of knowledge that just lives in the brains of maintainers and contributors.  
+   * Granted, it can be hard to invest time in documentation because by the time it’s polished and ready to go, the story may have changed and the documentation becomes outdated.  
+   * However, the idea here is not to document actual info necessarily, but instead how new contributors can find that information (e.g., directing to the Discord, other maintainer-endorsed resources like cppreference, tips on how to use https://wg21.link, etc.) 
+* <u>Mahmoud</u>: Do others have thoughts? 
+* <u>Alex</u>: I have another idea: currently, there is no documentation on how to break ABI.  But, these things can be good to know for contributors, and right now it seems like maintainers don’t have enough time to document it.  
+   * Instead, maybe we should make a place for this documentation, and then contributors can help document some of this knowledge.  
+   * Perhaps we can expand the wiki?  A lot of the documentation we have is older and outdated.  
+* <u>Mahmoud</u>: I love this idea! 
+* <u>Alex</u>: Right now, have a PR related to documentation.  If that’s reviewed and approved, then I can continue to work on more documentation.  
+   * GH-2141
+* <u>STL</u>: We saw that PR! 
+   * It’s currently assigned to me, I just need to review the changes and tweak grammar/verify accuracy, etc. 
+* <u>STL</u>: For things like ABI stability, that is definitely something that I plan to cover in the contribution guidelines (when I get to them).  
+   * To some extent, a lot of this knowledge just lives in the heads of maintainers.  We’re not keeping it in some secret internal documentation or anything.  
+   * We’re sort of at the bleeding edge of this work in the world, so we do need to write down some of this knowledge.  
+   * Since I’ve seen the most of the ABI stability story, it probably makes sense for me to be the one to do this.  
+* <u>STL</u>: In terms of the import library, we really appreciate the work you’ve done to write that down – your experience there in adding the atomic wait DLL is really valuable and you’re maybe one of the most important authors of that.  
+* <u>STL</u>: The question is whether that’s best at home in the repo or in the wiki.  
+   * The wiki itself is a repo, but I’m not sure if we can set up PRs for it? 
+   * Ideally, we could make the wiki world-editable by contributors (it’s currently restricted to edits by maintainers I believe).  
+   * We do have the capability to add collaborators – we would need to look through the MS guidance on how/when we’re allowed to do that.  
+* <u>Miya</u>: It’s also worth noting that cpp-docs (docs.microsoft.com) is also open-source, so contributors are also welcome to submit changes there if it makes sense for it to be in the public, user-facing documentation.  
+* <u>Mahmoud</u>: Yes, I just contributed to that repo!  
+* <u>Alex</u>: For some things, it might make more sense to keep the documentation in comments in the associated code rather than in the wiki.  
+* <u>Miya</u>: Agreed – if there is user-facing information, it may make sense for it to go on docs.microsoft.com.  
+   * However, if there is documentation that is purely for the use of actually developing code, that probably belongs in documenting comments or perhaps in the STL wiki.  
+### Wrap-Up
+* <u>Mahmoud</u>: Unfortunately we’ve run out of time, but there is one more thing I wanted to bring up: we’ve been posting code review videos on YouTube (wiki page).  
+   * We heard that there may be desire to do contributor code reviews? 
+      * No objections, encouraging smiles
+   * Maybe we can continue the conversation around how to do contributor code reviews.  
+   * Please reach out via discord and let us know if you are interested! 
+* <u>Mahmoud</u>: Awesome, thank you!  We didn’t get to everything on the agenda, but we can continue conversations online 😊 
+
 ## Meetup #2: 2021-12-09 9:00am-10:00am Pacific Time
 ### Welcome & Introductions
 * <u>Mahmoud Saleh</u>: Welcome everybody!
