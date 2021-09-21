@@ -42,7 +42,7 @@ _The meeting notes here were subject to interpretation by the notetaker (they ar
    * We are very close to being done!  
 * <u>Mahmoud</u>: What is the best way to move forward to finishing the remaining C++20 features?  
    * Anything we should change?  Any ways in which we can motivate people to move forward and help us finish implementing the few remaining pieces?  
-   * <u>Michael Schellenberger Costa (miscco)</u>: I’ve been trying to go through the list and work on what I feel I can, but otherwise I think it’s going fast and we’re making progress!  
+   * <u>[Michael Schellenberger Costa (miscco)](https://github.com/miscco)</u>: I’ve been trying to go through the list and work on what I feel I can, but otherwise I think it’s going fast and we’re making progress!  
       * There were definitely a few things where I was like “variant?  NOPE”
    * <u>Mahmoud</u>: Has there been anyone unaware of this project?  _No answers_ Good.
 * <u>Mahmoud</u>: STL has been working on modules and header units, Casey has been working on ranges…
@@ -97,10 +97,10 @@ _The meeting notes here were subject to interpretation by the notetaker (they ar
 * <u>STL</u>: When we switch over into working on vNext, I think we will be still able to merge C++23 PRs (lower priority than vNext because vNext is time-boxed).  
    * Logistically, we just can’t accept any C++23 PRs right now because we don’t have a C++23 switch – once we finish C++20, that will have its own switch and C++latest will become c++23 – the timeline should work out where this will also be the start of work on vNext
 ### Questions / Issues
-* <u>Hamid Arzaghi</u>: Suggestion (not about vNext): I prefer to have some suggestion or guidance from maintainers when fixing bugs/issues; it’s easier for me to contribute on issues that have some guidance/suggestion/ideas on the issues from maintainers on where to start.  
+* <u>[Hamid Arzaghi](https://github.com/Arzaghi)</u>: Suggestion (not about vNext): I prefer to have some suggestion or guidance from maintainers when fixing bugs/issues; it’s easier for me to contribute on issues that have some guidance/suggestion/ideas on the issues from maintainers on where to start.  
    * <u>STL</u>: Would have some issues tagged “help wanted” help indicate what we think are reasonable fixes or are approachable to work on?  
    * <u>Mahmoud</u>: We also have the high priority tag, those can be good clues for things to start with.  
-* <u>Matt Stephanson</u>: Regarding chrono – parsing, clocks…I have some work on these which are dependent on #323…just letting you know.  
+* <u>[Matt Stephanson](https://github.com/MattStephanson)</u>: Regarding chrono – parsing, clocks…I have some work on these which are dependent on #323…just letting you know.  
    * <u>STL</u>: Maybe you could comment on the issue or track it in project somehow to avoid having other contributors duplicate your work; unfortunately, GitHub doesn’t have a good way to stack PRs on top of each other…maybe it would have been a better idea to have a feature branch for chrono in retrospect.  That way we could have things checked in more frequently with just lightweight review and then when the entire feature branch is merged in, that’s when we have really rigorous review.  
       * We typically only make feature branches for really large features that require multiple PRs to be completed (though this didn’t apply for ranges – there we really did want everything to be checked into main).   
    * <u>Charlie</u>: having the feature branch allows us to have a lower bar for reviews before things get merged into the feature branch; can be nice to unblock you when you’re working on one of these multi-part features.  
@@ -118,14 +118,14 @@ _The meeting notes here were subject to interpretation by the notetaker (they ar
 * Quick introductions (20-30 seconds each) 
     * <u>Mahmoud</u>: Organizer for the meeting, manager for STL, has been on many other teams at Microsoft as well 
     * <u>Ahana</u>: Intern on the team, joined mid-May, has been working on ranges, spaceship 
-    * <u>Alex</u>: From Ukraine, works with C++ often, started contributing to open source projects in our repo, favorite project is unique_ptr 
+    * <u>[Alex](https://github.com/AlexGuteniev)</u>: From Ukraine, works with C++ often, started contributing to open source projects in our repo, favorite project is unique_ptr 
     * <u>Casey</u>: The “ranges guy”, WG21 stuff, STL maintainer 
     * <u>Michael</u>: Has been doing C++ for 4 years now, worked for 3 years on compiler 
     * <u>Charlie</u>: Bit things, U of M, research engineer on Machine Vision, worked on perception for self-driving cars 
     * <u>Miya</u>: Intern before on this team (parallel algorithms), currently working on constexpr string, chrono 
     * <u>STL</u>: Has been working on the STL since 2007, currently working on spaceship operator 
     * <u>StrongNoodle</u>: Prefers to remain anonymous, worked at MS in 1995 and worked there for 16 years, then moved to a start up that was acquired by a very large company, now is writing a book 
-    * <u>Sumit</u>: Works at Microsoft (completely different team), started contributing because likes to learn new stuff!   
+    * <u>[Sumit](https://github.com/bhardwajs)</u>: Works at Microsoft (completely different team), started contributing because likes to learn new stuff!   
     * <u>Ulzii</u>: STL is first MSVC toolset chain to go open source, has mostly been on the compiler team, now leading the C++ language org, 20 years at Microsoft pretty much all on the C++ team 
     * <u>Billy</u>: Joined STL team in 2015ish, has been mostly working on concurrency/atomic stuff, soon will be moving to the vcpkg team but is still working on STL for another month(ish) 
     * <u>Curtis</u>: Has mostly been setting up testing and CI in STL repo, comes from C++ in CUDA and prior to that was a completely C programmer, worked on vcpkg before moving to this team 
