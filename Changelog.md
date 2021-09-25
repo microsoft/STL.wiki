@@ -15,7 +15,11 @@
 C++20 features generally require the [`/std:c++latest` compiler option](https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=msvc-160).
 
 # Expected in VS 2022 17.1 Preview 2
-- No changes yet.
+- Infrastructure improvements:
+  * Updated dependencies. [#2204](https://github.com/microsoft/STL/pull/2204)
+    + Updated build compiler to VS 2022 17.0 Preview 4.
+    + Updated CMake to 3.21 (now required).
+    + Updated Python to 3.9.7.
 
 # Expected in VS 2022 17.1 Preview 1
 - Merged C++20 Defect Reports:
