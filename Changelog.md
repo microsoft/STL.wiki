@@ -15,6 +15,8 @@
 C++20 features generally require the [`/std:c++latest` compiler option](https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=msvc-160).
 
 # Expected in VS 2022 17.1 Preview 2
+- Merged C++20 Defect Reports:
+  * [P2281R1](https://wg21.link/P2281R1) [#2197](https://github.com/microsoft/STL/pull/2197) Clarifying Range Adaptor Objects
 - Improved performance:
   * Extended the `memcpy()`, `memmove()`, and `memcmp()` optimizations in various algorithms to handle more types. [#2158](https://github.com/microsoft/STL/pull/2158)
 - Infrastructure improvements:
