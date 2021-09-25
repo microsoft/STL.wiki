@@ -23,6 +23,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Improved performance:
   * Extended the `memcpy()`, `memmove()`, and `memcmp()` optimizations in various algorithms to handle more types. [#2158](https://github.com/microsoft/STL/pull/2158)
   * Significantly improved the performance of `bitset::count()` by using the same machinery as `popcount()`. [#2201](https://github.com/microsoft/STL/pull/2201)
+- Improved test coverage:
+  * Fixed flaky tests in the legacy `tr1` test suite that were generating collisions between temporary filenames. [#2210](https://github.com/microsoft/STL/pull/2210)
 - Infrastructure improvements:
   * Updated dependencies. [#2204](https://github.com/microsoft/STL/pull/2204)
     + Updated build compiler to VS 2022 17.0 Preview 4.
