@@ -15,6 +15,8 @@
 C++20 features generally require the [`/std:c++latest` compiler option](https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=msvc-160).
 
 # Expected in VS 2022 17.1 Preview 2
+- Improved performance:
+  * Extended the `memcpy()`, `memmove()`, and `memcmp()` optimizations in various algorithms to handle more types. [#2158](https://github.com/microsoft/STL/pull/2158)
 - Infrastructure improvements:
   * Updated dependencies. [#2204](https://github.com/microsoft/STL/pull/2204)
     + Updated build compiler to VS 2022 17.0 Preview 4.
