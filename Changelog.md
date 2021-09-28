@@ -112,7 +112,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Fixed bugs:
   * Fixed a major regression in the `_ITERATOR_DEBUG_LEVEL == 2` machinery, where a multithreaded program in debug mode could crash when one thread is modifying a container and another thread is destroying iterators. [#2060](https://github.com/microsoft/STL/pull/2060)
     + This regression affected all Standard modes (C++14/17/20/23) and was introduced by [#1546](https://github.com/microsoft/STL/pull/1546) in VS 2019 16.10.
-    + We're planning to port this fix to a VS 2019 16.11.x servicing release.
+    + Fixed in both VS 2019 16.11.4 and VS 2022 17.0 Preview 4.
   * Fixed a compiler error in `pmr::map<K, pair<A, B>>::operator[]`. [#2023](https://github.com/microsoft/STL/pull/2023)
   * Fixed compiler errors in `basic_string`'s `getline()` and `operator>>()` caused by the source-breaking change C++23 [P2266R1](https://wg21.link/P2266R1) "Simpler Implicit Move", first implemented in Clang 13. [#2025](https://github.com/microsoft/STL/pull/2025)
   * `bit_ceil()` now enforces its precondition during `constexpr` evaluation, as required by the Standard. [#2041](https://github.com/microsoft/STL/pull/2041)
@@ -228,6 +228,10 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 
 # VS 2019 16.11
 - Implemented our plan for a partial C++20 ABI freeze (see [#1814](https://github.com/microsoft/STL/issues/1814)). Effectively this means that `<format>`, the formatting parts of `<chrono>` (which rely on `<format>`), and the range factories and range adaptors from `<ranges>` (basically everything that needs the `view` concept) will be available only under `/std:c++latest`. We will make those final C++20 features available under `/std:c++20` only after reaching agreement with WG21 that no further ABI-breaking changes will be necessary. [#1929](https://github.com/microsoft/STL/pull/1929)
+- Fixed bugs:
+  * Fixed a major regression in the `_ITERATOR_DEBUG_LEVEL == 2` machinery, where a multithreaded program in debug mode could crash when one thread is modifying a container and another thread is destroying iterators. [#2060](https://github.com/microsoft/STL/pull/2060)
+    + This regression affected all Standard modes (C++14/17/20/23) and was introduced by [#1546](https://github.com/microsoft/STL/pull/1546) in VS 2019 16.10.
+    + Fixed in both VS 2019 16.11.4 and VS 2022 17.0 Preview 4.
 
 # VS 2019 16.10
 - The STL is **C++20 feature complete**.
