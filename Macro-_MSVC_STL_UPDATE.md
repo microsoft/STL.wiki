@@ -21,4 +21,4 @@ Toolset Version | Visual Studio | `_MSVC_STL_UPDATE` | Notes
 19.28 | VS 2019 16.8 | `202008L`
 19.28 | VS 2019 16.9 | `202011L` | `_MSC_VER` remained `1928`
 19.29 | VS 2019 16.10 | `202104L` | `_MSC_VER` increased
-19.29 | VS 2019 16.11.0 | `202104L` | Macros unchanged, contained only [#1929](https://github.com/microsoft/STL/pull/1929)
+19.29 | VS 2019 16.11 | `202104L` | Macros unchanged, contained only [#1929](https://github.com/microsoft/STL/pull/1929) in 16.11.0 and [#2060](https://github.com/microsoft/STL/pull/2060) in 16.11.4
