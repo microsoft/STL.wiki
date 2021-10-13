@@ -63,11 +63,11 @@ Toolset Update
 2. Edit `$/azure-devops/create-vmss.ps1` and `$/azure-devops/provision-image.ps1` to make the changes/updates you want to make. Most changes will be merely updating version numbers which happens in `provision-image.ps1`.
     * To find new SKUs:
       ```pwsh
-      az vm image list-skus --location westus2 --publisher MicrosoftWindowsDesktop --offer Windows-10
+      az vm image list-skus --location westus2 --publisher MicrosoftWindowsDesktop --offer windows-11
       ```
-    * To compare [Windows 10 update history](https://support.microsoft.com/en-us/topic/windows-10-update-history-1b6aac92-bf01-42b5-b158-f80c6d93eb11) with the latest available version:
+    * To compare [Windows 11 update history](https://aka.ms/Windows11UpdateHistory) with the latest available version:
       ```pwsh
-      Get-AzVMImage -Location westus2 -PublisherName MicrosoftWindowsDesktop -Offer Windows-10 -Skus 21h1-ent-g2
+      Get-AzVMImage -Location westus2 -PublisherName MicrosoftWindowsDesktop -Offer windows-11 -Skus win11-21h2-ent
       ```
 3. Run `$/azure-devops/create-vmss.ps1`. This should take approximately 20 minutes.
 4. On https://dev.azure.com/vclibs/STL/_settings/agentqueues, add a new Azure virtual machine scale set pool pointing to the scale set generated in the previous step.
