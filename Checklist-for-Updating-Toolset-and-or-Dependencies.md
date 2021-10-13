@@ -61,6 +61,7 @@ Toolset Update
 ===
 1. Create a new branch in your own fork.
 2. Edit `$/azure-devops/create-vmss.ps1` and `$/azure-devops/provision-image.ps1` to make the changes/updates you want to make. Most changes will be merely updating version numbers which happens in `provision-image.ps1`.
+    * Check [VM spot pricing](https://azure.microsoft.com/en-us/pricing/details/virtual-machines/windows/).
     * To find new SKUs:
       ```pwsh
       az vm image list-skus --location westus2 --publisher MicrosoftWindowsDesktop --offer windows-11
