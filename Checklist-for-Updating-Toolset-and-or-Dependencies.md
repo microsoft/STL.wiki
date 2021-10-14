@@ -76,6 +76,7 @@ Toolset Update
     * Give the pool a description (including the toolset version) to make it easier to distinguish different pools.
     * Choose a maximum number of **64 machines** with **0 standby** machines. (This leaves enough room to create one more VM for this update process. 64 VMs * 32 cores each + 1 VM with 32 cores = 2080 cores total, less than our 2624 core quota.)
     * Set the "delay before deleting excess idle agents" to **1 minute**.
+    * **Check the checkbox** that says "Grant access permission to all pipelines".
 5. Update `$/azure-pipelines.yml` to point to the new pool.
 6. Update `$/README.md` to mention any new toolset/dependency versions.
 7. Create/update a PR from your branch to microsoft/STL. If there are substantial code review changes, delete the created pool from https://dev.azure.com/vclibs/_settings/agentpools, delete the resource group from the Azure portal, make the code review requested changes, and restart from step 3.
