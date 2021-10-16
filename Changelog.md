@@ -1,7 +1,7 @@
 # Table of Contents
 - [Expected in VS 2022 17.1 Preview 2](#expected-in-vs-2022-171-preview-2)
 - [Expected in VS 2022 17.1 Preview 1](#expected-in-vs-2022-171-preview-1)
-- [VS 2022 17.0 Preview 5](#vs-2022-170-preview-5)  - current preview version, see the [VS 2022 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview)
+- [VS 2022 17.0 Preview 5](#vs-2022-170-preview-5) - current preview version, see the [VS 2022 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview)
 - [VS 2022 17.0 Preview 4](#vs-2022-170-preview-4)
 - [VS 2022 17.0 Preview 3](#vs-2022-170-preview-3)
 - [VS 2022 17.0 Preview 2](#vs-2022-170-preview-2)
@@ -66,7 +66,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * `<istream>` and `<ostream>` now properly catch and rethrow internal IO exceptions. [#2033](https://github.com/microsoft/STL/pull/2033)
   * Fixed `<format>` to correctly print hexfloats with large precisions. [#2157](https://github.com/microsoft/STL/pull/2157)
   * Fixed compiler errors when using `constexpr` `vector`s with certain user-defined allocators. [#2161](https://github.com/microsoft/STL/pull/2161)
-  * Fixed silent bad codegen in `ranges::stable_sort()`, where for certain inputs it would neither sort nor permute the range. [#2188](https://github.com/microsoft/STL/pull/2188)
+  * Fixed silent bad codegen in `ranges::stable_sort()`, where for certain inputs it would neither sort nor permute the range. `ranges::inplace_merge()` was also affected. [#2188](https://github.com/microsoft/STL/pull/2188)
 - Improved performance:
   * Optimized `steady_clock::now()` when `QueryPerformanceFrequency()` is exactly 10 MHz, which is very common for modern PCs. [#2086](https://github.com/microsoft/STL/pull/2086)
   * Improved codegen for x86 atomic loads. [#2110](https://github.com/microsoft/STL/pull/2110)
