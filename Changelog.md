@@ -1,7 +1,7 @@
 # Table of Contents
 - [Expected in VS 2022 17.1 Preview 2](#expected-in-vs-2022-171-preview-2)
 - [Expected in VS 2022 17.1 Preview 1](#expected-in-vs-2022-171-preview-1)
-- [VS 2022 17.0 Preview 5](#vs-2022-170-preview-5) - current preview version, see the [VS 2022 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview)
+- [VS 2022 17.0 Preview 6](#vs-2022-170-preview-6) - current preview version, see the [VS 2022 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview)
 - [VS 2022 17.0 Preview 4](#vs-2022-170-preview-4)
 - [VS 2022 17.0 Preview 3](#vs-2022-170-preview-3)
 - [VS 2022 17.0 Preview 2](#vs-2022-170-preview-2)
@@ -117,7 +117,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Replaced vcpkg with [boostorg/math](https://github.com/boostorg/math) 1.77 in standalone mode. [#2151](https://github.com/microsoft/STL/pull/2151)
 - Updated `_MSVC_STL_UPDATE`. [#2183](https://github.com/microsoft/STL/pull/2183)
 
-# VS 2022 17.0 Preview 5
+# VS 2022 17.0 Preview 6
 - No changes.
 
 # VS 2022 17.0 Preview 4
