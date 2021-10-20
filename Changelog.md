@@ -23,6 +23,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [P1147R1](https://wg21.link/P1147R1) [#2262](https://github.com/microsoft/STL/pull/2262) Printing `volatile` Pointers
   * [P1272R4](https://wg21.link/P1272R4) [#2235](https://github.com/microsoft/STL/pull/2235) `byteswap()`
   * [P1659R3](https://wg21.link/P1659R3) [#1997](https://github.com/microsoft/STL/pull/1997) `ranges::starts_with`, `ranges::ends_with`
+  * [P2401R0](https://wg21.link/P2401R0) [#2263](https://github.com/microsoft/STL/pull/2263) Conditional `noexcept` For `exchange()`
 - Merged LWG issue resolutions:
   * [LWG-3422](https://wg21.link/lwg3422) [#2260](https://github.com/microsoft/STL/pull/2260) Issues of `seed_seq`'s constructors
   * [LWG-3520](https://wg21.link/lwg3520) [#2200](https://github.com/microsoft/STL/pull/2200) `iter_move` and `iter_swap` are inconsistent for `transform_view::`*`iterator`*
