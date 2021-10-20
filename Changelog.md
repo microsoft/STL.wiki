@@ -44,6 +44,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Code cleanups:
   * Removed an unnecessary `reinterpret_cast`, and changed some `reinterpret_cast`s from `void*` to `T*` to use `static_cast` instead. [#2096](https://github.com/microsoft/STL/pull/2096)
   * Removed an unnecessary definition of our internal macro `_HAS_CXX23` from our central internal header `yvals_core.h`. [#2226](https://github.com/microsoft/STL/pull/2226)
+  * Removed comments that were citing proposed resolutions for LWG issues, now that those issues have been officially resolved by the October 2021 virtual plenary meeting. [#2269](https://github.com/microsoft/STL/pull/2269)
 - Infrastructure improvements:
   * Updated dependencies. [#2204](https://github.com/microsoft/STL/pull/2204) [#2277](https://github.com/microsoft/STL/pull/2277)
     + Updated build compiler to VS 2022 17.0 Preview 5.
