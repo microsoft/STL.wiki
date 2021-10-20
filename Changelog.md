@@ -20,6 +20,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [P2281R1](https://wg21.link/P2281R1) [#2197](https://github.com/microsoft/STL/pull/2197) Clarifying Range Adaptor Objects
   * [P2432R1](https://wg21.link/P2432R1) [#2245](https://github.com/microsoft/STL/pull/2245) Fix `istream_view`
 - Merged C++23 features:
+  * [P1147R1](https://wg21.link/P1147R1) [#2262](https://github.com/microsoft/STL/pull/2262) Printing `volatile` Pointers
   * [P1272R4](https://wg21.link/P1272R4) [#2235](https://github.com/microsoft/STL/pull/2235) `byteswap()`
   * [P1659R3](https://wg21.link/P1659R3) [#1997](https://github.com/microsoft/STL/pull/1997) `ranges::starts_with`, `ranges::ends_with`
 - Merged LWG issue resolutions:
