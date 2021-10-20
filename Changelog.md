@@ -30,10 +30,10 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Improved test coverage:
   * Fixed flaky tests in the legacy `tr1` test suite that were generating collisions between temporary filenames. [#2210](https://github.com/microsoft/STL/pull/2210)
 - Infrastructure improvements:
-  * Updated dependencies. [#2204](https://github.com/microsoft/STL/pull/2204)
-    + Updated build compiler to VS 2022 17.0 Preview 4.
+  * Updated dependencies. [#2204](https://github.com/microsoft/STL/pull/2204) [#2277](https://github.com/microsoft/STL/pull/2277)
+    + Updated build compiler to VS 2022 17.0 Preview 5.
     + Updated CMake to 3.21 (now required).
-    + Updated Python to 3.9.7.
+    + Updated Python to 3.10.0.
 - Updated `_MSVC_STL_UPDATE`. [#2233](https://github.com/microsoft/STL/pull/2233)
 
 # Expected in VS 2022 17.1 Preview 1
