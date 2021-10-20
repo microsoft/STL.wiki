@@ -23,6 +23,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [P1272R4](https://wg21.link/P1272R4) [#2235](https://github.com/microsoft/STL/pull/2235) `byteswap()`
   * [P1659R3](https://wg21.link/P1659R3) [#1997](https://github.com/microsoft/STL/pull/1997) `ranges::starts_with`, `ranges::ends_with`
 - Merged LWG issue resolutions:
+  * [LWG-3422](https://wg21.link/lwg3422) [#2260](https://github.com/microsoft/STL/pull/2260) Issues of `seed_seq`'s constructors
   * [LWG-3520](https://wg21.link/lwg3520) [#2200](https://github.com/microsoft/STL/pull/2200) `iter_move` and `iter_swap` are inconsistent for `transform_view::`*`iterator`*
   * [LWG-3546](https://wg21.link/lwg3546) [#1991](https://github.com/microsoft/STL/pull/1991) `common_iterator`'s *`postfix-proxy`* is not quite right
   * [LWG-3549](https://wg21.link/lwg3549) [#2198](https://github.com/microsoft/STL/pull/2198) `view_interface` is overspecified to derive from `view_base`
