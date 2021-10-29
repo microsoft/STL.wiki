@@ -46,6 +46,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Replaced tag dispatch with `if constexpr` in container copy/move assignment. [#2217](https://github.com/microsoft/STL/pull/2217)
 - Improved test coverage:
   * Fixed flaky tests in the legacy `tr1` test suite that were generating collisions between temporary filenames. [#2210](https://github.com/microsoft/STL/pull/2210)
+  * Fixed test failures on Windows 11. [#2265](https://github.com/microsoft/STL/pull/2265)
 - Code cleanups:
   * Removed an unnecessary `reinterpret_cast`, and changed some `reinterpret_cast`s from `void*` to `T*` to use `static_cast` instead. [#2096](https://github.com/microsoft/STL/pull/2096)
   * Removed an unnecessary definition of our internal macro `_HAS_CXX23` from our central internal header `yvals_core.h`. [#2226](https://github.com/microsoft/STL/pull/2226)
