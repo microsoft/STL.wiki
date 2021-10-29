@@ -37,6 +37,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * `subtract_with_carry_engine`'s textual representation is now correct. [#2088](https://github.com/microsoft/STL/pull/2088)
   * Fixed a deadlock in the overload of `condition_variable_any::wait_until` taking `stop_token`. [#2220](https://github.com/microsoft/STL/pull/2220)
   * `u8streampos`, `u16streampos`, and `u32streampos` are now declared by `<iosfwd>` as required by the Standard after [P0482R6](https://wg21.link/P0482R6) and [P1148R0](https://wg21.link/P1148R0) were accepted. [#2223](https://github.com/microsoft/STL/pull/2223)
+  * Fixed ARM64EC compiler errors in `<limits>`. [#2306](https://github.com/microsoft/STL/pull/2306)
 - Improved performance:
   * Extended the `memcpy()`, `memmove()`, and `memcmp()` optimizations in various algorithms to handle more types. [#2158](https://github.com/microsoft/STL/pull/2158)
   * Significantly improved the performance of `bitset::count()` by using the same machinery as `popcount()`. [#2201](https://github.com/microsoft/STL/pull/2201)
