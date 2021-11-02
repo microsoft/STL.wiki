@@ -25,3 +25,131 @@
   + Record the `Dev`. This is a GitHub or Microsoft username. It should be hyperlinked to the GitHub PR that was merged.
   + Cut and paste the updated rows to sort them by their updated `Status` (followed by `Paper`, except that we try to group patches by their primary paper, so this is a manual sort).
   + Note: Certain copy-paste operations seem to clutter up the extensive Conditional Formatting, but cutting-and-pasting rows never seems to be harmful.
+
+# How To Mirror PRs
+
+PRs with submodule changes require special handling, not described here.
+
+1. Update each PR to indicate that you're processing it.
+   * Self-assign it, and
+   * Post a comment like "I'm mirroring this to the MSVC-internal repo - please notify me if any further changes are pushed."
+2. Copy each PR's title and number:
+   ```
+   <fstream>: fstream::close shouldn't corrupt heap (after putback) #2189
+   LWG-3554 Add const charT* overloads for chrono::parse #2261
+   weak_ptr conversions can sometimes avoid locking #2282
+   More precise check message for binary_semaphore #2293
+   update working draft revision to N4901 #2297
+   filesystem: two assignments of the same value #2304
+   <ranges>: Fix views::reverse for ranges::reverse_view lvalues #2313
+   ```
+3. Transform `TITLE #NNNN` to `GH-NNNN TITLE`:
+   * Use multi-cursor editing or similar techniques. **Don't retype numbers** - that poses digit transposition risks, etc.
+   * Keep this list - you'll need it later.
+   ```
+   GH-2189 <fstream>: fstream::close shouldn't corrupt heap (after putback)
+   GH-2261 LWG-3554 Add const charT* overloads for chrono::parse
+   GH-2282 weak_ptr conversions can sometimes avoid locking
+   GH-2293 More precise check message for binary_semaphore
+   GH-2297 update working draft revision to N4901
+   GH-2304 filesystem: two assignments of the same value
+   GH-2313 <ranges>: Fix views::reverse for ranges::reverse_view lvalues
+   ```
+4. Remove any double quotes `"` from the titles, to avoid headaches later.
+5. You can sort or arbitrarily rearrange the PRs at this time.
+   * Sorted order is a good default, but sometimes it's desirable to merge a toolset update first, or group related PRs together.
+6. Extract the PR numbers, copy them, and prepend `gh` to the copies. Join each list with spaces:
+   ```
+   2189 2261 2282 2293 2297 2304 2313
+   gh2189 gh2261 gh2282 gh2293 gh2297 gh2304 gh2313
+   ```
+   * VSCode has a command for this, Join Lines. Creating a keyboard shortcut can be helpful:
+     ```json
+     {
+       "key": "alt+f9",
+       "command": "editor.action.joinLines",
+       "when": "editorTextFocus && !editorReadonly"
+     },
+     ```
+7. One-time step per machine:
+   1. Install `gh`, the [GitHub CLI tool](https://cli.github.com).
+   2. `gh auth login`
+   3. Press Enter to select `GitHub.com`, the default.
+   4. Press Enter to select `HTTPS`, the default.
+   5. Answer `Y` when asked "Authenticate Git with your GitHub credentials?"
+   6. Choose one:
+      * You can "Login with a web browser", the default. Follow the displayed instructions.
+      * You can "Paste an authentication token". Follow the displayed instructions. You will **additionally** need to "Configure SSO" and Authorize the Microsoft organization.
+8. Ensure that:
+   * Your GitHub repo is clean.
+   * `main` is up to date.
+   * You don't have any branches named `ghNNNN` or `MSVC_PR`.
+9. In the following commands, replace `000` and `gh000` with the space-separated lists that you prepared earlier:
+   ```bat
+   for %I in (000) do (gh pr checkout %I --branch gh%I && git merge main && git reset --soft main && git commit -m "GH-%I")
+   git checkout -b MSVC_PR main
+   git cherry-pick gh000
+   git log --reverse --oneline --no-decorate main..MSVC_PR
+   ```
+   * For example:
+     ```bat
+     :: EXAMPLE: for %I in (2189 2261 2282 2293 2297 2304 2313) do (gh pr checkout %I --branch gh%I && git merge main && git reset --soft main && git commit -m "GH-%I")
+     :: EXAMPLE: git checkout -b MSVC_PR main
+     :: EXAMPLE: git cherry-pick gh2189 gh2261 gh2282 gh2293 gh2297 gh2304 gh2313
+     :: EXAMPLE: git log --reverse --oneline --no-decorate main..MSVC_PR
+     ```
+10. What these commands do:
+    * The `for` loop checks out each PR into a branch named `ghNNNN` (regardless of what the contributor's branch was named), merges `main` into it (to pick up any recent activity), then squashes the PR into a single commit (regardless of its complexity and history).
+      + There shouldn't be any merge conflicts during this step, assuming that GitHub's web UI isn't displaying any conflicts. If a PR has conflicts with `main`, you should discard everything that these commands have produced, update the PR normally, then restart this mirroring process.
+      + This squashing produces fine-grained commits for the MSVC repo, mirroring how each PR will be squashed into the GitHub repo's `main`. However, this squashing should **never** be force-pushed into any GitHub PR.
+    * `git checkout -b MSVC_PR main` creates a working branch named `MSVC_PR`, starting where `main` is. (If we omitted `main`, we'd be starting with the last squashed PR, which we wouldn't want to do.)
+    * The `git cherry-pick` command creates a chain of commits, in the order you previously selected.
+      + Merge conflicts during this step are reasonably common - this happens when multiple PRs are editing the same lines or nearby lines. Carefully resolve them, remembering things like preserving sorted order during adjacent-add conflicts. Record (in a text file) each file and its PR, so you can note this in the MSVC-PR's description. You'll also need to exactly replicate each merge conflict resolution when physically merging PRs into GitHub `main`.
+      + If any merge conflicts are too wild/scary, just omit that PR from this merge batch. (That is, update the PR to indicate that you're no longer processing it, move it back to Work In Progress, and restart this mirroring process without that PR. After the other PRs are merged, the conflicting PR can be updated normally, verified by PR builds.)
+      + Note: Until you're very familiar with this mirroring process, the safest response to any disruption is to restart it, instead of trying to salvage half-finished work and potentially damaging PRs.
+      + Resolving merge conflicts during cherry-picking is what allows overlapping PRs to be merged in a single batch, accelerating our work. We're going to transfer these commits over to the MSVC repo with `git apply` but that command doesn't resolve conflicts.
+    * Finally, the `git log` command prints out the commit hashes and PR numbers, which we'll use to create diffs:
+      ```
+      8aa1c637 GH-2189
+      c558fa4c GH-2261
+      02913316 GH-2282
+      25812d66 GH-2293
+      210fd78b GH-2297
+      1200abbd GH-2304
+      5a33f7c6 GH-2313
+      ```
+11. Using multi-cursor editing or similar techniques, transform `HASH GH-NNNN` to `git diff HASH~1 HASH > C:\Temp\GH-NNNN.patch`:
+    * The directory `C:\Temp` is unimportant - use anything you want.
+    ```bat
+    git diff 8aa1c637~1 8aa1c637 > C:\Temp\GH-2189.patch
+    git diff c558fa4c~1 c558fa4c > C:\Temp\GH-2261.patch
+    git diff 02913316~1 02913316 > C:\Temp\GH-2282.patch
+    git diff 25812d66~1 25812d66 > C:\Temp\GH-2293.patch
+    git diff 210fd78b~1 210fd78b > C:\Temp\GH-2297.patch
+    git diff 1200abbd~1 1200abbd > C:\Temp\GH-2304.patch
+    git diff 5a33f7c6~1 5a33f7c6 > C:\Temp\GH-2313.patch
+    ```
+12. Now we're going to work in your MSVC repo. Ensure that it's clean:
+    ```bat
+    (if exist binaries rd /s /q binaries) && (if exist Intermediate rd /s /q Intermediate) && git clean -x -f --exclude=/init.props
+    git checkout prod/fe && git pull && git submodule update && init
+    ```
+13. `git checkout -b dev/YOUR_ALIAS/ANY_BRANCH_NAME`
+14. Using multi-cursor editing or similar techniques, transform `GH-NNNN TITLE` to `git apply --directory=src/vctools/crt/github C:\Temp\GH-NNNN.patch && git add --all && git commit -m "GH-NNNN TITLE"`:
+    ```bat
+    git apply --directory=src/vctools/crt/github C:\Temp\GH-2189.patch && git add --all && git commit -m "GH-2189 <fstream>: fstream::close shouldn't corrupt heap (after putback)"
+    git apply --directory=src/vctools/crt/github C:\Temp\GH-2261.patch && git add --all && git commit -m "GH-2261 LWG-3554 Add const charT* overloads for chrono::parse"
+    git apply --directory=src/vctools/crt/github C:\Temp\GH-2282.patch && git add --all && git commit -m "GH-2282 weak_ptr conversions can sometimes avoid locking"
+    git apply --directory=src/vctools/crt/github C:\Temp\GH-2293.patch && git add --all && git commit -m "GH-2293 More precise check message for binary_semaphore"
+    git apply --directory=src/vctools/crt/github C:\Temp\GH-2297.patch && git add --all && git commit -m "GH-2297 update working draft revision to N4901"
+    git apply --directory=src/vctools/crt/github C:\Temp\GH-2304.patch && git add --all && git commit -m "GH-2304 filesystem: two assignments of the same value"
+    git apply --directory=src/vctools/crt/github C:\Temp\GH-2313.patch && git add --all && git commit -m "GH-2313 <ranges>: Fix views::reverse for ranges::reverse_view lvalues"
+    ```
+    * `git add --all` picks up added, modified, and deleted files. `git commit -a` [wouldn't pick up added files](https://git-scm.com/docs/git-commit#Documentation/git-commit.txt--a).
+    * Advanced topic: Reverse mirroring, from MSVC to GitHub, is also possible. The inverse of `--directory=src/vctools/crt/github` is `-p5`.
+15. Use `gitk` to inspect the result.
+16. If any MSVC-internal changes are necessary, organize them in one or more separate commits, with subjects saying "NON-GitHub: TITLE".
+17. You can now perform local builds, run Contest, and create an MSVC-PR.
+18. Use the `GH-NNNN TITLE` list to prepare Markdown-formatted PR notes. As previously mentioned, you should highlight any merge conflict resolutions.
+19. Select "semi-linear merge" when merging to the MSVC repo (unless you're mirroring only one GitHub PR). This preserves the fine-grained commit structure, and makes it possible/easy to cherry-pick later.
+20. After merging all PRs to the GitHub repo, it's a good idea to verify that GitHub and MSVC are binary-identical. The easy way to do this is to copy each repo, excluding their submodules, to separate working directories. Then `git diff --no-index GITHUB_DIR MSVC_DIR` will detect any differences. (`git` feature request: the ability to exclude specified subdirectories would allow this comparison to be performed in-place.)
