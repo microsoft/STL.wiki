@@ -24,6 +24,8 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Improved performance:
   * `weak_ptr`'s converting constructors now avoid locking except when necessary to ensure correctness in virtual inheritance scenarios. [#2282](https://github.com/microsoft/STL/pull/2282)
     + For example, converting `weak_ptr<T>` to `weak_ptr<const T>` now avoids locking.
+- Enhanced behavior:
+  * Improved the wording of `binary_semaphore`'s debug check messages. [#2293](https://github.com/microsoft/STL/pull/2293)
 
 # Expected in VS 2022 17.1 Preview 2
 - Merged C++20 Defect Reports:
