@@ -17,6 +17,8 @@
 C++20 features generally require the [`/std:c++latest` compiler option](https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=msvc-160).
 
 # Expected in VS 2022 17.1 Preview 3
+- Merged LWG issue resolutions:
+  * [LWG-3554](https://wg21.link/lwg3554) [#2261](https://github.com/microsoft/STL/pull/2261) `chrono::parse` needs `const charT*` overloads
 - Fixed bugs:
   * Fixed heap corruption in `fstream` when calling `putback()` followed by `close()`. [#2189](https://github.com/microsoft/STL/pull/2189)
 
