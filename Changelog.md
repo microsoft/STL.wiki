@@ -24,6 +24,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
 - Improved performance:
   * `weak_ptr`'s converting constructors now avoid locking except when necessary to ensure correctness in virtual inheritance scenarios. [#2282](https://github.com/microsoft/STL/pull/2282)
     + For example, converting `weak_ptr<T>` to `weak_ptr<const T>` now avoids locking.
+  * Removed a duplicated assignment in `filesystem::create_directories()`. [#2304](https://github.com/microsoft/STL/pull/2304)
 - Enhanced behavior:
   * Improved the wording of `binary_semaphore`'s debug check messages. [#2293](https://github.com/microsoft/STL/pull/2293)
 
