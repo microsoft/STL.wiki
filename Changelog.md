@@ -1,12 +1,9 @@
 # Table of Contents
 - [Expected in VS 2022 17.1 Preview 3](#expected-in-vs-2022-171-preview-3)
 - [Expected in VS 2022 17.1 Preview 2](#expected-in-vs-2022-171-preview-2)
-- [Expected in VS 2022 17.1 Preview 1](#expected-in-vs-2022-171-preview-1)
-- [VS 2022 17.0 Preview 7](#vs-2022-170-preview-7) - current preview version, see the [VS 2022 Preview Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview)
-- [VS 2022 17.0 Preview 4](#vs-2022-170-preview-4)
-- [VS 2022 17.0 Preview 3](#vs-2022-170-preview-3)
-- [VS 2022 17.0 Preview 2](#vs-2022-170-preview-2)
-- [VS 2019 16.11](#vs-2019-1611) - current production version, see the [VS 2019 Release Notes](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes)
+- [VS 2022 17.1 Preview 1](#vs-2022-171-preview-1) - current preview version, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.0](#vs-2022-170) - current production version, see the [VS 2022 Release Notes][]
+- [VS 2019 16.11](#vs-2019-1611) - see the [VS 2019 Release Notes][]
 - [VS 2019 16.10](#vs-2019-1610)
 - [VS 2019 16.9](#vs-2019-169)
 - [VS 2019 16.8](#vs-2019-168)
@@ -14,7 +11,12 @@
 - [VS 2019 16.6](#vs-2019-166)
 - [VS 2019 16.5](#vs-2019-165)
 
-C++20 features generally require the [`/std:c++latest` compiler option](https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=msvc-160).
+C++20 features generally require the [`/std:c++latest` compiler option][].
+
+[VS 2022 Preview Release Notes]: https://docs.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview
+[VS 2022 Release Notes]: https://docs.microsoft.com/en-us/visualstudio/releases/2022/release-notes
+[VS 2019 Release Notes]: https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes
+[`/std:c++latest` compiler option]: https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=msvc-170
 
 # Expected in VS 2022 17.1 Preview 3
 - Merged LWG issue resolutions:
@@ -69,7 +71,7 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + Updated Python to 3.10.0.
 - Updated `_MSVC_STL_UPDATE`. [#2233](https://github.com/microsoft/STL/pull/2233)
 
-# Expected in VS 2022 17.1 Preview 1
+# VS 2022 17.1 Preview 1
 - Merged C++20 Defect Reports:
   * [P2210R2](https://wg21.link/P2210R2) [#2042](https://github.com/microsoft/STL/pull/2042) Superior String Splitting
   * [P2231R1](https://wg21.link/P2231R1) [#2005](https://github.com/microsoft/STL/pull/2005) Completing `constexpr` In `optional` And `variant`
@@ -132,12 +134,9 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
     + Updated build compiler to VS 2022 17.0 Preview 3.
   * Replaced vcpkg with [boostorg/math](https://github.com/boostorg/math) 1.77 in standalone mode. [#2151](https://github.com/microsoft/STL/pull/2151)
 - Updated `_MSVC_STL_UPDATE`. [#2183](https://github.com/microsoft/STL/pull/2183)
-
-# VS 2022 17.0 Preview 7
-- No changes.
-
-# VS 2022 17.0 Preview 4
+# VS 2022 17.0
 - Merged C++20 Defect Reports:
+  * [P2325R3](https://wg21.link/P2325R3) [#2012](https://github.com/microsoft/STL/pull/2012) Views Should Not Be Required To Be Default Constructible
   * [P2328R1](https://wg21.link/P2328R1) [#2038](https://github.com/microsoft/STL/pull/2038) `join_view` Should Join All `view`s Of `range`s
   * [P2367R0](https://wg21.link/P2367R0) [#2026](https://github.com/microsoft/STL/pull/2026) Remove Misuses Of List-Initialization From Clause 24 Ranges
 - Enabled C++20 features for Clang: [#2064](https://github.com/microsoft/STL/pull/2064)
@@ -145,50 +144,11 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [P1004R2](https://wg21.link/P1004R2) `constexpr` `std::vector`
 - Merged C++23 features:
   * [P0401R6](https://wg21.link/P0401R6) [#2036](https://github.com/microsoft/STL/pull/2036) Providing Size Feedback In The Allocator Interface
+  * [P1048R1](https://wg21.link/P1048R1) [#1950](https://github.com/microsoft/STL/pull/1950) `is_scoped_enum`
   * [P1132R7](https://wg21.link/P1132R7) [#1998](https://github.com/microsoft/STL/pull/1998) `out_ptr()`, `inout_ptr()`
-  * [P1951R1](https://wg21.link/P1951R1) [#2009](https://github.com/microsoft/STL/pull/2009) Default Template Arguments For `pair`'s Forwarding Constructor
-- Merged LWG issue resolutions:
-  * [LWG-3518](https://wg21.link/lwg3518) [#2080](https://github.com/microsoft/STL/pull/2080) Exception requirements on char trait operations unclear
-  * [LWG-3533](https://wg21.link/lwg3533) [#1993](https://github.com/microsoft/STL/pull/1993) Make `base() const &` consistent across iterator wrappers that support `input_iterator`s
-- Fixed bugs:
-  * Fixed a major regression in the `_ITERATOR_DEBUG_LEVEL == 2` machinery, where a multithreaded program in debug mode could crash when one thread is modifying a container and another thread is destroying iterators. [#2060](https://github.com/microsoft/STL/pull/2060)
-    + This regression affected all Standard modes (C++14/17/20/23) and was introduced by [#1546](https://github.com/microsoft/STL/pull/1546) in VS 2019 16.10.
-    + Fixed in both VS 2019 16.11.4 and VS 2022 17.0 Preview 4.
-  * Fixed a compiler error in `pmr::map<K, pair<A, B>>::operator[]`. [#2023](https://github.com/microsoft/STL/pull/2023)
-  * Fixed compiler errors in `basic_string`'s `getline()` and `operator>>()` caused by the source-breaking change C++23 [P2266R1](https://wg21.link/P2266R1) "Simpler Implicit Move", first implemented in Clang 13. [#2025](https://github.com/microsoft/STL/pull/2025)
-  * `bit_ceil()` now enforces its precondition during `constexpr` evaluation, as required by the Standard. [#2041](https://github.com/microsoft/STL/pull/2041)
-  * `clog` is no longer tied to `cout`, and similarly for `wclog` and `wcout`, following the Standard. [#2056](https://github.com/microsoft/STL/pull/2056)
-  * In `<ranges>`, when `filter_view`, `drop_view`, `drop_while_view`, and `reverse_view` store a cached position into an underlying view, they now properly invalidate that cached position when the underlying view is moved from. [#1931](https://github.com/microsoft/STL/pull/1931)
-- Improved performance:
-  * `std::byte` now activates the "trivially swappable" optimization in `reverse()` and `variant::swap()`, so it'll have the same performance as `unsigned char`. [#2044](https://github.com/microsoft/STL/pull/2044)
-  * Extended the vectorization optimization in `std::swap_ranges()` to `ranges::swap_ranges()`, and enhanced it to work for arbitrary contiguous iterators. [#2048](https://github.com/microsoft/STL/pull/2048)
-  * Reduced debug codegen size; an internal assertion macro was emitting completely unused, potentially long strings for function names. [#2054](https://github.com/microsoft/STL/pull/2054)
-- Improved throughput:
-  * `<format>` and `<chrono>` now avoid including `<array>`. [#2031](https://github.com/microsoft/STL/pull/2031)
-- Enhanced behavior:
-  * Added a debug mode precondition check to `forward_list::splice_after()`. [#2057](https://github.com/microsoft/STL/pull/2057)
-  * Added visualizers for `bind_front()`, `u8string` (and its iterators), `default_sentinel_t`, `unreachable_sentinel_t`, `ranges::empty_view`, `ranges::single_view`, `ranges::iota_view` (and its iterator/sentinel), `ranges::ref_view`, `thread`, `thread::id`, `jthread`, and `filesystem::path`. [#1856](https://github.com/microsoft/STL/pull/1856)
-- Improved test coverage:
-  * Fixed a test (for the `abs()` overloads in `<cmath>` and `<cstdlib>`) that unintentionally hadn't been running in our new GitHub test harness. [#2070](https://github.com/microsoft/STL/pull/2070)
-- Code cleanups:
-  * Simplified the backwards loop in `char_traits::move()`. [#2055](https://github.com/microsoft/STL/pull/2055)
-  * Marked all overriding functions with `override`, and removed redundant `virtual` keywords. [#2069](https://github.com/microsoft/STL/pull/2069)
-  * REMOVED THE "SHOUTY COMMENT BANNERS" LIKE `// CLASS TEMPLATE vector`; SEE [#306](https://github.com/microsoft/STL/issues/306) FOR THE RATIONALE. [#2074](https://github.com/microsoft/STL/pull/2074)
-  * Removed an unnecessary check for self-assignment in the compile-time implementation of `char_traits::move()`. [#2083](https://github.com/microsoft/STL/pull/2083)
-- Infrastructure improvements:
-  * Updated dependencies. [#2064](https://github.com/microsoft/STL/pull/2064) [#2081](https://github.com/microsoft/STL/pull/2081)
-    + Updated build compiler to VS 2022 17.0 Preview 2 (now required).
-    + Updated Clang to 12.0.0 (now required).
-    + Updated Python to 3.9.6.
-    + Updated vcpkg for Boost 1.76.0 (now required).
-- Updated `_MSVC_STL_UPDATE`. Also updated `_MSVC_STL_VERSION` to `143` for the VS 2022 release series. [#2035](https://github.com/microsoft/STL/pull/2035) [#2091](https://github.com/microsoft/STL/pull/2091)
-
-# VS 2022 17.0 Preview 3
-- Merged C++20 Defect Reports:
-  * [P2325R3](https://wg21.link/P2325R3) [#2012](https://github.com/microsoft/STL/pull/2012) Views Should Not Be Required To Be Default Constructible
-- Merged C++23 features:
   * [P1679R3](https://wg21.link/P1679R3) [#1478](https://github.com/microsoft/STL/pull/1478) `contains()` For `basic_string`/`basic_string_view`
   * [P1682R3](https://wg21.link/P1682R3) [#1828](https://github.com/microsoft/STL/pull/1828) `to_underlying()` For Enumerations
+  * [P1951R1](https://wg21.link/P1951R1) [#2009](https://github.com/microsoft/STL/pull/2009) Default Template Arguments For `pair`'s Forwarding Constructor
   * [P1989R2](https://wg21.link/P1989R2) [#2000](https://github.com/microsoft/STL/pull/2000) Range Constructor For `string_view`
   * [P2162R2](https://wg21.link/P2162R2) [#2006](https://github.com/microsoft/STL/pull/2006) Inheriting From `variant`
   * [P2166R1](https://wg21.link/P2166R1) [#1995](https://github.com/microsoft/STL/pull/1995) Prohibiting `basic_string` And `basic_string_view` Construction From `nullptr`
@@ -196,6 +156,10 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [P2186R2](https://wg21.link/P2186R2) [#2010](https://github.com/microsoft/STL/pull/2010) Removing Garbage Collection Support
 - Merged LWG issue resolutions:
   * [LWG-3430](https://wg21.link/lwg3430) [#1968](https://github.com/microsoft/STL/pull/1968) `std::fstream` & co. should be constructible from `string_view`
+  * [LWG-3494](https://wg21.link/lwg3494) [#1877](https://github.com/microsoft/STL/pull/1877) Allow ranges to be conditionally borrowed
+  * [LWG-3502](https://wg21.link/lwg3502) [#1878](https://github.com/microsoft/STL/pull/1878) `elements_view` should not be allowed to return dangling references
+  * [LWG-3518](https://wg21.link/lwg3518) [#2080](https://github.com/microsoft/STL/pull/2080) Exception requirements on char trait operations unclear
+  * [LWG-3533](https://wg21.link/lwg3533) [#1993](https://github.com/microsoft/STL/pull/1993) Make `base() const &` consistent across iterator wrappers that support `input_iterator`s
   * [LWG-3541](https://wg21.link/lwg3541) [#1992](https://github.com/microsoft/STL/pull/1992) `indirectly_readable_traits` should be SFINAE-friendly for all types
   * [LWG-3548](https://wg21.link/lwg3548) [#2007](https://github.com/microsoft/STL/pull/2007) `shared_ptr` construction from `unique_ptr` should move (not copy) the deleter
   * [LWG-3553](https://wg21.link/lwg3553) [#1990](https://github.com/microsoft/STL/pull/1990) Useless constraint in `split_view::`*`outer-iterator`*`::value_type::begin()`
@@ -204,6 +168,15 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * [P2259R1](https://wg21.link/P2259R1) [#1939](https://github.com/microsoft/STL/pull/1939) Repairing Input Range Adaptors And `counted_iterator`
     + The `counted_iterator` part is implemented; the input range adaptors part is not yet implemented.
 - Fixed bugs:
+  * Fixed `time_put::do_put` to avoid crashing when the invalid parameter handler has been changed to not end execution. [#1563](https://github.com/microsoft/STL/pull/1563)
+  * Fixed a compiler error in `ranges::take_view`. [#1844](https://github.com/microsoft/STL/pull/1844)
+  * Fixed improper partitioning of forward ranges in the parallel algorithms. [#1753](https://github.com/microsoft/STL/pull/1753)
+  * Fixed an unintentionally exported symbol in the import library. [#1927](https://github.com/microsoft/STL/pull/1927)
+  * Fixed a bug in which `ranges::unique_copy` would fail to compile with a non-input output iterator. [#1933](https://github.com/microsoft/STL/pull/1933)
+  * Fixed a compiler error when calling `format_to()` in a specialization of `formatter` (see [#1961](https://github.com/microsoft/STL/issues/1961) for an example). [#1874](https://github.com/microsoft/STL/pull/1874)
+  * Fixed compiler errors when calling `views::drop` and `views::take` with types that aren't integers, but are convertible to integers (e.g. `integral_constant`). [#1958](https://github.com/microsoft/STL/pull/1958)
+  * Fixed a compiler error when calling `constexpr` `vector::emplace(position, args...)`. [#1962](https://github.com/microsoft/STL/pull/1962)
+  * Fixed `jthread` to provide `native_handle()`. [#1966](https://github.com/microsoft/STL/pull/1966)
   * Fixed `filesystem::remove()` to delete read-only files, as required by the Standard. [#1559](https://github.com/microsoft/STL/pull/1559)
   * Fixed `mersenne_twister_engine`: [#1631](https://github.com/microsoft/STL/pull/1631)
     + Fixed the seeding algorithm to follow [N4892](https://wg21.link/N4892) [rand.eng.mers]/8, avoiding an all-zero state. (This is a runtime special case.)
@@ -215,64 +188,63 @@ C++20 features generally require the [`/std:c++latest` compiler option](https://
   * Fixed `<chrono>` to parse subseconds for `time_point`s. [#1987](https://github.com/microsoft/STL/pull/1987)
     + Also fixed the parsing of `local_time` with a UTC offset.
   * Fixed `<chrono>` formatting to correctly estimate string widths (see [N4892](https://wg21.link/N4892) [format.string.std]/9). [#2017](https://github.com/microsoft/STL/pull/2017)
-- Improved performance:
-  * `<format>` now detects when it's writing to a `back_insert_iterator` for a `basic_string` or a `vector`, and performs a faster call to `insert()` at the `end()` of the container. [#1894](https://github.com/microsoft/STL/pull/1894)
-- Improved test coverage:
-  * Added test coverage for our implementation-specific guarantees that `span` and `basic_string_view` are trivially copyable; [P2251](https://wg21.link/P2251) may eventually Standardize these guarantees. [#2015](https://github.com/microsoft/STL/pull/2015)
-  * Fixed the ranges test machinery to properly specialize `std::basic_common_reference`; it was unintentionally relying on identical bugs in MSVC and Clang, but EDG correctly diagnosed that the code was non-Standard. [#2013](https://github.com/microsoft/STL/pull/2013)
-- Code cleanups:
-  * Improved `vector`'s implementation, also using `if constexpr` to simplify code. [#1771](https://github.com/microsoft/STL/pull/1771)
-  * Simplified `<format>`'s implementation of type-erased argument storage. [#1907](https://github.com/microsoft/STL/pull/1907)
-  * Filed [LWG-3566](https://wg21.link/lwg3566) "Constraint recursion for `operator<=>(optional<T>, U)`" and updated our implementation's comment accordingly. [#2011](https://github.com/microsoft/STL/pull/2011)
-- Infrastructure improvements:
-  * Updated dependencies. [#2014](https://github.com/microsoft/STL/pull/2014)
-    + Updated build compiler to VS 2019 16.11 Preview 2.
-
-# VS 2022 17.0 Preview 2
-- Merged C++23 features:
-  * [P1048R1](https://wg21.link/P1048R1) [#1950](https://github.com/microsoft/STL/pull/1950) `is_scoped_enum`
-- Merged LWG issue resolutions:
-  * [LWG-3494](https://wg21.link/lwg3494) [#1877](https://github.com/microsoft/STL/pull/1877) Allow ranges to be conditionally borrowed
-  * [LWG-3502](https://wg21.link/lwg3502) [#1878](https://github.com/microsoft/STL/pull/1878) `elements_view` should not be allowed to return dangling references
-- Fixed bugs:
-  * Fixed `time_put::do_put` to avoid crashing when the invalid parameter handler has been changed to not end execution. [#1563](https://github.com/microsoft/STL/pull/1563)
-  * Fixed a compiler error in `ranges::take_view`. [#1844](https://github.com/microsoft/STL/pull/1844)
-  * Fixed improper partitioning of forward ranges in the parallel algorithms. [#1753](https://github.com/microsoft/STL/pull/1753)
-  * Fixed an unintentionally exported symbol in the import library. [#1927](https://github.com/microsoft/STL/pull/1927)
-  * Fixed a bug in which `ranges::unique_copy` would fail to compile with a non-input output iterator. [#1933](https://github.com/microsoft/STL/pull/1933)
-  * Fixed a compiler error when calling `format_to()` in a specialization of `formatter` (see [#1961](https://github.com/microsoft/STL/issues/1961) for an example). [#1874](https://github.com/microsoft/STL/pull/1874)
-  * Fixed compiler errors when calling `views::drop` and `views::take` with types that aren't integers, but are convertible to integers (e.g. `integral_constant`). [#1958](https://github.com/microsoft/STL/pull/1958)
-  * Fixed a compiler error when calling `constexpr` `vector::emplace(position, args...)`. [#1962](https://github.com/microsoft/STL/pull/1962)
-  * Fixed `jthread` to provide `native_handle()`. [#1966](https://github.com/microsoft/STL/pull/1966)
+  * Fixed a major regression in the `_ITERATOR_DEBUG_LEVEL == 2` machinery, where a multithreaded program in debug mode could crash when one thread is modifying a container and another thread is destroying iterators. [#2060](https://github.com/microsoft/STL/pull/2060)
+    + This regression affected all Standard modes (C++14/17/20/23) and was introduced by [#1546](https://github.com/microsoft/STL/pull/1546) in VS 2019 16.10.
+    + Fixed in both VS 2019 16.11.4 and VS 2022 17.0.
+  * Fixed a compiler error in `pmr::map<K, pair<A, B>>::operator[]`. [#2023](https://github.com/microsoft/STL/pull/2023)
+  * Fixed compiler errors in `basic_string`'s `getline()` and `operator>>()` caused by the source-breaking change C++23 [P2266R1](https://wg21.link/P2266R1) "Simpler Implicit Move", first implemented in Clang 13. [#2025](https://github.com/microsoft/STL/pull/2025)
+  * `bit_ceil()` now enforces its precondition during `constexpr` evaluation, as required by the Standard. [#2041](https://github.com/microsoft/STL/pull/2041)
+  * `clog` is no longer tied to `cout`, and similarly for `wclog` and `wcout`, following the Standard. [#2056](https://github.com/microsoft/STL/pull/2056)
+  * In `<ranges>`, when `filter_view`, `drop_view`, `drop_while_view`, and `reverse_view` store a cached position into an underlying view, they now properly invalidate that cached position when the underlying view is moved from. [#1931](https://github.com/microsoft/STL/pull/1931)
 - Improved performance:
   * Slightly improved debug codegen for `vector<bool>`, `basic_string`, and `map`/`multimap`/`set`/`multiset`'s `empty()` member functions. [#1836](https://github.com/microsoft/STL/pull/1836)
   * Fixed bloated codegen for `<format>`. [#1874](https://github.com/microsoft/STL/pull/1874)
   * Dramatically improved the performance of `std::find()` and `std::count()` for `vector<bool>`, with measured speedups between 19x and 26x (times, not percent). [#1131](https://github.com/microsoft/STL/pull/1131)
   * Extended our `memcmp`/`memcpy`/`memchr` optimizations to ranges with contiguous iterators and unreachable sentinels. [#1810](https://github.com/microsoft/STL/pull/1810)
+  * `<format>` now detects when it's writing to a `back_insert_iterator` for a `basic_string` or a `vector`, and performs a faster call to `insert()` at the `end()` of the container. [#1894](https://github.com/microsoft/STL/pull/1894)
+  * `std::byte` now activates the "trivially swappable" optimization in `reverse()` and `variant::swap()`, so it'll have the same performance as `unsigned char`. [#2044](https://github.com/microsoft/STL/pull/2044)
+  * Extended the vectorization optimization in `std::swap_ranges()` to `ranges::swap_ranges()`, and enhanced it to work for arbitrary contiguous iterators. [#2048](https://github.com/microsoft/STL/pull/2048)
+  * Reduced debug codegen size; an internal assertion macro was emitting completely unused, potentially long strings for function names. [#2054](https://github.com/microsoft/STL/pull/2054)
+- Improved throughput:
+  * `<format>` and `<chrono>` now avoid including `<array>`. [#2031](https://github.com/microsoft/STL/pull/2031)
 - Enhanced behavior:
   * Added a visualizer for `source_location`. [#1837](https://github.com/microsoft/STL/pull/1837)
   * Added `[[nodiscard]]` to the `stoi()` family of functions in `<string>` and to various functions in `<locale>` (`collate` member functions, `has_facet()`, and the `isalnum()` and `tolower()` families). [#1809](https://github.com/microsoft/STL/pull/1809)
+  * Added a debug mode precondition check to `forward_list::splice_after()`. [#2057](https://github.com/microsoft/STL/pull/2057)
+  * Added visualizers for `bind_front()`, `u8string` (and its iterators), `default_sentinel_t`, `unreachable_sentinel_t`, `ranges::empty_view`, `ranges::single_view`, `ranges::iota_view` (and its iterator/sentinel), `ranges::ref_view`, `thread`, `thread::id`, `jthread`, and `filesystem::path`. [#1856](https://github.com/microsoft/STL/pull/1856)
+- Improved test coverage:
+  * Added test coverage for our implementation-specific guarantees that `span` and `basic_string_view` are trivially copyable; [P2251](https://wg21.link/P2251) may eventually Standardize these guarantees. [#2015](https://github.com/microsoft/STL/pull/2015)
+  * Fixed the ranges test machinery to properly specialize `std::basic_common_reference`; it was unintentionally relying on identical bugs in MSVC and Clang, but EDG correctly diagnosed that the code was non-Standard. [#2013](https://github.com/microsoft/STL/pull/2013)
+  * Fixed a test (for the `abs()` overloads in `<cmath>` and `<cstdlib>`) that unintentionally hadn't been running in our new GitHub test harness. [#2070](https://github.com/microsoft/STL/pull/2070)
 - Code cleanups:
   * Removed compiler bug workarounds. [#1759](https://github.com/microsoft/STL/pull/1759) [#1778](https://github.com/microsoft/STL/pull/1778) [#1920](https://github.com/microsoft/STL/pull/1920)
   * Removed unnecessary C casts. [#1843](https://github.com/microsoft/STL/pull/1843)
   * The STL now uses Standard `_Pragma` instead of non-Standard `__pragma` (when possible) to internally suppress warnings. [#1342](https://github.com/microsoft/STL/pull/1342)
   * `<format>` now uses `_First`/`_Last` parameter names (instead of `_Begin`/`_End`) to be consistent with the rest of the STL. (The connotations are that first/last refers to an arbitrary range that might be a subrange, while begin/end refers to an entire container/view.) [#1951](https://github.com/microsoft/STL/pull/1951)
   * Removed comments that were citing proposed resolutions for LWG issues, now that those issues have been officially resolved by the June 2021 virtual plenary meeting. [#1967](https://github.com/microsoft/STL/pull/1967)
+  * Improved `vector`'s implementation, also using `if constexpr` to simplify code. [#1771](https://github.com/microsoft/STL/pull/1771)
+  * Simplified `<format>`'s implementation of type-erased argument storage. [#1907](https://github.com/microsoft/STL/pull/1907)
+  * Filed [LWG-3566](https://wg21.link/lwg3566) "Constraint recursion for `operator<=>(optional<T>, U)`" and updated our implementation's comment accordingly. [#2011](https://github.com/microsoft/STL/pull/2011)
+  * Simplified the backwards loop in `char_traits::move()`. [#2055](https://github.com/microsoft/STL/pull/2055)
+  * Marked all overriding functions with `override`, and removed redundant `virtual` keywords. [#2069](https://github.com/microsoft/STL/pull/2069)
+  * REMOVED THE "SHOUTY COMMENT BANNERS" LIKE `// CLASS TEMPLATE vector`; SEE [#306](https://github.com/microsoft/STL/issues/306) FOR THE RATIONALE. [#2074](https://github.com/microsoft/STL/pull/2074)
+  * Removed an unnecessary check for self-assignment in the compile-time implementation of `char_traits::move()`. [#2083](https://github.com/microsoft/STL/pull/2083)
 - Infrastructure improvements:
-  * Updated dependencies. [#1884](https://github.com/microsoft/STL/pull/1884) [#1920](https://github.com/microsoft/STL/pull/1920) [#1953](https://github.com/microsoft/STL/pull/1953)
-    + Updated build compiler to VS 2019 16.11 Preview 1.
+  * Updated dependencies. [#1884](https://github.com/microsoft/STL/pull/1884) [#1920](https://github.com/microsoft/STL/pull/1920) [#1953](https://github.com/microsoft/STL/pull/1953) [#2014](https://github.com/microsoft/STL/pull/2014) [#2064](https://github.com/microsoft/STL/pull/2064) [#2081](https://github.com/microsoft/STL/pull/2081)
+    + Updated build compiler to VS 2022 17.0 Preview 2 (now required).
+    + Updated Clang to 12.0.0 (now required).
     + Updated CMake to 3.20 (now required).
-    + Updated Python to 3.9.5.
+    + Updated Python to 3.9.6.
+    + Updated vcpkg for Boost 1.76.0 (now required).
 - Build system improvements:
   * The STL is now built with [MSVC's `/ZH:SHA_256` switch](https://docs.microsoft.com/en-us/cpp/build/reference/zh?view=msvc-160) to improve supply chain integrity. [#1829](https://github.com/microsoft/STL/pull/1829)
-- Updated `_MSVC_STL_UPDATE`. [#1897](https://github.com/microsoft/STL/pull/1897) [#1955](https://github.com/microsoft/STL/pull/1955)
-
+- Updated `_MSVC_STL_UPDATE`. Also updated `_MSVC_STL_VERSION` to `143` for the VS 2022 release series. [#1897](https://github.com/microsoft/STL/pull/1897) [#1955](https://github.com/microsoft/STL/pull/1955) [#2035](https://github.com/microsoft/STL/pull/2035) [#2091](https://github.com/microsoft/STL/pull/2091)
 # VS 2019 16.11
 - Implemented our plan for a partial C++20 ABI freeze (see [#1814](https://github.com/microsoft/STL/issues/1814)). Effectively this means that `<format>`, the formatting parts of `<chrono>` (which rely on `<format>`), and the range factories and range adaptors from `<ranges>` (basically everything that needs the `view` concept) will be available only under `/std:c++latest`. We will make those final C++20 features available under `/std:c++20` only after reaching agreement with WG21 that no further ABI-breaking changes will be necessary. [#1929](https://github.com/microsoft/STL/pull/1929)
 - Fixed bugs:
   * Fixed a major regression in the `_ITERATOR_DEBUG_LEVEL == 2` machinery, where a multithreaded program in debug mode could crash when one thread is modifying a container and another thread is destroying iterators. [#2060](https://github.com/microsoft/STL/pull/2060)
     + This regression affected all Standard modes (C++14/17/20/23) and was introduced by [#1546](https://github.com/microsoft/STL/pull/1546) in VS 2019 16.10.
-    + Fixed in both VS 2019 16.11.4 and VS 2022 17.0 Preview 4.
+    + Fixed in both VS 2019 16.11.4 and VS 2022 17.0.
 
 # VS 2019 16.10
 - The STL is **C++20 feature complete**.
