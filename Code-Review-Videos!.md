@@ -23,3 +23,4 @@ These recordings will be posted on YouTube on the [Microsoft Visual Studio offic
 | [#1131](https://github.com/microsoft/STL/pull/1131): Specialize find and count for vector\<bool\> | June 3, 2021 | https://youtu.be/AFQsXKL5pEY |
 | [#1994](https://github.com/microsoft/STL/pull/1994): Implement P1425 iterator range constructors for stack and queue | June 17, 2021 | https://youtu.be/txh3c7n9-M8 |
 | [#1588](https://github.com/microsoft/STL/pull/1588): <chrono>: make `system_clock::now()` and `file_clock` aware of Windows leap second handling | June 24, 2021 | https://youtu.be/c7DT28TV0AY |
+| [#2019](https://github.com/microsoft/STL/pull/2019): <functional>: Implement `invoke_r` | July 8, 2021 | https://youtu.be/uEqP6Lg91vY |
