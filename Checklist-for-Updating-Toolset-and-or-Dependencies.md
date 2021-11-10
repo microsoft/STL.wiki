@@ -70,7 +70,7 @@ Toolset Update
       ```pwsh
       Get-AzVMImage -Location westus2 -PublisherName MicrosoftWindowsDesktop -Offer windows-11 -Skus win11-21h2-ent
       ```
-3. Run `$/azure-devops/create-vmss.ps1`. This should take approximately 20 minutes.
+3. Run `$/azure-devops/create-vmss.ps1`. This should take approximately 25 minutes.
 4. On https://dev.azure.com/vclibs/STL/_settings/agentqueues, add a new Azure virtual machine scale set pool pointing to the scale set generated in the previous step.
     * Give the pool the same name as the generated resource group to make them easy to find.
     * Give the pool a description (including the toolset version) to make it easier to distinguish different pools.
