@@ -43,6 +43,7 @@ C++20 features generally require the [`/std:c++latest` compiler option][].
 - Infrastructure improvements:
   * Updated dependencies. [#2327](https://github.com/microsoft/STL/pull/2327)
     + Updated build compiler to VS 2022 17.1 Preview 1.
+- Updated `_MSVC_STL_UPDATE`. [#2321](https://github.com/microsoft/STL/pull/2321)
 
 # Expected in VS 2022 17.1 Preview 2
 - Merged C++20 Defect Reports:
