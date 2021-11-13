@@ -42,6 +42,8 @@ C++20 features generally require the [`/std:c++latest` compiler option][].
   * `<format>` now avoids instantiating `vformat()` unless and until it's called. [#2331](https://github.com/microsoft/STL/pull/2331)
 - Enhanced behavior:
   * Improved the wording of `binary_semaphore`'s debug check messages. [#2293](https://github.com/microsoft/STL/pull/2293)
+- Improved test coverage:
+  * Fixed `<chrono>` formatting test failures related to locale-dependent time zone abbreviations. [#2231](https://github.com/microsoft/STL/pull/2231)
 - Code cleanups:
   * Removed compiler bug workarounds. [#2327](https://github.com/microsoft/STL/pull/2327)
 - Infrastructure improvements:
