@@ -21,6 +21,7 @@ C++20 features generally require the [`/std:c++latest` compiler option][].
 # Expected in VS 2022 17.1 Preview 3
 - Merged C++20 Defect Reports:
   * [P2372R3](https://wg21.link/P2372R3) [#2273](https://github.com/microsoft/STL/pull/2273) Fixing Locale Handling In `chrono` Formatters
+  * [P2415R2](https://wg21.link/P2415R2) [#2275](https://github.com/microsoft/STL/pull/2275) What Is A `view`?
 - Merged C++23 features:
   * [P1072R10](https://wg21.link/P1072R10) [#2258](https://github.com/microsoft/STL/pull/2258) `basic_string::resize_and_overwrite`
   * [P2251R1](https://wg21.link/P2251R1) [#2259](https://github.com/microsoft/STL/pull/2259) Require `span` And `basic_string_view` To Be Trivially Copyable
