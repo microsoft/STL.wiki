@@ -36,6 +36,8 @@ C++20 features generally require the [`/std:c++latest` compiler option][].
     + For example, converting `weak_ptr<T>` to `weak_ptr<const T>` now avoids locking.
   * Removed a duplicated assignment in `filesystem::create_directories()`. [#2304](https://github.com/microsoft/STL/pull/2304)
   * Optimized `is_permutation()` for reversed sequences. [#2043](https://github.com/microsoft/STL/pull/2043)
+- Improved throughput:
+  * `<format>` now avoids instantiating `vformat()` unless and until it's called. [#2331](https://github.com/microsoft/STL/pull/2331)
 - Enhanced behavior:
   * Improved the wording of `binary_semaphore`'s debug check messages. [#2293](https://github.com/microsoft/STL/pull/2293)
 - Code cleanups:
