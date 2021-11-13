@@ -30,6 +30,11 @@ C++20 features generally require the [`/std:c++latest` compiler option][].
   * Removed a duplicated assignment in `filesystem::create_directories()`. [#2304](https://github.com/microsoft/STL/pull/2304)
 - Enhanced behavior:
   * Improved the wording of `binary_semaphore`'s debug check messages. [#2293](https://github.com/microsoft/STL/pull/2293)
+- Code cleanups:
+  * Removed compiler bug workarounds. [#2327](https://github.com/microsoft/STL/pull/2327)
+- Infrastructure improvements:
+  * Updated dependencies. [#2327](https://github.com/microsoft/STL/pull/2327)
+    + Updated build compiler to VS 2022 17.1 Preview 1.
 
 # Expected in VS 2022 17.1 Preview 2
 - Merged C++20 Defect Reports:
