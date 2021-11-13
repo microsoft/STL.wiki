@@ -30,6 +30,7 @@ C++20 features generally require the [`/std:c++latest` compiler option][].
 - Fixed bugs:
   * Fixed heap corruption in `fstream` when calling `putback()` followed by `close()`. [#2189](https://github.com/microsoft/STL/pull/2189)
   * Fixed `views::reverse` to work properly with `ranges::reverse_view` lvalues. [#2313](https://github.com/microsoft/STL/pull/2313)
+  * Fixed a bug where the STL's DLL was using Windows Vista's APIs for critical sections and condition variables, instead of the more efficient APIs that were introduced in Windows 7. This was specific to `/MD` (dynamic release) and the STL's GitHub CMake build system; it did not affect the legacy build system that's currently used for official builds of the MSVC toolset. [#2314](https://github.com/microsoft/STL/pull/2314)
 - Improved performance:
   * `weak_ptr`'s converting constructors now avoid locking except when necessary to ensure correctness in virtual inheritance scenarios. [#2282](https://github.com/microsoft/STL/pull/2282)
     + For example, converting `weak_ptr<T>` to `weak_ptr<const T>` now avoids locking.
