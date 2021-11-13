@@ -19,6 +19,8 @@ C++20 features generally require the [`/std:c++latest` compiler option][].
 [`/std:c++latest` compiler option]: https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=msvc-170
 
 # Expected in VS 2022 17.1 Preview 3
+- Merged C++23 features:
+  * [P1072R10](https://wg21.link/P1072R10) [#2258](https://github.com/microsoft/STL/pull/2258) `basic_string::resize_and_overwrite`
 - Merged LWG issue resolutions:
   * [LWG-3554](https://wg21.link/lwg3554) [#2261](https://github.com/microsoft/STL/pull/2261) `chrono::parse` needs `const charT*` overloads
 - Fixed bugs:
