@@ -35,6 +35,7 @@ C++20 features generally require the [`/std:c++latest` compiler option][].
   * Fixed minor conformance issues in `basic_string`. These changes were specified by [P1148R0](https://wg21.link/P1148R0) "Cleaning Up `[strings]`", which was *almost* a pure rewording paper without normative impact. Oops! [#2222](https://github.com/microsoft/STL/pull/2222)
   * Fixed `ranges::find_end()` to return correct values for bidirectional common ranges. [#2270](https://github.com/microsoft/STL/pull/2270)
   * Fixed compiler errors affecting `ranges::sort()`, `ranges::search()`, and other ranges machinery. [#2290](https://github.com/microsoft/STL/pull/2290)
+  * Fixed `array<T, 0>`, allowing it to compile when `T` is not default constructible. [#2296](https://github.com/microsoft/STL/pull/2296)
 - Improved performance:
   * `weak_ptr`'s converting constructors now avoid locking except when necessary to ensure correctness in virtual inheritance scenarios. [#2282](https://github.com/microsoft/STL/pull/2282)
     + For example, converting `weak_ptr<T>` to `weak_ptr<const T>` now avoids locking.
