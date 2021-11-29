@@ -1,4 +1,5 @@
 # Table of Contents
+- [Expected in VS 2022 17.2 Preview 1](#expected-in-vs-2022-172-preview-1)
 - [Expected in VS 2022 17.1 Preview 3](#expected-in-vs-2022-171-preview-3)
 - [Expected in VS 2022 17.1 Preview 2](#expected-in-vs-2022-171-preview-2)
 - [VS 2022 17.1 Preview 1](#vs-2022-171-preview-1) - current preview version, see the [VS 2022 Preview Release Notes][]
@@ -17,6 +18,9 @@ C++20 features generally require the [`/std:c++latest` compiler option][].
 [VS 2022 Release Notes]: https://docs.microsoft.com/en-us/visualstudio/releases/2022/release-notes
 [VS 2019 Release Notes]: https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes
 [`/std:c++latest` compiler option]: https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=msvc-170
+
+# Expected in VS 2022 17.2 Preview 1
+- No changes yet.
 
 # Expected in VS 2022 17.1 Preview 3
 - Merged C++20 Defect Reports:
