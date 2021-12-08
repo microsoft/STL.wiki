@@ -25,3 +25,4 @@ These recordings will be posted on YouTube on the [Microsoft Visual Studio offic
 | [#1588](https://github.com/microsoft/STL/pull/1588): <chrono>: make `system_clock::now()` and `file_clock` aware of Windows leap second handling | June 24, 2021 | https://youtu.be/c7DT28TV0AY |
 | [#2019](https://github.com/microsoft/STL/pull/2019): <functional>: Implement `invoke_r` | July 8, 2021 | https://youtu.be/uEqP6Lg91vY |
 | [#2029](https://github.com/microsoft/STL/pull/2029): Implement P0448R4 spanstream | July 22, 2021 | https://youtu.be/-5lp8Ak4SG4 |
+| [#2038](https://github.com/microsoft/STL/pull/2038): Implement P2328R1 `join_view` Should Join All Views Of Ranges | July 29, 2021 | https://youtu.be/SnA5-aNES78 |
