@@ -24,6 +24,8 @@ C++20 features generally require the [`/std:c++latest` compiler option][].
   * [LWG-3480](https://wg21.link/lwg3480) [#2340](https://github.com/microsoft/STL/pull/2340) `directory_iterator` and `recursive_directory_iterator` are not C++20 ranges
 - Fixed bugs:
   * Fixed Clang compiler errors when using `ranges::join_view`. [#2352](https://github.com/microsoft/STL/pull/2352)
+- Improved performance:
+  * Optimized `rotl()` and `rotr()` in `<bit>` for 32-bit and 64-bit integers by using compiler intrinsics. [#2369](https://github.com/microsoft/STL/pull/2369)
 - Enhanced behavior:
   * Fixed new warnings emitted by Clang 13: `-Wdeprecated-copy` (in product and test code) and `-Wunused-but-set-variable` (in test code only). [#2266](https://github.com/microsoft/STL/pull/2266)
 - Code cleanups:
