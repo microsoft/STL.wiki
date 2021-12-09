@@ -22,6 +22,8 @@ C++20 features generally require the [`/std:c++latest` compiler option][].
 # Expected in VS 2022 17.2 Preview 2
 - Merged LWG issue resolutions:
   * [LWG-3480](https://wg21.link/lwg3480) [#2340](https://github.com/microsoft/STL/pull/2340) `directory_iterator` and `recursive_directory_iterator` are not C++20 ranges
+- Fixed bugs:
+  * Fixed Clang compiler errors when using `ranges::join_view`. [#2352](https://github.com/microsoft/STL/pull/2352)
 - Enhanced behavior:
   * Fixed new warnings emitted by Clang 13: `-Wdeprecated-copy` (in product and test code) and `-Wunused-but-set-variable` (in test code only). [#2266](https://github.com/microsoft/STL/pull/2266)
 - Code cleanups:
