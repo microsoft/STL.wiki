@@ -26,6 +26,7 @@ C++20 features generally require the [`/std:c++latest` compiler option][].
   * Fixed new warnings emitted by Clang 13: `-Wdeprecated-copy` (in product and test code) and `-Wunused-but-set-variable` (in test code only). [#2266](https://github.com/microsoft/STL/pull/2266)
 - Code cleanups:
   * Removed compiler bug workarounds. [#2338](https://github.com/microsoft/STL/pull/2338)
+  * Updated test code to directly pass a format string to `printf()`, allowing the compiler to check it. [#2346](https://github.com/microsoft/STL/pull/2346)
 
 # Expected in VS 2022 17.1 Preview 3
 - Merged C++20 Defect Reports:
