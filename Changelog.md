@@ -34,6 +34,7 @@ C++20 features generally require the [`/std:c++latest` compiler option][].
   * Updated test code to directly pass a format string to `printf()`, allowing the compiler to check it. [#2346](https://github.com/microsoft/STL/pull/2346)
   * Cleaned up clang-formatting. [#2356](https://github.com/microsoft/STL/pull/2356)
   * Changed the `<charconv>` test headers to use include guards, for closer alignment with libc++. [#2372](https://github.com/microsoft/STL/pull/2372)
+  * Improved the clarity of vectorized algorithm implementations by replacing the magic numbers `27` and `78`. [#2377](https://github.com/microsoft/STL/pull/2377)
 - Updated `_MSVC_STL_UPDATE`. [#2374](https://github.com/microsoft/STL/pull/2374)
 
 # Expected in VS 2022 17.1 Preview 3
