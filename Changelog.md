@@ -20,7 +20,8 @@ C++20 features generally require the [`/std:c++latest` compiler option][].
 [`/std:c++latest` compiler option]: https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=msvc-170
 
 # Expected in VS 2022 17.2 Preview 2
-- No changes yet.
+- Enhanced behavior:
+  * Fixed new warnings emitted by Clang 13: `-Wdeprecated-copy` (in product and test code) and `-Wunused-but-set-variable` (in test code only). [#2266](https://github.com/microsoft/STL/pull/2266)
 
 # Expected in VS 2022 17.1 Preview 3
 - Merged C++20 Defect Reports:
