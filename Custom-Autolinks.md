@@ -5,7 +5,7 @@ This repo supports [custom autolinks](https://docs.github.com/en/github/writing-
 |            Pattern | Notes | Example |
 |--------------------|-------|---------|
 | DevCom-&lt;num&gt; | Developer Community bugs     | [DevCom-724444](https://developercommunity.visualstudio.com/t/724444) |
-| LLVM-&lt;num&gt;   | Clang/LLVM/libcxx bugs       | [LLVM-41915](https://bugs.llvm.org/show_bug.cgi?id=41915) |
+| LLVM-&lt;num&gt;   | Clang/LLVM/libcxx bugs       | [LLVM-41915](https://llvm.org/PR41915) |
 | LLVM-D&lt;num&gt;  | Clang/LLVM/libcxx patches    | [LLVM-D73138](https://reviews.llvm.org/D73138) |
 | LWG-&lt;num&gt;    | Library Working Group issues | [LWG-3080](https://cplusplus.github.io/LWG/issue3080) |
 | WG21-N&lt;num&gt;  | WG21 N-numbered documents    | [WG21-N4190](https://wg21.link/N4190) |
@@ -20,7 +20,7 @@ You can add custom "search engines" to your browser settings for quickly accessi
 | Search Engine       | Keyword   | Query URL                                          |
 |---------------------|-----------|----------------------------------------------------|
 | Developer Community | `devcom`  | `https://developercommunity.visualstudio.com/t/%s` |
-| LLVM Bugs           | `llvm`    | `https://bugs.llvm.org/show_bug.cgi?id=%s`         |
+| LLVM Bugs           | `llvm`    | `https://llvm.org/PR%s`                            |
 | LWG Issues          | `lwg`     | `https://cplusplus.github.io/LWG/issue%s`          |
 | microsoft/STL       | `gh`      | `https://github.com/microsoft/STL/issues/%s`       |
 | WG21 Papers         | `wg21`    | `https://wg21.link/%s`                             |
