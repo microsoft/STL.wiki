@@ -43,6 +43,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Fixed bugs:
   * Fixed Clang compiler errors when using `ranges::join_view`. [#2352](https://github.com/microsoft/STL/pull/2352)
   * Fixed several runtime correctness bugs in `std::string`. [#2305](https://github.com/microsoft/STL/pull/2305)
+  * Fixed a memory leak affecting a specific scenario in [P0408R7](https://wg21.link/P0408R7) Efficient Access To `basic_stringbuf`'s Buffer. [#2361](https://github.com/microsoft/STL/pull/2361)
 - Improved performance:
   * Optimized `rotl()` and `rotr()` in `<bit>` for 32-bit and 64-bit integers by using compiler intrinsics. [#2369](https://github.com/microsoft/STL/pull/2369)
 - Enhanced behavior:
