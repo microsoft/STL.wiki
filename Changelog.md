@@ -44,6 +44,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [LWG-3557](https://wg21.link/lwg3557) [#2406](https://github.com/microsoft/STL/pull/2406) The `static_cast` expression in `convertible_to` has the wrong operand
   * [LWG-3574](https://wg21.link/lwg3574) [#2410](https://github.com/microsoft/STL/pull/2410) `common_iterator` should be completely `constexpr`-able
   * [LWG-3590](https://wg21.link/lwg3590) [#2404](https://github.com/microsoft/STL/pull/2404) `split_view::base() const &` is overconstrained
+  * [LWG-3591](https://wg21.link/lwg3591) [#2411](https://github.com/microsoft/STL/pull/2411) `lazy_split_view<input_view>::`*`inner-iterator`*`::base() &&` invalidates outer iterators
+  * [LWG-3592](https://wg21.link/lwg3592) [#2411](https://github.com/microsoft/STL/pull/2411) `lazy_split_view` needs to check the simpleness of `Pattern`
   * [LWG-3595](https://wg21.link/lwg3595) [#2410](https://github.com/microsoft/STL/pull/2410) Exposition-only classes *`proxy`* and *`postfix-proxy`* for `common_iterator` should be fully `constexpr`
 - Fixed bugs:
   * Fixed Clang compiler errors when using `ranges::join_view`. [#2352](https://github.com/microsoft/STL/pull/2352)
