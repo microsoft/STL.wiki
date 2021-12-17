@@ -34,6 +34,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Merged C++23 features:
   * [P0288R9](https://wg21.link/P0288R9) [#2267](https://github.com/microsoft/STL/pull/2267) `move_only_function`
   * [P0798R8](https://wg21.link/P0798R8) [#2301](https://github.com/microsoft/STL/pull/2301) Monadic Operations For `optional`
+  * [P2077R3](https://wg21.link/P2077R3) [#2350](https://github.com/microsoft/STL/pull/2350) Heterogeneous Erasure Overloads For Associative Containers
 - Merged LWG issue resolutions:
   * [LWG-2762](https://wg21.link/lwg2762) [#2376](https://github.com/microsoft/STL/pull/2376) `unique_ptr` `operator*()` should be `noexcept`
   * [LWG-2774](https://wg21.link/lwg2774) [#2098](https://github.com/microsoft/STL/pull/2098) `std::function` construction vs assignment
