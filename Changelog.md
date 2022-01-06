@@ -54,6 +54,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed several runtime correctness bugs in `std::string`. [#2305](https://github.com/microsoft/STL/pull/2305)
   * Fixed a memory leak affecting a specific scenario in [P0408R7](https://wg21.link/P0408R7) Efficient Access To `basic_stringbuf`'s Buffer. [#2361](https://github.com/microsoft/STL/pull/2361)
   * Each call to `ranges::clamp` now correctly performs at most three projections. [#1898](https://github.com/microsoft/STL/pull/1898)
+  * The STL no longer rejects Clang in CUDA mode, nor the `cl /showIncludes /D__CUDACC__ ...` command used by CUDA's msbuild integration to gather dependencies. [#2075](https://github.com/microsoft/STL/pull/2075)
 - Improved performance:
   * Optimized `rotl()` and `rotr()` in `<bit>` for 32-bit and 64-bit integers by using compiler intrinsics. [#2369](https://github.com/microsoft/STL/pull/2369)
 - Enhanced behavior:
