@@ -73,7 +73,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Changed the `<charconv>` test headers to use include guards, for closer alignment with libc++. [#2372](https://github.com/microsoft/STL/pull/2372)
   * Improved the clarity of vectorized algorithm implementations by replacing the magic numbers `27` and `78`. [#2377](https://github.com/microsoft/STL/pull/2377)
   * Improved consistency by always saying `friend constexpr` instead of the reverse order. [#2419](https://github.com/microsoft/STL/pull/2419)
-- Updated `_MSVC_STL_UPDATE`. [#2374](https://github.com/microsoft/STL/pull/2374)
+- Updated `_MSVC_STL_UPDATE`. [#2374](https://github.com/microsoft/STL/pull/2374) [#2455](https://github.com/microsoft/STL/pull/2455)
 
 # Expected in VS 2022 17.1 Preview 3
 - Merged C++20 Defect Reports:
