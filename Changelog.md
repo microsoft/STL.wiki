@@ -324,5 +324,5 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 <a name="vs-2019-166"></a>
 <a name="vs-2019-165"></a>
 
-# VS 2019
+# Older Versions
 See the [VS 2019 Changelog][].
