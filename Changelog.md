@@ -2,8 +2,8 @@
 - [VC Redist Lockdown](#vc-redist-lockdown)
 - [Expected in VS 2022 17.2 Preview 2](#expected-in-vs-2022-172-preview-2)
 - [Expected in VS 2022 17.1 Preview 3](#expected-in-vs-2022-171-preview-3)
-- [Expected in VS 2022 17.1 Preview 2](#expected-in-vs-2022-171-preview-2)
-- [VS 2022 17.1 Preview 1](#vs-2022-171-preview-1) - current preview version, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.1 Preview 2](#vs-2022-171-preview-2) - current preview version, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.1 Preview 1](#vs-2022-171-preview-1)
 - [VS 2022 17.0](#vs-2022-170) - current production version, see the [VS 2022 Release Notes][]
 - [VS 2019 Changelog][]
 
@@ -105,7 +105,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Updated build compiler to VS 2022 17.1 Preview 1.
 - Updated `_MSVC_STL_UPDATE`. [#2321](https://github.com/microsoft/STL/pull/2321)
 
-# Expected in VS 2022 17.1 Preview 2
+# VS 2022 17.1 Preview 2
 - Merged C++20 Defect Reports:
   * [P2281R1](https://wg21.link/P2281R1) [#2197](https://github.com/microsoft/STL/pull/2197) Clarifying Range Adaptor Objects
   * [P2432R1](https://wg21.link/P2432R1) [#2245](https://github.com/microsoft/STL/pull/2245) Fix `istream_view`
