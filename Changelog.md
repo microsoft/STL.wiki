@@ -15,7 +15,6 @@ C++20 features generally require the [`/std:c++latest` compiler option][].
 [`/std:c++latest` compiler option]: https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=msvc-170
 
 ## VC Redist Lockdown
-
 To reduce the frequency of required reboots when updating VS (and VS Previews), we "lock down" the Visual C++ Redistributable containing the STL's `msvcp140.dll`. (Most of the STL is header-only, so most changes are unaffected.) Approximately twice a year, specific VS Previews will be "unlocked", so the VC Redist will contain updated DLLs. These are the unlocked releases:
 
 * VS 2022 17.1 and earlier (everything was unlocked before this process started)
@@ -52,7 +51,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Improved performance:
   * Optimized `rotl()` and `rotr()` in `<bit>` for 32-bit and 64-bit integers by using compiler intrinsics. [#2369](https://github.com/microsoft/STL/pull/2369)
 - Improved throughput:
-  * Use `if constexpr` instead of tag dispatch to implement optimizations in `find`. [#2380](https://github.com/microsoft/STL/pull/2380)
+  * Used `if constexpr` instead of tag dispatch to implement optimizations in `find`. [#2380](https://github.com/microsoft/STL/pull/2380)
 - Enhanced behavior:
   * Fixed new warnings emitted by Clang 13: `-Wdeprecated-copy` (in product and test code) and `-Wunused-but-set-variable` (in test code only). [#2266](https://github.com/microsoft/STL/pull/2266)
   * Added ASan (Address Sanitizer) annotations to `<vector>`, allowing additional errors to be detected. [#2071](https://github.com/microsoft/STL/pull/2071) [#2420](https://github.com/microsoft/STL/pull/2420)
@@ -209,6 +208,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Updated build compiler to VS 2022 17.0 Preview 3.
   * Replaced vcpkg with [boostorg/math](https://github.com/boostorg/math) 1.77 in standalone mode. [#2151](https://github.com/microsoft/STL/pull/2151)
 - Updated `_MSVC_STL_UPDATE`. [#2183](https://github.com/microsoft/STL/pull/2183)
+
 # VS 2022 17.0
 - Merged C++20 Defect Reports:
   * [P2325R3](https://wg21.link/P2325R3) [#2012](https://github.com/microsoft/STL/pull/2012) Views Should Not Be Required To Be Default Constructible
