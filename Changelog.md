@@ -54,7 +54,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Used `if constexpr` instead of tag dispatch to implement optimizations in `find`. [#2380](https://github.com/microsoft/STL/pull/2380)
 - Enhanced behavior:
   * Fixed new warnings emitted by Clang 13: `-Wdeprecated-copy` (in product and test code) and `-Wunused-but-set-variable` (in test code only). [#2266](https://github.com/microsoft/STL/pull/2266)
-  * Added ASan (Address Sanitizer) annotations to `<vector>`, allowing additional errors to be detected. [#2071](https://github.com/microsoft/STL/pull/2071) [#2420](https://github.com/microsoft/STL/pull/2420)
+  * Added ASan (Address Sanitizer) annotations to `<vector>`, allowing additional errors to be detected. [#2071](https://github.com/microsoft/STL/pull/2071) [#2420](https://github.com/microsoft/STL/pull/2420) [#2464](https://github.com/microsoft/STL/pull/2464)
 - Improved documentation:
   * Clarified the messages emitted by `<format>` and `<ranges>` citing [#1814](https://github.com/microsoft/STL/issues/1814), our plan for a partial C++20 ABI freeze. [#2382](https://github.com/microsoft/STL/pull/2382)
 - Improved test coverage:
