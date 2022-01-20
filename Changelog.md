@@ -36,6 +36,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [LWG-3480](https://wg21.link/lwg3480) [#2340](https://github.com/microsoft/STL/pull/2340) `directory_iterator` and `recursive_directory_iterator` are not C++20 ranges
   * [LWG-3519](https://wg21.link/lwg3519) [#2208](https://github.com/microsoft/STL/pull/2208) Incomplete synopses for `<random>` classes
   * [LWG-3557](https://wg21.link/lwg3557) [#2406](https://github.com/microsoft/STL/pull/2406) The `static_cast` expression in `convertible_to` has the wrong operand
+  * [LWG-3563](https://wg21.link/lwg3563) [#2426](https://github.com/microsoft/STL/pull/2426) `keys_view` example is broken
   * [LWG-3574](https://wg21.link/lwg3574) [#2410](https://github.com/microsoft/STL/pull/2410) `common_iterator` should be completely `constexpr`-able
   * [LWG-3580](https://wg21.link/lwg3580) [#2417](https://github.com/microsoft/STL/pull/2417) `iota_view`'s `iterator`'s binary `operator+` should be improved
   * [LWG-3590](https://wg21.link/lwg3590) [#2404](https://github.com/microsoft/STL/pull/2404) `split_view::base() const &` is overconstrained
