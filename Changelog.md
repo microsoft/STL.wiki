@@ -1,8 +1,8 @@
 # Table of Contents
 - [VC Redist Lockdown](#vc-redist-lockdown)
 - [Expected in VS 2022 17.2 Preview 2](#expected-in-vs-2022-172-preview-2)
-- [Expected in VS 2022 17.1 Preview 3](#expected-in-vs-2022-171-preview-3)
-- [VS 2022 17.1 Preview 2](#vs-2022-171-preview-2) - current preview version, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.1 Preview 3](#vs-2022-171-preview-3) - current preview version, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.1 Preview 2](#vs-2022-171-preview-2)
 - [VS 2022 17.1 Preview 1](#vs-2022-171-preview-1)
 - [VS 2022 17.0](#vs-2022-170) - current production version, see the [VS 2022 Release Notes][]
 - [VS 2019 Changelog][]
@@ -79,7 +79,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Updated Python to 3.10.1.
 - Updated `_MSVC_STL_UPDATE`. [#2374](https://github.com/microsoft/STL/pull/2374) [#2455](https://github.com/microsoft/STL/pull/2455)
 
-# Expected in VS 2022 17.1 Preview 3
+# VS 2022 17.1 Preview 3
 - Merged C++20 Defect Reports:
   * [P2372R3](https://wg21.link/P2372R3) [#2273](https://github.com/microsoft/STL/pull/2273) Fixing Locale Handling In `chrono` Formatters
   * [P2415R2](https://wg21.link/P2415R2) [#2275](https://github.com/microsoft/STL/pull/2275) What Is A `view`?
