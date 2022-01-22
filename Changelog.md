@@ -39,6 +39,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [LWG-3563](https://wg21.link/lwg3563) [#2426](https://github.com/microsoft/STL/pull/2426) `keys_view` example is broken
   * [LWG-3574](https://wg21.link/lwg3574) [#2410](https://github.com/microsoft/STL/pull/2410) `common_iterator` should be completely `constexpr`-able
   * [LWG-3580](https://wg21.link/lwg3580) [#2417](https://github.com/microsoft/STL/pull/2417) `iota_view`'s `iterator`'s binary `operator+` should be improved
+  * [LWG-3589](https://wg21.link/lwg3589) [#2425](https://github.com/microsoft/STL/pull/2425) The `const` lvalue reference overload of `get` for `subrange` does not constrain `I` to be `copyable` when `N == 0`
   * [LWG-3590](https://wg21.link/lwg3590) [#2404](https://github.com/microsoft/STL/pull/2404) `split_view::base() const &` is overconstrained
   * [LWG-3591](https://wg21.link/lwg3591) [#2411](https://github.com/microsoft/STL/pull/2411) `lazy_split_view<input_view>::`*`inner-iterator`*`::base() &&` invalidates outer iterators
   * [LWG-3592](https://wg21.link/lwg3592) [#2411](https://github.com/microsoft/STL/pull/2411) `lazy_split_view` needs to check the simpleness of `Pattern`
