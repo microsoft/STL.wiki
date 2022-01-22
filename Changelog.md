@@ -32,6 +32,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [LWG-2762](https://wg21.link/lwg2762) [#2376](https://github.com/microsoft/STL/pull/2376) `unique_ptr` `operator*()` should be `noexcept`
   * [LWG-2774](https://wg21.link/lwg2774) [#2098](https://github.com/microsoft/STL/pull/2098) `std::function` construction vs assignment
   * [LWG-3146](https://wg21.link/lwg3146) [#2409](https://github.com/microsoft/STL/pull/2409) Excessive unwrapping in `std::ref`/`cref`
+  * [LWG-3392](https://wg21.link/lwg3392) [#2421](https://github.com/microsoft/STL/pull/2421) `ranges::distance()` cannot be used on a move-only iterator with a sized sentinel
   * [LWG-3470](https://wg21.link/lwg3470) [#2414](https://github.com/microsoft/STL/pull/2414) *`convertible-to-non-slicing`* seems to reject valid case
   * [LWG-3480](https://wg21.link/lwg3480) [#2340](https://github.com/microsoft/STL/pull/2340) `directory_iterator` and `recursive_directory_iterator` are not C++20 ranges
   * [LWG-3519](https://wg21.link/lwg3519) [#2208](https://github.com/microsoft/STL/pull/2208) Incomplete synopses for `<random>` classes
