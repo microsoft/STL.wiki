@@ -44,27 +44,6 @@ To uninstall, delete:
        az storage account create --name stlvmssdiaglogssa --resource-group StlVmssDiagLogsRG --location westus2 --sku Standard_LRS --kind StorageV2 --access-tier Cool
        ```
      </details>
-   * ```pwsh
-     az vmss diagnostics get-default-config --is-windows-os > vmss-config.json
-     ```
-   * Print your SAS token, which is a long string:
-     ```pwsh
-     az storage account generate-sas --account-name stlvmssdiaglogssa --expiry (Get-Date -AsUTC).AddYears(1).ToString("yyyy-MM-ddTHH:mmZ") --permissions acdlpruw --resource-types sco --services bfqt --output tsv
-     ```
-   * Create `vmss-protected.json` containing:
-     ```json
-     {
-         "storageAccountName": "stlvmssdiaglogssa",
-         "storageAccountSasToken": "__SAS_TOKEN_WITH_LEADING_QUESTION_MARK__"
-     }
-     ```
-   * As the placeholder indicates, replace it with a question mark `?` followed by your SAS token. It should look like this:
-     ```json
-     {
-         "storageAccountName": "stlvmssdiaglogssa",
-         "storageAccountSasToken": "?long-secret-string"
-     }
-     ```
 
 Toolset Update
 ===
