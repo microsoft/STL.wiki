@@ -52,11 +52,11 @@ Toolset Update
     * Check [Azure VM spot pricing](https://azure.microsoft.com/en-us/pricing/details/virtual-machines/windows/) and the [internal price list](https://microsoft.sharepoint.com/teams/azureinternal/Pricing/SitePages/Home.aspx).
     * To find new SKUs:
       ```pwsh
-      az vm image list-skus --location westus2 --publisher MicrosoftWindowsDesktop --offer windows-11
+      (Get-AzVMImageSku -Location westus2 -PublisherName MicrosoftWindowsServer -Offer WindowsServer).Skus
       ```
-    * To compare [Windows 11 update history](https://aka.ms/Windows11UpdateHistory) with the latest available version:
+    * To compare [Windows Server 2022 update history](https://support.microsoft.com/en-us/help/5005454) with the latest available version:
       ```pwsh
-      Get-AzVMImage -Location westus2 -PublisherName MicrosoftWindowsDesktop -Offer windows-11 -Skus win11-21h2-ent
+      (Get-AzVMImage -Location westus2 -PublisherName MicrosoftWindowsServer -Offer WindowsServer -Skus 2022-datacenter-g2).Version
       ```
 3. Run `$/azure-devops/create-vmss.ps1`. This should take approximately 25 minutes.
 4. On https://dev.azure.com/vclibs/STL/_settings/agentqueues, add a new Azure virtual machine scale set pool pointing to the scale set generated in the previous step.
