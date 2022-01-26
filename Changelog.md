@@ -71,7 +71,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Improved test coverage:
   * Added test cases for the `_BitScanForward` optimization used by `countr_zero()` on older CPUs. [#2337](https://github.com/microsoft/STL/pull/2337)
 - Code cleanups:
-  * Removed compiler bug workarounds. [#2338](https://github.com/microsoft/STL/pull/2338) [#2351](https://github.com/microsoft/STL/pull/2351) [#2357](https://github.com/microsoft/STL/pull/2357) [#2474](https://github.com/microsoft/STL/pull/2474)
+  * Removed compiler bug workarounds. [#2338](https://github.com/microsoft/STL/pull/2338) [#2351](https://github.com/microsoft/STL/pull/2351) [#2357](https://github.com/microsoft/STL/pull/2357) [#2474](https://github.com/microsoft/STL/pull/2474) [#2496](https://github.com/microsoft/STL/pull/2496)
   * Updated test code to directly pass a format string to `printf()`, allowing the compiler to check it. [#2346](https://github.com/microsoft/STL/pull/2346)
   * Cleaned up clang-formatting. [#2356](https://github.com/microsoft/STL/pull/2356)
   * Changed the `<charconv>` test headers to use include guards, for closer alignment with libc++. [#2372](https://github.com/microsoft/STL/pull/2372)
@@ -79,10 +79,10 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Improved consistency by always saying `friend constexpr` instead of the reverse order. [#2419](https://github.com/microsoft/STL/pull/2419)
   * Simplified `<ratio>`'s implementation by using `constexpr` functions instead of template metaprogramming. [#2450](https://github.com/microsoft/STL/pull/2450)
 - Infrastructure improvements:
-  * Updated dependencies. [#2474](https://github.com/microsoft/STL/pull/2474)
-    + Updated build compiler to VS 2022 17.1 Preview 2 (now required).
+  * Updated dependencies. [#2474](https://github.com/microsoft/STL/pull/2474) [#2496](https://github.com/microsoft/STL/pull/2496)
+    + Updated build compiler to VS 2022 17.1 Preview 4 (now required).
     + Updated Clang to 13.0.0 (now required).
-    + Updated Python to 3.10.1.
+    + Updated Python to 3.10.2.
 - Updated `_MSVC_STL_UPDATE`. [#2374](https://github.com/microsoft/STL/pull/2374) [#2455](https://github.com/microsoft/STL/pull/2455)
 
 # VS 2022 17.1 Preview 3
