@@ -24,6 +24,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 # Expected in VS 2022 17.2 Preview 2
 - Merged C++20 Defect Reports:
   * [P2216R3](https://wg21.link/P2216R3) [#2221](https://github.com/microsoft/STL/pull/2221) `std::format` Improvements
+  * [P2418R2](https://wg21.link/P2418R2) [#2323](https://github.com/microsoft/STL/pull/2323) Add Support For `std::generator`-like Types To `std::format`
 - Merged C++23 features:
   * [P0288R9](https://wg21.link/P0288R9) [#2267](https://github.com/microsoft/STL/pull/2267) [#2429](https://github.com/microsoft/STL/pull/2429) `move_only_function`
   * [P0798R8](https://wg21.link/P0798R8) [#2301](https://github.com/microsoft/STL/pull/2301) Monadic Operations For `optional`
