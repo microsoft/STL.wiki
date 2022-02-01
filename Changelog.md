@@ -71,6 +71,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Clarified the messages emitted by `<format>` and `<ranges>` citing [#1814](https://github.com/microsoft/STL/issues/1814), our plan for a partial C++20 ABI freeze. [#2382](https://github.com/microsoft/STL/pull/2382)
 - Improved test coverage:
   * Added test cases for the `_BitScanForward` optimization used by `countr_zero()` on older CPUs. [#2337](https://github.com/microsoft/STL/pull/2337)
+  * Added tests for `gcd()` and `lcm()`. [#2507](https://github.com/microsoft/STL/pull/2507)
 - Code cleanups:
   * Removed compiler bug workarounds. [#2338](https://github.com/microsoft/STL/pull/2338) [#2351](https://github.com/microsoft/STL/pull/2351) [#2357](https://github.com/microsoft/STL/pull/2357) [#2474](https://github.com/microsoft/STL/pull/2474) [#2496](https://github.com/microsoft/STL/pull/2496)
   * Updated test code to directly pass a format string to `printf()`, allowing the compiler to check it. [#2346](https://github.com/microsoft/STL/pull/2346)
