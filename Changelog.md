@@ -60,6 +60,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Optimized `rotl()` and `rotr()` in `<bit>` for 32-bit and 64-bit integers by using compiler intrinsics. [#2369](https://github.com/microsoft/STL/pull/2369)
   * `reverse_copy()`'s vectorized implementation is now activated (for eligible types) in all Standard modes. Previously, only the C++14/17 modes activated this optimization; C++20/23 modes unintentionally used the plain implementation (correct but slower). [#2416](https://github.com/microsoft/STL/pull/2416)
   * Improved codegen for `gcd()` and `lcm()`. [#2343](https://github.com/microsoft/STL/pull/2343)
+  * Improved `<format>` performance when the execution character set is self-synchronizing. For example, code page 1252 "ANSI Latin 1; Western European (Windows)" activates this optimization. The `/utf-8` compiler option also activates this optimization. [#2493](https://github.com/microsoft/STL/pull/2493)
 - Improved throughput:
   * Used `if constexpr` instead of tag dispatch to implement optimizations in `find`. [#2380](https://github.com/microsoft/STL/pull/2380)
 - Enhanced behavior:
