@@ -25,7 +25,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Merged C++20 Defect Reports:
   * [P2216R3](https://wg21.link/P2216R3) [#2221](https://github.com/microsoft/STL/pull/2221) `std::format` Improvements
   * [P2418R2](https://wg21.link/P2418R2) [#2323](https://github.com/microsoft/STL/pull/2323) Add Support For `std::generator`-like Types To `std::format`
-  * With a final bit of work to implement an `integer-class` type (per [WG21-P1522](https://wg21.link/p1522r1)) for `iota_view`, declare `<ranges>` and `<format>` stable and make them fully available under `/std:c++20`. [#2518](https://github.com/microsoft/STL/pull/2518)
+  * With a final bit of work to implement an `integer-class` type (per [P1522R1](https://wg21.link/p1522r1)) for `iota_view`, declare `<ranges>` and `<format>` stable and make them fully available under `/std:c++20`. [#2518](https://github.com/microsoft/STL/pull/2518)
 - Merged C++23 features:
   * [P0288R9](https://wg21.link/P0288R9) [#2267](https://github.com/microsoft/STL/pull/2267) [#2429](https://github.com/microsoft/STL/pull/2429) `move_only_function`
   * [P0798R8](https://wg21.link/P0798R8) [#2301](https://github.com/microsoft/STL/pull/2301) Monadic Operations For `optional`
