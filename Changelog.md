@@ -57,7 +57,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * The STL no longer rejects Clang in CUDA mode, nor the `cl /showIncludes /D__CUDACC__ ...` command used by CUDA's msbuild integration to gather dependencies. [#2075](https://github.com/microsoft/STL/pull/2075)
   * Fixed `allocator::is_always_equal` to be deprecated, not removed, in C++20 mode. (It was deprecated by [LWG-3170](https://wg21.link/lwg3170).) [#2423](https://github.com/microsoft/STL/pull/2423)
   * Fixed `begin()`/`end()` crashing for empty `valarray`s, which also affected range-based for-loops. [#2435](https://github.com/microsoft/STL/pull/2435)
-  * Fixed regression in `ranges::distance` from [LWG-3392](https://wg21.link/lwg3392) which broke `ranges::distance(some_array, s)` by speculatively implementing [LWG-3664](https://wg21.link/lwg3664). [#2522](https://github.com/microsoft/STL/pull/2522)
+  * Fixed regression in `ranges::distance` (from [LWG-3392](https://wg21.link/lwg3392) which broke `ranges::distance(some_array, s)`) by speculatively implementing [LWG-3664](https://wg21.link/lwg3664). [#2522](https://github.com/microsoft/STL/pull/2522)
 - Improved performance:
   * Optimized `rotl()` and `rotr()` in `<bit>` for 32-bit and 64-bit integers by using compiler intrinsics. [#2369](https://github.com/microsoft/STL/pull/2369)
   * `reverse_copy()`'s vectorized implementation is now activated (for eligible types) in all Standard modes. Previously, only the C++14/17 modes activated this optimization; C++20/23 modes unintentionally used the plain implementation (correct but slower). [#2416](https://github.com/microsoft/STL/pull/2416)
