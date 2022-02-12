@@ -23,7 +23,10 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 * VS 2022 17.4 Preview 2 (expected; not yet certain)
 
 # Expected in VS 2022 17.2 Preview 3
-- No changes yet.
+- Infrastructure improvements:
+  * Updated dependencies. [#2514](https://github.com/microsoft/STL/pull/2514)
+    + Updated build compiler to VS 2022 17.1 Preview 5.
+    + Updated CMake to 3.22 (now required).
 
 # Expected in VS 2022 17.2 Preview 2
 - Merged C++20 Defect Reports:
