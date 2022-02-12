@@ -8,12 +8,12 @@
 - [VS 2022 17.0](#vs-2022-170) - current production version, see the [VS 2022 Release Notes][]
 - [VS 2019 Changelog][]
 
-C++20 features generally require the [`/std:c++latest` compiler option][].
+C++20 and C++23 features generally require the [`/std:c++20` and `/std:c++latest`][std_options] compiler options, respectively.
 
 [VS 2022 Preview Release Notes]: https://docs.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview
 [VS 2022 Release Notes]: https://docs.microsoft.com/en-us/visualstudio/releases/2022/release-notes
 [VS 2019 Changelog]: https://github.com/microsoft/STL/wiki/VS-2019-Changelog
-[`/std:c++latest` compiler option]: https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=msvc-170
+[std_options]: https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=msvc-170
 
 ## VC Redist Lockdown
 To reduce the frequency of required reboots when updating VS (and VS Previews), we "lock down" the Visual C++ Redistributable containing the STL's `msvcp140.dll`. (Most of the STL is header-only, so most changes are unaffected.) Approximately twice a year, specific VS Previews will be "unlocked", so the VC Redist will contain updated DLLs. These are the unlocked releases:
