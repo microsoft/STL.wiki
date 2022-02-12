@@ -30,6 +30,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [LWG-3610](https://wg21.link/lwg3610) [#2542](https://github.com/microsoft/STL/pull/2542) `iota_view::size` sometimes rejects integer-class types
   * [LWG-3621](https://wg21.link/lwg3621) [#2543](https://github.com/microsoft/STL/pull/2543) Remove feature-test macro `__cpp_lib_monadic_optional`
   * [LWG-3654](https://wg21.link/lwg3654) [#2528](https://github.com/microsoft/STL/pull/2528) `basic_format_context::arg(size_t)` should be `noexcept`
+  * [LWG-3660](https://wg21.link/lwg3660) [#2549](https://github.com/microsoft/STL/pull/2549) `iterator_traits<common_iterator>::pointer` should conform to `[iterator.traits]`
   * [LWG-3661](https://wg21.link/lwg3661) [#2544](https://github.com/microsoft/STL/pull/2544) `constinit atomic<shared_ptr<T>> a(nullptr);` should work
 - Fixed bugs:
   * Fixed `basic_string::resize_and_overwrite()` to no longer emit "warning C4018: signed/unsigned mismatch" when given certain user-defined function objects. [#2525](https://github.com/microsoft/STL/pull/2525)
