@@ -23,6 +23,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 * VS 2022 17.4 Preview 2 (expected; not yet certain)
 
 # Expected in VS 2022 17.2 Preview 3
+- Merged C++23 features:
+  * [P0627R6](https://wg21.link/P0627R6) [#2526](https://github.com/microsoft/STL/pull/2526) `unreachable()`
 - Fixed bugs:
   * Fixed `basic_string::resize_and_overwrite()` to no longer emit "warning C4018: signed/unsigned mismatch" when given certain user-defined function objects. [#2525](https://github.com/microsoft/STL/pull/2525)
 - Improved test coverage:
