@@ -25,6 +25,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 # Expected in VS 2022 17.2 Preview 3
 - Merged C++23 features:
   * [P0627R6](https://wg21.link/P0627R6) [#2526](https://github.com/microsoft/STL/pull/2526) `unreachable()`
+- Merged LWG issue resolutions:
+  * [LWG-3654](https://wg21.link/lwg3654) [#2528](https://github.com/microsoft/STL/pull/2528) `basic_format_context::arg(size_t)` should be `noexcept`
 - Fixed bugs:
   * Fixed `basic_string::resize_and_overwrite()` to no longer emit "warning C4018: signed/unsigned mismatch" when given certain user-defined function objects. [#2525](https://github.com/microsoft/STL/pull/2525)
 - Improved test coverage:
