@@ -33,6 +33,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [LWG-3661](https://wg21.link/lwg3661) [#2544](https://github.com/microsoft/STL/pull/2544) `constinit atomic<shared_ptr<T>> a(nullptr);` should work
 - Fixed bugs:
   * Fixed `basic_string::resize_and_overwrite()` to no longer emit "warning C4018: signed/unsigned mismatch" when given certain user-defined function objects. [#2525](https://github.com/microsoft/STL/pull/2525)
+- Improved documentation:
+  * Added a comment explaining how [LWG-3632](https://wg21.link/lwg3632) "`unique_ptr` '*Mandates:* This constructor is not selected by class template argument deduction'" was already implemented. [#2548](https://github.com/microsoft/STL/pull/2548)
 - Improved test coverage:
   * Added test coverage for deduplicated (topologically sorted) header units. [#2516](https://github.com/microsoft/STL/pull/2516)
 - Infrastructure improvements:
