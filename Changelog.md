@@ -26,6 +26,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [P0627R6](https://wg21.link/P0627R6) [#2526](https://github.com/microsoft/STL/pull/2526) `unreachable()`
   * [P2393R1](https://wg21.link/P2393R1) [#2541](https://github.com/microsoft/STL/pull/2541) Cleaning Up Integer-Class Types
 - Merged LWG issue resolutions:
+  * [LWG-3471](https://wg21.link/lwg3471) [#2567](https://github.com/microsoft/STL/pull/2567) `polymorphic_allocator::allocate` does not satisfy *Cpp17Allocator* requirements
   * [LWG-3598](https://wg21.link/lwg3598) [#2560](https://github.com/microsoft/STL/pull/2560) `system_category().default_error_condition(0)` is underspecified
   * [LWG-3610](https://wg21.link/lwg3610) [#2542](https://github.com/microsoft/STL/pull/2542) `iota_view::size` sometimes rejects integer-class types
   * [LWG-3618](https://wg21.link/lwg3618) [#2566](https://github.com/microsoft/STL/pull/2566) Unnecessary `iter_move` for `transform_view::iterator`
