@@ -35,6 +35,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [LWG-3657](https://wg21.link/lwg3657) [#2564](https://github.com/microsoft/STL/pull/2564) `std::hash<std::filesystem::path>` is not enabled
   * [LWG-3660](https://wg21.link/lwg3660) [#2549](https://github.com/microsoft/STL/pull/2549) `iterator_traits<common_iterator>::pointer` should conform to `[iterator.traits]`
   * [LWG-3661](https://wg21.link/lwg3661) [#2544](https://github.com/microsoft/STL/pull/2544) `constinit atomic<shared_ptr<T>> a(nullptr);` should work
+- Merged *proposed* resolutions for LWG issues (not yet accepted for the C++ Working Draft, but we've chosen to implement this speculatively):
+  * [LWG-3636](https://wg21.link/lwg3636) [#2573](https://github.com/microsoft/STL/pull/2573) `formatter<T>::format` should be `const`-qualified
 - Fixed bugs:
   * Fixed `basic_string::resize_and_overwrite()` to no longer emit "warning C4018: signed/unsigned mismatch" when given certain user-defined function objects. [#2525](https://github.com/microsoft/STL/pull/2525)
   * Increased `__cpp_lib_concepts` to its final value for C++20, `202002L`. [#2559](https://github.com/microsoft/STL/pull/2559)
