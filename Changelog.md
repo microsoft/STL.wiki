@@ -40,6 +40,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Increased `__cpp_lib_concepts` to its final value for C++20, `202002L`. [#2559](https://github.com/microsoft/STL/pull/2559)
     + It should have been updated in VS 2019 16.6 when [P1964R2](https://wg21.link/P1964R2) "Replacing `boolean` With _`boolean-testable`_" was implemented by [#565](https://github.com/microsoft/STL/pull/565). The presence of that release (or any later release) can be detected by inspecting our implementation-specific macro [`_MSVC_STL_UPDATE`](https://github.com/microsoft/STL/wiki/Macro-_MSVC_STL_UPDATE). Coincidentally, the value of `_MSVC_STL_UPDATE` for VS 2019 16.6 was also `202002L`.
   * Fixed numerous tiny bugs discovered by the `libcxx` test suite. [#2499](https://github.com/microsoft/STL/pull/2499)
+  * Fixed a bug in `<format>` that sporadically caused incorrect output when formatting floating-point values in `hex` or `scientific` notation with extremely large precisions. [#2569](https://github.com/microsoft/STL/pull/2569)
 - Improved documentation:
   * Added a comment explaining how [LWG-3632](https://wg21.link/lwg3632) "`unique_ptr` '*Mandates:* This constructor is not selected by class template argument deduction'" was already implemented. [#2548](https://github.com/microsoft/STL/pull/2548)
 - Improved test coverage:
