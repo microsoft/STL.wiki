@@ -40,7 +40,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Improved documentation:
   * Added a comment explaining how [LWG-3632](https://wg21.link/lwg3632) "`unique_ptr` '*Mandates:* This constructor is not selected by class template argument deduction'" was already implemented. [#2548](https://github.com/microsoft/STL/pull/2548)
 - Improved test coverage:
-  * Added test coverage for deduplicated (topologically sorted) header units. [#2516](https://github.com/microsoft/STL/pull/2516)
+  * Added test coverage for deduplicated (topologically sorted) header units. [#2516](https://github.com/microsoft/STL/pull/2516) [#2563](https://github.com/microsoft/STL/pull/2563)
   * Updated the `libcxx` test suite. [#2499](https://github.com/microsoft/STL/pull/2499)
 - Infrastructure improvements:
   * Updated dependencies. [#2514](https://github.com/microsoft/STL/pull/2514)
