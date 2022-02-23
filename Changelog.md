@@ -53,6 +53,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Updated dependencies. [#2514](https://github.com/microsoft/STL/pull/2514)
     + Updated build compiler to VS 2022 17.1 Preview 5.
     + Updated CMake to 3.22 (now required).
+  * Added scripts to set `INCLUDE`, `LIB`, and `PATH` after building the repo. [#2578](https://github.com/microsoft/STL/pull/2578)
 
 # Expected in VS 2022 17.2 Preview 2
 - Merged C++20 Defect Reports:
