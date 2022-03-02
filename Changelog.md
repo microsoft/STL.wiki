@@ -50,6 +50,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed a bug in `<charconv>` `from_chars()` `float` tiebreaking that produced incorrect results. This affected decimal strings that were at the exact midpoint of consecutive `float` values, within a narrow range (the smallest and largest affected values were `"32768.009765625"` and `"131071.98828125"`), where the tiebreaker rule wanted to round to "even" and "even" happened to be "down", but the implementation incorrectly rounded "up". (`double` was unaffected.) [#2366](https://github.com/microsoft/STL/pull/2366)
 - Improved throughput:
   * Used `if constexpr` instead of tag dispatch in `experimental::filesystem::directory_iterator`. [#2478](https://github.com/microsoft/STL/pull/2478)
+  * Used `if constexpr` instead of tag dispatch in `basic_string(first, last)`. [#2480](https://github.com/microsoft/STL/pull/2480)
 - Improved documentation:
   * Added a comment explaining how [LWG-3632](https://wg21.link/lwg3632) "`unique_ptr` '*Mandates:* This constructor is not selected by class template argument deduction'" was already implemented. [#2548](https://github.com/microsoft/STL/pull/2548)
 - Improved test coverage:
