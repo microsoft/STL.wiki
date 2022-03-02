@@ -36,6 +36,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [LWG-3612](https://wg21.link/lwg3612) [#2586](https://github.com/microsoft/STL/pull/2586) Inconsistent pointer alignment in `std::format`
   * [LWG-3618](https://wg21.link/lwg3618) [#2566](https://github.com/microsoft/STL/pull/2566) Unnecessary `iter_move` for `transform_view::iterator`
   * [LWG-3621](https://wg21.link/lwg3621) [#2543](https://github.com/microsoft/STL/pull/2543) Remove feature-test macro `__cpp_lib_monadic_optional`
+  * [LWG-3648](https://wg21.link/lwg3648) [#2587](https://github.com/microsoft/STL/pull/2587) `format` should not print `bool` with `'c'`
   * [LWG-3654](https://wg21.link/lwg3654) [#2528](https://github.com/microsoft/STL/pull/2528) `basic_format_context::arg(size_t)` should be `noexcept`
   * [LWG-3657](https://wg21.link/lwg3657) [#2564](https://github.com/microsoft/STL/pull/2564) `std::hash<std::filesystem::path>` is not enabled
   * [LWG-3660](https://wg21.link/lwg3660) [#2549](https://github.com/microsoft/STL/pull/2549) `iterator_traits<common_iterator>::pointer` should conform to `[iterator.traits]`
