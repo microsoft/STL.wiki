@@ -33,6 +33,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [LWG-3471](https://wg21.link/lwg3471) [#2567](https://github.com/microsoft/STL/pull/2567) `polymorphic_allocator::allocate` does not satisfy *Cpp17Allocator* requirements
   * [LWG-3598](https://wg21.link/lwg3598) [#2560](https://github.com/microsoft/STL/pull/2560) `system_category().default_error_condition(0)` is underspecified
   * [LWG-3610](https://wg21.link/lwg3610) [#2542](https://github.com/microsoft/STL/pull/2542) `iota_view::size` sometimes rejects integer-class types
+  * [LWG-3612](https://wg21.link/lwg3612) [#2586](https://github.com/microsoft/STL/pull/2586) Inconsistent pointer alignment in `std::format`
   * [LWG-3618](https://wg21.link/lwg3618) [#2566](https://github.com/microsoft/STL/pull/2566) Unnecessary `iter_move` for `transform_view::iterator`
   * [LWG-3621](https://wg21.link/lwg3621) [#2543](https://github.com/microsoft/STL/pull/2543) Remove feature-test macro `__cpp_lib_monadic_optional`
   * [LWG-3654](https://wg21.link/lwg3654) [#2528](https://github.com/microsoft/STL/pull/2528) `basic_format_context::arg(size_t)` should be `noexcept`
