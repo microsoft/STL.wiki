@@ -67,6 +67,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Updated build compiler to VS 2022 17.1 Preview 5.
     + Updated CMake to 3.22 (now required).
   * Added scripts to set `INCLUDE`, `LIB`, and `PATH` after building the repo. [#2578](https://github.com/microsoft/STL/pull/2578)
+  * Azure Pipelines now uploads test logs as artifacts, making it easier to investigate test failures when lengthy command lines, compiler output, or runtime output are truncated in the web UI. [#2575](https://github.com/microsoft/STL/pull/2575)
 - Updated `_MSVC_STL_UPDATE`. [#2602](https://github.com/microsoft/STL/pull/2602)
 
 # Expected in VS 2022 17.2 Preview 2
