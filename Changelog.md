@@ -58,6 +58,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Improved test coverage:
   * Added test coverage for deduplicated (topologically sorted) header units. [#2516](https://github.com/microsoft/STL/pull/2516) [#2563](https://github.com/microsoft/STL/pull/2563)
   * Updated the `libcxx` test suite. [#2499](https://github.com/microsoft/STL/pull/2499)
+- Code cleanups:
+  * Simplified an internal function for opening files. [#2095](https://github.com/microsoft/STL/pull/2095)
 - Infrastructure improvements:
   * Updated dependencies. [#2514](https://github.com/microsoft/STL/pull/2514)
     + Updated build compiler to VS 2022 17.1 Preview 5.
