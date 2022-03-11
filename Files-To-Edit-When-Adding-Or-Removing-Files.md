@@ -28,8 +28,7 @@ Adds, renames, and deletes are handled identically, except that the IDE's list o
 
   When adding *public headers*, this test makes sure each header can be included by itself and that we don't have any accidental internal dependencies.
 
-* **tests/std/tests/P1502R1_standard_library_header_units/custom_format.py**
-* **tests/std/tests/P1502R1_standard_library_header_units/custombuild.pl**
+* **tests/std/tests/P1502R1_standard_library_header_units/importable_cxx_library_headers.jsonc**
 * **tests/std/tests/P1502R1_standard_library_header_units/test.cpp**
 
   When adding **Standard** *public headers*, add test coverage for Standard Library Header Units. `test.cpp` should `import` the new header, and then add a small example of usage below, in sorted order.
