@@ -23,7 +23,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 * VS 2022 17.4 Preview 2 (expected; not yet certain)
 
 # Expected in VS 2022 17.3 Preview 1
-- No changes yet.
+- Merged C++23 features:
+  * [P2443R1](https://wg21.link/P2443R1) [#2565](https://github.com/microsoft/STL/pull/2565) `views::chunk_by`
 
 # Expected in VS 2022 17.2 Preview 3
 - Merged C++23 features:
