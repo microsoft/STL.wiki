@@ -24,6 +24,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 
 # Expected in VS 2022 17.3 Preview 1
 - Merged C++23 features:
+  * [P2273R3](https://wg21.link/P2273R3) [#2582](https://github.com/microsoft/STL/pull/2582) `constexpr` `unique_ptr`
   * [P2443R1](https://wg21.link/P2443R1) [#2565](https://github.com/microsoft/STL/pull/2565) `views::chunk_by`
 - Merged LWG issue resolutions:
   * [LWG-3570](https://wg21.link/lwg3570) [#2418](https://github.com/microsoft/STL/pull/2418) `basic_osyncstream::emit` should be an unformatted output function
