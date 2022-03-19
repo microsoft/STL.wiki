@@ -31,6 +31,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [LWG-3571](https://wg21.link/lwg3571) [#2418](https://github.com/microsoft/STL/pull/2418) `flush_emit` should set `badbit` if the `emit` call fails
 - Fixed bugs:
   * Fixed `vector<bool>` to properly invalidate iterators during reallocation, which fixes compiler errors with `constexpr` usage of `vector<bool>`. [#2441](https://github.com/microsoft/STL/pull/2441)
+  * `empty_view` rvalues are now considered `borrowed_range`s as required by the Standard. [#2576](https://github.com/microsoft/STL/pull/2576)
 - Improved performance:
   * Optimized `rotl()` and `rotr()` in `<bit>` for 8-bit and 16-bit integers by using compiler intrinsics. [#2611](https://github.com/microsoft/STL/pull/2611)
   * Optimized the vectorized implementation of `reverse()` for 32-bit trivial types. [#2383](https://github.com/microsoft/STL/pull/2383)
