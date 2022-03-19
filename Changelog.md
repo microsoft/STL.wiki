@@ -38,6 +38,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Used `if constexpr` instead of tag dispatch in `is_permutation()`, `sample()`, `rethrow_if_nested()`, and `default_searcher`. [#2219](https://github.com/microsoft/STL/pull/2219)
   * Used `if constexpr` instead of tag dispatch in `<map>` and `<set>`'s common machinery. [#2287](https://github.com/microsoft/STL/pull/2287)
   * Used `if constexpr` instead of tag dispatch in `polymorphic_allocator`. [#2471](https://github.com/microsoft/STL/pull/2471)
+  * Used `if constexpr` instead of tag dispatch in `basic_string_view` and `basic_string`'s `find_first_of()`. [#2479](https://github.com/microsoft/STL/pull/2479)
 - Code cleanups:
   * Removed compiler bug workarounds. [#2611](https://github.com/microsoft/STL/pull/2611)
 - Infrastructure improvements:
