@@ -45,6 +45,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + `<regex>`. [#2484](https://github.com/microsoft/STL/pull/2484)
 - Code cleanups:
   * Removed compiler bug workarounds. [#2611](https://github.com/microsoft/STL/pull/2611)
+  * Various cleanups (described in detail in the PR, not repeated here). [#2595](https://github.com/microsoft/STL/pull/2595)
 - Infrastructure improvements:
   * Fixed the build system to avoid relinking any DLLs when rerunning CMake and Ninja with no other changes. [#2606](https://github.com/microsoft/STL/pull/2606)
   * Updated dependencies. [#2611](https://github.com/microsoft/STL/pull/2611)
