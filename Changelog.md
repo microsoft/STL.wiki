@@ -32,6 +32,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Fixed bugs:
   * Fixed `vector<bool>` to properly invalidate iterators during reallocation, which fixes compiler errors with `constexpr` usage of `vector<bool>`. [#2441](https://github.com/microsoft/STL/pull/2441)
   * `empty_view` rvalues are now considered `borrowed_range`s as required by the Standard. [#2576](https://github.com/microsoft/STL/pull/2576)
+  * Added compiler bug workarounds to `is_convertible` and `common_reference`, so `contiguous_iterator<const volatile int*>` is now `true`. [#2592](https://github.com/microsoft/STL/pull/2592)
 - Improved performance:
   * Optimized `rotl()` and `rotr()` in `<bit>` for 8-bit and 16-bit integers by using compiler intrinsics. [#2611](https://github.com/microsoft/STL/pull/2611)
   * Optimized the vectorized implementation of `reverse()` for 32-bit trivial types. [#2383](https://github.com/microsoft/STL/pull/2383)
