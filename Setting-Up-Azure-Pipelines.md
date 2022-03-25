@@ -55,6 +55,8 @@
 
 Currently, this credential is created with a 2-year expiration date. We last recreated this service connection on 2022-03-25 and it is due to expire on **2024-03-25**. It may be possible to renew shortly before expiration without these teardown/setup steps - we'll need to try that.
 
+If this expires, the symptom is an error message "Failed to get scaleset from Azure with error: VS30063: You are not authorized to access `https://management.azure.com`."
+
 [service connection documentation]: https://docs.microsoft.com/en-us/azure/devops/pipelines/library/connect-to-azure?view=azure-devops#create-an-azure-resource-manager-service-connection-using-automated-security
 [vclibs / STL / Pipelines]: https://dev.azure.com/vclibs/STL/_build?view=folders
 [vclibs / STL / Settings / Agent pools]: https://dev.azure.com/vclibs/STL/_settings/agentqueues
