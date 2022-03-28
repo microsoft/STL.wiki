@@ -47,6 +47,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + `basic_string_view` and `basic_string`'s `find_first_of()`. [#2479](https://github.com/microsoft/STL/pull/2479)
     + `<regex>`. [#2484](https://github.com/microsoft/STL/pull/2484)
   * Split `<chrono>` into a smaller internal header, improving throughput when other headers need only pre-C++20 `<chrono>` machinery. [#2604](https://github.com/microsoft/STL/pull/2604)
+- Enhanced behavior:
+  * Changed `<deque>` to use scope guards instead of `throw;`, making debugging easier when exceptions are thrown. [#2308](https://github.com/microsoft/STL/pull/2308)
 - Code cleanups:
   * Removed compiler bug workarounds. [#2611](https://github.com/microsoft/STL/pull/2611)
   * Various cleanups (described in detail in the PR, not repeated here). [#2595](https://github.com/microsoft/STL/pull/2595)
