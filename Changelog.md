@@ -38,6 +38,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Added missing constraints to functions that were implied by "*Effects:* Equivalent to" Standardese: `make_any()`, `make_optional()`, `shared_ptr::operator=()`, `shared_ptr::reset()`, and `weak_ptr::operator=()`.
   * Fixed `filesystem::path`'s comparison operators and some other member functions being IF-NDR (ill-formed, no diagnostic required) in C++23 mode. [#2457](https://github.com/microsoft/STL/pull/2457)
     + This fixed a regression that was introduced by [#2000](https://github.com/microsoft/STL/pull/2000) implementing [P1989R2](https://wg21.link/P1989R2) Range Constructor For `string_view` in VS 2022 17.0.
+  * Fixed C++20 `<chrono>` parsing to fail when the input is insufficient to supply the entire format string. [#2523](https://github.com/microsoft/STL/pull/2523)
+    + For example, the input `"23:59"` is insufficient for the format string `"%H:%M:%S"`.
 - Improved performance:
   * Optimized `rotl()` and `rotr()` in `<bit>` for 8-bit and 16-bit integers by using compiler intrinsics. [#2611](https://github.com/microsoft/STL/pull/2611)
   * Optimized the vectorized implementation of `reverse()` for 32-bit trivial types. [#2383](https://github.com/microsoft/STL/pull/2383)
