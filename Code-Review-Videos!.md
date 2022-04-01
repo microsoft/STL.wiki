@@ -1,12 +1,12 @@
 # Overview
 The maintainers of the repo have been hosting "Code Review Meetings" where a member of the team reviews an open Pull
 Request in a Microsoft Teams meeting. In attendance are other members of the STL team and often individuals from other
-MSVC-related teams (such as the MSVC compiler team).  The purpose of these meetings is to provide insight into the
+MSVC-related teams (such as the MSVC compiler team). The purpose of these meetings is to provide insight into the
 reviewing process for the STL, share communal knowledge and background, and answer questions.
 
 We've received some feedback from contributors that there is a desire for live coding/reviewing to provide some insight
-into how maintainers fix issues, plan features, check for bugs, etc.  In response, we've decided to make the recordings
-of some of these Code Review Meetings public!  They will be posted on YouTube on the
+into how maintainers fix issues, plan features, check for bugs, etc. In response, we've decided to make the recordings
+of some of these Code Review Meetings public! They will be posted on YouTube on the
 [Microsoft Visual Studio official channel][], and can be found in [this playlist][].
 
 [Microsoft Visual Studio official channel]: https://www.youtube.com/user/VisualStudio
@@ -36,8 +36,21 @@ of some of these Code Review Meetings public!  They will be posted on YouTube on
 | [#2029][] (part 2): Implement [P0448R4][] `spanstream`                                                      | 2021-08-05 | https://youtu.be/DUYym8072Zc |
 | [#2032][]: [P1518R2][] Stop Overconstraining<br>Allocators In Container Deduction Guides                    | 2021-08-19 | https://youtu.be/I3QIr7ho3qc |
 | [#2158][]: Extend `memcpy`, `memmove`,<br>and `memcmp` optimizations                                        | 2021-09-02 | https://youtu.be/aQ4isF4f0bY |
-| More reviews...                                                                                             | ...        | Coming soon...               |
-| [#2619][]: Implement [P2441R2][] `views::join_with`                                                         | 2022-03-31 | Coming soon...               |
+| [#2158][] (part 2): Extend `memcpy`, `memmove`,<br>and `memcmp` optimizations                               | 2021-09-09 | Coming soon... |
+| [#2043][]: Optimize `is_permutation`<br>for reversed sequences                                              | 2021-09-23 | Coming soon... |
+| [#2217][]: Replace tag dispatch with `if constexpr`<br>for `_Choose_pocca`, `_Choose_pocma`                 | 2021-09-30 | Coming soon... |
+| [#2071][]: `<vector>`: Add ASan annotations.                                                                | 2021-10-14 | Coming soon... |
+| [#2258][]: Implement [P1072R10][]<br>`basic_string::resize_and_overwrite`                                   | 2021-11-04 | Coming soon... |
+| [#2301][]: Implement [P0798R8][] monadic<br>operations for `std::optional`                                  | 2021-11-18 | Coming soon... |
+| [#2350][]: [P2077R3][] Heterogeneous Erasure Overloads                                                      | 2021-12-02 | Coming soon... |
+| [#2380][]: Untag dispatch `find`                                                                            | 2021-12-09 | Coming soon... |
+| [#2450][]: `<ratio>`: Use `constexpr`<br>functions instead of TMPs                                          | 2022-01-13 | Coming soon... |
+| [#2437][]: `<format>`: Compile-time<br>string size estimation                                               | 2022-01-27 | Coming soon... |
+| [#2498][]: `constexpr` all the<br>`generate_canonical` parameters                                           | 2022-02-03 | Coming soon... |
+| [#2443][]: `<format>`: `std::format` should<br>work for `volatile` arguments                                | 2022-02-17 | Coming soon... |
+| [#2502][]: `<stacktrace>`                                                                                   | 2022-03-10 | Coming soon... |
+| [#2434][]: SSE2 & AVX2 `std::find` & `std::count`                                                           | 2022-03-24 | Coming soon... |
+| [#2619][]: Implement [P2441R2][] `views::join_with`                                                         | 2022-03-31 | Coming soon... |
 
 [#1131]: https://github.com/microsoft/STL/pull/1131
 [#1502]: https://github.com/microsoft/STL/pull/1502
@@ -57,13 +70,29 @@ of some of these Code Review Meetings public!  They will be posted on YouTube on
 [#2029]: https://github.com/microsoft/STL/pull/2029
 [#2032]: https://github.com/microsoft/STL/pull/2032
 [#2038]: https://github.com/microsoft/STL/pull/2038
+[#2043]: https://github.com/microsoft/STL/pull/2043
+[#2071]: https://github.com/microsoft/STL/pull/2071
 [#2158]: https://github.com/microsoft/STL/pull/2158
+[#2217]: https://github.com/microsoft/STL/pull/2217
+[#2258]: https://github.com/microsoft/STL/pull/2258
+[#2301]: https://github.com/microsoft/STL/pull/2301
+[#2350]: https://github.com/microsoft/STL/pull/2350
+[#2380]: https://github.com/microsoft/STL/pull/2380
+[#2434]: https://github.com/microsoft/STL/pull/2434
+[#2437]: https://github.com/microsoft/STL/pull/2437
+[#2443]: https://github.com/microsoft/STL/pull/2443
+[#2450]: https://github.com/microsoft/STL/pull/2450
+[#2498]: https://github.com/microsoft/STL/pull/2498
+[#2502]: https://github.com/microsoft/STL/pull/2502
 [#2619]: https://github.com/microsoft/STL/pull/2619
 
 [P0448R4]: https://wg21.link/P0448R4
 [P0608R2]: https://wg21.link/P0608R2
+[P0798R8]: https://wg21.link/P0798R8
 [P0980R1]: https://wg21.link/P0980R1
+[P1072R10]: https://wg21.link/P1072R10
 [P1425R4]: https://wg21.link/P1425R4
 [P1518R2]: https://wg21.link/P1518R2
+[P2077R3]: https://wg21.link/P2077R3
 [P2328R1]: https://wg21.link/P2328R1
 [P2441R2]: https://wg21.link/P2441R2
