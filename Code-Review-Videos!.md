@@ -36,6 +36,8 @@ of some of these Code Review Meetings public!  They will be posted on YouTube on
 | [#2029][] (part 2): Implement [P0448R4][] `spanstream`                                                      | 2021-08-05 | https://youtu.be/DUYym8072Zc |
 | [#2032][]: [P1518R2][] Stop Overconstraining<br>Allocators In Container Deduction Guides                    | 2021-08-19 | https://youtu.be/I3QIr7ho3qc |
 | [#2158][]: Extend `memcpy`, `memmove`,<br>and `memcmp` optimizations                                        | 2021-09-02 | https://youtu.be/aQ4isF4f0bY |
+| More reviews...                                                                                             | ...        | Coming soon...               |
+| [#2619][]: Implement [P2441R2][] `views::join_with`                                                         | 2022-03-31 | Coming soon...               |
 
 [#1131]: https://github.com/microsoft/STL/pull/1131
 [#1502]: https://github.com/microsoft/STL/pull/1502
@@ -56,6 +58,7 @@ of some of these Code Review Meetings public!  They will be posted on YouTube on
 [#2032]: https://github.com/microsoft/STL/pull/2032
 [#2038]: https://github.com/microsoft/STL/pull/2038
 [#2158]: https://github.com/microsoft/STL/pull/2158
+[#2619]: https://github.com/microsoft/STL/pull/2619
 
 [P0448R4]: https://wg21.link/P0448R4
 [P0608R2]: https://wg21.link/P0608R2
@@ -63,3 +66,4 @@ of some of these Code Review Meetings public!  They will be posted on YouTube on
 [P1425R4]: https://wg21.link/P1425R4
 [P1518R2]: https://wg21.link/P1518R2
 [P2328R1]: https://wg21.link/P2328R1
+[P2441R2]: https://wg21.link/P2441R2
