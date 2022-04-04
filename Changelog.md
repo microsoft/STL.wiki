@@ -41,6 +41,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed C++20 `<chrono>` parsing to fail when the input is insufficient to supply the entire format string. [#2523](https://github.com/microsoft/STL/pull/2523)
     + For example, the input `"23:59"` is insufficient for the format string `"%H:%M:%S"`.
   * Fixed an out-of-bounds read in `ranges::find()` with `unreachable_sentinel`. [#2434](https://github.com/microsoft/STL/pull/2434)
+  * Added compiler bug workarounds for CUDA to fix spurious cases of "warning C5240: 'nodiscard': attribute is ignored in this syntactic position". [#2622](https://github.com/microsoft/STL/pull/2622)
 - Improved performance:
   * Optimized `rotl()` and `rotr()` in `<bit>` for 8-bit and 16-bit integers by using compiler intrinsics. [#2611](https://github.com/microsoft/STL/pull/2611)
   * Optimized the vectorized implementation of `reverse()` for 32-bit trivial types. [#2383](https://github.com/microsoft/STL/pull/2383)
