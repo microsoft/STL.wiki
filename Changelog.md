@@ -47,6 +47,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Optimized the vectorized implementation of `reverse()` for 32-bit trivial types. [#2383](https://github.com/microsoft/STL/pull/2383)
   * Improved `<format>` performance when the execution character set isn't self-synchronizing, by caching expensive calls to get codepage info. [#2600](https://github.com/microsoft/STL/pull/2600)
   * Added vectorized implementations of `find()`, `count()`, `ranges::find()`, and `ranges::count()`, with speedups ranging from 2.0x to 27.6x (times, not percent). [#2434](https://github.com/microsoft/STL/pull/2434)
+  * Slightly improved the performance of `<charconv>` floating-point `from_chars()`. [#2623](https://github.com/microsoft/STL/pull/2623)
 - Improved throughput:
   * Used `if constexpr` instead of tag dispatch in:
     + `is_permutation()`, `sample()`, `rethrow_if_nested()`, and `default_searcher`. [#2219](https://github.com/microsoft/STL/pull/2219)
