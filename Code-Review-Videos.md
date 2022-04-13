@@ -51,8 +51,7 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 | [#2502][]: `<stacktrace>`                                                                                   | 2022-03-10 | Coming soon... |
 | [#2434][]: SSE2 & AVX2 `std::find` & `std::count`                                                           | 2022-03-24 | Coming soon... |
 | [#2619][]: Implement [P2441R2][] `views::join_with`                                                         | 2022-03-31 | Coming soon... |
-
-<!-- Skipped the week of 2022-04-07 -->
+<!-- [#2643][]: `<expected>` Implement [P0323R12][] | 2022-04-14 -->
 
 [#1131]: https://github.com/microsoft/STL/pull/1131
 [#1502]: https://github.com/microsoft/STL/pull/1502
