@@ -1,6 +1,6 @@
 # Table of Contents
 - [VC Redist Lockdown](#vc-redist-lockdown)
-- [Expected in VS 2022 17.3 Preview 1](#expected-in-vs-2022-173-preview-1)
+- [Expected in VS 2022 17.3 Preview 2](#expected-in-vs-2022-173-preview-2)
 - [VS 2022 17.2 Preview 3](#vs-2022-172-preview-3) - current preview version, see the [VS 2022 Preview Release Notes][]
 - [VS 2022 17.2 Preview 2](#vs-2022-172-preview-2)
 - [VS 2022 17.2 Preview 1](#vs-2022-172-preview-1)
@@ -22,7 +22,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 * VS 2022 17.2 Preview 2
 * VS 2022 17.4 Preview 2 (expected; not yet certain)
 
-# Expected in VS 2022 17.3 Preview 1
+# Expected in VS 2022 17.3 Preview 2
 - Merged C++23 features:
   * [P2273R3](https://wg21.link/P2273R3) [#2582](https://github.com/microsoft/STL/pull/2582) `constexpr` `unique_ptr`
   * [P2443R1](https://wg21.link/P2443R1) [#2565](https://github.com/microsoft/STL/pull/2565) `views::chunk_by`
