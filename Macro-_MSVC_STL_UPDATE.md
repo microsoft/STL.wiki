@@ -24,3 +24,5 @@ Toolset Version | Visual Studio | `_MSVC_STL_UPDATE` | Notes
 19.29 | VS 2019 16.11 | `202104L` | Macros unchanged, contained only [#1929](https://github.com/microsoft/STL/pull/1929) in 16.11.0 and [#2060](https://github.com/microsoft/STL/pull/2060) in 16.11.4
 19.30 | VS 2022 17.0 | `202108L`
 19.31 | VS 2022 17.1 | `202111L`
+
+<!-- 16.11.x backports: should be `202105L` -->
