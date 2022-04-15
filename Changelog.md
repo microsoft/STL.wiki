@@ -44,6 +44,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Added compiler bug workarounds for CUDA (involving `[[nodiscard]] friend`) to fix spurious cases of "warning C5240: 'nodiscard': attribute is ignored in this syntactic position". [#2622](https://github.com/microsoft/STL/pull/2622)
   * Removed `ExecutionPolicy` overloads of `copy_backward()` and `move_backward()` that were mistakenly implemented. They don't appear in the Standard because they would be useless. [#2627](https://github.com/microsoft/STL/pull/2627)
   * Added compiler bug workarounds for Clang (involving the ordering of constrained and unconstrained destructors) to fix compiler errors in `<ranges>` machinery. [#2630](https://github.com/microsoft/STL/pull/2630)
+  * Fixed a bug affecting `<future>`'s use of `<ppltasks.h>` in Desktop XAML apps. [#2654](https://github.com/microsoft/STL/pull/2654)
 - Improved performance:
   * Optimized `rotl()` and `rotr()` in `<bit>` for 8-bit and 16-bit integers by using compiler intrinsics. [#2611](https://github.com/microsoft/STL/pull/2611)
   * Optimized the vectorized implementation of `reverse()` for 32-bit trivial types. [#2383](https://github.com/microsoft/STL/pull/2383)
