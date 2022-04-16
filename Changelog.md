@@ -27,6 +27,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [P2273R3](https://wg21.link/P2273R3) [#2582](https://github.com/microsoft/STL/pull/2582) `constexpr` `unique_ptr`
   * [P2443R1](https://wg21.link/P2443R1) [#2565](https://github.com/microsoft/STL/pull/2565) `views::chunk_by`
 - Merged LWG issue resolutions:
+  * [LWG-3121](https://wg21.link/lwg3121) [#2640](https://github.com/microsoft/STL/pull/2640) `tuple` constructor constraints for `UTypes&&...` overloads
   * [LWG-3570](https://wg21.link/lwg3570) [#2418](https://github.com/microsoft/STL/pull/2418) `basic_osyncstream::emit` should be an unformatted output function
   * [LWG-3571](https://wg21.link/lwg3571) [#2418](https://github.com/microsoft/STL/pull/2418) `flush_emit` should set `badbit` if the `emit` call fails
 - Merged *proposed* resolutions for LWG issues (not yet accepted for the C++ Working Draft, but we've chosen to implement this speculatively):
