@@ -47,6 +47,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Added compiler bug workarounds for Clang (involving the ordering of constrained and unconstrained destructors) to fix compiler errors in `<ranges>` machinery. [#2630](https://github.com/microsoft/STL/pull/2630)
   * Fixed a bug affecting `<future>`'s use of `<ppltasks.h>` in Desktop XAML apps. [#2654](https://github.com/microsoft/STL/pull/2654)
   * Fixed a bug that prevented C++20 `<chrono>` from parsing fractional seconds as floating-point `duration`s. [#2638](https://github.com/microsoft/STL/pull/2638)
+  * Fixed `<bit>`'s `countl_zero()` returning incorrect results on ARM64 for 8-bit and 16-bit types. [#2647](https://github.com/microsoft/STL/pull/2647)
 - Improved performance:
   * Optimized `rotl()` and `rotr()` in `<bit>` for 8-bit and 16-bit integers by using compiler intrinsics. [#2611](https://github.com/microsoft/STL/pull/2611)
   * Optimized the vectorized implementation of `reverse()` for 32-bit trivial types. [#2383](https://github.com/microsoft/STL/pull/2383)
