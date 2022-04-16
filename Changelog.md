@@ -67,7 +67,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Changed `<deque>` to use scope guards instead of `throw;`, making debugging easier when exceptions are thrown. [#2308](https://github.com/microsoft/STL/pull/2308)
 - Code cleanups:
   * Removed compiler bug workarounds. [#2611](https://github.com/microsoft/STL/pull/2611)
-  * Various cleanups (described in detail in the PRs, not repeated here). [#2595](https://github.com/microsoft/STL/pull/2595) [#2621](https://github.com/microsoft/STL/pull/2621)
+  * Various cleanups (described in detail in the PRs, not repeated here). [#2595](https://github.com/microsoft/STL/pull/2595) [#2621](https://github.com/microsoft/STL/pull/2621) [#2656](https://github.com/microsoft/STL/pull/2656)
   * Simplified the preprocessor logic in `<stdatomic.h>` for non-compiler tools. [#2615](https://github.com/microsoft/STL/pull/2615)
   * Removed test workarounds now that VCRuntime properly recognizes Clang's `/std:c++20` and `/std:c++latest` modes. [#2637](https://github.com/microsoft/STL/pull/2637)
 - Infrastructure improvements:
