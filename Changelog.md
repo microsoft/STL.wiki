@@ -67,9 +67,9 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Simplified the preprocessor logic in `<stdatomic.h>` for non-compiler tools. [#2615](https://github.com/microsoft/STL/pull/2615)
 - Infrastructure improvements:
   * Fixed the build system to avoid relinking any DLLs when rerunning CMake and Ninja with no other changes. [#2606](https://github.com/microsoft/STL/pull/2606)
-  * Updated dependencies. [#2611](https://github.com/microsoft/STL/pull/2611)
-    + Updated build compiler to VS 2022 17.2 Preview 2.
-    + Updated Python to 3.10.3.
+  * Updated dependencies. [#2611](https://github.com/microsoft/STL/pull/2611) [#2651](https://github.com/microsoft/STL/pull/2651)
+    + Updated build compiler to VS 2022 17.2 Preview 3 (now required).
+    + Updated Python to 3.10.4.
 - Updated `_MSVC_STL_UPDATE`. [#2634](https://github.com/microsoft/STL/pull/2634)
 
 # VS 2022 17.2 Preview 3
