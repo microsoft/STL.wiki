@@ -65,6 +65,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Split `<chrono>` into a smaller internal header, improving throughput when other headers need only pre-C++20 `<chrono>` machinery. [#2604](https://github.com/microsoft/STL/pull/2604)
 - Enhanced behavior:
   * Changed `<deque>` to use scope guards instead of `throw;`, making debugging easier when exceptions are thrown. [#2308](https://github.com/microsoft/STL/pull/2308)
+  * Merged an MSVC-specific attribute, allowing the compiler to improve its handling of `constexpr` dynamic allocation and `constexpr unique_ptr`. [#2658](https://github.com/microsoft/STL/pull/2658)
 - Code cleanups:
   * Removed compiler bug workarounds. [#2611](https://github.com/microsoft/STL/pull/2611)
   * Various cleanups (described in detail in the PRs, not repeated here). [#2595](https://github.com/microsoft/STL/pull/2595) [#2621](https://github.com/microsoft/STL/pull/2621) [#2656](https://github.com/microsoft/STL/pull/2656)
