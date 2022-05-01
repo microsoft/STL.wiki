@@ -63,6 +63,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + `polymorphic_allocator`. [#2471](https://github.com/microsoft/STL/pull/2471)
     + `basic_string_view` and `basic_string`'s `find_first_of()`, `find_last_of()`, `find_first_not_of()`, and `find_last_not_of()`. [#2479](https://github.com/microsoft/STL/pull/2479) [#2660](https://github.com/microsoft/STL/pull/2660)
     + `<regex>`. [#2484](https://github.com/microsoft/STL/pull/2484)
+    + Parallel `inclusive_scan()` and `transform_inclusive_scan()`. [#2662](https://github.com/microsoft/STL/pull/2662)
   * Split `<chrono>` into a smaller internal header, improving throughput when other headers need only pre-C++20 `<chrono>` machinery. [#2604](https://github.com/microsoft/STL/pull/2604)
 - Enhanced behavior:
   * Changed `<deque>` to use scope guards instead of `throw;`, making debugging easier when exceptions are thrown. [#2308](https://github.com/microsoft/STL/pull/2308)
