@@ -59,13 +59,14 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Added vectorized implementations of `find()`, `count()`, `ranges::find()`, and `ranges::count()`, with speedups ranging from 2.0x to 27.6x (times, not percent). [#2434](https://github.com/microsoft/STL/pull/2434)
   * Slightly improved the performance of `<charconv>` floating-point `from_chars()`. [#2623](https://github.com/microsoft/STL/pull/2623)
 - Improved throughput:
-  * Used `if constexpr` instead of tag dispatch in:
+  * Used `if constexpr` instead of tag dispatch (or overloads) in:
     + `is_permutation()`, `sample()`, `rethrow_if_nested()`, and `default_searcher`. [#2219](https://github.com/microsoft/STL/pull/2219)
     + `<map>` and `<set>`'s common machinery. [#2287](https://github.com/microsoft/STL/pull/2287)
     + `polymorphic_allocator`. [#2471](https://github.com/microsoft/STL/pull/2471)
     + `basic_string_view` and `basic_string`'s `find_first_of()`, `find_last_of()`, `find_first_not_of()`, and `find_last_not_of()`. [#2479](https://github.com/microsoft/STL/pull/2479) [#2660](https://github.com/microsoft/STL/pull/2660)
     + `<regex>`. [#2484](https://github.com/microsoft/STL/pull/2484)
     + Parallel `inclusive_scan()` and `transform_inclusive_scan()`. [#2662](https://github.com/microsoft/STL/pull/2662)
+    + `scoped_allocator_adaptor`'s `operator==()`. [#2677](https://github.com/microsoft/STL/pull/2677)
   * Split `<chrono>` into a smaller internal header, improving throughput when other headers need only pre-C++20 `<chrono>` machinery. [#2604](https://github.com/microsoft/STL/pull/2604)
 - Enhanced behavior:
   * Changed `<deque>` to use scope guards instead of `throw;`, making debugging easier when exceptions are thrown. [#2308](https://github.com/microsoft/STL/pull/2308)
