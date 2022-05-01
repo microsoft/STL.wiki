@@ -67,6 +67,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Changed `<deque>` to use scope guards instead of `throw;`, making debugging easier when exceptions are thrown. [#2308](https://github.com/microsoft/STL/pull/2308)
   * Merged an MSVC-specific attribute, allowing the compiler to improve its handling of `constexpr` dynamic allocation and `constexpr unique_ptr`. [#2658](https://github.com/microsoft/STL/pull/2658)
   * Implemented `<format>` grapheme clusterization when determining the width of a string for padding and alignment purposes. This is a "quality of implementation" feature recommended by [N4910](https://wg21.link/N4910) `[format.string.std]/11`. [#2119](https://github.com/microsoft/STL/pull/2119)
+- Improved documentation:
+  * Added comments to the test suite citing GitHub issues and LWG issues. [#2433](https://github.com/microsoft/STL/pull/2433)
 - Improved test coverage:
   * Dramatically improved the compiler memory consumption and compile time of two `ranges` algorithm tests. [#2657](https://github.com/microsoft/STL/pull/2657)
 - Code cleanups:
