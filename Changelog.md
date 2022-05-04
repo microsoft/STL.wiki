@@ -52,6 +52,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Added macroization guards to the STL's usage of compiler-specific custom attributes. [#2649](https://github.com/microsoft/STL/pull/2649)
   * Fixed `get_time()` and `time_get`'s 2-digit year logic. [#2666](https://github.com/microsoft/STL/pull/2666)
   * Fixed `system_category().message()` to behave correctly instead of returning `"???"` when the user language and system language are different. [#2669](https://github.com/microsoft/STL/pull/2669)
+  * Fixed the ARM64EC implementations of `atomic_thread_fence()` and `atomic<8-byte type>::store()`. [#2702](https://github.com/microsoft/STL/pull/2702)
 - Improved performance:
   * Optimized `rotl()` and `rotr()` in `<bit>` for 8-bit and 16-bit integers by using compiler intrinsics. [#2611](https://github.com/microsoft/STL/pull/2611)
   * Optimized the vectorized implementation of `reverse()` for 32-bit trivial types. [#2383](https://github.com/microsoft/STL/pull/2383)
