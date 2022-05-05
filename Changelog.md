@@ -76,6 +76,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Parallel `inclusive_scan()` and `transform_inclusive_scan()`. [#2662](https://github.com/microsoft/STL/pull/2662)
     + `scoped_allocator_adaptor`'s `operator==()`. [#2677](https://github.com/microsoft/STL/pull/2677)
     + `function`, `move_only_function`, and `bind()`. [#2668](https://github.com/microsoft/STL/pull/2668)
+  * Replaced tag dispatch with SFINAE in `subtract_with_carry_engine`'s internal machinery. [#2693](https://github.com/microsoft/STL/pull/2693)
   * Split `<chrono>` into a smaller internal header, improving throughput when other headers need only pre-C++20 `<chrono>` machinery. [#2604](https://github.com/microsoft/STL/pull/2604)
 - Enhanced behavior:
   * Changed `<deque>` to use scope guards instead of `throw;`, making debugging easier when exceptions are thrown. [#2308](https://github.com/microsoft/STL/pull/2308)
