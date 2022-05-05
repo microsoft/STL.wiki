@@ -86,6 +86,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Changed `<strstream>` to deprecate its classes instead of the entire header. [#2680](https://github.com/microsoft/STL/pull/2680)
 - Improved documentation:
   * Added comments to the test suite citing GitHub issues and LWG issues. [#2433](https://github.com/microsoft/STL/pull/2433)
+  * Expanded a comment about the build system's use of `/Os`. [#2708](https://github.com/microsoft/STL/pull/2708)
 - Improved test coverage:
   * Dramatically improved the compiler memory consumption and compile time of two `ranges` algorithm tests. [#2657](https://github.com/microsoft/STL/pull/2657)
 - Code cleanups:
