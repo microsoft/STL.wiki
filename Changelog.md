@@ -26,6 +26,9 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Merged C++23 features:
   * [P2273R3](https://wg21.link/P2273R3) [#2582](https://github.com/microsoft/STL/pull/2582) `constexpr` `unique_ptr`
   * [P2443R1](https://wg21.link/P2443R1) [#2565](https://github.com/microsoft/STL/pull/2565) `views::chunk_by`
+- Merged **partial** C++23 features:
+  * [P2321R2](https://wg21.link/P2321R2) `zip`:
+    + Changes to `tuple`, `pair`, and `vector<bool>::reference`. [#2687](https://github.com/microsoft/STL/pull/2687)
 - Merged LWG issue resolutions:
   * [LWG-3121](https://wg21.link/lwg3121) [#2640](https://github.com/microsoft/STL/pull/2640) `tuple` constructor constraints for `UTypes&&...` overloads
   * [LWG-3525](https://wg21.link/lwg3525) [#2639](https://github.com/microsoft/STL/pull/2639) `uses_allocator_construction_args` fails to handle types convertible to `pair`
