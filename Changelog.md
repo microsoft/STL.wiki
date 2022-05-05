@@ -95,7 +95,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Removed test workarounds now that VCRuntime properly recognizes Clang's `/std:c++20` and `/std:c++latest` modes. [#2637](https://github.com/microsoft/STL/pull/2637)
 - Infrastructure improvements:
   * Fixed the build system to avoid relinking any DLLs when rerunning CMake and Ninja with no other changes. [#2606](https://github.com/microsoft/STL/pull/2606)
-  * Added a `format` target to CMake, so it can run clang-format in parallel, and improved how Azure Pipelines runs the Code Format Validation check. [#2671](https://github.com/microsoft/STL/pull/2671)
+  * Added `format` and `validate` targets to CMake, so it can run clang-format in parallel, and improved how Azure Pipelines runs the Code Format Validation check. [#2671](https://github.com/microsoft/STL/pull/2671) [#2697](https://github.com/microsoft/STL/pull/2697)
   * Updated dependencies. [#2611](https://github.com/microsoft/STL/pull/2611) [#2651](https://github.com/microsoft/STL/pull/2651)
     + Updated build compiler to VS 2022 17.2 Preview 3 (now required).
     + Updated Python to 3.10.4.
