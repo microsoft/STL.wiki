@@ -54,6 +54,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed `system_category().message()` to behave correctly instead of returning `"???"` when the user language and system language are different. [#2669](https://github.com/microsoft/STL/pull/2669)
   * Fixed the ARM64EC implementations of `atomic_thread_fence()` and `atomic<8-byte type>::store()`. [#2702](https://github.com/microsoft/STL/pull/2702)
   * Fixed compiler errors in `atomic<shared_ptr<T[]>>`, `atomic<shared_ptr<T[N]>>`, `atomic<weak_ptr<T[]>>`, and `atomic<weak_ptr<T[N]>>`. [#1339](https://github.com/microsoft/STL/pull/1339)
+  * Added overloads of `<cmath>`'s `lerp()` for arithmetic types. [#2113](https://github.com/microsoft/STL/pull/2113)
 - Improved performance:
   * Optimized `rotl()` and `rotr()` in `<bit>` for 8-bit and 16-bit integers by using compiler intrinsics. [#2611](https://github.com/microsoft/STL/pull/2611)
   * Optimized the vectorized implementation of `reverse()` for 32-bit trivial types. [#2383](https://github.com/microsoft/STL/pull/2383)
