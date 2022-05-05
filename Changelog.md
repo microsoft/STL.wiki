@@ -35,6 +35,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [LWG-3570](https://wg21.link/lwg3570) [#2418](https://github.com/microsoft/STL/pull/2418) `basic_osyncstream::emit` should be an unformatted output function
   * [LWG-3571](https://wg21.link/lwg3571) [#2418](https://github.com/microsoft/STL/pull/2418) `flush_emit` should set `badbit` if the `emit` call fails
 - Merged *proposed* resolutions for LWG issues (not yet accepted for the C++ Working Draft, but we've chosen to implement this speculatively):
+  * [LWG-3234](https://wg21.link/lwg3234) [#2703](https://github.com/microsoft/STL/pull/2703) Sufficient Additional Special Math Overloads
   * [LWG-3627](https://wg21.link/lwg3627) [#2607](https://github.com/microsoft/STL/pull/2607) Inconsistent specifications for `std::make_optional` overloads
 - Fixed bugs:
   * Fixed `vector<bool>` to properly invalidate iterators during reallocation, which fixes compiler errors with `constexpr` usage of `vector<bool>`. [#2441](https://github.com/microsoft/STL/pull/2441)
