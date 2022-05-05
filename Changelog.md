@@ -64,7 +64,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Slightly improved the performance of `<charconv>` floating-point `from_chars()`. [#2623](https://github.com/microsoft/STL/pull/2623)
   * Vectorized `swap()` and `ranges::swap()` for built-in arrays, using the same implementation that was previously applied to `swap_ranges()`, `ranges::swap_ranges()`, and `array::swap()`. [#2689](https://github.com/microsoft/STL/pull/2689)
 - Improved throughput:
-  * Used `if constexpr` instead of tag dispatch (or overloads) in:
+  * Used `if constexpr` instead of tag dispatch, overloads, or specializations in:
     + `is_permutation()`, `sample()`, `rethrow_if_nested()`, and `default_searcher`. [#2219](https://github.com/microsoft/STL/pull/2219)
     + `<map>` and `<set>`'s common machinery. [#2287](https://github.com/microsoft/STL/pull/2287)
     + `polymorphic_allocator`. [#2471](https://github.com/microsoft/STL/pull/2471)
@@ -72,6 +72,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + `<regex>`. [#2484](https://github.com/microsoft/STL/pull/2484)
     + Parallel `inclusive_scan()` and `transform_inclusive_scan()`. [#2662](https://github.com/microsoft/STL/pull/2662)
     + `scoped_allocator_adaptor`'s `operator==()`. [#2677](https://github.com/microsoft/STL/pull/2677)
+    + `function`, `move_only_function`, and `bind()`. [#2668](https://github.com/microsoft/STL/pull/2668)
   * Split `<chrono>` into a smaller internal header, improving throughput when other headers need only pre-C++20 `<chrono>` machinery. [#2604](https://github.com/microsoft/STL/pull/2604)
 - Enhanced behavior:
   * Changed `<deque>` to use scope guards instead of `throw;`, making debugging easier when exceptions are thrown. [#2308](https://github.com/microsoft/STL/pull/2308)
