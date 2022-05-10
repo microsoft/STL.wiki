@@ -2,7 +2,8 @@
 - [VC Redist Lockdown](#vc-redist-lockdown)
 - [Expected in VS 2022 17.3 Preview 3](#expected-in-vs-2022-173-preview-3)
 - [Expected in VS 2022 17.3 Preview 2](#expected-in-vs-2022-173-preview-2)
-- [VS 2022 17.2 Preview 3](#vs-2022-172-preview-3) - current preview version, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.3 Preview 1](#vs-2022-173-preview-1) - current preview version, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.2 Preview 3](#vs-2022-172-preview-3)
 - [VS 2022 17.2 Preview 2](#vs-2022-172-preview-2)
 - [VS 2022 17.2 Preview 1](#vs-2022-172-preview-1)
 - [VS 2022 17.1](#vs-2022-171) - current production version, see the [VS 2022 Release Notes][]
@@ -106,6 +107,9 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Updated build compiler to VS 2022 17.2 Preview 3 (now required).
     + Updated Python to 3.10.4.
 - Updated `_MSVC_STL_UPDATE`. [#2634](https://github.com/microsoft/STL/pull/2634) [#2696](https://github.com/microsoft/STL/pull/2696)
+
+# VS 2022 17.3 Preview 1
+- No changes.
 
 # VS 2022 17.2 Preview 3
 - Merged C++23 features:
