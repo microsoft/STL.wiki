@@ -3,10 +3,8 @@
 - [Expected in VS 2022 17.3 Preview 3](#expected-in-vs-2022-173-preview-3)
 - [Expected in VS 2022 17.3 Preview 2](#expected-in-vs-2022-173-preview-2)
 - [VS 2022 17.3 Preview 1](#vs-2022-173-preview-1) - current preview version, see the [VS 2022 Preview Release Notes][]
-- [VS 2022 17.2 Preview 3](#vs-2022-172-preview-3)
-- [VS 2022 17.2 Preview 2](#vs-2022-172-preview-2)
-- [VS 2022 17.2 Preview 1](#vs-2022-172-preview-1)
-- [VS 2022 17.1](#vs-2022-171) - current production version, see the [VS 2022 Release Notes][]
+- [VS 2022 17.2](#vs-2022-172) - current production version, see the [VS 2022 Release Notes][]
+- [VS 2022 17.1](#vs-2022-171)
 - [VS 2022 17.0](#vs-2022-170)
 - [VS 2019 Changelog][]
 
@@ -111,67 +109,24 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 # VS 2022 17.3 Preview 1
 - No changes.
 
-# VS 2022 17.2 Preview 3
-- Merged C++23 features:
-  * [P0627R6](https://wg21.link/P0627R6) [#2526](https://github.com/microsoft/STL/pull/2526) `unreachable()`
-  * [P2393R1](https://wg21.link/P2393R1) [#2541](https://github.com/microsoft/STL/pull/2541) Cleaning Up Integer-Class Types
-- Merged LWG issue resolutions:
-  * [LWG-3471](https://wg21.link/lwg3471) [#2567](https://github.com/microsoft/STL/pull/2567) `polymorphic_allocator::allocate` does not satisfy *Cpp17Allocator* requirements
-  * [LWG-3598](https://wg21.link/lwg3598) [#2560](https://github.com/microsoft/STL/pull/2560) `system_category().default_error_condition(0)` is underspecified
-  * [LWG-3610](https://wg21.link/lwg3610) [#2542](https://github.com/microsoft/STL/pull/2542) `iota_view::size` sometimes rejects integer-class types
-  * [LWG-3612](https://wg21.link/lwg3612) [#2586](https://github.com/microsoft/STL/pull/2586) Inconsistent pointer alignment in `std::format`
-  * [LWG-3618](https://wg21.link/lwg3618) [#2566](https://github.com/microsoft/STL/pull/2566) Unnecessary `iter_move` for `transform_view::iterator`
-  * [LWG-3621](https://wg21.link/lwg3621) [#2543](https://github.com/microsoft/STL/pull/2543) Remove feature-test macro `__cpp_lib_monadic_optional`
-  * [LWG-3648](https://wg21.link/lwg3648) [#2587](https://github.com/microsoft/STL/pull/2587) `format` should not print `bool` with `'c'`
-  * [LWG-3654](https://wg21.link/lwg3654) [#2528](https://github.com/microsoft/STL/pull/2528) `basic_format_context::arg(size_t)` should be `noexcept`
-  * [LWG-3657](https://wg21.link/lwg3657) [#2564](https://github.com/microsoft/STL/pull/2564) `std::hash<std::filesystem::path>` is not enabled
-  * [LWG-3660](https://wg21.link/lwg3660) [#2549](https://github.com/microsoft/STL/pull/2549) `iterator_traits<common_iterator>::pointer` should conform to `[iterator.traits]`
-  * [LWG-3661](https://wg21.link/lwg3661) [#2544](https://github.com/microsoft/STL/pull/2544) `constinit atomic<shared_ptr<T>> a(nullptr);` should work
-- Merged *proposed* resolutions for LWG issues (not yet accepted for the C++ Working Draft, but we've chosen to implement this speculatively):
-  * [LWG-3636](https://wg21.link/lwg3636) [#2573](https://github.com/microsoft/STL/pull/2573) `formatter<T>::format` should be `const`-qualified
-- Fixed bugs:
-  * Fixed `basic_string::resize_and_overwrite()` to no longer emit "warning C4018: signed/unsigned mismatch" when given certain user-defined function objects. [#2525](https://github.com/microsoft/STL/pull/2525)
-  * Increased `__cpp_lib_concepts` to its final value for C++20, `202002L`. [#2559](https://github.com/microsoft/STL/pull/2559)
-    + It should have been updated in VS 2019 16.6 when [P1964R2](https://wg21.link/P1964R2) "Replacing `boolean` With _`boolean-testable`_" was implemented by [#565](https://github.com/microsoft/STL/pull/565). The presence of that release (or any later release) can be detected by inspecting our implementation-specific macro [`_MSVC_STL_UPDATE`](https://github.com/microsoft/STL/wiki/Macro-_MSVC_STL_UPDATE). Coincidentally, the value of `_MSVC_STL_UPDATE` for VS 2019 16.6 was also `202002L`.
-  * Fixed numerous tiny bugs discovered by the `libcxx` test suite. [#2499](https://github.com/microsoft/STL/pull/2499)
-  * Fixed a bug in `<format>` that sporadically caused incorrect output when formatting floating-point values in `hex` or `scientific` notation with extremely large precisions. [#2569](https://github.com/microsoft/STL/pull/2569)
-  * Fixed a bug in `<charconv>` `from_chars()` `float` tiebreaking that produced incorrect results. This affected decimal strings that were at the exact midpoint of consecutive `float` values, within a narrow range (the smallest and largest affected values were `"32768.009765625"` and `"131071.98828125"`), where the tiebreaker rule wanted to round to "even" and "even" happened to be "down", but the implementation incorrectly rounded "up". (`double` was unaffected.) [#2366](https://github.com/microsoft/STL/pull/2366)
-  * `promise<T>` now compiles when `!is_default_constructible_v<T>`. [#2568](https://github.com/microsoft/STL/pull/2568)
-  * Moving from an `optional<const T>` now behaves like moving from a `const T`: it selects `T`'s copy constructor. [#2460](https://github.com/microsoft/STL/pull/2460)
-  * Fixed a bug in `<format>` that incorrectly accepted `volatile` arguments; the Standard currently says that they should be rejected. [#2579](https://github.com/microsoft/STL/pull/2579)
-- Improved throughput:
-  * Used `if constexpr` instead of tag dispatch in `experimental::filesystem::directory_iterator`. [#2478](https://github.com/microsoft/STL/pull/2478)
-  * Used `if constexpr` instead of tag dispatch in `basic_string(first, last)`. [#2480](https://github.com/microsoft/STL/pull/2480)
-- Improved documentation:
-  * Added a comment explaining how [LWG-3632](https://wg21.link/lwg3632) "`unique_ptr` '*Mandates:* This constructor is not selected by class template argument deduction'" was already implemented. [#2548](https://github.com/microsoft/STL/pull/2548)
-- Improved test coverage:
-  * Added test coverage for deduplicated (topologically sorted) header units. [#2516](https://github.com/microsoft/STL/pull/2516) [#2563](https://github.com/microsoft/STL/pull/2563)
-  * Updated the `libcxx` test suite. [#2499](https://github.com/microsoft/STL/pull/2499)
-- Code cleanups:
-  * Simplified an internal function for opening files. [#2095](https://github.com/microsoft/STL/pull/2095)
-- Infrastructure improvements:
-  * Updated dependencies. [#2514](https://github.com/microsoft/STL/pull/2514)
-    + Updated build compiler to VS 2022 17.1 Preview 5.
-    + Updated CMake to 3.22 (now required).
-  * Added scripts to set `INCLUDE`, `LIB`, and `PATH` after building the repo. [#2578](https://github.com/microsoft/STL/pull/2578)
-  * Azure Pipelines now uploads test logs as artifacts, making it easier to investigate test failures when lengthy command lines, compiler output, or runtime output are truncated in the web UI. [#2575](https://github.com/microsoft/STL/pull/2575)
-- Updated `_MSVC_STL_UPDATE`. [#2602](https://github.com/microsoft/STL/pull/2602)
-
-# VS 2022 17.2 Preview 2
+# VS 2022 17.2
 - Merged C++20 Defect Reports:
   * [P2216R3](https://wg21.link/P2216R3) [#2221](https://github.com/microsoft/STL/pull/2221) `std::format` Improvements
   * [P2418R2](https://wg21.link/P2418R2) [#2323](https://github.com/microsoft/STL/pull/2323) Add Support For `std::generator`-like Types To `std::format`
   * With a final bit of work to implement an `integer-class` type (per [P1522R1](https://wg21.link/p1522r1)) for `iota_view`, declare `<ranges>` and `<format>` stable and make them fully available under `/std:c++20`. [#2518](https://github.com/microsoft/STL/pull/2518)
 - Merged C++23 features:
   * [P0288R9](https://wg21.link/P0288R9) [#2267](https://github.com/microsoft/STL/pull/2267) [#2429](https://github.com/microsoft/STL/pull/2429) `move_only_function`
+  * [P0627R6](https://wg21.link/P0627R6) [#2526](https://github.com/microsoft/STL/pull/2526) `unreachable()`
   * [P0798R8](https://wg21.link/P0798R8) [#2301](https://github.com/microsoft/STL/pull/2301) Monadic Operations For `optional`
   * [P2077R3](https://wg21.link/P2077R3) [#2350](https://github.com/microsoft/STL/pull/2350) Heterogeneous Erasure Overloads For Associative Containers
+  * [P2393R1](https://wg21.link/P2393R1) [#2541](https://github.com/microsoft/STL/pull/2541) Cleaning Up Integer-Class Types
 - Merged LWG issue resolutions:
   * [LWG-2762](https://wg21.link/lwg2762) [#2376](https://github.com/microsoft/STL/pull/2376) `unique_ptr` `operator*()` should be `noexcept`
   * [LWG-2774](https://wg21.link/lwg2774) [#2098](https://github.com/microsoft/STL/pull/2098) `std::function` construction vs assignment
   * [LWG-3146](https://wg21.link/lwg3146) [#2409](https://github.com/microsoft/STL/pull/2409) Excessive unwrapping in `std::ref`/`cref`
   * [LWG-3392](https://wg21.link/lwg3392) [#2421](https://github.com/microsoft/STL/pull/2421) `ranges::distance()` cannot be used on a move-only iterator with a sized sentinel
   * [LWG-3470](https://wg21.link/lwg3470) [#2414](https://github.com/microsoft/STL/pull/2414) *`convertible-to-non-slicing`* seems to reject valid case
+  * [LWG-3471](https://wg21.link/lwg3471) [#2567](https://github.com/microsoft/STL/pull/2567) `polymorphic_allocator::allocate` does not satisfy *Cpp17Allocator* requirements
   * [LWG-3480](https://wg21.link/lwg3480) [#2340](https://github.com/microsoft/STL/pull/2340) `directory_iterator` and `recursive_directory_iterator` are not C++20 ranges
   * [LWG-3519](https://wg21.link/lwg3519) [#2208](https://github.com/microsoft/STL/pull/2208) Incomplete synopses for `<random>` classes
   * [LWG-3543](https://wg21.link/lwg3543) [#2424](https://github.com/microsoft/STL/pull/2424) Definition of when `counted_iterator`s refer to the same sequence isn't quite right
@@ -185,6 +140,18 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [LWG-3592](https://wg21.link/lwg3592) [#2411](https://github.com/microsoft/STL/pull/2411) `lazy_split_view` needs to check the simpleness of `Pattern`
   * [LWG-3593](https://wg21.link/lwg3593) [#2448](https://github.com/microsoft/STL/pull/2448) Several iterators' `base() const &` and `lazy_split_view::`*`outer-iterator`*`::value_type::end()` missing `noexcept`
   * [LWG-3595](https://wg21.link/lwg3595) [#2410](https://github.com/microsoft/STL/pull/2410) Exposition-only classes *`proxy`* and *`postfix-proxy`* for `common_iterator` should be fully `constexpr`
+  * [LWG-3598](https://wg21.link/lwg3598) [#2560](https://github.com/microsoft/STL/pull/2560) `system_category().default_error_condition(0)` is underspecified
+  * [LWG-3610](https://wg21.link/lwg3610) [#2542](https://github.com/microsoft/STL/pull/2542) `iota_view::size` sometimes rejects integer-class types
+  * [LWG-3612](https://wg21.link/lwg3612) [#2586](https://github.com/microsoft/STL/pull/2586) Inconsistent pointer alignment in `std::format`
+  * [LWG-3618](https://wg21.link/lwg3618) [#2566](https://github.com/microsoft/STL/pull/2566) Unnecessary `iter_move` for `transform_view::iterator`
+  * [LWG-3621](https://wg21.link/lwg3621) [#2543](https://github.com/microsoft/STL/pull/2543) Remove feature-test macro `__cpp_lib_monadic_optional`
+  * [LWG-3648](https://wg21.link/lwg3648) [#2587](https://github.com/microsoft/STL/pull/2587) `format` should not print `bool` with `'c'`
+  * [LWG-3654](https://wg21.link/lwg3654) [#2528](https://github.com/microsoft/STL/pull/2528) `basic_format_context::arg(size_t)` should be `noexcept`
+  * [LWG-3657](https://wg21.link/lwg3657) [#2564](https://github.com/microsoft/STL/pull/2564) `std::hash<std::filesystem::path>` is not enabled
+  * [LWG-3660](https://wg21.link/lwg3660) [#2549](https://github.com/microsoft/STL/pull/2549) `iterator_traits<common_iterator>::pointer` should conform to `[iterator.traits]`
+  * [LWG-3661](https://wg21.link/lwg3661) [#2544](https://github.com/microsoft/STL/pull/2544) `constinit atomic<shared_ptr<T>> a(nullptr);` should work
+- Merged *proposed* resolutions for LWG issues (not yet accepted for the C++ Working Draft, but we've chosen to implement this speculatively):
+  * [LWG-3636](https://wg21.link/lwg3636) [#2573](https://github.com/microsoft/STL/pull/2573) `formatter<T>::format` should be `const`-qualified
 - Fixed bugs:
   * Fixed Clang compiler errors when using `ranges::join_view`. [#2352](https://github.com/microsoft/STL/pull/2352)
   * Fixed several runtime correctness bugs in `std::string`. [#2305](https://github.com/microsoft/STL/pull/2305)
@@ -194,6 +161,15 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed `allocator::is_always_equal` to be deprecated, not removed, in C++20 mode. (It was deprecated by [LWG-3170](https://wg21.link/lwg3170).) [#2423](https://github.com/microsoft/STL/pull/2423)
   * Fixed `begin()`/`end()` crashing for empty `valarray`s, which also affected range-based for-loops. [#2435](https://github.com/microsoft/STL/pull/2435)
   * Fixed regression in `ranges::distance` (from [LWG-3392](https://wg21.link/lwg3392) which broke `ranges::distance(some_array, s)`) by speculatively implementing [LWG-3664](https://wg21.link/lwg3664). [#2522](https://github.com/microsoft/STL/pull/2522)
+  * Fixed `basic_string::resize_and_overwrite()` to no longer emit "warning C4018: signed/unsigned mismatch" when given certain user-defined function objects. [#2525](https://github.com/microsoft/STL/pull/2525)
+  * Increased `__cpp_lib_concepts` to its final value for C++20, `202002L`. [#2559](https://github.com/microsoft/STL/pull/2559)
+    + It should have been updated in VS 2019 16.6 when [P1964R2](https://wg21.link/P1964R2) "Replacing `boolean` With _`boolean-testable`_" was implemented by [#565](https://github.com/microsoft/STL/pull/565). The presence of that release (or any later release) can be detected by inspecting our implementation-specific macro [`_MSVC_STL_UPDATE`](https://github.com/microsoft/STL/wiki/Macro-_MSVC_STL_UPDATE). Coincidentally, the value of `_MSVC_STL_UPDATE` for VS 2019 16.6 was also `202002L`.
+  * Fixed numerous tiny bugs discovered by the `libcxx` test suite. [#2499](https://github.com/microsoft/STL/pull/2499)
+  * Fixed a bug in `<format>` that sporadically caused incorrect output when formatting floating-point values in `hex` or `scientific` notation with extremely large precisions. [#2569](https://github.com/microsoft/STL/pull/2569)
+  * Fixed a bug in `<charconv>` `from_chars()` `float` tiebreaking that produced incorrect results. This affected decimal strings that were at the exact midpoint of consecutive `float` values, within a narrow range (the smallest and largest affected values were `"32768.009765625"` and `"131071.98828125"`), where the tiebreaker rule wanted to round to "even" and "even" happened to be "down", but the implementation incorrectly rounded "up". (`double` was unaffected.) [#2366](https://github.com/microsoft/STL/pull/2366)
+  * `promise<T>` now compiles when `!is_default_constructible_v<T>`. [#2568](https://github.com/microsoft/STL/pull/2568)
+  * Moving from an `optional<const T>` now behaves like moving from a `const T`: it selects `T`'s copy constructor. [#2460](https://github.com/microsoft/STL/pull/2460)
+  * Fixed a bug in `<format>` that incorrectly accepted `volatile` arguments; the Standard currently says that they should be rejected. [#2579](https://github.com/microsoft/STL/pull/2579)
 - Improved performance:
   * Optimized `rotl()` and `rotr()` in `<bit>` for 32-bit and 64-bit integers by using compiler intrinsics. [#2369](https://github.com/microsoft/STL/pull/2369)
   * `reverse_copy()`'s vectorized implementation is now activated (for eligible types) in all Standard modes. Previously, only the C++14/17 modes activated this optimization; C++20/23 modes unintentionally used the plain implementation (correct but slower). [#2416](https://github.com/microsoft/STL/pull/2416)
@@ -201,7 +177,10 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Improved `<format>` performance when the execution character set is self-synchronizing. For example, code page 1252 "ANSI Latin 1; Western European (Windows)" activates this optimization. The `/utf-8` compiler option also activates this optimization. [#2493](https://github.com/microsoft/STL/pull/2493)
   * Improved codegen for `generate_canonical`. [#2498](https://github.com/microsoft/STL/pull/2498)
 - Improved throughput:
-  * Used `if constexpr` instead of tag dispatch to implement optimizations in `find`. [#2380](https://github.com/microsoft/STL/pull/2380)
+  * Used `if constexpr` instead of tag dispatch in:
+    + Optimizations in `find()`. [#2380](https://github.com/microsoft/STL/pull/2380)
+    + `experimental::filesystem::directory_iterator`. [#2478](https://github.com/microsoft/STL/pull/2478)
+    + `basic_string(first, last)`. [#2480](https://github.com/microsoft/STL/pull/2480)
 - Enhanced behavior:
   * Fixed new warnings emitted by Clang 13: `-Wdeprecated-copy` (in product and test code) and `-Wunused-but-set-variable` (in test code only). [#2266](https://github.com/microsoft/STL/pull/2266)
   * Added ASan (Address Sanitizer) annotations to `<vector>`, allowing additional errors to be detected. [#2071](https://github.com/microsoft/STL/pull/2071) [#2420](https://github.com/microsoft/STL/pull/2420) [#2464](https://github.com/microsoft/STL/pull/2464) [#2508](https://github.com/microsoft/STL/pull/2508)
@@ -209,10 +188,13 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * For supply chain security, replaced checked-in OBJ files (generated by an internal tool `aliasobj`) with the linker's `/ALTERNATENAME` option (which is strictly more reproducible, although not officially documented). [#2381](https://github.com/microsoft/STL/pull/2381)
     + In certain scenarios involving separately compiled third-party libraries, this can cause "unresolved external symbol" linker errors. See issue [#2655](https://github.com/microsoft/STL/issues/2655) for an explanation and workarounds.
 - Improved documentation:
-  * Clarified the messages emitted by `<format>` and `<ranges>` citing [#1814](https://github.com/microsoft/STL/issues/1814), our plan for a partial C++20 ABI freeze. [#2382](https://github.com/microsoft/STL/pull/2382)
+  * Clarified the messages emitted by `<format>` and `<ranges>`. [#2382](https://github.com/microsoft/STL/pull/2382)
+  * Added a comment explaining how [LWG-3632](https://wg21.link/lwg3632) "`unique_ptr` '*Mandates:* This constructor is not selected by class template argument deduction'" was already implemented. [#2548](https://github.com/microsoft/STL/pull/2548)
 - Improved test coverage:
   * Added test cases for the `_BitScanForward` optimization used by `countr_zero()` on older CPUs. [#2337](https://github.com/microsoft/STL/pull/2337)
   * Added tests for `gcd()` and `lcm()`. [#2507](https://github.com/microsoft/STL/pull/2507)
+  * Added test coverage for deduplicated (topologically sorted) header units. [#2516](https://github.com/microsoft/STL/pull/2516) [#2563](https://github.com/microsoft/STL/pull/2563)
+  * Updated the `libcxx` test suite. [#2499](https://github.com/microsoft/STL/pull/2499)
 - Code cleanups:
   * Removed compiler bug workarounds. [#2338](https://github.com/microsoft/STL/pull/2338) [#2351](https://github.com/microsoft/STL/pull/2351) [#2357](https://github.com/microsoft/STL/pull/2357) [#2474](https://github.com/microsoft/STL/pull/2474) [#2496](https://github.com/microsoft/STL/pull/2496)
   * Updated test code to directly pass a format string to `printf()`, allowing the compiler to check it. [#2346](https://github.com/microsoft/STL/pull/2346)
@@ -221,15 +203,16 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Improved the clarity of vectorized algorithm implementations by replacing the magic numbers `27` and `78`. [#2377](https://github.com/microsoft/STL/pull/2377)
   * Improved consistency by always saying `friend constexpr` instead of the reverse order. [#2419](https://github.com/microsoft/STL/pull/2419)
   * Simplified `<ratio>`'s implementation by using `constexpr` functions instead of template metaprogramming. [#2450](https://github.com/microsoft/STL/pull/2450)
+  * Simplified an internal function for opening files. [#2095](https://github.com/microsoft/STL/pull/2095)
 - Infrastructure improvements:
-  * Updated dependencies. [#2474](https://github.com/microsoft/STL/pull/2474) [#2496](https://github.com/microsoft/STL/pull/2496)
-    + Updated build compiler to VS 2022 17.1 Preview 4 (now required).
+  * Updated dependencies. [#2474](https://github.com/microsoft/STL/pull/2474) [#2496](https://github.com/microsoft/STL/pull/2496) [#2514](https://github.com/microsoft/STL/pull/2514)
+    + Updated build compiler to VS 2022 17.1 Preview 5 (now required).
     + Updated Clang to 13.0.0 (now required).
+    + Updated CMake to 3.22 (now required).
     + Updated Python to 3.10.2.
-- Updated `_MSVC_STL_UPDATE`. [#2374](https://github.com/microsoft/STL/pull/2374) [#2455](https://github.com/microsoft/STL/pull/2455) [#2519](https://github.com/microsoft/STL/pull/2519)
-
-# VS 2022 17.2 Preview 1
-- No changes.
+  * Added scripts to set `INCLUDE`, `LIB`, and `PATH` after building the repo. [#2578](https://github.com/microsoft/STL/pull/2578)
+  * Azure Pipelines now uploads test logs as artifacts, making it easier to investigate test failures when lengthy command lines, compiler output, or runtime output are truncated in the web UI. [#2575](https://github.com/microsoft/STL/pull/2575)
+- Updated `_MSVC_STL_UPDATE`. [#2374](https://github.com/microsoft/STL/pull/2374) [#2455](https://github.com/microsoft/STL/pull/2455) [#2519](https://github.com/microsoft/STL/pull/2519) [#2602](https://github.com/microsoft/STL/pull/2602)
 
 # VS 2022 17.1
 - Merged C++20 Defect Reports:
