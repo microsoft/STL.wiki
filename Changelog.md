@@ -24,7 +24,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 * VS 2022 17.4 Preview 2 (expected; not yet certain)
 
 # Expected in VS 2022 17.3 Preview 3
-- No changes yet.
+- Enhanced behavior:
+  * C++98's `unexpected()` in `<exception>` was removed by C++17. As with almost all removals, we support an escape hatch to restore `unexpected()`, by defining `_HAS_UNEXPECTED` to `1`. However, this escape hatch conflicts with C++23, which is reusing the identifier for `unexpected<E>` in `<expected>`. Therefore, the escape hatch is now blocked with an `#error` in C++23 mode. [#2709](https://github.com/microsoft/STL/pull/2709)
 
 # Expected in VS 2022 17.3 Preview 2
 - Merged C++23 features:
