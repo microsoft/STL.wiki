@@ -53,7 +53,7 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 | [#2619][]: Implement [P2441R2][] `views::join_with`                                                         | 2022-03-31 | Coming soon... |
 | [#2643][]: `<expected>` Implement [P0323R12][]                                                              | 2022-04-14 | Coming soon... |
 | [#2643][] (part 2): `<expected>` Implement [P0323R12][]                                                     | 2022-04-28 | Coming soon... |
-<!-- Skipped 2022-05-05 -->
+| [#2447][] Implement vectorized `min_` / `max_element` for ints                                              | 2022-05-12 | Coming soon... |
 
 [#1131]: https://github.com/microsoft/STL/pull/1131
 [#1502]: https://github.com/microsoft/STL/pull/1502
@@ -84,6 +84,7 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 [#2434]: https://github.com/microsoft/STL/pull/2434
 [#2437]: https://github.com/microsoft/STL/pull/2437
 [#2443]: https://github.com/microsoft/STL/pull/2443
+[#2447]: https://github.com/microsoft/STL/pull/2447
 [#2450]: https://github.com/microsoft/STL/pull/2450
 [#2498]: https://github.com/microsoft/STL/pull/2498
 [#2502]: https://github.com/microsoft/STL/pull/2502
