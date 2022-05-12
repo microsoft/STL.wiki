@@ -25,6 +25,13 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 # Expected in VS 2022 17.3 Preview 3
 - Enhanced behavior:
   * C++98's `unexpected()` in `<exception>` was removed by C++17. As with almost all removals, we support an escape hatch to restore `unexpected()`, by defining `_HAS_UNEXPECTED` to `1`. However, this escape hatch conflicts with C++23, which is reusing the identifier for `unexpected<E>` in `<expected>`. Therefore, the escape hatch is now blocked with an `#error` in C++23 mode. [#2709](https://github.com/microsoft/STL/pull/2709)
+- Improved test coverage:
+  * Removed `/Za` test coverage. [#2714](https://github.com/microsoft/STL/pull/2714)
+    + `/Za` is ["not recommended"](https://docs.microsoft.com/en-us/cpp/build/reference/za-ze-disable-language-extensions?view=msvc-170) and has been superseded by `/permissive-`.
+- Infrastructure improvements:
+  * Updated dependencies. [#2714](https://github.com/microsoft/STL/pull/2714)
+    + Updated build compiler to VS 2022 17.3 Preview 1.
+    + The Windows 11 SDK 22000 is now required for building and testing the STL, but not for using it.
 
 # Expected in VS 2022 17.3 Preview 2
 - Merged C++23 features:
@@ -103,6 +110,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Added `format` and `validate` targets to CMake, so it can run clang-format in parallel, and improved how Azure Pipelines runs the Code Format Validation check. [#2671](https://github.com/microsoft/STL/pull/2671) [#2697](https://github.com/microsoft/STL/pull/2697)
   * Updated dependencies. [#2611](https://github.com/microsoft/STL/pull/2611) [#2651](https://github.com/microsoft/STL/pull/2651)
     + Updated build compiler to VS 2022 17.2 Preview 3 (now required).
+    + Updated to Windows 11 SDK 22000.
     + Updated Python to 3.10.4.
 - Updated `_MSVC_STL_UPDATE`. [#2634](https://github.com/microsoft/STL/pull/2634) [#2696](https://github.com/microsoft/STL/pull/2696)
 
