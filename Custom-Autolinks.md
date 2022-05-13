@@ -22,6 +22,7 @@ You can add custom "search engines" to your browser settings for quickly accessi
 | Developer Community | `devcom`  | `https://developercommunity.visualstudio.com/t/%s` |
 | LLVM Bugs           | `llvm`    | `https://llvm.org/PR%s`                            |
 | LWG Issues          | `lwg`     | `https://cplusplus.github.io/LWG/issue%s`          |
+| CWG Issues          | `cwg`     | `https://cplusplus.github.io/CWG/issues/%s.html`   |
 | microsoft/STL       | `gh`      | `https://github.com/microsoft/STL/issues/%s`       |
 | WG21 Papers         | `wg21`    | `https://wg21.link/%s`                             |
 
