@@ -65,10 +65,6 @@ Ask an STL maintainer to do this for you if you change the set of files in a pul
 
   When adding **Standard** *public headers*, add to this list to ensure they're included in the 'experimental modules' support.
 
-* **src/vctools/crt/managed/msvcurt.settings.targets**
-
-  When adding *sources*, this is used by our build system (for /clr:pure's msvcurt*.lib). 
-
 * **src/vctools/crt/msdl_publishing/msdl_publishing.xml**
 
   When adding *binaries* for which we want to publish private symbols and binaries to the public symbol server, we need to add each architecture and flavor of the DLL and its PDB to this file under the corresponding architecture. We need to run `msdl_publishing/checkmsdlxml.cmd` to ensure edits are reflected in the local build.
