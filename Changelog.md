@@ -39,6 +39,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Added ASan (Address Sanitizer) annotations to `<string>`, allowing additional errors to be detected. [#2196](https://github.com/microsoft/STL/pull/2196)
   * `<ciso646>` now emits a warning in C++20 mode, as it was removed in that Standard. [#2710](https://github.com/microsoft/STL/pull/2710)
   * Temporarily disabled `join_view` for non-`forward_range`s until [LWG-3698](https://wg21.link/lwg3698) is resolved. [#2727](https://github.com/microsoft/STL/pull/2727)
+  * `<random>` distributions now have non-`const` function call operators, making it easier to write portable code. [#2732](https://github.com/microsoft/STL/pull/2732)
 - Improved test coverage:
   * Removed `/Za` test coverage. [#2714](https://github.com/microsoft/STL/pull/2714)
     + `/Za` is ["not recommended"](https://docs.microsoft.com/en-us/cpp/build/reference/za-ze-disable-language-extensions?view=msvc-170) and has been superseded by `/permissive-`.
