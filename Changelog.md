@@ -30,6 +30,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Fixed bugs:
   * `<filesystem>` now handles special system files like `hiberfil.sys`. [#2715](https://github.com/microsoft/STL/pull/2715)
   * `filesystem::copy_file()` now tolerates other processes having opened the source file or the target file for reading or writing (as much as possible, depending on the choice of `copy_options`). [#2718](https://github.com/microsoft/STL/pull/2718)
+  * Fixed the visualizers for `shared_ptr<void>`, `weak_ptr<void>`, and `unique_ptr<void, Deleter>`. [#2706](https://github.com/microsoft/STL/pull/2706)
 - Enhanced behavior:
   * C++98's `unexpected()` in `<exception>` was removed by C++17. As with almost all removals, we support an escape hatch to restore `unexpected()`, by defining `_HAS_UNEXPECTED` to `1`. However, this escape hatch conflicts with C++23, which is reusing the identifier for `unexpected<E>` in `<expected>`. Therefore, the escape hatch is now blocked with an `#error` in C++23 mode. [#2709](https://github.com/microsoft/STL/pull/2709)
   * Added ASan (Address Sanitizer) annotations to `<string>`, allowing additional errors to be detected. [#2196](https://github.com/microsoft/STL/pull/2196)
