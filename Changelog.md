@@ -45,7 +45,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Infrastructure improvements:
   * Updated dependencies. [#2714](https://github.com/microsoft/STL/pull/2714)
     + Updated build compiler to VS 2022 17.3 Preview 1.
-    + The Windows 11 SDK 22000 is now required for building and testing the STL, but not for using it.
+    + The Windows 11 SDK 22000 is now required for building and testing the STL, but not for using it. [#2729](https://github.com/microsoft/STL/pull/2729)
 
 # Expected in VS 2022 17.3 Preview 2
 - Merged C++23 features:
