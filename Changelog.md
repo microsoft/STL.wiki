@@ -34,7 +34,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed compiler errors in `move_only_function` when compiling `<functional>` in `/std:c++latest` mode with `/Zc:alignedNew-`. [#2712](https://github.com/microsoft/STL/pull/2712)
   * Implemented C++20's removal of the explicit specialization for `allocator<void>`. [#2726](https://github.com/microsoft/STL/pull/2726)
     + Note that `allocator<void>` is still supported, it just uses the primary template now.
-  * Fixed "unresolved external symbol" linker errors in certain scenarios involving separately compiled third-party libraries. [#2734](https://github.com/microsoft/STL/pull/2734)
+  * Fixed "unresolved external symbol" linker errors in certain scenarios involving separately compiled third-party libraries. [#2734](https://github.com/microsoft/STL/pull/2734) [#2738](https://github.com/microsoft/STL/pull/2738)
     + On x64, these errors mentioned `__imp___std_init_once_begin_initialize` and `__imp___std_init_once_complete`.
     + On x86, these errors mentioned `__imp____std_init_once_begin_initialize@16` and `__imp____std_init_once_complete@12`.
     + This fixed a regression that was introduced by [#2381](https://github.com/microsoft/STL/pull/2381) in VS 2022 17.2.
