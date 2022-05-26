@@ -54,7 +54,7 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 | [#2643][]: `<expected>` Implement [P0323R12][]                                                              | 2022-04-14 | Coming soon... |
 | [#2643][] (part 2): `<expected>` Implement [P0323R12][]                                                     | 2022-04-28 | Coming soon... |
 | [#2447][] Implement vectorized<br>`min_` / `max_element` for ints                                           | 2022-05-12 | Coming soon... |
-<!-- Skipping 2022-05-19 -->
+| [#2580][] Implement [P2440R1][] `ranges::iota`,<br>`ranges::shift_left`, `ranges::shift_right`              | 2022-05-26 | Coming soon... |
 
 [#1131]: https://github.com/microsoft/STL/pull/1131
 [#1502]: https://github.com/microsoft/STL/pull/1502
@@ -89,6 +89,7 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 [#2450]: https://github.com/microsoft/STL/pull/2450
 [#2498]: https://github.com/microsoft/STL/pull/2498
 [#2502]: https://github.com/microsoft/STL/pull/2502
+[#2580]: https://github.com/microsoft/STL/pull/2580
 [#2619]: https://github.com/microsoft/STL/pull/2619
 [#2643]: https://github.com/microsoft/STL/pull/2643
 
@@ -102,4 +103,5 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 [P1518R2]: https://wg21.link/P1518R2
 [P2077R3]: https://wg21.link/P2077R3
 [P2328R1]: https://wg21.link/P2328R1
+[P2440R1]: https://wg21.link/P2440R1
 [P2441R2]: https://wg21.link/P2441R2
