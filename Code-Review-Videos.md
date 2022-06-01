@@ -55,6 +55,7 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 | [#2643][] (part 2): `<expected>` Implement [P0323R12][]                                                     | 2022-04-28 | Coming soon... |
 | [#2447][] Implement vectorized<br>`min_` / `max_element` for ints                                           | 2022-05-12 | Coming soon... |
 | [#2580][] Implement [P2440R1][] `ranges::iota`,<br>`ranges::shift_left`, `ranges::shift_right`              | 2022-05-26 | Coming soon... |
+<!-- Skipping 2022-06-02 -->
 
 [#1131]: https://github.com/microsoft/STL/pull/1131
 [#1502]: https://github.com/microsoft/STL/pull/1502
