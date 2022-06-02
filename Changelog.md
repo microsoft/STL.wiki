@@ -24,6 +24,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 * VS 2022 17.4 Preview 2 (expected; not yet certain)
 
 # Expected in VS 2022 17.4 Preview 1
+- Merged *proposed* resolutions for LWG issues (not yet accepted for the C++ Working Draft, but we've chosen to implement this speculatively):
+  * [LWG-3705](https://wg21.link/lwg3705) [#2741](https://github.com/microsoft/STL/pull/2741) Hashability shouldn't depend on `basic_string`'s allocator
 - Fixed bugs:
   * Fixed linker errors when using `<any>` with our unofficially supported mode to disable exceptions. [#2193](https://github.com/microsoft/STL/pull/2193)
 - Improved performance:
