@@ -33,6 +33,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Massively improved iostreams performance for `signed char`, `unsigned char`, `char8_t`, and `byte` elements, matching the performance of `char` by avoiding a slow codepath. [#2739](https://github.com/microsoft/STL/pull/2739)
 - Enhanced behavior:
   * `<tuple>` is now a [core header](https://github.com/microsoft/STL/wiki/The-Difference-Between-Core-And-Non-Core-Headers). [#2730](https://github.com/microsoft/STL/pull/2730)
+- Infrastructure improvements:
+  * Eliminated duplicate builds of the "alias objects". [#2743](https://github.com/microsoft/STL/pull/2743)
 
 # Expected in VS 2022 17.3 Preview 3
 - Merged C++23 features:
