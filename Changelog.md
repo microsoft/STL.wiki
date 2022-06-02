@@ -28,6 +28,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed linker errors when using `<any>` with our unofficially supported mode to disable exceptions. [#2193](https://github.com/microsoft/STL/pull/2193)
 - Improved performance:
   * Improved `clamp()` codegen with conditional move instructions. [#2336](https://github.com/microsoft/STL/pull/2336)
+- Enhanced behavior:
+  * `<tuple>` is now a [core header](https://github.com/microsoft/STL/wiki/The-Difference-Between-Core-And-Non-Core-Headers). [#2730](https://github.com/microsoft/STL/pull/2730)
 
 # Expected in VS 2022 17.3 Preview 3
 - Merged C++23 features:
