@@ -36,6 +36,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * `<tuple>` is now a [core header](https://github.com/microsoft/STL/wiki/The-Difference-Between-Core-And-Non-Core-Headers). [#2730](https://github.com/microsoft/STL/pull/2730)
 - Infrastructure improvements:
   * Eliminated duplicate builds of the "alias objects". [#2743](https://github.com/microsoft/STL/pull/2743)
+  * Updated dependencies. [#2754](https://github.com/microsoft/STL/pull/2754)
 
 # Expected in VS 2022 17.3 Preview 3
 - Merged C++23 features:
