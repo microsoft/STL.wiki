@@ -28,6 +28,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [LWG-3705](https://wg21.link/lwg3705) [#2741](https://github.com/microsoft/STL/pull/2741) Hashability shouldn't depend on `basic_string`'s allocator
 - Fixed bugs:
   * Fixed linker errors when using `<any>` with our unofficially supported mode to disable exceptions. [#2193](https://github.com/microsoft/STL/pull/2193)
+  * Fixed compiler errors when using `<format>` with the new compiler option `/presetPadding` by adding a compiler bug workaround. [#2746](https://github.com/microsoft/STL/pull/2746)
 - Improved performance:
   * Improved `clamp()` codegen with conditional move instructions. [#2336](https://github.com/microsoft/STL/pull/2336)
   * Massively improved iostreams performance for `signed char`, `unsigned char`, `char8_t`, and `byte` elements, matching the performance of `char` by avoiding a slow codepath. [#2739](https://github.com/microsoft/STL/pull/2739)
