@@ -2,6 +2,7 @@
 
 * Merge GitHub and MSVC PRs at the same time, after both of their tests have passed.
   + When mirroring multiple GitHub PRs, the MSVC PR should be a semi-linear merge. Any NON-GitHub changes should be separate commits in the MSVC PR.
+  + When changes affect ASAN (e.g. in `<string>` and `<vector>`), add `asandev` to the reviewers for the MSVC PR.
   + When updating `stl/debugger/STL.natvis`, simultaneously update [VS's `src/vc/CppEE/src/Visualizers/STL.natvis`](https://devdiv.visualstudio.com/DevDiv/_git/VS?version=GBmain&path=%2Fsrc%2Fvc%2FCppEE%2Fsrc%2FVisualizers%2FSTL.natvis).
 * Verify that the PR is [linked](https://docs.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue) to the issues that it resolves.
   + When [linking issues using keywords](https://docs.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword), remember that the Words Of Power are important and they must be repeated when closing multiple issues.
