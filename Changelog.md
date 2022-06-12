@@ -32,6 +32,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Fixed bugs:
   * Fixed linker errors when using `<any>` with our unofficially supported mode to disable exceptions. [#2193](https://github.com/microsoft/STL/pull/2193)
   * Fixed compiler errors when using `<format>` with the new compiler option `/presetPadding` by adding a compiler bug workaround. [#2746](https://github.com/microsoft/STL/pull/2746)
+  * Fixed division by `complex` zero to behave consistently with other implementations. [#2758](https://github.com/microsoft/STL/pull/2758)
 - Improved performance:
   * Improved `clamp()` codegen with conditional move instructions. [#2336](https://github.com/microsoft/STL/pull/2336)
   * Massively improved iostreams performance for `signed char`, `unsigned char`, `char8_t`, and `byte` elements, matching the performance of `char` by avoiding a slow codepath. [#2739](https://github.com/microsoft/STL/pull/2739)
