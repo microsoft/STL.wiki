@@ -35,6 +35,11 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed division by `complex` zero to behave consistently with other implementations. [#2758](https://github.com/microsoft/STL/pull/2758)
   * Fixed a memory leak in `<syncstream>`. [#2763](https://github.com/microsoft/STL/pull/2763)
   * Fixed compiler errors when formatting `long` or `unsigned long` values with `formatter`. [#2768](https://github.com/microsoft/STL/pull/2768)
+  * Fixed a binary compatibility break in the unordered associative containers, which could cause memory corruption when linking code that was built with different versions of the STL. [#2774](https://github.com/microsoft/STL/pull/2774)
+    + Original Versions: VS 2015 through VS 2019 16.2 inclusive.
+    + Modified Versions: VS 2019 16.3 through VS 2022 17.3 inclusive.
+    + Fixed Versions: VS 2022 17.4 and later.
+    + The bincompat break happened when mixing Original with Modified code. All other mixing is safe: Original with Original, Modified with Modified, Fixed with Fixed, Original with Fixed, and Modified with Fixed.
 - Improved performance:
   * Improved `clamp()` codegen with conditional move instructions. [#2336](https://github.com/microsoft/STL/pull/2336)
   * Massively improved iostreams performance for `signed char`, `unsigned char`, `char8_t`, and `byte` elements, matching the performance of `char` by avoiding a slow codepath. [#2739](https://github.com/microsoft/STL/pull/2739)
