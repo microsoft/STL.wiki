@@ -40,6 +40,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Modified Versions: VS 2019 16.3 through VS 2022 17.3 inclusive.
     + Fixed Versions: VS 2022 17.4 and later.
     + The bincompat break happened when mixing Original with Modified code. All other mixing is safe: Original with Original, Modified with Modified, Fixed with Fixed, Original with Fixed, and Modified with Fixed.
+  * Fixed a bug in `deque`, specific to rarely-used fancy pointers, where some fancy pointers weren't being destroyed. [#2775](https://github.com/microsoft/STL/pull/2775)
 - Improved performance:
   * Improved `clamp()` codegen with conditional move instructions. [#2336](https://github.com/microsoft/STL/pull/2336)
   * Massively improved iostreams performance for `signed char`, `unsigned char`, `char8_t`, and `byte` elements, matching the performance of `char` by avoiding a slow codepath. [#2739](https://github.com/microsoft/STL/pull/2739)
