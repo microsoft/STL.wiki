@@ -49,6 +49,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Infrastructure improvements:
   * Eliminated duplicate builds of the "alias objects". [#2743](https://github.com/microsoft/STL/pull/2743)
   * Updated dependencies. [#2754](https://github.com/microsoft/STL/pull/2754)
+- Updated `_MSVC_STL_UPDATE`. [#2764](https://github.com/microsoft/STL/pull/2764)
 
 # Expected in VS 2022 17.3 Preview 3
 - Merged C++23 features:
