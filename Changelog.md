@@ -21,7 +21,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 
 * VS 2022 17.1 and earlier (everything was unlocked before this process started)
 * VS 2022 17.2 Preview 2
-* VS 2022 17.4 Preview 2 (expected; not yet certain)
+* VS 2022 17.4 Preview 2
 
 # Expected in VS 2022 17.4 Preview 1
 - Merged C++23 features:
