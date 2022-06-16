@@ -53,9 +53,15 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * `<tuple>` is now a [core header](https://github.com/microsoft/STL/wiki/The-Difference-Between-Core-And-Non-Core-Headers). [#2730](https://github.com/microsoft/STL/pull/2730)
   * The STL now supports enabling C++20 `char8_t` in C++14 and C++17 modes via [`/Zc:char8_t`](https://docs.microsoft.com/en-us/cpp/build/reference/zc-char8-t?view=msvc-170). [#2748](https://github.com/microsoft/STL/pull/2748)
   * `complex<NonFloating>` now emits a deprecation warning explaining that it has unspecified behavior according to the Standard. [#2759](https://github.com/microsoft/STL/pull/2759)
+- Code cleanups:
+  * Removed compiler bug workarounds. [#2791](https://github.com/microsoft/STL/pull/2791)
 - Infrastructure improvements:
   * Eliminated duplicate builds of the "alias objects". [#2743](https://github.com/microsoft/STL/pull/2743)
-  * Updated dependencies. [#2754](https://github.com/microsoft/STL/pull/2754)
+  * Updated dependencies. [#2754](https://github.com/microsoft/STL/pull/2754) [#2791](https://github.com/microsoft/STL/pull/2791)
+    + Updated build compiler to VS 2022 17.3 Preview 2.
+    + Updated CMake to 3.23 (now required).
+    + Updated Python to 3.10.5.
+    + Updated CUDA to 11.6.0 (now required).
 - Updated `_MSVC_STL_UPDATE`. [#2764](https://github.com/microsoft/STL/pull/2764)
 
 # Expected in VS 2022 17.3 Preview 3
