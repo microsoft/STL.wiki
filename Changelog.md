@@ -51,6 +51,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * `vector`'s range constructor, `insert()`, and `assign()` now efficiently handle iterators that satisfy the `forward_iterator` concept, even when their classic `iterator_category` isn't convertible to `forward_iterator_tag`. [#1794](https://github.com/microsoft/STL/pull/1794)
   * Reduced the size of the lookup tables used for `<format>` grapheme clusterization, saving 2670 bytes. [#2757](https://github.com/microsoft/STL/pull/2757)
   * `std::filesystem::path::lexically_relative()` now avoids unnecessary memory allocations. [#1915](https://github.com/microsoft/STL/pull/1915)
+  * Added vectorized implementations of `min_element()`, `max_element()`, and `minmax_element()`, with speedups ranging from 1.5x to 26.6x (times, not percent). [#2447](https://github.com/microsoft/STL/pull/2447)
 - Improved throughput:
   * Used `if constexpr` instead of tag dispatch in:
     + `get<I>()` and `get<T>()` for `pair`. [#2756](https://github.com/microsoft/STL/pull/2756)
