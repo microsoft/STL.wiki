@@ -50,6 +50,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Massively improved iostreams performance for `signed char`, `unsigned char`, `char8_t`, and `byte` elements, matching the performance of `char` by avoiding a slow codepath. [#2739](https://github.com/microsoft/STL/pull/2739)
   * `vector`'s range constructor, `insert()`, and `assign()` now efficiently handle iterators that satisfy the `forward_iterator` concept, even when their classic `iterator_category` isn't convertible to `forward_iterator_tag`. [#1794](https://github.com/microsoft/STL/pull/1794)
   * Reduced the size of the lookup tables used for `<format>` grapheme clusterization, saving 2670 bytes. [#2757](https://github.com/microsoft/STL/pull/2757)
+  * `std::filesystem::path::lexically_relative()` now avoids unnecessary memory allocations. [#1915](https://github.com/microsoft/STL/pull/1915)
 - Improved throughput:
   * Used `if constexpr` instead of tag dispatch in:
     + `get<I>()` and `get<T>()` for `pair`. [#2756](https://github.com/microsoft/STL/pull/2756)
