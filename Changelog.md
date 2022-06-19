@@ -45,6 +45,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed a bug in `deque`, specific to rarely-used fancy pointers, where some fancy pointers weren't being destroyed. [#2775](https://github.com/microsoft/STL/pull/2775)
   * `<chrono>` formatting now accepts `%x` ("The locale's date representation") for `year_month_day`, `year_month_day_last`, `year_month_weekday`, and `year_month_weekday_last`. [#2762](https://github.com/microsoft/STL/pull/2762)
   * `std::filesystem::directory_entry`'s constructors, `assign()`, and `replace_filename()` now call `refresh()` as required by the Standard and will propagate any errors (via exceptions or `error_code`s), except that "file not found" is not considered an error. [#1343](https://github.com/microsoft/STL/pull/1343)
+  * Added a compiler bug workaround to `construct_at()`, allowing immovable objects to be emplaced via copy elision. [#2624](https://github.com/microsoft/STL/pull/2624)
 - Improved performance:
   * Improved `clamp()` codegen with conditional move instructions. [#2336](https://github.com/microsoft/STL/pull/2336)
   * Massively improved iostreams performance for `signed char`, `unsigned char`, `char8_t`, and `byte` elements, matching the performance of `char` by avoiding a slow codepath. [#2739](https://github.com/microsoft/STL/pull/2739)
