@@ -60,6 +60,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * When `wchar_t` is a real type, the STL now avoids emitting many specializations for `unsigned short` that are intended for fake `wchar_t` only (i.e. the non-Standard `/Zc:wchar_t-` option). [#2164](https://github.com/microsoft/STL/pull/2164)
   * The STL now marks all of its namespace-scope `constexpr` variables as `inline` in C++17-and-later mode. [#2792](https://github.com/microsoft/STL/pull/2792)
     + This consistency improvement will also avoid emitting a new compiler warning that MSVC is implementing for C++20 header units: "warning C5260: the constant variable `'std::_Meow'` has internal linkage in an included header file context, but external linkage in imported header unit context; consider declaring it `'inline'` as well if it will be shared across translation units, or `'static'` to express intent to use it local to this translation unit".
+  * `constexpr` `basic_string` now uses the Small String Optimization. [#1735](https://github.com/microsoft/STL/pull/1735)
 - Code cleanups:
   * Removed compiler bug workarounds. [#2791](https://github.com/microsoft/STL/pull/2791)
 - Infrastructure improvements:
