@@ -69,7 +69,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * `constexpr` `basic_string` now uses the Small String Optimization. [#1735](https://github.com/microsoft/STL/pull/1735)
 - Code cleanups:
   * Removed compiler bug workarounds. [#2791](https://github.com/microsoft/STL/pull/2791)
-  * Various cleanups (described in detail in the PRs, not repeated here). [#2801](https://github.com/microsoft/STL/pull/2801)
+  * Various cleanups (described in detail in the PRs, not repeated here). [#2801](https://github.com/microsoft/STL/pull/2801) [#2802](https://github.com/microsoft/STL/pull/2802)
 - Infrastructure improvements:
   * Eliminated duplicate builds of the "alias objects". [#2743](https://github.com/microsoft/STL/pull/2743)
   * Fixed distributed test runs to split up the test suite deterministically, avoiding missed or repeated tests. [#2795](https://github.com/microsoft/STL/pull/2795)
