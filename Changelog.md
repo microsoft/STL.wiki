@@ -29,6 +29,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + [P2301R1](https://wg21.link/P2301R1) Add A `pmr` Alias For `std::stacktrace`
   * [P1328R1](https://wg21.link/P1328R1) [#2793](https://github.com/microsoft/STL/pull/2793) `constexpr` `type_info::operator==()`
   * [P2440R1](https://wg21.link/P2440R1) [#2580](https://github.com/microsoft/STL/pull/2580) `ranges::iota`, `ranges::shift_left`, `ranges::shift_right`
+  * [P2441R2](https://wg21.link/P2441R2) [#2619](https://github.com/microsoft/STL/pull/2619) `views::join_with`
 - Merged *proposed* resolutions for LWG issues (not yet accepted for the C++ Working Draft, but we've chosen to implement this speculatively):
   * [LWG-3705](https://wg21.link/lwg3705) [#2741](https://github.com/microsoft/STL/pull/2741) Hashability shouldn't depend on `basic_string`'s allocator
 - Fixed bugs:
