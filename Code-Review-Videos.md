@@ -56,7 +56,7 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 | [#2447][]: Implement vectorized<br>`min_` / `max_element` for ints                                           | 2022-05-12 | Coming soon... |
 | [#2580][]: Implement [P2440R1][] `ranges::iota`,<br>`ranges::shift_left`, `ranges::shift_right`              | 2022-05-26 | Coming soon... |
 | [#1794][]: Use iterator concept<br>in `vector`'s range constructor                                           | 2022-06-09 | Coming soon... |
-<!-- Skipping 2022-06-16 -->
+<!-- #2806 on 2022-06-23 -->
 
 [#1131]: https://github.com/microsoft/STL/pull/1131
 [#1502]: https://github.com/microsoft/STL/pull/1502
