@@ -36,7 +36,7 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 | [#2029][] (part 2): Implement [P0448R4][] `spanstream`                                                      | 2021-08-05 | https://youtu.be/DUYym8072Zc |
 | [#2032][]: [P1518R2][] Stop Overconstraining<br>Allocators In Container Deduction Guides                    | 2021-08-19 | https://youtu.be/I3QIr7ho3qc |
 | [#2158][]: Extend `memcpy`, `memmove`,<br>and `memcmp` optimizations                                        | 2021-09-02 | https://youtu.be/aQ4isF4f0bY |
-| [#2158][] (part 2): Extend `memcpy`, `memmove`,<br>and `memcmp` optimizations                               | 2021-09-09 | Coming soon... |
+| [#2158][] (part 2): Extend `memcpy`, `memmove`,<br>and `memcmp` optimizations                               | 2021-09-09 | https://youtu.be/YojGZFdCH-k |
 | [#2043][]: Optimize `is_permutation`<br>for reversed sequences                                              | 2021-09-23 | Coming soon... |
 | [#2217][]: Replace tag dispatch with `if constexpr`<br>for `_Choose_pocca`, `_Choose_pocma`                 | 2021-09-30 | Coming soon... |
 | [#2071][]: `<vector>`: Add ASan annotations.                                                                | 2021-10-14 | Coming soon... |
