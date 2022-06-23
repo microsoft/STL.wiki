@@ -56,7 +56,7 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 | [#2447][]: Implement vectorized<br>`min_` / `max_element` for ints                                          | 2022-05-12 | Coming soon... |
 | [#2580][]: Implement [P2440R1][] `ranges::iota`,<br>`ranges::shift_left`, `ranges::shift_right`             | 2022-05-26 | Coming soon... |
 | [#1794][]: Use iterator concept<br>in `vector`'s range constructor                                          | 2022-06-09 | Coming soon... |
-<!-- #2806 on 2022-06-23 -->
+| [#2806][]: [P1206R7][] Conversions<br>From Ranges To Containers                                             | 2022-06-23 | Coming soon... |
 
 [#1131]: https://github.com/microsoft/STL/pull/1131
 [#1502]: https://github.com/microsoft/STL/pull/1502
@@ -95,6 +95,7 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 [#2580]: https://github.com/microsoft/STL/pull/2580
 [#2619]: https://github.com/microsoft/STL/pull/2619
 [#2643]: https://github.com/microsoft/STL/pull/2643
+[#2806]: https://github.com/microsoft/STL/pull/2806
 
 [P0323R12]: https://wg21.link/P0323R12
 [P0448R4]: https://wg21.link/P0448R4
@@ -102,6 +103,7 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 [P0798R8]: https://wg21.link/P0798R8
 [P0980R1]: https://wg21.link/P0980R1
 [P1072R10]: https://wg21.link/P1072R10
+[P1206R7]: https://wg21.link/P1206R7
 [P1425R4]: https://wg21.link/P1425R4
 [P1518R2]: https://wg21.link/P1518R2
 [P2077R3]: https://wg21.link/P2077R3
