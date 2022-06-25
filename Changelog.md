@@ -50,6 +50,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Added a compiler bug workaround to `construct_at()`, allowing immovable objects to be emplaced via copy elision. [#2624](https://github.com/microsoft/STL/pull/2624)
   * Fixed leap second validation when parsing `time_point`s. [#2705](https://github.com/microsoft/STL/pull/2705)
   * `lerp()` now avoids overflowing to infinity when it can calculate the correct result with a fallback approach. [#1918](https://github.com/microsoft/STL/pull/1918)
+  * Fixed a debugger visualization issue, specific to Clang in C++20 mode (or later), where the debugger wouldn't display the contents of a `list`, `forward_list`, or ordered/unordered associative container. [#2782](https://github.com/microsoft/STL/pull/2782)
 - Improved performance:
   * Improved `clamp()` codegen with conditional move instructions. [#2336](https://github.com/microsoft/STL/pull/2336)
   * Massively improved iostreams performance for `signed char`, `unsigned char`, `char8_t`, and `byte` elements, matching the performance of `char` by avoiding a slow codepath. [#2739](https://github.com/microsoft/STL/pull/2739)
