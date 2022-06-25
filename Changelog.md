@@ -25,6 +25,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 
 # Expected in VS 2022 17.4 Preview 1
 - Merged C++23 features:
+  * [P0849R8](https://wg21.link/P0849R8) [#2808](https://github.com/microsoft/STL/pull/2808) `auto(x)`: *`decay-copy`* In The Language
+    + The compiler part is not yet implemented; the library part was implemented in C++20 mode when Ranges were initially implemented.
   * [P0881R7](https://wg21.link/P0881R7) [#2502](https://github.com/microsoft/STL/pull/2502) `<stacktrace>`
     + [P2301R1](https://wg21.link/P2301R1) Add A `pmr` Alias For `std::stacktrace`
   * [P1328R1](https://wg21.link/P1328R1) [#2793](https://github.com/microsoft/STL/pull/2793) `constexpr` `type_info::operator==()`
