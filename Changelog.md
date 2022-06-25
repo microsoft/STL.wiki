@@ -79,6 +79,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Code cleanups:
   * Removed compiler bug workarounds. [#2791](https://github.com/microsoft/STL/pull/2791)
   * Various cleanups (described in detail in the PRs, not repeated here). [#2798](https://github.com/microsoft/STL/pull/2798) [#2801](https://github.com/microsoft/STL/pull/2801) [#2802](https://github.com/microsoft/STL/pull/2802) [#2815](https://github.com/microsoft/STL/pull/2815)
+  * Removed visualizers for VS 2013's binary-incompatible representations of various data structures. [#2804](https://github.com/microsoft/STL/pull/2804)
 - Infrastructure improvements:
   * Eliminated duplicate builds of the "alias objects". [#2743](https://github.com/microsoft/STL/pull/2743)
   * Fixed distributed test runs to split up the test suite deterministically, avoiding missed or repeated tests. [#2795](https://github.com/microsoft/STL/pull/2795)
