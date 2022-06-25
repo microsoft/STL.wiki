@@ -80,6 +80,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Infrastructure improvements:
   * Eliminated duplicate builds of the "alias objects". [#2743](https://github.com/microsoft/STL/pull/2743)
   * Fixed distributed test runs to split up the test suite deterministically, avoiding missed or repeated tests. [#2795](https://github.com/microsoft/STL/pull/2795)
+  * Properly applied `/analyze` to PR/CI builds, and fixed warnings in the STL's separately compiled sources. [#2812](https://github.com/microsoft/STL/pull/2812)
   * Updated dependencies. [#2754](https://github.com/microsoft/STL/pull/2754) [#2791](https://github.com/microsoft/STL/pull/2791)
     + Updated build compiler to VS 2022 17.3 Preview 2.
     + Updated CMake to 3.23 (now required).
