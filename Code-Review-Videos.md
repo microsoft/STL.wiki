@@ -57,6 +57,7 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 | [#2580][]: Implement [P2440R1][] `ranges::iota`,<br>`ranges::shift_left`, `ranges::shift_right`             | 2022-05-26 | Coming soon... |
 | [#1794][]: Use iterator concept<br>in `vector`'s range constructor                                          | 2022-06-09 | Coming soon... |
 | [#2806][]: [P1206R7][] Conversions<br>From Ranges To Containers                                             | 2022-06-23 | Coming soon... |
+<!-- 2022-06-30: skipping -->
 
 [#1131]: https://github.com/microsoft/STL/pull/1131
 [#1502]: https://github.com/microsoft/STL/pull/1502
