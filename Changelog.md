@@ -27,6 +27,9 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 # Expected in VS 2022 17.4 Preview 2
 - Fixed bugs:
   * `put_time()` (and the `time_put::do_put()` machinery powering it) now avoids modifying `errno` when it succeeds. [#2049](https://github.com/microsoft/STL/pull/2049)
+- Improved performance:
+  * VS 2022 doesn't support targeting Windows Vista and Server 2008, but the STL still had runtime branches for those unsupported OSes. We've removed that code to improve performance, notably in `mutex::try_lock()`. [#2317](https://github.com/microsoft/STL/pull/2317)
+    + The STL still supports targeting Windows 7 and Server 2008 R2.
 - Infrastructure improvements:
   * Fixed cross-PR/CI contamination by cleaning both before and after checkout. [#2832](https://github.com/microsoft/STL/pull/2832)
   * Updated dependencies. [#2831](https://github.com/microsoft/STL/pull/2831)
