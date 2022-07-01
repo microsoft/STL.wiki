@@ -696,4 +696,5 @@ C++20 features generally require the [`/std:c++latest` compiler option][].
   * Removed unnecessary `public` keywords in `struct` inheritance. [#219](https://github.com/microsoft/STL/pull/219)
   * Used `iter[idx]` for clarity in `<algorithm>`. [#289](https://github.com/microsoft/STL/pull/289) (Note that this was reverted in VS 2019 16.6 by [#464](https://github.com/microsoft/STL/pull/464).)
   * Fixed typos in comments and error messages. [#96](https://github.com/microsoft/STL/pull/96)
+  * Marked more `virtual` member functions as `override`. [#302](https://github.com/microsoft/STL/pull/302)
 - Updated `_MSVC_STL_UPDATE`. [#253](https://github.com/microsoft/STL/pull/253) [#358](https://github.com/microsoft/STL/pull/358)
