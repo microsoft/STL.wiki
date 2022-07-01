@@ -30,6 +30,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Improved performance:
   * VS 2022 doesn't support targeting Windows Vista and Server 2008, but the STL still had runtime branches for those unsupported OSes. We've removed that code to improve performance, notably in `mutex::try_lock()`. [#2317](https://github.com/microsoft/STL/pull/2317)
     + The STL still supports targeting Windows 7 and Server 2008 R2.
+- Enhanced behavior:
+  * `error_code`s with `0` values and `future_category` or `iostream_category` now return `"success"` from `message()`, matching the behavior of `generic_category`. [#2742](https://github.com/microsoft/STL/pull/2742)
 - Infrastructure improvements:
   * Fixed cross-PR/CI contamination by cleaning both before and after checkout. [#2832](https://github.com/microsoft/STL/pull/2832)
   * Updated dependencies. [#2831](https://github.com/microsoft/STL/pull/2831)
