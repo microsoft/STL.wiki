@@ -700,6 +700,7 @@ C++20 features generally require the [`/std:c++latest` compiler option][].
 - Enhanced behavior:
   * Improved the error message for `function<Ret (Args) noexcept>`. [#350](https://github.com/microsoft/STL/pull/350)
   * `any` now supports over-aligned types. [#173](https://github.com/microsoft/STL/pull/173)
+  * Improved the messages that are emitted when including newer headers in older Standard modes. [#252](https://github.com/microsoft/STL/pull/252)
 - Code cleanups:
   * Removed unnecessary `public` keywords in `struct` inheritance. [#219](https://github.com/microsoft/STL/pull/219)
   * Used `iter[idx]` for clarity in `<algorithm>`. [#289](https://github.com/microsoft/STL/pull/289) (Note that this was reverted in VS 2019 16.6 by [#464](https://github.com/microsoft/STL/pull/464).)
