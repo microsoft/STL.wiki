@@ -696,6 +696,7 @@ C++20 features generally require the [`/std:c++latest` compiler option][].
 - Improved performance:
   * Fixed a codegen size regression in `atomic<integral>` and `atomic<pointer>`. [#227](https://github.com/microsoft/STL/pull/227)
   * Activated x64 FrameHandler4 exception handling, reducing the size of `msvcp140.dll` from 588 KB to 528 KB. [#154](https://github.com/microsoft/STL/pull/154)
+  * Reduced the stack space consumption of `list` and `forward_list` insertion. [#366](https://github.com/microsoft/STL/pull/366)
 - Improved throughput:
   * Used `if constexpr` instead of tag dispatch in `<any>`. [#173](https://github.com/microsoft/STL/pull/173)
 - Enhanced behavior:
