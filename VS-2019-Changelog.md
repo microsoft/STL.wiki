@@ -694,6 +694,8 @@ C++20 features generally require the [`/std:c++latest` compiler option][].
 - Improved performance:
   * Fixed a codegen size regression in `atomic<integral>` and `atomic<pointer>`. [#227](https://github.com/microsoft/STL/pull/227)
   * Activated x64 FrameHandler4 exception handling, reducing the size of `msvcp140.dll` from 588 KB to 528 KB. [#154](https://github.com/microsoft/STL/pull/154)
+- Enhanced behavior:
+  * Improved the error message for `function<Ret (Args) noexcept>`. [#350](https://github.com/microsoft/STL/pull/350)
 - Code cleanups:
   * Removed unnecessary `public` keywords in `struct` inheritance. [#219](https://github.com/microsoft/STL/pull/219)
   * Used `iter[idx]` for clarity in `<algorithm>`. [#289](https://github.com/microsoft/STL/pull/289) (Note that this was reverted in VS 2019 16.6 by [#464](https://github.com/microsoft/STL/pull/464).)
