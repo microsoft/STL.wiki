@@ -26,6 +26,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 
 # Expected in VS 2022 17.4 Preview 2
 - Infrastructure improvements:
+  * Fixed cross-PR/CI contamination by cleaning both before and after checkout. [#2832](https://github.com/microsoft/STL/pull/2832)
   * Updated dependencies. [#2831](https://github.com/microsoft/STL/pull/2831)
 
 # Expected in VS 2022 17.4 Preview 1
