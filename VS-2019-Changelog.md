@@ -689,6 +689,7 @@ C++20 features generally require the [`/std:c++latest` compiler option][].
 - Fixed bugs:
   * Restored `swap(unique_ptr&, unique_ptr&)` which was mistakenly removed. [#170](https://github.com/microsoft/STL/pull/170)
   * When erasing an empty range in a `vector`, avoided self-move-assigning all elements. [#228](https://github.com/microsoft/STL/pull/228)
+  * Removed a `noexcept` that was incorrectly applied to an allocating helper function in `list`. [#77](https://github.com/microsoft/STL/pull/77)
 - Improved performance:
   * Fixed a codegen size regression in `atomic<integral>` and `atomic<pointer>`. [#227](https://github.com/microsoft/STL/pull/227)
   * Activated x64 FrameHandler4 exception handling, reducing the size of `msvcp140.dll` from 588 KB to 528 KB. [#154](https://github.com/microsoft/STL/pull/154)
