@@ -692,6 +692,7 @@ C++20 features generally require the [`/std:c++latest` compiler option][].
   * Removed a `noexcept` that was incorrectly applied to an allocating helper function in `list`. [#77](https://github.com/microsoft/STL/pull/77)
   * `valarray` now uses argument-dependent lookup when calling `sin()`, `cos()`, `pow()`, `sqrt()`, etc. as required by the Standard. [#286](https://github.com/microsoft/STL/pull/286)
   * Fixed `<filesystem>` linker errors for UWP developers. [#356](https://github.com/microsoft/STL/pull/356)
+  * Changed the return type of `locale`'s assignment operator to `const locale&` as (perhaps surprisingly) required by the Standard. [#324](https://github.com/microsoft/STL/pull/324)
 - Improved performance:
   * Fixed a codegen size regression in `atomic<integral>` and `atomic<pointer>`. [#227](https://github.com/microsoft/STL/pull/227)
   * Activated x64 FrameHandler4 exception handling, reducing the size of `msvcp140.dll` from 588 KB to 528 KB. [#154](https://github.com/microsoft/STL/pull/154)
