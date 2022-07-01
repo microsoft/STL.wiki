@@ -691,6 +691,7 @@ C++20 features generally require the [`/std:c++latest` compiler option][].
   * When erasing an empty range in a `vector`, avoided self-move-assigning all elements. [#228](https://github.com/microsoft/STL/pull/228)
 - Improved performance:
   * Fixed a codegen size regression in `atomic<integral>` and `atomic<pointer>`. [#227](https://github.com/microsoft/STL/pull/227)
+  * Activated x64 FrameHandler4 exception handling, reducing the size of `msvcp140.dll` from 588 KB to 528 KB. [#154](https://github.com/microsoft/STL/pull/154)
 - Code cleanups:
   * Removed unnecessary `public` keywords in `struct` inheritance. [#219](https://github.com/microsoft/STL/pull/219)
   * Used `iter[idx]` for clarity in `<algorithm>`. [#289](https://github.com/microsoft/STL/pull/289) (Note that this was reverted in VS 2019 16.6 by [#464](https://github.com/microsoft/STL/pull/464).)
