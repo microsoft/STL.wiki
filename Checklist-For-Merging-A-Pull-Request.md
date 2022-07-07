@@ -20,7 +20,7 @@
   + If a primary feature was implemented simultaneously with patch papers and/or LWG issue resolutions, list them as sub-bullets. The patch papers and LWG issues should have been mentioned in the GitHub issue for the primary feature; you can copy and modify the Markdown there.
 * Archive the PR's card which should now be in the "Done" column of the [Code Reviews](https://github.com/microsoft/STL/projects/1) project.
 
-[Benchmarks]: #
+[Benchmarks]: https://github.com/microsoft/STL/wiki/Benchmarking-the-STL
 
 # When Adding Features
 
