@@ -2,8 +2,8 @@
 - [VC Redist Lockdown](#vc-redist-lockdown)
 - [Expected in VS 2022 17.4 Preview 2](#expected-in-vs-2022-174-preview-2)
 - [Expected in VS 2022 17.4 Preview 1](#expected-in-vs-2022-174-preview-1)
-- [Expected in VS 2022 17.3 Preview 3](#expected-in-vs-2022-173-preview-3)
-- [VS 2022 17.3 Preview 2](#vs-2022-173-preview-2) - current preview version, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.3 Preview 3](#vs-2022-173-preview-3) - current preview version, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.3 Preview 2](#vs-2022-173-preview-2)
 - [VS 2022 17.3 Preview 1](#vs-2022-173-preview-1)
 - [VS 2022 17.2](#vs-2022-172) - current production version, see the [VS 2022 Release Notes][]
 - [VS 2022 17.1](#vs-2022-171)
@@ -120,7 +120,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Updated CUDA to 11.6.0 (now required).
 - Updated `_MSVC_STL_UPDATE`. [#2764](https://github.com/microsoft/STL/pull/2764)
 
-# Expected in VS 2022 17.3 Preview 3
+# VS 2022 17.3 Preview 3
 - Merged C++23 features:
   * [P0323R12](https://wg21.link/P0323R12) [#2643](https://github.com/microsoft/STL/pull/2643) `<expected>`
   * [P1413R3](https://wg21.link/P1413R3) [#2583](https://github.com/microsoft/STL/pull/2583) Deprecate `aligned_storage` And `aligned_union`
