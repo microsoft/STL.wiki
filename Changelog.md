@@ -32,6 +32,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Improved performance:
   * VS 2022 doesn't support targeting Windows Vista and Server 2008, but the STL still had runtime branches for those unsupported OSes. We've removed that code to improve performance, notably in `mutex::try_lock()`. [#2317](https://github.com/microsoft/STL/pull/2317)
     + The STL still supports targeting Windows 7 and Server 2008 R2.
+  * Removed more unused code for Windows XP/Vista, reducing the size of the STL's DLL by 2 KB, and reducing the number of OS calls during STL startup. [#2841](https://github.com/microsoft/STL/pull/2841)
   * Reduced the number of OS calls in `filesystem::resize_file()` and `experimental::filesystem::resize_file()`. [#2771](https://github.com/microsoft/STL/pull/2771)
   * Added vectorized implementations of `ranges::min_element()`, `ranges::max_element()`, and `ranges::minmax_element()`. [#2825](https://github.com/microsoft/STL/pull/2825) <!-- ***** NOTE: Fuse with the earlier entry when VS 2022 17.4 is released! ***** -->
 - Enhanced behavior:
