@@ -47,6 +47,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed cross-PR/CI contamination by cleaning both before and after checkout. [#2832](https://github.com/microsoft/STL/pull/2832)
   * Added support for writing benchmarks with [google/benchmark](https://github.com/google/benchmark). [#2780](https://github.com/microsoft/STL/pull/2780)
   * Updated dependencies. [#2831](https://github.com/microsoft/STL/pull/2831)
+- Updated `_MSVC_STL_UPDATE`. [#2840](https://github.com/microsoft/STL/pull/2840)
 
 # Expected in VS 2022 17.4 Preview 1
 - Merged C++23 features:
