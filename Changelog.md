@@ -40,6 +40,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * `<system_error>` now maps `WAIT_TIMEOUT`, `ERROR_TIMEOUT`, and `ERROR_SEM_TIMEOUT` to `errc::timed_out`. [#2744](https://github.com/microsoft/STL/pull/2744)
   * Added visualizers for `unique_ptr`s and `vector`s storing character sequences. [#2843](https://github.com/microsoft/STL/pull/2843)
   * Added more visualizers for `<any>`, `<format>`, `<functional>`, `<mutex>`, and `<ranges>`. [#2191](https://github.com/microsoft/STL/pull/2191)
+  * `<cstdlib>` now makes its `using`-declarations for `std::getenv()` and `std::system()` available to UWP apps. [#2850](https://github.com/microsoft/STL/pull/2850)
 - Code cleanups:
   * Various cleanups (described in detail in the PRs, not repeated here). [#2766](https://github.com/microsoft/STL/pull/2766) [#2828](https://github.com/microsoft/STL/pull/2828)
   * Simplified `tuple_cat()`'s implementation. [#2833](https://github.com/microsoft/STL/pull/2833)
