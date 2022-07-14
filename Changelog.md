@@ -29,6 +29,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * `put_time()` (and the `time_put::do_put()` machinery powering it) now avoids modifying `errno` when it succeeds. [#2049](https://github.com/microsoft/STL/pull/2049)
   * Added a compiler bug workaround to fix compiler errors with `source_location::current()` in certain scenarios. [#2824](https://github.com/microsoft/STL/pull/2824)
   * Fixed compiler errors when using `<format>` to print `duration`s with extremely small periods (e.g. femtoseconds, attoseconds). [#2814](https://github.com/microsoft/STL/pull/2814)
+  * Fixed "`istreambuf_iterator` is not dereferenceable" assertions when attempting to use `time_get::get()` or `get_time()` to parse certain formats when there's insufficient input. [#2851](https://github.com/microsoft/STL/pull/2851)
+    + For example, with the format `"%X"`, the input `"3:04:05"` succeeds. The input `"3:04"` previously asserted/crashed; now it sets `ios_base::failbit | ios_base::eofbit` as required by the Standard.
 - Improved performance:
   * VS 2022 doesn't support targeting Windows Vista and Server 2008, but the STL still had runtime branches for those unsupported OSes. We've removed that code to improve performance, notably in `mutex::try_lock()`. [#2317](https://github.com/microsoft/STL/pull/2317)
     + The STL still supports targeting Windows 7 and Server 2008 R2.
