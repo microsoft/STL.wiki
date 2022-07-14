@@ -41,14 +41,19 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Added visualizers for `unique_ptr`s and `vector`s storing character sequences. [#2843](https://github.com/microsoft/STL/pull/2843)
   * Added more visualizers for `<any>`, `<format>`, `<functional>`, `<mutex>`, and `<ranges>`. [#2191](https://github.com/microsoft/STL/pull/2191)
   * `<cstdlib>` now makes its `using`-declarations for `std::getenv()` and `std::system()` available to UWP apps. [#2850](https://github.com/microsoft/STL/pull/2850)
+- Improved test coverage:
+  * Enabled tests now that Clang 14 supports `<coroutine>`. [#2861](https://github.com/microsoft/STL/pull/2861)
 - Code cleanups:
   * Various cleanups (described in detail in the PRs, not repeated here). [#2766](https://github.com/microsoft/STL/pull/2766) [#2828](https://github.com/microsoft/STL/pull/2828)
   * Simplified `tuple_cat()`'s implementation. [#2833](https://github.com/microsoft/STL/pull/2833)
   * Improved how `<system_error>` maps Windows error codes to `errc` values. [#2837](https://github.com/microsoft/STL/pull/2837)
+  * Removed compiler bug workarounds. [#2861](https://github.com/microsoft/STL/pull/2861)
 - Infrastructure improvements:
   * Fixed cross-PR/CI contamination by cleaning both before and after checkout. [#2832](https://github.com/microsoft/STL/pull/2832)
   * Added support for writing benchmarks with [google/benchmark](https://github.com/google/benchmark). [#2780](https://github.com/microsoft/STL/pull/2780)
-  * Updated dependencies. [#2831](https://github.com/microsoft/STL/pull/2831)
+  * Updated dependencies. [#2831](https://github.com/microsoft/STL/pull/2831) [#2861](https://github.com/microsoft/STL/pull/2861)
+    + Updated build compiler to VS 2022 17.3 Preview 3 (now required).
+    + Updated Clang to 14.0.5 (now required).
 - Updated `_MSVC_STL_UPDATE`. [#2840](https://github.com/microsoft/STL/pull/2840)
 
 # Expected in VS 2022 17.4 Preview 1
