@@ -39,6 +39,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Reduced the number of OS calls in `filesystem::resize_file()` and `experimental::filesystem::resize_file()`. [#2771](https://github.com/microsoft/STL/pull/2771)
   * Added vectorized implementations of `ranges::min_element()`, `ranges::max_element()`, and `ranges::minmax_element()`. [#2825](https://github.com/microsoft/STL/pull/2825) <!-- ***** NOTE: Fuse with the earlier entry when VS 2022 17.4 is released! ***** -->
   * Improved the optimized codegen for `T + complex<T>`, `T * complex<T>`, `complex<T> * T`, and `complex<T> / T`. Improved the debug codegen for `complex<T> + T` and `complex<T> - T`. [#2855](https://github.com/microsoft/STL/pull/2855)
+- Improved throughput:
+  * `<charconv>`'s large lookup tables are now separately compiled, so translation units including `<charconv>` will emit significantly smaller object files. [#2125](https://github.com/microsoft/STL/pull/2125)
 - Enhanced behavior:
   * `error_code`s with `0` values and `future_category` or `iostream_category` now return `"success"` from `message()`, matching the behavior of `generic_category`. [#2742](https://github.com/microsoft/STL/pull/2742)
   * `<system_error>` now maps `WAIT_TIMEOUT`, `ERROR_TIMEOUT`, and `ERROR_SEM_TIMEOUT` to `errc::timed_out`. [#2744](https://github.com/microsoft/STL/pull/2744)
