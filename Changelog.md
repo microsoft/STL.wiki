@@ -57,6 +57,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Simplified `tuple_cat()`'s implementation. [#2833](https://github.com/microsoft/STL/pull/2833)
   * Improved how `<system_error>` maps Windows error codes to `errc` values. [#2837](https://github.com/microsoft/STL/pull/2837)
   * Removed compiler bug workarounds. [#2861](https://github.com/microsoft/STL/pull/2861)
+  * Refactored `<atomic>` to share code with C11 atomics (work in progress). [#2846](https://github.com/microsoft/STL/pull/2846)
 - Infrastructure improvements:
   * Fixed cross-PR/CI contamination by cleaning both before and after checkout. [#2832](https://github.com/microsoft/STL/pull/2832)
   * Added support for writing benchmarks with [google/benchmark](https://github.com/google/benchmark). [#2780](https://github.com/microsoft/STL/pull/2780)
