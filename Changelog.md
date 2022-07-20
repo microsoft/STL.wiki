@@ -47,6 +47,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Added visualizers for `unique_ptr`s and `vector`s storing character sequences. [#2843](https://github.com/microsoft/STL/pull/2843)
   * Added more visualizers for `<any>`, `<format>`, `<functional>`, `<mutex>`, and `<ranges>`. [#2191](https://github.com/microsoft/STL/pull/2191)
   * `<cstdlib>` now makes its `using`-declarations for `std::getenv()` and `std::system()` available to UWP apps. [#2850](https://github.com/microsoft/STL/pull/2850)
+  * `<filesystem>` and `<experimental/filesystem>` now use [`GetTempPath2W()`](https://docs.microsoft.com/en-us/windows/win32/api/fileapi/nf-fileapi-gettemppath2w) when it's available on Windows 11. [#2302](https://github.com/microsoft/STL/pull/2302)
+    + This is a security improvement for processes running as SYSTEM; there's no behavioral change for ordinary processes.
 - Improved test coverage:
   * Enabled tests now that Clang 14 supports `<coroutine>`. [#2861](https://github.com/microsoft/STL/pull/2861)
   * Slightly accelerated test runs by running memory leak tests with only debug configurations (where memory leak tracking is available). [#2853](https://github.com/microsoft/STL/pull/2853)
