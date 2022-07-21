@@ -53,7 +53,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Enabled tests now that Clang 14 supports `<coroutine>`. [#2861](https://github.com/microsoft/STL/pull/2861)
   * Slightly accelerated test runs by running memory leak tests with only debug configurations (where memory leak tracking is available). [#2853](https://github.com/microsoft/STL/pull/2853)
 - Code cleanups:
-  * Various cleanups (described in detail in the PRs, not repeated here). [#2766](https://github.com/microsoft/STL/pull/2766) [#2828](https://github.com/microsoft/STL/pull/2828)
+  * Various cleanups (described in detail in the PRs, not repeated here). [#2766](https://github.com/microsoft/STL/pull/2766) [#2828](https://github.com/microsoft/STL/pull/2828) [#2863](https://github.com/microsoft/STL/pull/2863)
   * Simplified `tuple_cat()`'s implementation. [#2833](https://github.com/microsoft/STL/pull/2833)
   * Improved how `<system_error>` maps Windows error codes to `errc` values. [#2837](https://github.com/microsoft/STL/pull/2837)
   * Removed compiler bug workarounds. [#2861](https://github.com/microsoft/STL/pull/2861)
