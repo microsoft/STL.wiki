@@ -33,6 +33,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + For example, with the format `"%X"`, the input `"3:04:05"` succeeds. The input `"3:04"` previously asserted/crashed; now it sets `ios_base::failbit | ios_base::eofbit` as required by the Standard.
   * Removed `std::filesystem::directory_entry::clear_cache()`, which was a non-Standard extension. [#2854](https://github.com/microsoft/STL/pull/2854)
   * Fixed incorrect results from `<complex>` `log()`/`log10()`/`pow()` on ARM64. [#2870](https://github.com/microsoft/STL/pull/2870)
+  * Fixed `path::lexically_relative()` to handle UNC drive paths like `\\?\C:\meow.txt`. [#2867](https://github.com/microsoft/STL/pull/2867)
 - Improved performance:
   * VS 2022 doesn't support targeting Windows Vista and Server 2008, but the STL still had runtime branches for those unsupported OSes. We've removed that code to improve performance, notably in `mutex::try_lock()`. [#2317](https://github.com/microsoft/STL/pull/2317)
     + The STL still supports targeting Windows 7 and Server 2008 R2.
