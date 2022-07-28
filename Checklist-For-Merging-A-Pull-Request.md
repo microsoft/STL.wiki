@@ -95,14 +95,14 @@ PRs with submodule changes require special handling, not described here.
 9. In the following commands, replace `000` and `gh000` with the space-separated lists that you prepared earlier:
    ```bat
    for %I in (000) do (gh pr checkout %I --branch gh%I && git merge main && git reset --soft main && git commit -m "GH-%I")
-   git checkout -b MSVC_PR main
+   git switch --create MSVC_PR main
    git cherry-pick gh000
    git log --reverse --oneline --no-decorate main..MSVC_PR
    ```
    * For example:
      ```bat
      :: EXAMPLE: for %I in (2189 2261 2282 2293 2297 2304 2313) do (gh pr checkout %I --branch gh%I && git merge main && git reset --soft main && git commit -m "GH-%I")
-     :: EXAMPLE: git checkout -b MSVC_PR main
+     :: EXAMPLE: git switch --create MSVC_PR main
      :: EXAMPLE: git cherry-pick gh2189 gh2261 gh2282 gh2293 gh2297 gh2304 gh2313
      :: EXAMPLE: git log --reverse --oneline --no-decorate main..MSVC_PR
      ```
@@ -110,7 +110,7 @@ PRs with submodule changes require special handling, not described here.
     * The `for` loop checks out each PR into a branch named `ghNNNN` (regardless of what the contributor's branch was named), merges `main` into it (to pick up any recent activity), then squashes the PR into a single commit (regardless of its complexity and history).
       + There shouldn't be any merge conflicts during this step, assuming that GitHub's web UI isn't displaying any conflicts. If a PR has conflicts with `main`, you should discard everything that these commands have produced, update the PR normally, then restart this mirroring process.
       + This squashing produces fine-grained commits for the MSVC repo, mirroring how each PR will be squashed into the GitHub repo's `main`. However, this squashing should **never** be force-pushed into any GitHub PR.
-    * `git checkout -b MSVC_PR main` creates a working branch named `MSVC_PR`, starting where `main` is. (If we omitted `main`, we'd be starting with the last squashed PR, which we wouldn't want to do.)
+    * `git switch --create MSVC_PR main` creates a working branch named `MSVC_PR`, starting where `main` is. (If we omitted `main`, we'd be starting with the last squashed PR, which we wouldn't want to do.)
     * The `git cherry-pick` command creates a chain of commits, in the order you previously selected.
       + Merge conflicts during this step are reasonably common - this happens when multiple PRs are editing the same lines or nearby lines. Carefully resolve them, remembering things like preserving sorted order during adjacent-add conflicts. Record (in a text file) each file and its PR, so you can note this in the MSVC-PR's description. You'll also need to exactly replicate each merge conflict resolution when physically merging PRs into GitHub `main`.
       + If any merge conflicts are too wild/scary, just omit that PR from this merge batch. (That is, update the PR to indicate that you're no longer processing it, move it back to Work In Progress, and restart this mirroring process without that PR. After the other PRs are merged, the conflicting PR can be updated normally, verified by PR builds.)
@@ -142,7 +142,7 @@ PRs with submodule changes require special handling, not described here.
     (if exist binaries rd /s /q binaries) && (if exist Intermediate rd /s /q Intermediate) && git clean -x -f --exclude=/init.props
     git checkout prod/fe && git pull && git submodule update && init
     ```
-13. `git checkout -b dev/YOUR_ALIAS/ANY_BRANCH_NAME`
+13. `git switch --create dev/YOUR_ALIAS/ANY_BRANCH_NAME`
 14. Using multi-cursor editing or similar techniques, transform `GH-NNNN TITLE` to `git apply --directory=src/vctools/crt/github C:\Temp\GH-NNNN.patch && git add --all && git commit -m "GH-NNNN TITLE"`:
     ```bat
     git apply --directory=src/vctools/crt/github C:\Temp\GH-2189.patch && git add --all && git commit -m "GH-2189 <fstream>: fstream::close shouldn't corrupt heap (after putback)"
