@@ -140,7 +140,7 @@ PRs with submodule changes require special handling, not described here.
 12. Now we're going to work in your MSVC repo. Ensure that it's clean:
     ```bat
     (if exist binaries rd /s /q binaries) && (if exist Intermediate rd /s /q Intermediate) && git clean -x -f --exclude=/init.props
-    git checkout prod/fe && git pull && git submodule update && init
+    git switch prod/fe && git pull && git submodule update && init
     ```
 13. `git switch --create dev/YOUR_ALIAS/ANY_BRANCH_NAME`
 14. Using multi-cursor editing or similar techniques, transform `GH-NNNN TITLE` to `git apply --directory=src/vctools/crt/github C:\Temp\GH-NNNN.patch && git add --all && git commit -m "GH-NNNN TITLE"`:
