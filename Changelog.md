@@ -25,6 +25,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 * VS 2022 17.4 Preview 2
 
 # Expected in VS 2022 17.4 Preview 2
+- Merged C++23 features:
+  * [P2302R4](https://wg21.link/P2302R4) [#2911](https://github.com/microsoft/STL/pull/2911) `ranges::contains`, `ranges::contains_subrange`
 - Merged LWG issue resolutions:
   * [LWG-3656](https://wg21.link/lwg3656) [#2880](https://github.com/microsoft/STL/pull/2880) Inconsistent bit operations returning a count
   * [LWG-3671](https://wg21.link/lwg3671) [#2905](https://github.com/microsoft/STL/pull/2905) `atomic_fetch_xor` missing from `stdatomic.h`
