@@ -3,10 +3,10 @@
 - [Expected in VS 2022 17.4 Preview 3](#expected-in-vs-2022-174-preview-3)
 - [Expected in VS 2022 17.4 Preview 2](#expected-in-vs-2022-174-preview-2)
 - [Expected in VS 2022 17.4 Preview 1](#expected-in-vs-2022-174-preview-1)
-- [VS 2022 17.3 Preview 3](#vs-2022-173-preview-3) - current preview version, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.3 Preview 3](#vs-2022-173-preview-3) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
 - [VS 2022 17.3 Preview 2](#vs-2022-173-preview-2)
 - [VS 2022 17.3 Preview 1](#vs-2022-173-preview-1)
-- [VS 2022 17.2](#vs-2022-172) - current production version, see the [VS 2022 Release Notes][]
+- [VS 2022 17.2](#vs-2022-172) - latest production version, see the [VS 2022 Release Notes][]
 - [VS 2022 17.1](#vs-2022-171)
 - [VS 2022 17.0](#vs-2022-170)
 - [VS 2019 Changelog][]
