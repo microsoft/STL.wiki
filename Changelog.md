@@ -52,7 +52,10 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * The STL now uses helper function templates for testing bitmask types, replacing a significant number of function overloads. [#2865](https://github.com/microsoft/STL/pull/2865)
 - Enhanced behavior:
   * `error_code`s with `0` values and `future_category` or `iostream_category` now return `"success"` from `message()`, matching the behavior of `generic_category`. [#2742](https://github.com/microsoft/STL/pull/2742)
-  * `<system_error>` now maps `WAIT_TIMEOUT`, `ERROR_TIMEOUT`, and `ERROR_SEM_TIMEOUT` to `errc::timed_out`. [#2744](https://github.com/microsoft/STL/pull/2744)
+  * `<system_error>` now maps: [#2744](https://github.com/microsoft/STL/pull/2744) [#2899](https://github.com/microsoft/STL/pull/2899)
+    + `WAIT_TIMEOUT`, `ERROR_TIMEOUT`, and `ERROR_SEM_TIMEOUT` to `errc::timed_out`
+    + `ERROR_BAD_NET_NAME` to `errc::no_such_file_or_directory`
+    + `ERROR_FILENAME_EXCED_RANGE` to `errc::filename_too_long`
   * Added visualizers for `unique_ptr`s and `vector`s storing character sequences. [#2843](https://github.com/microsoft/STL/pull/2843)
   * Added more visualizers for `<any>`, `<format>`, `<functional>`, `<mutex>`, and `<ranges>`. [#2191](https://github.com/microsoft/STL/pull/2191)
   * `<cstdlib>` now makes its `using`-declarations for `std::getenv()` and `std::system()` available to UWP apps. [#2850](https://github.com/microsoft/STL/pull/2850)
