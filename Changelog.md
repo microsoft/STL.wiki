@@ -32,6 +32,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [LWG-3707](https://wg21.link/lwg3707) [#2883](https://github.com/microsoft/STL/pull/2883) `chunk_view::`*`outer-iterator`*`::value_type::size` should return unsigned type
   * [LWG-3710](https://wg21.link/lwg3710) [#2878](https://github.com/microsoft/STL/pull/2878) The `end` of `chunk_view` for input ranges can be `const`
   * [LWG-3719](https://wg21.link/lwg3719) [#2902](https://github.com/microsoft/STL/pull/2902) Directory iterators should be usable with default sentinel
+  * [LWG-3721](https://wg21.link/lwg3721) [#2906](https://github.com/microsoft/STL/pull/2906) Allow an *arg-id* with a value of zero for *width* in *std-format-spec*
   * [LWG-3724](https://wg21.link/lwg3724) [#2903](https://github.com/microsoft/STL/pull/2903) *`decay-copy`* should be constrained
 - Fixed bugs:
   * `put_time()` (and the `time_put::do_put()` machinery powering it) now avoids modifying `errno` when it succeeds. [#2049](https://github.com/microsoft/STL/pull/2049)
