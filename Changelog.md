@@ -34,6 +34,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Removed `std::filesystem::directory_entry::clear_cache()`, which was a non-Standard extension. [#2854](https://github.com/microsoft/STL/pull/2854)
   * Fixed incorrect results from `<complex>` `log()`/`log10()`/`pow()` on ARM64. [#2870](https://github.com/microsoft/STL/pull/2870)
   * Fixed `path::lexically_relative()` to handle UNC drive paths like `\\?\C:\meow.txt`. [#2867](https://github.com/microsoft/STL/pull/2867)
+  * Fixed `filesystem::read_symlink()` and `filesystem::copy()` to handle junctions. [#2877](https://github.com/microsoft/STL/pull/2877)
 - Improved performance:
   * VS 2022 doesn't support targeting Windows Vista and Server 2008, but the STL still had runtime branches for those unsupported OSes. We've removed that code to improve performance, notably in `mutex::try_lock()`. [#2317](https://github.com/microsoft/STL/pull/2317)
     + The STL still supports targeting Windows 7 and Server 2008 R2.
