@@ -30,6 +30,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [LWG-3683](https://wg21.link/lwg3683) [#2879](https://github.com/microsoft/STL/pull/2879) `operator==` for `polymorphic_allocator` cannot deduce template argument in common cases
   * [LWG-3707](https://wg21.link/lwg3707) [#2883](https://github.com/microsoft/STL/pull/2883) `chunk_view::`*`outer-iterator`*`::value_type::size` should return unsigned type
   * [LWG-3710](https://wg21.link/lwg3710) [#2878](https://github.com/microsoft/STL/pull/2878) The `end` of `chunk_view` for input ranges can be `const`
+  * [LWG-3719](https://wg21.link/lwg3719) [#2902](https://github.com/microsoft/STL/pull/2902) Directory iterators should be usable with default sentinel
 - Fixed bugs:
   * `put_time()` (and the `time_put::do_put()` machinery powering it) now avoids modifying `errno` when it succeeds. [#2049](https://github.com/microsoft/STL/pull/2049)
   * Added a compiler bug workaround to fix compiler errors with `source_location::current()` in certain scenarios. [#2824](https://github.com/microsoft/STL/pull/2824)
