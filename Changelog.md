@@ -51,6 +51,9 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * `<cstdlib>` now makes its `using`-declarations for `std::getenv()` and `std::system()` available to UWP apps. [#2850](https://github.com/microsoft/STL/pull/2850)
   * `<filesystem>` and `<experimental/filesystem>` now use [`GetTempPath2W()`](https://docs.microsoft.com/en-us/windows/win32/api/fileapi/nf-fileapi-gettemppath2w) when it's available on Windows 11. [#2302](https://github.com/microsoft/STL/pull/2302)
     + This is a security improvement for processes running as SYSTEM; there's no behavioral change for ordinary processes.
+  * Added a couple of warning numbers for easier lookup: [#2061](https://github.com/microsoft/STL/pull/2061)
+    + STL4038 warns "The contents of `<meow>` are available only with C++NN or later."
+    + STL4039 warns "The contents of `<coroutine>` are not available with `/await`."
 - Improved test coverage:
   * Enabled tests now that Clang 14 supports `<coroutine>`. [#2861](https://github.com/microsoft/STL/pull/2861)
   * Slightly accelerated test runs by running memory leak tests with only debug configurations (where memory leak tracking is available). [#2853](https://github.com/microsoft/STL/pull/2853)
