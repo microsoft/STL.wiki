@@ -26,7 +26,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 * VS 2022 17.4 Preview 2
 
 # Expected in VS 2022 17.4 Preview 3
-- No changes yet.
+- Enhanced behavior:
+  * Improved how STL error messages (like "Unexpected compiler version") are displayed. [#2897](https://github.com/microsoft/STL/pull/2897)
 
 # Expected in VS 2022 17.4 Preview 2
 - Merged C++23 features:
