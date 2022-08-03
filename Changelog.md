@@ -28,6 +28,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 # Expected in VS 2022 17.4 Preview 3
 - Merged C++23 features:
   * [P2408R5](https://wg21.link/P2408R5) [#2960](https://github.com/microsoft/STL/pull/2960) Ranges Iterators As Inputs To Non-Ranges Algorithms
+  * [P2417R2](https://wg21.link/P2417R2) [#2972](https://github.com/microsoft/STL/pull/2972) More `constexpr` `bitset`
   * [P2517R1](https://wg21.link/P2517R1) [#2959](https://github.com/microsoft/STL/pull/2959) Conditional `noexcept` For `apply()`
   * [P2520R0](https://wg21.link/P2520R0) [#2958](https://github.com/microsoft/STL/pull/2958) `move_iterator<T*>` Should Be A Random-Access Iterator
 - Merged LWG issue resolutions:
