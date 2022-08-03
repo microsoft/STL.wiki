@@ -26,6 +26,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 * VS 2022 17.4 Preview 2
 
 # Expected in VS 2022 17.4 Preview 3
+- Merged C++23 features:
+  * [P2520R0](https://wg21.link/P2520R0) [#2958](https://github.com/microsoft/STL/pull/2958) `move_iterator<T*>` Should Be A Random-Access Iterator
 - Merged LWG issue resolutions:
   * [LWG-3701](https://wg21.link/lwg3701) [#2957](https://github.com/microsoft/STL/pull/2957) Make `formatter<remove_cvref_t<const charT[N]>, charT>` requirement explicit
 - Enhanced behavior:
