@@ -61,6 +61,7 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 | [#2661][]: [P2387R3][] Pipe for<br>user defined range adaptors                                              | 2022-07-14 | Coming soon... |
 <!-- skipping 2022-07-21 -->
 <!-- skipping 2022-07-28 -->
+<!-- 2022-08-04: #2981 -->
 
 [#1131]: https://github.com/microsoft/STL/pull/1131
 [#1502]: https://github.com/microsoft/STL/pull/1502
