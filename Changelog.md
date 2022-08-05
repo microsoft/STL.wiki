@@ -29,6 +29,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Merged C++23 features:
   * [P2408R5](https://wg21.link/P2408R5) [#2960](https://github.com/microsoft/STL/pull/2960) Ranges Iterators As Inputs To Non-Ranges Algorithms
   * [P2417R2](https://wg21.link/P2417R2) [#2972](https://github.com/microsoft/STL/pull/2972) More `constexpr` `bitset`
+  * [P2445R1](https://wg21.link/P2445R1) [#2974](https://github.com/microsoft/STL/pull/2974) `forward_like()`
   * [P2517R1](https://wg21.link/P2517R1) [#2959](https://github.com/microsoft/STL/pull/2959) Conditional `noexcept` For `apply()`
   * [P2520R0](https://wg21.link/P2520R0) [#2958](https://github.com/microsoft/STL/pull/2958) `move_iterator<T*>` Should Be A Random-Access Iterator
 - Merged LWG issue resolutions:
