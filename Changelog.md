@@ -32,6 +32,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [P2517R1](https://wg21.link/P2517R1) [#2959](https://github.com/microsoft/STL/pull/2959) Conditional `noexcept` For `apply()`
   * [P2520R0](https://wg21.link/P2520R0) [#2958](https://github.com/microsoft/STL/pull/2958) `move_iterator<T*>` Should Be A Random-Access Iterator
 - Merged LWG issue resolutions:
+  * [LWG-3564](https://wg21.link/lwg3564) [#2961](https://github.com/microsoft/STL/pull/2961) `transform_view::`*`iterator`*`<true>::value_type` and `iterator_category` should use `const F&`
   * [LWG-3701](https://wg21.link/lwg3701) [#2957](https://github.com/microsoft/STL/pull/2957) Make `formatter<remove_cvref_t<const charT[N]>, charT>` requirement explicit
 - Fixed bugs:
   * Fixed compiler errors in `ranges::uninitialized_copy_n` and `ranges::uninitialized_move_n` with certain input iterators. [#2964](https://github.com/microsoft/STL/pull/2964)
