@@ -31,7 +31,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [P2417R2](https://wg21.link/P2417R2) [#2972](https://github.com/microsoft/STL/pull/2972) More `constexpr` `bitset`
   * [P2445R1](https://wg21.link/P2445R1) [#2974](https://github.com/microsoft/STL/pull/2974) `forward_like()`
   * [P2517R1](https://wg21.link/P2517R1) [#2959](https://github.com/microsoft/STL/pull/2959) Conditional `noexcept` For `apply()`
-  * [P2520R0](https://wg21.link/P2520R0) [#2958](https://github.com/microsoft/STL/pull/2958) `move_iterator<T*>` Should Be A Random-Access Iterator
+  * [P2520R0](https://wg21.link/P2520R0) [#2958](https://github.com/microsoft/STL/pull/2958) [#2994](https://github.com/microsoft/STL/pull/2994) `move_iterator<T*>` Should Be A Random-Access Iterator
 - Merged LWG issue resolutions:
   * [LWG-3564](https://wg21.link/lwg3564) [#2961](https://github.com/microsoft/STL/pull/2961) `transform_view::`*`iterator`*`<true>::value_type` and `iterator_category` should use `const F&`
   * [LWG-3617](https://wg21.link/lwg3617) [#2966](https://github.com/microsoft/STL/pull/2966) `function`/`packaged_task` deduction guides and deducing `this`
