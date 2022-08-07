@@ -44,7 +44,11 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed compiler errors in `views::chunk_by` with unusual predicates returning non-`bool` types. [#2890](https://github.com/microsoft/STL/pull/2890)
   * Fixed compiler errors in `visit<R>()` involving conversions to immovable types. [#2971](https://github.com/microsoft/STL/pull/2971)
   * Fixed compiler errors in `chrono::abs()` in certain unusual situations. [#2988](https://github.com/microsoft/STL/pull/2988)
+- Improved throughput:
+  * `<unordered_map>` and `<unordered_set>` now avoid including most of `<string>`. [#2996](https://github.com/microsoft/STL/pull/2996)
+    + This also improves throughput for `<functional>`, which internally uses `<unordered_map>` to implement `boyer_moore_searcher`.
 - Enhanced behavior:
+  * `<unordered_map>` and `<unordered_set>` no longer provide a non-Standard `hash_compare` class template in `namespace std`. [#2996](https://github.com/microsoft/STL/pull/2996)
   * Improved how STL error messages (like "Unexpected compiler version") are displayed. [#2897](https://github.com/microsoft/STL/pull/2897)
 
 # Expected in VS 2022 17.4 Preview 2
