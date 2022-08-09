@@ -2,11 +2,9 @@
 - [VC Redist Lockdown](#vc-redist-lockdown)
 - [Expected in VS 2022 17.4 Preview 3](#expected-in-vs-2022-174-preview-3)
 - [Expected in VS 2022 17.4 Preview 2](#expected-in-vs-2022-174-preview-2)
-- [Expected in VS 2022 17.4 Preview 1](#expected-in-vs-2022-174-preview-1)
-- [VS 2022 17.3 Preview 3](#vs-2022-173-preview-3) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
-- [VS 2022 17.3 Preview 2](#vs-2022-173-preview-2)
-- [VS 2022 17.3 Preview 1](#vs-2022-173-preview-1)
-- [VS 2022 17.2](#vs-2022-172) - latest production version, see the [VS 2022 Release Notes][]
+- [VS 2022 17.4 Preview 1](#vs-2022-174-preview-1) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.3](#vs-2022-173) - latest production version, see the [VS 2022 Release Notes][]
+- [VS 2022 17.2](#vs-2022-172)
 - [VS 2022 17.1](#vs-2022-171)
 - [VS 2022 17.0](#vs-2022-170)
 - [VS 2019 Changelog][]
@@ -127,7 +125,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Updated Clang to 14.0.5 (now required).
 - Updated `_MSVC_STL_UPDATE`. [#2840](https://github.com/microsoft/STL/pull/2840)
 
-# Expected in VS 2022 17.4 Preview 1
+# VS 2022 17.4 Preview 1
 - Merged C++23 features:
   * [P0849R8](https://wg21.link/P0849R8) [#2808](https://github.com/microsoft/STL/pull/2808) `auto(x)`: *`decay-copy`* In The Language
     + The compiler part is not yet implemented; the library part was implemented in C++20 mode when Ranges were initially implemented.
@@ -196,40 +194,12 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Updated CUDA to 11.6.0 (now required).
 - Updated `_MSVC_STL_UPDATE`. [#2764](https://github.com/microsoft/STL/pull/2764)
 
-# VS 2022 17.3 Preview 3
+# VS 2022 17.3
 - Merged C++23 features:
   * [P0323R12](https://wg21.link/P0323R12) [#2643](https://github.com/microsoft/STL/pull/2643) `<expected>`
   * [P1413R3](https://wg21.link/P1413R3) [#2583](https://github.com/microsoft/STL/pull/2583) Deprecate `aligned_storage` And `aligned_union`
-  * [P2442R1](https://wg21.link/P2442R1) [#2670](https://github.com/microsoft/STL/pull/2670) [#2685](https://github.com/microsoft/STL/pull/2685) Windowing Range Adaptors: `views::chunk`, `views::slide`
-- Fixed bugs:
-  * `<filesystem>` now handles special system files like `hiberfil.sys`. [#2715](https://github.com/microsoft/STL/pull/2715)
-  * `filesystem::copy_file()` now tolerates other processes having opened the source file or the target file for reading or writing (as much as possible, depending on the choice of `copy_options`). [#2718](https://github.com/microsoft/STL/pull/2718)
-  * Fixed the visualizers for `shared_ptr<void>`, `weak_ptr<void>`, and `unique_ptr<void, Deleter>`. [#2706](https://github.com/microsoft/STL/pull/2706)
-  * Fixed compiler errors in `move_only_function` when compiling `<functional>` in `/std:c++latest` mode with `/Zc:alignedNew-`. [#2712](https://github.com/microsoft/STL/pull/2712)
-  * Implemented C++20's removal of the explicit specialization for `allocator<void>`. [#2726](https://github.com/microsoft/STL/pull/2726)
-    + Note that `allocator<void>` is still supported, it just uses the primary template now.
-  * Fixed "unresolved external symbol" linker errors in certain scenarios involving separately compiled third-party libraries. [#2734](https://github.com/microsoft/STL/pull/2734) [#2738](https://github.com/microsoft/STL/pull/2738)
-    + On x64, these errors mentioned `__imp___std_init_once_begin_initialize` and `__imp___std_init_once_complete`.
-    + On x86, these errors mentioned `__imp____std_init_once_begin_initialize@16` and `__imp____std_init_once_complete@12`.
-    + This fixed a regression that was introduced by [#2381](https://github.com/microsoft/STL/pull/2381) in VS 2022 17.2.
-    + This fix was backported to VS 2022 17.2.5.
-- Enhanced behavior:
-  * C++98's `unexpected()` in `<exception>` was removed by C++17. As with almost all removals, we support an escape hatch to restore `unexpected()`, by defining `_HAS_UNEXPECTED` to `1`. However, this escape hatch conflicts with C++23, which is reusing the identifier for `unexpected<E>` in `<expected>`. Therefore, the escape hatch is now blocked with an `#error` in C++23 mode. [#2709](https://github.com/microsoft/STL/pull/2709)
-  * Added ASan (Address Sanitizer) annotations to `<string>`, allowing additional errors to be detected. [#2196](https://github.com/microsoft/STL/pull/2196)
-  * `<ciso646>` now emits a warning in C++20 mode, as it was removed in that Standard. [#2710](https://github.com/microsoft/STL/pull/2710)
-  * Temporarily disabled `join_view` for non-`forward_range`s until [LWG-3698](https://wg21.link/lwg3698) is resolved. [#2727](https://github.com/microsoft/STL/pull/2727)
-  * `<random>` distributions now have non-`const` function call operators, making it easier to write portable code. [#2732](https://github.com/microsoft/STL/pull/2732)
-- Improved test coverage:
-  * Removed `/Za` test coverage. [#2714](https://github.com/microsoft/STL/pull/2714)
-    + `/Za` is ["not recommended"](https://docs.microsoft.com/en-us/cpp/build/reference/za-ze-disable-language-extensions?view=msvc-170) and has been superseded by `/permissive-`.
-- Infrastructure improvements:
-  * Updated dependencies. [#2714](https://github.com/microsoft/STL/pull/2714)
-    + Updated build compiler to VS 2022 17.3 Preview 1.
-    + The Windows 11 SDK 22000 is now required for building and testing the STL, but not for using it. [#2729](https://github.com/microsoft/STL/pull/2729)
-
-# VS 2022 17.3 Preview 2
-- Merged C++23 features:
   * [P2273R3](https://wg21.link/P2273R3) [#2582](https://github.com/microsoft/STL/pull/2582) `constexpr` `unique_ptr`
+  * [P2442R1](https://wg21.link/P2442R1) [#2670](https://github.com/microsoft/STL/pull/2670) [#2685](https://github.com/microsoft/STL/pull/2685) Windowing Range Adaptors: `views::chunk`, `views::slide`
   * [P2443R1](https://wg21.link/P2443R1) [#2565](https://github.com/microsoft/STL/pull/2565) `views::chunk_by`
 - Merged **partial** C++23 features:
   * [P2321R2](https://wg21.link/P2321R2) `zip`:
@@ -265,6 +235,17 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed compiler errors in `atomic<shared_ptr<T[]>>`, `atomic<shared_ptr<T[N]>>`, `atomic<weak_ptr<T[]>>`, and `atomic<weak_ptr<T[N]>>`. [#1339](https://github.com/microsoft/STL/pull/1339)
   * Added overloads of `<cmath>`'s `lerp()` for arithmetic types. [#2113](https://github.com/microsoft/STL/pull/2113)
   * Fixed `filesystem::directory_entry` to work with FAT32 and exFAT. [#2373](https://github.com/microsoft/STL/pull/2373)
+  * `<filesystem>` now handles special system files like `hiberfil.sys`. [#2715](https://github.com/microsoft/STL/pull/2715)
+  * `filesystem::copy_file()` now tolerates other processes having opened the source file or the target file for reading or writing (as much as possible, depending on the choice of `copy_options`). [#2718](https://github.com/microsoft/STL/pull/2718)
+  * Fixed the visualizers for `shared_ptr<void>`, `weak_ptr<void>`, and `unique_ptr<void, Deleter>`. [#2706](https://github.com/microsoft/STL/pull/2706)
+  * Fixed compiler errors in `move_only_function` when compiling `<functional>` in `/std:c++latest` mode with `/Zc:alignedNew-`. [#2712](https://github.com/microsoft/STL/pull/2712)
+  * Implemented C++20's removal of the explicit specialization for `allocator<void>`. [#2726](https://github.com/microsoft/STL/pull/2726)
+    + Note that `allocator<void>` is still supported, it just uses the primary template now.
+  * Fixed "unresolved external symbol" linker errors in certain scenarios involving separately compiled third-party libraries. [#2734](https://github.com/microsoft/STL/pull/2734) [#2738](https://github.com/microsoft/STL/pull/2738)
+    + On x64, these errors mentioned `__imp___std_init_once_begin_initialize` and `__imp___std_init_once_complete`.
+    + On x86, these errors mentioned `__imp____std_init_once_begin_initialize@16` and `__imp____std_init_once_complete@12`.
+    + This fixed a regression that was introduced by [#2381](https://github.com/microsoft/STL/pull/2381) in VS 2022 17.2.
+    + This fix was backported to VS 2022 17.2.5.
 - Improved performance:
   * Optimized `rotl()` and `rotr()` in `<bit>` for 8-bit and 16-bit integers by using compiler intrinsics. [#2611](https://github.com/microsoft/STL/pull/2611)
   * Optimized the vectorized implementation of `reverse()` for 32-bit trivial types. [#2383](https://github.com/microsoft/STL/pull/2383)
@@ -289,11 +270,18 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Merged an MSVC-specific attribute, allowing the compiler to improve its handling of `constexpr` dynamic allocation and `constexpr unique_ptr`. [#2658](https://github.com/microsoft/STL/pull/2658)
   * Implemented `<format>` grapheme clusterization when determining the width of a string for padding and alignment purposes. This is a "quality of implementation" feature recommended by [N4910](https://wg21.link/N4910) `[format.string.std]/11`. [#2119](https://github.com/microsoft/STL/pull/2119)
   * Changed `<strstream>` to deprecate its classes instead of the entire header. [#2680](https://github.com/microsoft/STL/pull/2680)
+  * C++98's `unexpected()` in `<exception>` was removed by C++17. As with almost all removals, we support an escape hatch to restore `unexpected()`, by defining `_HAS_UNEXPECTED` to `1`. However, this escape hatch conflicts with C++23, which is reusing the identifier for `unexpected<E>` in `<expected>`. Therefore, the escape hatch is now blocked with an `#error` in C++23 mode. [#2709](https://github.com/microsoft/STL/pull/2709)
+  * Added ASan (Address Sanitizer) annotations to `<string>`, allowing additional errors to be detected. [#2196](https://github.com/microsoft/STL/pull/2196)
+  * `<ciso646>` now emits a warning in C++20 mode, as it was removed in that Standard. [#2710](https://github.com/microsoft/STL/pull/2710)
+  * Temporarily disabled `join_view` for non-`forward_range`s until [LWG-3698](https://wg21.link/lwg3698) is resolved. [#2727](https://github.com/microsoft/STL/pull/2727)
+  * `<random>` distributions now have non-`const` function call operators, making it easier to write portable code. [#2732](https://github.com/microsoft/STL/pull/2732)
 - Improved documentation:
   * Added comments to the test suite citing GitHub issues and LWG issues. [#2433](https://github.com/microsoft/STL/pull/2433)
   * Expanded a comment about the build system's use of `/Os`. [#2708](https://github.com/microsoft/STL/pull/2708)
 - Improved test coverage:
   * Dramatically improved the compiler memory consumption and compile time of two `ranges` algorithm tests. [#2657](https://github.com/microsoft/STL/pull/2657)
+  * Removed `/Za` test coverage. [#2714](https://github.com/microsoft/STL/pull/2714)
+    + `/Za` is ["not recommended"](https://docs.microsoft.com/en-us/cpp/build/reference/za-ze-disable-language-extensions?view=msvc-170) and has been superseded by `/permissive-`.
 - Code cleanups:
   * Removed compiler bug workarounds. [#2611](https://github.com/microsoft/STL/pull/2611)
   * Various cleanups (described in detail in the PRs, not repeated here). [#2595](https://github.com/microsoft/STL/pull/2595) [#2621](https://github.com/microsoft/STL/pull/2621) [#2656](https://github.com/microsoft/STL/pull/2656) [#2673](https://github.com/microsoft/STL/pull/2673) [#2674](https://github.com/microsoft/STL/pull/2674) [#2675](https://github.com/microsoft/STL/pull/2675) [#2676](https://github.com/microsoft/STL/pull/2676) [#2678](https://github.com/microsoft/STL/pull/2678) [#2679](https://github.com/microsoft/STL/pull/2679) [#2686](https://github.com/microsoft/STL/pull/2686)
@@ -302,14 +290,11 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Infrastructure improvements:
   * Fixed the build system to avoid relinking any DLLs when rerunning CMake and Ninja with no other changes. [#2606](https://github.com/microsoft/STL/pull/2606)
   * Added `format` and `validate` targets to CMake, so it can run clang-format in parallel, and improved how Azure Pipelines runs the Code Format Validation check. [#2671](https://github.com/microsoft/STL/pull/2671) [#2697](https://github.com/microsoft/STL/pull/2697)
-  * Updated dependencies. [#2611](https://github.com/microsoft/STL/pull/2611) [#2651](https://github.com/microsoft/STL/pull/2651)
-    + Updated build compiler to VS 2022 17.2 Preview 3 (now required).
-    + Updated to Windows 11 SDK 22000.
+  * Updated dependencies. [#2611](https://github.com/microsoft/STL/pull/2611) [#2651](https://github.com/microsoft/STL/pull/2651) [#2714](https://github.com/microsoft/STL/pull/2714)
+    + Updated build compiler to VS 2022 17.3 Preview 1 (17.2 is now required).
+    + Updated to Windows 11 SDK 22000. This is now required for building and testing the STL, but not for using it. [#2729](https://github.com/microsoft/STL/pull/2729)
     + Updated Python to 3.10.4.
 - Updated `_MSVC_STL_UPDATE`. [#2634](https://github.com/microsoft/STL/pull/2634) [#2696](https://github.com/microsoft/STL/pull/2696)
-
-# VS 2022 17.3 Preview 1
-- No changes.
 
 # VS 2022 17.2
 - Merged C++20 Defect Reports:
