@@ -43,7 +43,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed `ranges::enable_view` to properly reject references and to avoid compiler errors in certain unusual situations. [#2978](https://github.com/microsoft/STL/pull/2978)
   * Temporarily disabled ASan (Address Sanitizer) annotations in `<string>` while significant bugs are under investigation. [#2990](https://github.com/microsoft/STL/pull/2990)
   * Fixed compiler errors in `views::chunk_by` with unusual predicates returning non-`bool` types. [#2890](https://github.com/microsoft/STL/pull/2890)
-  * Fixed compiler errors in `visit<R>()` involving conversions to immovable types. [#2971](https://github.com/microsoft/STL/pull/2971)
+  * Fixed compiler errors in `visit<R>()` involving conversions to immovable types. [#2971](https://github.com/microsoft/STL/pull/2971) [#2999](https://github.com/microsoft/STL/pull/2999)
   * Fixed compiler errors in `chrono::abs()` in certain unusual situations. [#2988](https://github.com/microsoft/STL/pull/2988)
 - Improved throughput:
   * `<unordered_map>` and `<unordered_set>` now avoid including most of `<string>`. [#2996](https://github.com/microsoft/STL/pull/2996)
