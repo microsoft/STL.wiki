@@ -27,6 +27,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 
 # Expected in VS 2022 17.4 Preview 3
 - Merged C++23 features:
+  * [P1206R7](https://wg21.link/P1206R7) [#2806](https://github.com/microsoft/STL/pull/2806) Conversions From Ranges To Containers
   * [P1899R3](https://wg21.link/P1899R3) [#2981](https://github.com/microsoft/STL/pull/2981) `views::stride`
   * [P2408R5](https://wg21.link/P2408R5) [#2960](https://github.com/microsoft/STL/pull/2960) Ranges Iterators As Inputs To Non-Ranges Algorithms
   * [P2417R2](https://wg21.link/P2417R2) [#2972](https://github.com/microsoft/STL/pull/2972) More `constexpr` `bitset`
