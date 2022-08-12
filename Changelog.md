@@ -55,6 +55,11 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Improved how STL error messages (like "Unexpected compiler version") are displayed. [#2897](https://github.com/microsoft/STL/pull/2897)
 - Improved documentation:
   * Added a comment explaining why `basic_string` doesn't use templated `static constexpr` data members as internal helpers. [#2980](https://github.com/microsoft/STL/pull/2980)
+- Infrastructure improvements:
+  * Updated dependencies. [#3017](https://github.com/microsoft/STL/pull/3017)
+    + Updated build compiler to VS 2022 17.4 Preview 1 (now required).
+    + Updated Ninja to 1.11.0.
+    + Updated Python to 3.10.6.
 
 # Expected in VS 2022 17.4 Preview 2
 - Merged C++23 features:
