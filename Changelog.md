@@ -69,6 +69,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Updated build compiler to VS 2022 17.4 Preview 1 (now required).
     + Updated Ninja to 1.11.0.
     + Updated Python to 3.10.6.
+- Updated `_MSVC_STL_UPDATE`. [#3020](https://github.com/microsoft/STL/pull/3020)
 
 # Expected in VS 2022 17.4 Preview 2
 - Merged C++23 features:
