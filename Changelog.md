@@ -61,6 +61,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Code cleanups:
   * Simplified `<random>`'s `static constexpr` data members. [#3006](https://github.com/microsoft/STL/pull/3006)
   * Finished changing all aliases from `typedef` to `using`. [#3018](https://github.com/microsoft/STL/pull/3018)
+  * Various cleanups (described in detail in the PRs, not repeated here). [#3019](https://github.com/microsoft/STL/pull/3019)
 - Improved documentation:
   * Added a comment explaining why `basic_string` doesn't use templated `static constexpr` data members as internal helpers. [#2980](https://github.com/microsoft/STL/pull/2980)
 - Infrastructure improvements:
