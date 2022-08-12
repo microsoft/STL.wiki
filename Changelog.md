@@ -52,7 +52,9 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Improved throughput:
   * `<unordered_map>` and `<unordered_set>` now avoid including most of `<string>`. [#2996](https://github.com/microsoft/STL/pull/2996)
     + This also improves throughput for `<functional>`, which internally uses `<unordered_map>` to implement `boyer_moore_searcher`.
+    + Escape hatch: define `_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS`. [#3027](https://github.com/microsoft/STL/pull/3027)
   * `<functional>` now avoids including `<memory>`. [#2998](https://github.com/microsoft/STL/pull/2998)
+    + Escape hatch: define `_LEGACY_CODE_ASSUMES_FUNCTIONAL_INCLUDES_MEMORY`. [#3027](https://github.com/microsoft/STL/pull/3027)
 - Enhanced behavior:
   * `<unordered_map>` and `<unordered_set>` no longer provide a non-Standard `hash_compare` class template in `namespace std`. [#2996](https://github.com/microsoft/STL/pull/2996)
   * Improved how STL error messages (like "Unexpected compiler version") are displayed. [#2897](https://github.com/microsoft/STL/pull/2897)
