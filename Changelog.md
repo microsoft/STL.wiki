@@ -57,6 +57,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Further improved how STL warnings and errors are displayed. [#2973](https://github.com/microsoft/STL/pull/2973)
   * `vector::assign(num, val)` and `std::swap_ranges()` now have debug checks for forbidden aliasing. [#1263](https://github.com/microsoft/STL/pull/1263)
 - Improved test coverage:
+  * Added `/permissive` configurations to tests that can successfully compile in this discouraged-but-supported mode. [#3015](https://github.com/microsoft/STL/pull/3015)
 - Code cleanups:
   * Simplified `<random>`'s `static constexpr` data members. [#3006](https://github.com/microsoft/STL/pull/3006)
 - Improved documentation:
