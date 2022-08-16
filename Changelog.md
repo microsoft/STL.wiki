@@ -60,7 +60,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Improved how STL error messages (like "Unexpected compiler version") are displayed. [#2897](https://github.com/microsoft/STL/pull/2897)
   * Further improved how STL warnings and errors are displayed. [#2973](https://github.com/microsoft/STL/pull/2973)
   * `vector::assign(num, val)` and `std::swap_ranges()` now have debug checks for forbidden aliasing. [#1263](https://github.com/microsoft/STL/pull/1263)
-  * Strengthened exception specifications on iterator machinery. [#1347](https://github.com/microsoft/STL/pull/1347)
+  * Strengthened exception specifications on iterator machinery. [#1347](https://github.com/microsoft/STL/pull/1347) [#2991](https://github.com/microsoft/STL/pull/2991)
 - Improved test coverage:
   * Added `/permissive` configurations to tests that can successfully compile in this discouraged-but-supported mode. [#3015](https://github.com/microsoft/STL/pull/3015)
 - Code cleanups:
