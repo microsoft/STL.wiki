@@ -22,6 +22,7 @@
 * Thank the contributor, especially if they're a first-time contributor! 😸
 * Update the wiki's [Changelog](https://github.com/microsoft/STL/wiki/Changelog).
   + If a primary feature was implemented simultaneously with patch papers and/or LWG issue resolutions, list them as sub-bullets. The patch papers and LWG issues should have been mentioned in the GitHub issue for the primary feature; you can copy and modify the Markdown there.
+* If the new feature is unsupported in `/permissive` mode, i.e., it uses one of the `strict_concepts_meow.lst` test matrices, add an entry to the pertinent "Library" table in the Microsoft-internal [C++23 (and later) issues under permissive](https://dev.azure.com/DevDiv/DevDiv/_wiki/wikis/DevDiv.wiki/29938/C-23-(and-later)-issues-under-permissive) wiki.
 * Archive the PR's card which should now be in the "Done" column of the [Code Reviews](https://github.com/microsoft/STL/projects/1) project.
 
 # When Adding Features
