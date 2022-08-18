@@ -50,6 +50,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed `vector<bool>::insert(where, first, last)` and `vector<bool>::insert_range(where, range)` to meet the Standard's complexity requirements. [#3021](https://github.com/microsoft/STL/pull/3021)
   * Fixed how `chunk_view` and `stride_view` iterators validate their preconditions. [#3023](https://github.com/microsoft/STL/pull/3023)
   * Fixed a compiler warning emitted by the unusual scenario of `basic_string_view<char_like_struct>`. [#3032](https://github.com/microsoft/STL/pull/3032)
+  * Fixed `move_only_function` to behave correctly when passed between DLLs. [#3038](https://github.com/microsoft/STL/pull/3038)
 - Improved throughput:
   * `<unordered_map>` and `<unordered_set>` now avoid including most of `<string>`. [#2996](https://github.com/microsoft/STL/pull/2996)
     + This also improves throughput for `<functional>`, which internally uses `<unordered_map>` to implement `boyer_moore_searcher`.
