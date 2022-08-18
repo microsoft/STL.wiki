@@ -49,6 +49,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed linker errors involving `_Init_locks::operator=` in unusual situations. [#3011](https://github.com/microsoft/STL/pull/3011) <!-- ***** NOTE: Fuse with #2302 when VS 2022 17.4 is released! ***** -->
   * Fixed `vector<bool>::insert(where, first, last)` and `vector<bool>::insert_range(where, range)` to meet the Standard's complexity requirements. [#3021](https://github.com/microsoft/STL/pull/3021)
   * Fixed how `chunk_view` and `stride_view` iterators validate their preconditions. [#3023](https://github.com/microsoft/STL/pull/3023)
+  * Fixed a compiler warning emitted by the unusual scenario of `basic_string_view<char_like_struct>`. [#3032](https://github.com/microsoft/STL/pull/3032)
 - Improved throughput:
   * `<unordered_map>` and `<unordered_set>` now avoid including most of `<string>`. [#2996](https://github.com/microsoft/STL/pull/2996)
     + This also improves throughput for `<functional>`, which internally uses `<unordered_map>` to implement `boyer_moore_searcher`.
