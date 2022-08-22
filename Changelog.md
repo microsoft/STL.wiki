@@ -27,6 +27,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Merged C++23 features:
   * [P1206R7](https://wg21.link/P1206R7) [#2806](https://github.com/microsoft/STL/pull/2806) [#3026](https://github.com/microsoft/STL/pull/3026) [#3028](https://github.com/microsoft/STL/pull/3028) Conversions From Ranges To Containers
   * [P1899R3](https://wg21.link/P1899R3) [#2981](https://github.com/microsoft/STL/pull/2981) `views::stride`
+  * [P2387R3](https://wg21.link/P2387R3) [#2661](https://github.com/microsoft/STL/pull/2661) Pipe Support For User-Defined Range Adaptors
   * [P2408R5](https://wg21.link/P2408R5) [#2960](https://github.com/microsoft/STL/pull/2960) Ranges Iterators As Inputs To Non-Ranges Algorithms
   * [P2417R2](https://wg21.link/P2417R2) [#2972](https://github.com/microsoft/STL/pull/2972) More `constexpr` `bitset`
   * [P2445R1](https://wg21.link/P2445R1) [#2974](https://github.com/microsoft/STL/pull/2974) `forward_like()`
