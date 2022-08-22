@@ -71,6 +71,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Added `/permissive` configurations to tests that can successfully compile in this discouraged-but-supported mode. [#3015](https://github.com/microsoft/STL/pull/3015)
   * Taught VSCode's Python extension where to find our test support machinery. [#3040](https://github.com/microsoft/STL/pull/3040)
   * Updated the `<source_location>` test for an upcoming compiler fix. [#3046](https://github.com/microsoft/STL/pull/3046)
+  * Added test coverage for a `<string>` bug (specific to ASan annotations being enabled) that was fixed. [#3039](https://github.com/microsoft/STL/pull/3039)
 - Code cleanups:
   * Simplified `<random>`'s `static constexpr` data members. [#3006](https://github.com/microsoft/STL/pull/3006)
   * Finished changing all aliases from `typedef` to `using`. [#3018](https://github.com/microsoft/STL/pull/3018)
