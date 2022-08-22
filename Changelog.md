@@ -30,6 +30,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [P2387R3](https://wg21.link/P2387R3) [#2661](https://github.com/microsoft/STL/pull/2661) Pipe Support For User-Defined Range Adaptors
   * [P2408R5](https://wg21.link/P2408R5) [#2960](https://github.com/microsoft/STL/pull/2960) Ranges Iterators As Inputs To Non-Ranges Algorithms
   * [P2417R2](https://wg21.link/P2417R2) [#2972](https://github.com/microsoft/STL/pull/2972) More `constexpr` `bitset`
+  * [P2419R2](https://wg21.link/P2419R2) [#2977](https://github.com/microsoft/STL/pull/2977) Clarify Handling Of Encodings In Localized Formatting Of `chrono` Types
   * [P2445R1](https://wg21.link/P2445R1) [#2974](https://github.com/microsoft/STL/pull/2974) `forward_like()`
   * [P2446R2](https://wg21.link/P2446R2) [#3008](https://github.com/microsoft/STL/pull/3008) `views::as_rvalue`
   * [P2517R1](https://wg21.link/P2517R1) [#2959](https://github.com/microsoft/STL/pull/2959) Conditional `noexcept` For `apply()`
