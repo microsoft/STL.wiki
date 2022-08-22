@@ -53,6 +53,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed how `chunk_view` and `stride_view` iterators validate their preconditions. [#3023](https://github.com/microsoft/STL/pull/3023)
   * Fixed a compiler warning emitted by the unusual scenario of `basic_string_view<char_like_struct>`. [#3032](https://github.com/microsoft/STL/pull/3032)
   * Fixed `move_only_function` to behave correctly when passed between DLLs. [#3038](https://github.com/microsoft/STL/pull/3038)
+  * Fixed compiler errors when `dllexport`ing classes derived from `pair` or `tuple`. [#3045](https://github.com/microsoft/STL/pull/3045)
+    + This fixed a regression that was introduced by [#2687](https://github.com/microsoft/STL/pull/2687) implementing [P2321R2](https://wg21.link/P2321R2)'s changes to `pair` and `tuple` in VS 2022 17.3.
 - Improved throughput:
   * `<unordered_map>` and `<unordered_set>` now avoid including most of `<string>`. [#2996](https://github.com/microsoft/STL/pull/2996)
     + This also improves throughput for `<functional>`, which internally uses `<unordered_map>` to implement `boyer_moore_searcher`.
