@@ -74,6 +74,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Finished changing all aliases from `typedef` to `using`. [#3018](https://github.com/microsoft/STL/pull/3018)
   * Various cleanups (described in detail in the PRs, not repeated here). [#3019](https://github.com/microsoft/STL/pull/3019)
   * Cleaned up several tests to avoid unnecessary dependencies on macros and non-Standard code. [#3034](https://github.com/microsoft/STL/pull/3034)
+  * Updated `<functional>` and `<memory>` to consistently use modern `int = 0` SFINAE. [#2124](https://github.com/microsoft/STL/pull/2124)
 - Improved documentation:
   * Added a comment explaining why `basic_string` doesn't use templated `static constexpr` data members as internal helpers. [#2980](https://github.com/microsoft/STL/pull/2980)
 - Infrastructure improvements:
