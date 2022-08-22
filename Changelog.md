@@ -66,7 +66,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * `vector::assign(num, val)` and `std::swap_ranges()` now have debug checks for forbidden aliasing. [#1263](https://github.com/microsoft/STL/pull/1263)
   * Strengthened exception specifications on:
     + Iterator machinery. [#1347](https://github.com/microsoft/STL/pull/1347) [#2991](https://github.com/microsoft/STL/pull/2991)
-    + `<optional>` and the classic comparison function objects (`less<T>`, `equal_to<T>`, etc.). [#1937](https://github.com/microsoft/STL/pull/1937)
+    + `<optional>` and the classic comparison function objects (`less<T>`, `equal_to<T>`, etc.). [#1937](https://github.com/microsoft/STL/pull/1937) [#3041](https://github.com/microsoft/STL/pull/3041)
 - Improved test coverage:
   * Added `/permissive` configurations to tests that can successfully compile in this discouraged-but-supported mode. [#3015](https://github.com/microsoft/STL/pull/3015)
   * Taught VSCode's Python extension where to find our test support machinery. [#3040](https://github.com/microsoft/STL/pull/3040)
