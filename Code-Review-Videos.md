@@ -59,7 +59,7 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 | [#2806][]: [P1206R7][] Conversions<br>From Ranges To Containers                                             | 2022-06-23 | Coming soon... |
 | [#2806][] (part 2): [P1206R7][] Conversions<br>From Ranges To Containers                                    | 2022-07-07 | Coming soon... |
 | [#2661][]: [P2387R3][] Pipe for<br>user defined range adaptors                                              | 2022-07-14 | Coming soon... |
-<!-- 2022-08-04: #2981 -->
+| [#2981][]: [P1899R3][]: `views::stride`                                                                     | 2022-08-04 | Coming soon... |
 <!-- 2022-08-11: skipping -->
 <!-- 2022-08-18: skipping -->
 
@@ -102,6 +102,7 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 [#2643]: https://github.com/microsoft/STL/pull/2643
 [#2661]: https://github.com/microsoft/STL/pull/2661
 [#2806]: https://github.com/microsoft/STL/pull/2806
+[#2981]: https://github.com/microsoft/STL/pull/2981
 
 [P0323R12]: https://wg21.link/P0323R12
 [P0448R4]: https://wg21.link/P0448R4
@@ -112,6 +113,7 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 [P1206R7]: https://wg21.link/P1206R7
 [P1425R4]: https://wg21.link/P1425R4
 [P1518R2]: https://wg21.link/P1518R2
+[P1899R3]: https://wg21.link/P1899R3
 [P2077R3]: https://wg21.link/P2077R3
 [P2328R1]: https://wg21.link/P2328R1
 [P2387R3]: https://wg21.link/P2387R3
