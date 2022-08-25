@@ -36,11 +36,11 @@ Toolset Update
    * Check [Azure VM spot pricing](https://azure.microsoft.com/en-us/pricing/details/virtual-machines/windows/) and the [internal price list](https://microsoft.sharepoint.com/teams/azureinternal/Pricing/SitePages/Home.aspx).
    * To find new SKUs:
      ```pwsh
-     (Get-AzVMImageSku -Location westus2 -PublisherName MicrosoftWindowsServer -Offer WindowsServer).Skus
+     (Get-AzVMImageSku -Location eastus -PublisherName MicrosoftWindowsServer -Offer WindowsServer).Skus
      ```
    * To compare [Windows Server 2022 update history](https://support.microsoft.com/en-us/help/5005454) with the latest available version:
      ```pwsh
-     (Get-AzVMImage -Location westus2 -PublisherName MicrosoftWindowsServer -Offer WindowsServer -Skus 2022-datacenter-g2).Version
+     (Get-AzVMImage -Location eastus -PublisherName MicrosoftWindowsServer -Offer WindowsServer -Skus 2022-datacenter-g2).Version
      ```
 3. Run `$/azure-devops/create-1es-hosted-pool.ps1`. This should take approximately 25 minutes.
    * Update this page if the expected time seems to be consistently wrong.
