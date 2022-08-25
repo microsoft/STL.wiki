@@ -47,8 +47,15 @@ Toolset Update
 4. Update `$/azure-pipelines.yml` to point to the new pool.
 5. Update `$/README.md` to mention any new toolset/dependency versions.
 6. Create/update a PR from your branch to microsoft/STL.
-   * If there are substantial code review changes, delete the created pool from https://dev.azure.com/vclibs/_settings/agentpools, delete the resource group from the Azure portal, make the code review requested changes, and restart from step 3.
-7. After your PR merges, delete the old unused pool from https://dev.azure.com/vclibs/_settings/agentpools, and the previous resource group from the Azure portal.
+   * If there are substantial code review changes, cleanup the abandoned pool and resource group (see below), make the code review requested changes, and restart from step 3.
+7. After merging your PR, wait for a successful CI run, then cleanup the old pool and resource group (see below).
+
+Cleanup
+===
+:warning: Be careful! Don't delete machinery that's in use!
+
+1. Delete the pool from https://dev.azure.com/vclibs/_settings/agentpools .
+2. Delete the resource group from the Azure portal.
 
 Resource Groups
 ===
