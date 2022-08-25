@@ -28,22 +28,6 @@ To uninstall, delete:
      ```pwsh
      Update-Module -Name Az -Scope CurrentUser
      ```
-3. [Install Azure CLI.](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli-windows?tabs=azure-cli) Then in PowerShell, in the `azure-devops` directory:
-   * ```pwsh
-     az login
-     ```
-   * ```pwsh
-     az account set --subscription CPP_STL_GitHub
-     ```
-   * <details><summary>Normally, you should skip this bullet point. Click to expand if the Resource Group and Storage Account for diagnostic logging need to be recreated.</summary>
-
-     + ```pwsh
-       az group create --location westus2 --name StlVmssDiagLogsRG
-       ```
-     + ```pwsh
-       az storage account create --name stlvmssdiaglogssa --resource-group StlVmssDiagLogsRG --location westus2 --sku Standard_LRS --kind StorageV2 --access-tier Cool
-       ```
-     </details>
 
 Toolset Update
 ===
