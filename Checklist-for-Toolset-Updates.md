@@ -32,27 +32,23 @@ To uninstall, delete:
 Toolset Update
 ===
 1. Create a new branch in your own fork.
-2. Edit `$/azure-devops/create-vmss.ps1` and `$/azure-devops/provision-image.ps1` to make the changes/updates you want to make. Most changes will be merely updating version numbers which happens in `provision-image.ps1`.
-    * Check [Azure VM spot pricing](https://azure.microsoft.com/en-us/pricing/details/virtual-machines/windows/) and the [internal price list](https://microsoft.sharepoint.com/teams/azureinternal/Pricing/SitePages/Home.aspx).
-    * To find new SKUs:
-      ```pwsh
-      (Get-AzVMImageSku -Location westus2 -PublisherName MicrosoftWindowsServer -Offer WindowsServer).Skus
-      ```
-    * To compare [Windows Server 2022 update history](https://support.microsoft.com/en-us/help/5005454) with the latest available version:
-      ```pwsh
-      (Get-AzVMImage -Location westus2 -PublisherName MicrosoftWindowsServer -Offer WindowsServer -Skus 2022-datacenter-g2).Version
-      ```
-3. Run `$/azure-devops/create-vmss.ps1`. This should take approximately 25 minutes.
-4. On https://dev.azure.com/vclibs/STL/_settings/agentqueues, add a new Azure virtual machine scale set pool pointing to the scale set generated in the previous step.
-    * Give the pool the same name as the generated resource group to make them easy to find.
-    * Give the pool a description (including the toolset version) to make it easier to distinguish different pools.
-    * Choose a maximum number of **64 machines** with **0 standby** machines. (This leaves enough room to create one more VM for this update process. 64 VMs * 32 cores each + 1 VM with 32 cores = 2080 cores total, less than our 2624 core quota.)
-    * Set the "delay before deleting excess idle agents" to **1 minute**.
-    * **Check the checkbox** that says "Grant access permission to all pipelines".
-5. Update `$/azure-pipelines.yml` to point to the new pool.
-6. Update `$/README.md` to mention any new toolset/dependency versions.
-7. Create/update a PR from your branch to microsoft/STL. If there are substantial code review changes, delete the created pool from https://dev.azure.com/vclibs/_settings/agentpools, delete the resource group from the Azure portal, make the code review requested changes, and restart from step 3.
-8. After your PR merges, delete the old unused pool from https://dev.azure.com/vclibs/_settings/agentpools, and the previous resource group from the Azure portal.
+2. Edit `$/azure-devops/create-1es-hosted-pool.ps1` and `$/azure-devops/provision-image.ps1` to make the changes/updates you want to make. Most changes will be merely updating version numbers which happens in `provision-image.ps1`.
+   * Check [Azure VM spot pricing](https://azure.microsoft.com/en-us/pricing/details/virtual-machines/windows/) and the [internal price list](https://microsoft.sharepoint.com/teams/azureinternal/Pricing/SitePages/Home.aspx).
+   * To find new SKUs:
+     ```pwsh
+     (Get-AzVMImageSku -Location westus2 -PublisherName MicrosoftWindowsServer -Offer WindowsServer).Skus
+     ```
+   * To compare [Windows Server 2022 update history](https://support.microsoft.com/en-us/help/5005454) with the latest available version:
+     ```pwsh
+     (Get-AzVMImage -Location westus2 -PublisherName MicrosoftWindowsServer -Offer WindowsServer -Skus 2022-datacenter-g2).Version
+     ```
+3. Run `$/azure-devops/create-1es-hosted-pool.ps1`. This should take approximately 25 minutes.
+   * Update this page if the expected time seems to be consistently wrong.
+4. Update `$/azure-pipelines.yml` to point to the new pool.
+5. Update `$/README.md` to mention any new toolset/dependency versions.
+6. Create/update a PR from your branch to microsoft/STL.
+   * If there are substantial code review changes, delete the created pool from https://dev.azure.com/vclibs/_settings/agentpools, delete the resource group from the Azure portal, make the code review requested changes, and restart from step 3.
+7. After your PR merges, delete the old unused pool from https://dev.azure.com/vclibs/_settings/agentpools, and the previous resource group from the Azure portal.
 
 Resource Groups
 ===
