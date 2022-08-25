@@ -47,6 +47,12 @@ Toolset Update
 4. Update `$/azure-pipelines.yml` to point to the new pool.
 5. Update `$/README.md` to mention any new toolset/dependency versions.
 6. Create/update a PR from your branch to microsoft/STL.
+   * You must manually grant permission:
+     1. Click **Details** for the microsoft.STL check.
+     2. Click **View more details on Azure Pipelines**.
+     3. Click **View** on the banner that says, "This pipeline needs permission to access a resource before this run can continue to Code Format".
+     4. Click **Permit**.
+     5. Click **Permit** again.
    * If there are substantial code review changes, cleanup the abandoned pool and resource group (see below), make the code review requested changes, and restart from step 3.
 7. After merging your PR, wait for a successful CI run, then cleanup the old pool and resource group (see below).
 
