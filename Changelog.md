@@ -84,6 +84,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Added a comment explaining why `basic_string` doesn't use templated `static constexpr` data members as internal helpers. [#2980](https://github.com/microsoft/STL/pull/2980)
 - Infrastructure improvements:
   * Fixed cross-PR/CI contamination by ignoring submodules during code format validation. [#3033](https://github.com/microsoft/STL/pull/3033)
+  * The PR/CI system now uses "1ES Hosted Pools". [#3054](https://github.com/microsoft/STL/pull/3054)
   * Updated dependencies. [#3017](https://github.com/microsoft/STL/pull/3017)
     + Updated build compiler to VS 2022 17.4 Preview 1 (now required).
     + Updated Ninja to 1.11.0.
