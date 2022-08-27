@@ -33,6 +33,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [P2419R2](https://wg21.link/P2419R2) [#2977](https://github.com/microsoft/STL/pull/2977) Clarify Handling Of Encodings In Localized Formatting Of `chrono` Types
   * [P2445R1](https://wg21.link/P2445R1) [#2974](https://github.com/microsoft/STL/pull/2974) `forward_like()`
   * [P2446R2](https://wg21.link/P2446R2) [#3008](https://github.com/microsoft/STL/pull/3008) `views::as_rvalue`
+  * [P2494R2](https://wg21.link/P2494R2) [#2965](https://github.com/microsoft/STL/pull/2965) Relaxing Range Adaptors To Allow Move-Only Types
   * [P2517R1](https://wg21.link/P2517R1) [#2959](https://github.com/microsoft/STL/pull/2959) Conditional `noexcept` For `apply()`
   * [P2520R0](https://wg21.link/P2520R0) [#2958](https://github.com/microsoft/STL/pull/2958) [#2994](https://github.com/microsoft/STL/pull/2994) `move_iterator<T*>` Should Be A Random-Access Iterator
 - Merged LWG issue resolutions:
