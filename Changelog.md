@@ -29,7 +29,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [P1899R3](https://wg21.link/P1899R3) [#2981](https://github.com/microsoft/STL/pull/2981) `views::stride`
   * [P2291R3](https://wg21.link/P2291R3) [#3049](https://github.com/microsoft/STL/pull/3049) `constexpr` Integral `<charconv>`
   * [P2387R3](https://wg21.link/P2387R3) [#2661](https://github.com/microsoft/STL/pull/2661) Pipe Support For User-Defined Range Adaptors
-  * [P2408R5](https://wg21.link/P2408R5) [#2960](https://github.com/microsoft/STL/pull/2960) Ranges Iterators As Inputs To Non-Ranges Algorithms
+  * [P2408R5](https://wg21.link/P2408R5) [#2960](https://github.com/microsoft/STL/pull/2960) [#3056](https://github.com/microsoft/STL/pull/3056) Ranges Iterators As Inputs To Non-Ranges Algorithms
   * [P2417R2](https://wg21.link/P2417R2) [#2972](https://github.com/microsoft/STL/pull/2972) More `constexpr` `bitset`
   * [P2419R2](https://wg21.link/P2419R2) [#2977](https://github.com/microsoft/STL/pull/2977) Clarify Handling Of Encodings In Localized Formatting Of `chrono` Types
   * [P2445R1](https://wg21.link/P2445R1) [#2974](https://github.com/microsoft/STL/pull/2974) `forward_like()`
