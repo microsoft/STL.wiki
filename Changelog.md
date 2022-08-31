@@ -73,6 +73,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * `<unordered_map>` and `<unordered_set>` no longer provide a non-Standard `hash_compare` class template in `namespace std`. [#2996](https://github.com/microsoft/STL/pull/2996)
   * Improved how STL error messages (like "Unexpected compiler version") are displayed. [#2897](https://github.com/microsoft/STL/pull/2897)
   * Further improved how STL warnings and errors are displayed. [#2973](https://github.com/microsoft/STL/pull/2973)
+  * Added explanations to the STL's `[[nodiscard]]` warnings, when the compiler supports `[[nodiscard("message")]]` and the reason is more complex than the common/simple scenario of pure observers. [#2211](https://github.com/microsoft/STL/pull/2211)
+    + For example, discarding the return value of `std::remove_if()` now emits a detailed warning message, explaining the classic erase-remove idiom, and suggesting C++20 `std::erase_if()` instead.
   * `vector::assign(num, val)` and `std::swap_ranges()` now have debug checks for forbidden aliasing. [#1263](https://github.com/microsoft/STL/pull/1263)
   * Strengthened exception specifications on:
     + Iterator machinery. [#1347](https://github.com/microsoft/STL/pull/1347) [#2991](https://github.com/microsoft/STL/pull/2991)
