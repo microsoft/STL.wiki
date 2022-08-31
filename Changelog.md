@@ -81,6 +81,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Iterator machinery. [#1347](https://github.com/microsoft/STL/pull/1347) [#2991](https://github.com/microsoft/STL/pull/2991)
     + `<optional>` and the classic comparison function objects (`less<T>`, `equal_to<T>`, etc.). [#1937](https://github.com/microsoft/STL/pull/1937) [#3041](https://github.com/microsoft/STL/pull/3041)
   * Added support for defining `_ENFORCE_ONLY_CORE_HEADERS`, limiting STL usage to the subset of [core headers](https://github.com/microsoft/STL/wiki/The-Difference-Between-Core-And-Non-Core-Headers). [#2068](https://github.com/microsoft/STL/pull/2068)
+  * Updated the STL's internal 128-bit integer-class types for C++14/17 compatibility, which will be useful for future performance work. [#3036](https://github.com/microsoft/STL/pull/3036)
 - Improved test coverage:
   * Added `/permissive` configurations to tests that can successfully compile in this discouraged-but-supported mode. [#3015](https://github.com/microsoft/STL/pull/3015)
   * Taught VSCode's Python extension where to find our test support machinery. [#3040](https://github.com/microsoft/STL/pull/3040)
