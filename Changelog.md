@@ -61,6 +61,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed `<regex>` integer overflows when parsing huge numbers in backreferences, braced repetitions, and decimal escapes. [#2169](https://github.com/microsoft/STL/pull/2169)
     + These will now properly throw `regex_error`s with codes of `error_backref`, `error_badbrace`, and `error_escape`, respectively.
   * Fixed `ranges::distance` to follow the Standard, which depicts two overloads (for sized and unsized sentinels). [#2987](https://github.com/microsoft/STL/pull/2987)
+  * Overhauled how the STL unwraps iterators and sentinels, fixing various issues. [#3024](https://github.com/microsoft/STL/pull/3024)
 - Improved performance:
   * Improved the optimized codegen for `unreachable()`. [#3055](https://github.com/microsoft/STL/pull/3055)
 - Improved throughput:
