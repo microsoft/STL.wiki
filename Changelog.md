@@ -64,6 +64,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed `ranges::distance` to follow the Standard, which depicts two overloads (for sized and unsized sentinels). [#2987](https://github.com/microsoft/STL/pull/2987)
   * Overhauled how the STL unwraps iterators and sentinels, fixing various issues. [#3024](https://github.com/microsoft/STL/pull/3024)
   * `basic_string::substr()` now uses a default-constructed allocator as required by the Standard. [#3057](https://github.com/microsoft/STL/pull/3057)
+  * Fixed CUDA compiler errors with `std::_Bit_cast` by using `__builtin_bit_cast` instead of a `memcpy` workaround. [#3066](https://github.com/microsoft/STL/pull/3066)
 - Improved performance:
   * Improved the optimized codegen for `unreachable()`. [#3055](https://github.com/microsoft/STL/pull/3055)
 - Improved throughput:
