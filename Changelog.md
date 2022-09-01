@@ -33,6 +33,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [P2408R5](https://wg21.link/P2408R5) [#2960](https://github.com/microsoft/STL/pull/2960) [#3056](https://github.com/microsoft/STL/pull/3056) Ranges Iterators As Inputs To Non-Ranges Algorithms
   * [P2417R2](https://wg21.link/P2417R2) [#2972](https://github.com/microsoft/STL/pull/2972) More `constexpr` `bitset`
   * [P2419R2](https://wg21.link/P2419R2) [#2977](https://github.com/microsoft/STL/pull/2977) Clarify Handling Of Encodings In Localized Formatting Of `chrono` Types
+  * [P2438R2](https://wg21.link/P2438R2) [#3057](https://github.com/microsoft/STL/pull/3057) `string::substr() &&`
   * [P2445R1](https://wg21.link/P2445R1) [#2974](https://github.com/microsoft/STL/pull/2974) `forward_like()`
   * [P2446R2](https://wg21.link/P2446R2) [#3008](https://github.com/microsoft/STL/pull/3008) `views::as_rvalue`
   * [P2494R2](https://wg21.link/P2494R2) [#2965](https://github.com/microsoft/STL/pull/2965) Relaxing Range Adaptors To Allow Move-Only Types
@@ -62,6 +63,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + These will now properly throw `regex_error`s with codes of `error_backref`, `error_badbrace`, and `error_escape`, respectively.
   * Fixed `ranges::distance` to follow the Standard, which depicts two overloads (for sized and unsized sentinels). [#2987](https://github.com/microsoft/STL/pull/2987)
   * Overhauled how the STL unwraps iterators and sentinels, fixing various issues. [#3024](https://github.com/microsoft/STL/pull/3024)
+  * `basic_string::substr()` now uses a default-constructed allocator as required by the Standard. [#3057](https://github.com/microsoft/STL/pull/3057)
 - Improved performance:
   * Improved the optimized codegen for `unreachable()`. [#3055](https://github.com/microsoft/STL/pull/3055)
 - Improved throughput:
