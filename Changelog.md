@@ -1,5 +1,6 @@
 # Table of Contents
 - [VC Redist Lockdown](#vc-redist-lockdown)
+- [Expected in VS 2022 17.5 Preview 1](#expected-in-vs-2022-175-preview-1)
 - [Expected in VS 2022 17.4 Preview 3](#expected-in-vs-2022-174-preview-3)
 - [Expected in VS 2022 17.4 Preview 2](#expected-in-vs-2022-174-preview-2)
 - [VS 2022 17.4 Preview 1](#vs-2022-174-preview-1) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
@@ -23,6 +24,9 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 * VS 2022 17.2 Preview 2
 * VS 2022 17.4 Preview 2
 * VS 2022 17.6 Preview 2 (upcoming)
+
+# Expected in VS 2022 17.5 Preview 1
+- No changes yet.
 
 # Expected in VS 2022 17.4 Preview 3
 - Merged C++23 features:
