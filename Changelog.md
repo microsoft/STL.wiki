@@ -26,6 +26,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 * VS 2022 17.6 Preview 2 (upcoming)
 
 # Expected in VS 2022 17.5 Preview 1
+- Fixed bugs:
+  * Fixed compiler warnings when using Standard Library Header Units. [#3069](https://github.com/microsoft/STL/pull/3069)
 - Enhanced behavior:
   * Clarified `get_future()`'s `[[nodiscard("message")]]`. [#3068](https://github.com/microsoft/STL/pull/3068)
 - Infrastructure improvements:
