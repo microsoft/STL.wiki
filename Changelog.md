@@ -26,6 +26,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 * VS 2022 17.6 Preview 2 (upcoming)
 
 # Expected in VS 2022 17.5 Preview 1
+- Enhanced behavior:
+  * Clarified `get_future()`'s `[[nodiscard("message")]]`. [#3068](https://github.com/microsoft/STL/pull/3068)
 - Infrastructure improvements:
   * The PR/CI system now uses spot VMs again. [#3071](https://github.com/microsoft/STL/pull/3071)
 
