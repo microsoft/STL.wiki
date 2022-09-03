@@ -28,8 +28,12 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 # Expected in VS 2022 17.5 Preview 1
 - Fixed bugs:
   * Fixed compiler warnings when using Standard Library Header Units. [#3069](https://github.com/microsoft/STL/pull/3069)
+- Improved throughput:
+  * Significantly improved compile times for `<variant>` `visit()`. [#3070](https://github.com/microsoft/STL/pull/3070)
 - Enhanced behavior:
   * Clarified `get_future()`'s `[[nodiscard("message")]]`. [#3068](https://github.com/microsoft/STL/pull/3068)
+- Improved test coverage:
+  * Added test coverage for `<variant>` `visit()` invoking pointers to members. [#3070](https://github.com/microsoft/STL/pull/3070)
 - Infrastructure improvements:
   * The PR/CI system now uses spot VMs again. [#3071](https://github.com/microsoft/STL/pull/3071)
 
