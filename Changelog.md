@@ -26,7 +26,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 * VS 2022 17.6 Preview 2 (upcoming)
 
 # Expected in VS 2022 17.5 Preview 1
-- No changes yet.
+- Infrastructure improvements:
+  * The PR/CI system now uses spot VMs again. [#3071](https://github.com/microsoft/STL/pull/3071)
 
 # Expected in VS 2022 17.4 Preview 3
 - Merged C++23 features:
