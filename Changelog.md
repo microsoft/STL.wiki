@@ -34,6 +34,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Clarified `get_future()`'s `[[nodiscard("message")]]`. [#3068](https://github.com/microsoft/STL/pull/3068)
 - Improved test coverage:
   * Added test coverage for `<variant>` `visit()` invoking pointers to members. [#3070](https://github.com/microsoft/STL/pull/3070)
+  * Expanded test coverage for `forward_like()`. [#3072](https://github.com/microsoft/STL/pull/3072)
 - Infrastructure improvements:
   * The PR/CI system now uses spot VMs again. [#3071](https://github.com/microsoft/STL/pull/3071)
 
