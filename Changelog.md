@@ -266,6 +266,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 # VS 2022 17.3
 - Merged C++23 features:
   * [P0323R12](https://wg21.link/P0323R12) [#2643](https://github.com/microsoft/STL/pull/2643) `<expected>`
+    + [P2549R1](https://wg21.link/P2549R1) [#2643](https://github.com/microsoft/STL/pull/2643) [#3075](https://github.com/microsoft/STL/pull/3075) `unexpected<E>::error()`
   * [P1413R3](https://wg21.link/P1413R3) [#2583](https://github.com/microsoft/STL/pull/2583) Deprecate `aligned_storage` And `aligned_union`
   * [P2273R3](https://wg21.link/P2273R3) [#2582](https://github.com/microsoft/STL/pull/2582) `constexpr` `unique_ptr`
   * [P2442R1](https://wg21.link/P2442R1) [#2670](https://github.com/microsoft/STL/pull/2670) [#2685](https://github.com/microsoft/STL/pull/2685) Windowing Range Adaptors: `views::chunk`, `views::slide`
