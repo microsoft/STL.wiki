@@ -38,6 +38,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Improved test coverage:
   * Added test coverage for `<variant>` `visit()` invoking pointers to members. [#3070](https://github.com/microsoft/STL/pull/3070)
   * Expanded test coverage for `forward_like()`. [#3072](https://github.com/microsoft/STL/pull/3072)
+  * Updated test coverage for `views::as_rvalue`. [#3089](https://github.com/microsoft/STL/pull/3089)
 - Code cleanups:
   * Various cleanups (described in detail in the PRs, not repeated here). [#3082](https://github.com/microsoft/STL/pull/3082) [#3083](https://github.com/microsoft/STL/pull/3083) [#3084](https://github.com/microsoft/STL/pull/3084) [#3085](https://github.com/microsoft/STL/pull/3085) [#3086](https://github.com/microsoft/STL/pull/3086)
 - Infrastructure improvements:
