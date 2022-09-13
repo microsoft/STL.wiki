@@ -37,6 +37,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Improved test coverage:
   * Added test coverage for `<variant>` `visit()` invoking pointers to members. [#3070](https://github.com/microsoft/STL/pull/3070)
   * Expanded test coverage for `forward_like()`. [#3072](https://github.com/microsoft/STL/pull/3072)
+- Code cleanups:
+  * Various cleanups (described in detail in the PRs, not repeated here). [#3082](https://github.com/microsoft/STL/pull/3082)
 - Infrastructure improvements:
   * The PR/CI system now uses spot VMs again. [#3071](https://github.com/microsoft/STL/pull/3071)
   * Configured Azure Pipelines to avoid running checks for draft PRs. [#3078](https://github.com/microsoft/STL/pull/3078)
