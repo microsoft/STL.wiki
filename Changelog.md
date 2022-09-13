@@ -30,6 +30,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [LWG-3711](https://wg21.link/lwg3711) [#2949](https://github.com/microsoft/STL/pull/2949) Missing preconditions for `slide_view` constructor
 - Fixed bugs:
   * Fixed compiler warnings when using Standard Library Header Units. [#3069](https://github.com/microsoft/STL/pull/3069)
+  * Removed a non-Standard member function `locale::c_str()`. [#3088](https://github.com/microsoft/STL/pull/3088)
 - Improved throughput:
   * Significantly improved compile times for `<variant>` `visit()`. [#3070](https://github.com/microsoft/STL/pull/3070)
 - Enhanced behavior:
