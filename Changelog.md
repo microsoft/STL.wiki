@@ -39,6 +39,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Expanded test coverage for `forward_like()`. [#3072](https://github.com/microsoft/STL/pull/3072)
 - Infrastructure improvements:
   * The PR/CI system now uses spot VMs again. [#3071](https://github.com/microsoft/STL/pull/3071)
+- Updated `_MSVC_STL_UPDATE`. [#3073](https://github.com/microsoft/STL/pull/3073)
 
 # Expected in VS 2022 17.4 Preview 3
 - Merged C++23 features:
