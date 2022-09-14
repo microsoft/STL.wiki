@@ -40,7 +40,7 @@ Toolset Update
      ```
    * To compare [Windows Server 2022 update history](https://support.microsoft.com/en-us/help/5005454) with the latest available version:
      ```pwsh
-     (Get-AzVMImage -Location eastus -PublisherName MicrosoftWindowsServer -Offer WindowsServer -Skus 2022-datacenter-g2).Version
+     ((Get-AzVMImage -Location eastus -PublisherName MicrosoftWindowsServer -Offer WindowsServer -Skus 2022-datacenter-g2).Version | Sort-Object -Descending { [version] $_ })[0]
      ```
 3. Run `$/azure-devops/create-1es-hosted-pool.ps1`. This should take approximately 40 minutes.
    * Update this page if the expected time seems to be consistently wrong.
