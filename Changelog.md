@@ -2,8 +2,8 @@
 - [VC Redist Lockdown](#vc-redist-lockdown)
 - [Expected in VS 2022 17.5 Preview 1](#expected-in-vs-2022-175-preview-1)
 - [Expected in VS 2022 17.4 Preview 3](#expected-in-vs-2022-174-preview-3)
-- [Expected in VS 2022 17.4 Preview 2](#expected-in-vs-2022-174-preview-2)
-- [VS 2022 17.4 Preview 1](#vs-2022-174-preview-1) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.4 Preview 2](#vs-2022-174-preview-2) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.4 Preview 1](#vs-2022-174-preview-1)
 - [VS 2022 17.3](#vs-2022-173) - latest production version, see the [VS 2022 Release Notes][]
 - [VS 2022 17.2](#vs-2022-172)
 - [VS 2022 17.1](#vs-2022-171)
@@ -132,7 +132,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Updated Python to 3.10.6.
 - Updated `_MSVC_STL_UPDATE`. [#3020](https://github.com/microsoft/STL/pull/3020)
 
-# Expected in VS 2022 17.4 Preview 2
+# VS 2022 17.4 Preview 2
 - Merged C++23 features:
   * [P2302R4](https://wg21.link/P2302R4) [#2911](https://github.com/microsoft/STL/pull/2911) `ranges::contains`, `ranges::contains_subrange`
   * [P2499R0](https://wg21.link/P2499R0) [#2947](https://github.com/microsoft/STL/pull/2947) `string_view` Range Constructor Should Be `explicit`
