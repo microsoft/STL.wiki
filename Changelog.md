@@ -26,6 +26,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 * VS 2022 17.6 Preview 2 (upcoming)
 
 # Expected in VS 2022 17.5 Preview 1
+- Merged C++23 features:
+  * [P2508R1](https://wg21.link/P2508R1) [#3074](https://github.com/microsoft/STL/pull/3074) `basic_format_string`, `format_string`, `wformat_string`
 - Merged LWG issue resolutions:
   * [LWG-3711](https://wg21.link/lwg3711) [#2949](https://github.com/microsoft/STL/pull/2949) Missing preconditions for `slide_view` constructor
 - Fixed bugs:
