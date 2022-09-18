@@ -24,14 +24,19 @@ Adds, renames, and deletes are handled identically, except that the IDE's list o
 
   When adding *headers*, so that the compiler's `/translateInclude` will automatically translate from `#include <meow>` to `import <meow>;`. (Both public headers and private headers should be listed here.)
 
+* **stl/modules/std.ixx**
+
+  When adding **Standard** *public headers*, add them to the `std` module here. (This will automatically add them to the `std.compat` module.)
+
 * **tests/std/tests/include_each_header_alone_matrix.lst**
 
   When adding *public headers*, this test makes sure each header can be included by itself and that we don't have any accidental internal dependencies.
 
 * **tests/std/tests/P1502R1_standard_library_header_units/importable_cxx_library_headers.jsonc**
 * **tests/std/tests/P1502R1_standard_library_header_units/test.cpp**
+* **tests/std/include/test_header_units_and_modules.hpp**
 
-  When adding **Standard** *public headers*, add test coverage for Standard Library Header Units. `test.cpp` should `import` the new header, and then add a small example of usage below, in sorted order.
+  When adding **Standard** *public headers*, add test coverage for Standard Library Header Units and Modules.
 
 ## Edits in the MSVC team's internal repository
 
