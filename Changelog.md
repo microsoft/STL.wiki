@@ -28,6 +28,9 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 # Expected in VS 2022 17.5 Preview 1
 - Merged C++23 features:
   * [P2465R3](https://wg21.link/P2465R3) [#3108](https://github.com/microsoft/STL/pull/3108) Standard Library Modules `std` And `std.compat`
+    + Initially supported for MSVC only; see tracking issue [#1694](https://github.com/microsoft/STL/issues/1694) for lists of known compiler bugs and upcoming fixes.
+    + IntelliSense support is a work in progress; STL test coverage is not yet enabled.
+    + Will be supported for Clang after compiler support for modules is available; see [Clang's C++20 implementation status](https://clang.llvm.org/cxx_status.html#cxx20).
   * [P2508R1](https://wg21.link/P2508R1) [#3074](https://github.com/microsoft/STL/pull/3074) `basic_format_string`, `format_string`, `wformat_string`
 - Merged LWG issue resolutions:
   * [LWG-3711](https://wg21.link/lwg3711) [#2949](https://github.com/microsoft/STL/pull/2949) Missing preconditions for `slide_view` constructor
