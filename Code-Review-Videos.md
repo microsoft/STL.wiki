@@ -39,9 +39,9 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 | [#2158][] (part 2): Extend `memcpy`, `memmove`,<br>and `memcmp` optimizations                               | 2021-09-09 | https://youtu.be/YojGZFdCH-k |
 | [#2043][]: Optimize `is_permutation`<br>for reversed sequences                                              | 2021-09-23 | Coming soon... |
 | [#2217][]: Replace tag dispatch with `if constexpr`<br>for `_Choose_pocca`, `_Choose_pocma`                 | 2021-09-30 | Coming soon... |
-| [#2071][]: `<vector>`: Add ASan annotations.                                                                | 2021-10-14 | Coming soon-ish... |
-| [#2258][]: Implement [P1072R10][]<br>`basic_string::resize_and_overwrite`                                   | 2021-11-04 | Coming soon (TM)... |
-| [#2301][]: Implement [P0798R8][] monadic<br>operations for `std::optional`                                  | 2021-11-18 | Coming someday... |
+| [#2071][]: `<vector>`: Add ASan annotations.                                                                | 2021-10-14 | Coming soon... |
+| [#2258][]: Implement [P1072R10][]<br>`basic_string::resize_and_overwrite`                                   | 2021-11-04 | Coming soon... |
+| [#2301][]: Implement [P0798R8][] monadic<br>operations for `std::optional`                                  | 2021-11-18 | Coming soon... |
 | [#2350][]: [P2077R3][] Heterogeneous Erasure Overloads                                                      | 2021-12-02 | Coming soon... |
 | [#2380][]: Untag dispatch `find`                                                                            | 2021-12-09 | Coming soon... |
 | [#2450][]: `<ratio>`: Use `constexpr`<br>functions instead of TMPs                                          | 2022-01-13 | Coming soon... |
