@@ -60,8 +60,8 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 | [#2806][] (part 2): [P1206R7][] Conversions<br>From Ranges To Containers                                    | 2022-07-07 | Coming soon... |
 | [#2661][]: [P2387R3][] Pipe for<br>user defined range adaptors                                              | 2022-07-14 | Coming soon... |
 | [#2981][]: [P1899R3][]: `views::stride`                                                                     | 2022-08-04 | Coming soon... |
-<!-- 2022-08-25: #2211 `[[nodiscard]]` messages -->
-<!-- 2022-09-15: #3099 Folding algorithms -->
+| [#2211][]: `[[nodiscard]]` messages                                                                         | 2022-08-25 | Coming soon... |
+| [#3099][]: Folding algorithms                                                                               | 2022-09-15 | Coming soon... |
 
 [#1131]: https://github.com/microsoft/STL/pull/1131
 [#1502]: https://github.com/microsoft/STL/pull/1502
@@ -85,6 +85,7 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 [#2043]: https://github.com/microsoft/STL/pull/2043
 [#2071]: https://github.com/microsoft/STL/pull/2071
 [#2158]: https://github.com/microsoft/STL/pull/2158
+[#2211]: https://github.com/microsoft/STL/pull/2211
 [#2217]: https://github.com/microsoft/STL/pull/2217
 [#2258]: https://github.com/microsoft/STL/pull/2258
 [#2301]: https://github.com/microsoft/STL/pull/2301
@@ -103,6 +104,7 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 [#2661]: https://github.com/microsoft/STL/pull/2661
 [#2806]: https://github.com/microsoft/STL/pull/2806
 [#2981]: https://github.com/microsoft/STL/pull/2981
+[#3099]: https://github.com/microsoft/STL/pull/3099
 
 [P0323R12]: https://wg21.link/P0323R12
 [P0448R4]: https://wg21.link/P0448R4
