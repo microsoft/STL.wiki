@@ -62,6 +62,7 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 | [#2981][]: [P1899R3][]: `views::stride`                                                                     | 2022-08-04 | Coming soon... |
 | [#2211][]: `[[nodiscard]]` messages                                                                         | 2022-08-25 | Coming soon... |
 | [#3099][]: Folding algorithms                                                                               | 2022-09-15 | Coming soon... |
+<!-- 2022-09-22: skipping -->
 
 [#1131]: https://github.com/microsoft/STL/pull/1131
 [#1502]: https://github.com/microsoft/STL/pull/1502
