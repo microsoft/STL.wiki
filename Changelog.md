@@ -49,6 +49,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Significantly improved compile times for `<variant>` `visit()`. [#3070](https://github.com/microsoft/STL/pull/3070)
 - Enhanced behavior:
   * Clarified `get_future()`'s `[[nodiscard("message")]]`. [#3068](https://github.com/microsoft/STL/pull/3068)
+  * The internal headers `<xatomic.h>`, `<xbit_ops.h>`, and `<xerrc.h>` are now [core headers](https://github.com/microsoft/STL/wiki/The-Difference-Between-Core-And-Non-Core-Headers). [#3116](https://github.com/microsoft/STL/pull/3116)
 - Improved test coverage:
   * Added test coverage for `<variant>` `visit()` invoking pointers to members. [#3070](https://github.com/microsoft/STL/pull/3070)
   * Expanded test coverage for `forward_like()`. [#3072](https://github.com/microsoft/STL/pull/3072)
