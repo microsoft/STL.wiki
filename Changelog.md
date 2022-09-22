@@ -39,6 +39,9 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Removed a non-Standard member function `locale::c_str()`. [#3088](https://github.com/microsoft/STL/pull/3088)
   * Fixed narrowing warnings when calling `piecewise_constant_distribution<float>::densities()` and `piecewise_linear_distribution<float>::densities()`. [#3107](https://github.com/microsoft/STL/pull/3107)
   * Fixed compiler errors when calling `ranges::is_permutation` with predicates that return highly unusual boolean-testable types. [#3113](https://github.com/microsoft/STL/pull/3113)
+  * Fixed compiler errors when building the Standard Library Modules with static RTTI disabled. [#3115](https://github.com/microsoft/STL/pull/3115)
+    + Now, building `std.ixx` with `/GR- /D_HAS_STATIC_RTTI=0` will succeed, and `std::any` will simply be unavailable (as it inherently requires static RTTI).
+    + Additionally, including `<any>` with static RTTI disabled will emit a warning message but not an error, and the feature-test macro `__cpp_lib_any` will indicate (by its absence) that the feature is unavailable.
 - Improved performance:
   * Added support for unwrapping to `move_sentinel`. [#3098](https://github.com/microsoft/STL/pull/3098)
   * Improved the performance of `uniform_int_distribution` by implementing Daniel Lemire's algorithm [Fast Random Integer Generation in an Interval](https://arxiv.org/abs/1805.10941). [#3012](https://github.com/microsoft/STL/pull/3012)
