@@ -39,6 +39,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Removed a non-Standard member function `locale::c_str()`. [#3088](https://github.com/microsoft/STL/pull/3088)
 - Improved performance:
   * Added support for unwrapping to `move_sentinel`. [#3098](https://github.com/microsoft/STL/pull/3098)
+  * Improved the performance of `uniform_int_distribution` by implementing Daniel Lemire's algorithm [Fast Random Integer Generation in an Interval](https://arxiv.org/abs/1805.10941). [#3012](https://github.com/microsoft/STL/pull/3012)
 - Improved throughput:
   * Significantly improved compile times for `<variant>` `visit()`. [#3070](https://github.com/microsoft/STL/pull/3070)
 - Enhanced behavior:
