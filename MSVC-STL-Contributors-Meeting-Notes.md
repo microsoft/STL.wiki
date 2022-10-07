@@ -147,7 +147,7 @@ _The meeting notes here were subject to interpretation by the notetaker (they ar
    * Please reach out via discord and let us know if you are interested! 
 * <u>Mahmoud</u>: Awesome, thank you!  We didn’t get to everything on the agenda, but we can continue conversations online 😊 
 
-## Meetup #2: 2021-12-09 9:00am-10:00am Pacific Time
+## Meetup #2: 2020-12-09 9:00am-10:00am Pacific Time
 ### Welcome & Introductions
 * <u>Mahmoud Saleh</u>: Welcome everybody!
    * We had our first meeting like this in April this year, we plan to have these contributors meetups quarterly or maybe twice per year.  
