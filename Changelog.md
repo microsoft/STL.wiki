@@ -27,7 +27,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 * VS 2022 17.6 Preview 2 (upcoming)
 
 # Expected in VS 2022 17.5 Preview 2
-- No changes yet.
+- Improved test coverage:
+  * [#2976](https://github.com/microsoft/STL/pull/2976) Updated our LLVM submodule reference, including new tests, and updates to the `any`/`optional`/`variant` shared test code.
 
 # Expected in VS 2022 17.5 Preview 1
 - Merged C++23 features:
