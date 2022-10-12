@@ -28,16 +28,17 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 
 # Expected in VS 2022 17.5 Preview 2
 - Fixed bugs:
-  + Fixed compiler errors in `reference_wrapper` and `thread` involving incomplete types. [#3101](https://github.com/microsoft/STL/pull/3101)
-  + When `chrono::time_zone::get_info()` throws an exception, fixed it to report `GetLastError()` as intended, instead of `"The operation completed successfully."` [#3122](https://github.com/microsoft/STL/pull/3122)
+  * Fixed compiler errors in `reference_wrapper` and `thread` involving incomplete types. [#3101](https://github.com/microsoft/STL/pull/3101)
+  * When `chrono::time_zone::get_info()` throws an exception, fixed it to report `GetLastError()` as intended, instead of `"The operation completed successfully."` [#3122](https://github.com/microsoft/STL/pull/3122)
 - Improved performance:
-  + Optimized `gcd()` to avoid a redundant shift. [#3127](https://github.com/microsoft/STL/pull/3127)
+  * Optimized `gcd()` to avoid a redundant shift. [#3127](https://github.com/microsoft/STL/pull/3127)
 - Improved throughput:
-  + `<format>` now includes fewer headers. [#3128](https://github.com/microsoft/STL/pull/3128)
+  * `<format>` now includes fewer headers. [#3128](https://github.com/microsoft/STL/pull/3128)
 - Enhanced behavior:
-  + Improved `<format>`'s compiler error messages for unformattable types. [#3080](https://github.com/microsoft/STL/pull/3080)
+  * Improved `<format>`'s compiler error messages for unformattable types. [#3080](https://github.com/microsoft/STL/pull/3080)
 - Improved test coverage:
   * Updated our LLVM submodule reference, including new tests, and updates to the `any`/`optional`/`variant` shared test code. [#2976](https://github.com/microsoft/STL/pull/2976)
+  * Fixed bogus test code discovered by Clang 15. [#3135](https://github.com/microsoft/STL/pull/3135)
 - Code cleanups:
   * Improved Python scripts. [#3123](https://github.com/microsoft/STL/pull/3123)
 
