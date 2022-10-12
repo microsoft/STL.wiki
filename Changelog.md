@@ -32,6 +32,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   + When `chrono::time_zone::get_info()` throws an exception, fixed it to report `GetLastError()` as intended, instead of `"The operation completed successfully."` [#3122](https://github.com/microsoft/STL/pull/3122)
 - Improved performance:
   + Optimized `gcd()` to avoid a redundant shift. [#3127](https://github.com/microsoft/STL/pull/3127)
+- Improved throughput:
+  + `<format>` now includes fewer headers. [#3128](https://github.com/microsoft/STL/pull/3128)
 - Enhanced behavior:
   + Improved `<format>`'s compiler error messages for unformattable types. [#3080](https://github.com/microsoft/STL/pull/3080)
 - Improved test coverage:
