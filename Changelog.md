@@ -27,6 +27,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 * VS 2022 17.6 Preview 2 (upcoming)
 
 # Expected in VS 2022 17.5 Preview 2
+- Fixed bugs:
+  + Fixed compiler errors in `reference_wrapper` and `thread` involving incomplete types. [#3101](https://github.com/microsoft/STL/pull/3101)
 - Enhanced behavior:
   + Improved `<format>`'s compiler error messages for unformattable types. [#3080](https://github.com/microsoft/STL/pull/3080)
 - Improved test coverage:
