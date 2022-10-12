@@ -41,6 +41,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed bogus test code discovered by Clang 15. [#3135](https://github.com/microsoft/STL/pull/3135)
 - Code cleanups:
   * Improved Python scripts. [#3123](https://github.com/microsoft/STL/pull/3123)
+- Updated `_MSVC_STL_UPDATE`. [#3147](https://github.com/microsoft/STL/pull/3147)
 
 # Expected in VS 2022 17.5 Preview 1
 - Merged C++23 features:
