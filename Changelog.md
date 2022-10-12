@@ -34,6 +34,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   + Improved `<format>`'s compiler error messages for unformattable types. [#3080](https://github.com/microsoft/STL/pull/3080)
 - Improved test coverage:
   * Updated our LLVM submodule reference, including new tests, and updates to the `any`/`optional`/`variant` shared test code. [#2976](https://github.com/microsoft/STL/pull/2976)
+- Code cleanups:
+  * Improved Python scripts. [#3123](https://github.com/microsoft/STL/pull/3123)
 
 # Expected in VS 2022 17.5 Preview 1
 - Merged C++23 features:
