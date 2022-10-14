@@ -43,6 +43,12 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed bogus test code discovered by Clang 15. [#3135](https://github.com/microsoft/STL/pull/3135)
 - Code cleanups:
   * Improved Python scripts. [#3123](https://github.com/microsoft/STL/pull/3123)
+  * Removed compiler bug workarounds. [#3155](https://github.com/microsoft/STL/pull/3155)
+- Infrastructure improvements:
+  * Updated dependencies. [#3155](https://github.com/microsoft/STL/pull/3155)
+    + Updated build compiler to VS 2022 17.4 Preview 3.
+    + Updated Clang to 15.0.1 (now required).
+    + Updated Python to 3.10.8.
 - Updated `_MSVC_STL_UPDATE`. [#3147](https://github.com/microsoft/STL/pull/3147)
 
 # Expected in VS 2022 17.5 Preview 1
