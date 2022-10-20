@@ -55,7 +55,7 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 | [#2643][] (part 2): `<expected>` Implement [P0323R12][]                                                     | 2022-04-28 | Coming soon... |
 | [#2447][]: Implement vectorized<br>`min_` / `max_element` for ints                                          | 2022-05-12 | Coming soon... |
 | [#2580][]: Implement [P2440R1][] `ranges::iota`,<br>`ranges::shift_left`, `ranges::shift_right`             | 2022-05-26 | Coming soon... |
-| [#1794][]: Use `iterator` concept<br>in `vector`'s range constructor                                        | 2022-06-09 | Coming soon... |
+| [#1794][]: Use `iterator` concept<br>in `vector`'s range constructor                                        | 2022-06-09 | https://youtu.be/o4fYwtKpoz4 |
 | [#2806][]: [P1206R7][] Conversions<br>From Ranges To Containers                                             | 2022-06-23 | Coming soon... |
 | [#2806][] (part 2): [P1206R7][] Conversions<br>From Ranges To Containers                                    | 2022-07-07 | Coming soon... |
 | [#2661][]: [P2387R3][] Pipe for<br>user defined range adaptors                                              | 2022-07-14 | Coming soon... |
