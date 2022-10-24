@@ -53,6 +53,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Code cleanups:
   * Improved Python scripts. [#3123](https://github.com/microsoft/STL/pull/3123)
   * Removed compiler bug workarounds. [#3155](https://github.com/microsoft/STL/pull/3155)
+  * Moved `<atomic>` implementation details, preparing for later changes. [#3124](https://github.com/microsoft/STL/pull/3124)
 - Infrastructure improvements:
   * Updated dependencies. [#3155](https://github.com/microsoft/STL/pull/3155) [#3077](https://github.com/microsoft/STL/pull/3077)
     + Updated build compiler to VS 2022 17.4 Preview 3.
