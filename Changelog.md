@@ -41,6 +41,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed compiler errors in `reference_wrapper`, `thread`, and `variant` involving incomplete types. [#3101](https://github.com/microsoft/STL/pull/3101) [#3148](https://github.com/microsoft/STL/pull/3148)
   * When `chrono::time_zone::get_info()` throws an exception, fixed it to report `GetLastError()` as intended, instead of `"The operation completed successfully."` [#3122](https://github.com/microsoft/STL/pull/3122)
   * Fixed incorrect results returned by `ellint_2()`. [#3077](https://github.com/microsoft/STL/pull/3077)
+  * Fixed `error_category`'s default constructor to be `constexpr`. [#3139](https://github.com/microsoft/STL/pull/3139)
 - Improved performance:
   * Optimized `gcd()` to avoid a redundant shift. [#3127](https://github.com/microsoft/STL/pull/3127)
 - Improved throughput:
