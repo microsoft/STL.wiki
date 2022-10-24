@@ -27,6 +27,10 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 * VS 2022 17.6 Preview 2 (upcoming)
 
 # Expected in VS 2022 17.5 Preview 2
+- Merged **partial** C++23 features:
+  * [P2321R2](https://wg21.link/P2321R2) `zip`:
+    + `views::zip`. [#3035](https://github.com/microsoft/STL/pull/3035)
+    + Note: `views::zip_transform`, `views::adjacent`, and `views::adjacent_transform` are the parts that remain to be implemented.
 - Merged *proposed* resolutions for LWG issues (not yet accepted for the C++ Working Draft, but we've chosen to implement this speculatively):
   * [LWG-3788](https://wg21.link/lwg3788) [#3130](https://github.com/microsoft/STL/pull/3130) `jthread::operator=(jthread&&)` postconditions are unimplementable under self-assignment
 - Fixed bugs:
