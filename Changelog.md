@@ -42,6 +42,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * When `chrono::time_zone::get_info()` throws an exception, fixed it to report `GetLastError()` as intended, instead of `"The operation completed successfully."` [#3122](https://github.com/microsoft/STL/pull/3122)
   * Fixed incorrect results returned by `ellint_2()`. [#3077](https://github.com/microsoft/STL/pull/3077)
   * Fixed `error_category`'s default constructor to be `constexpr`. [#3139](https://github.com/microsoft/STL/pull/3139)
+  * Fixed all headers to avoid emitting the off-by-default "warning C5262: implicit fall-through occurs here; are you missing a `break` statement? Use `[[fallthrough]]` when a `break` statement is intentionally omitted between `case`s". [#3162](https://github.com/microsoft/STL/pull/3162)
 - Improved performance:
   * Optimized `gcd()` to avoid a redundant shift. [#3127](https://github.com/microsoft/STL/pull/3127)
 - Improved throughput:
