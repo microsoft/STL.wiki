@@ -56,10 +56,11 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Removed compiler bug workarounds. [#3155](https://github.com/microsoft/STL/pull/3155)
   * Moved `<atomic>` implementation details, preparing for later changes. [#3124](https://github.com/microsoft/STL/pull/3124)
 - Infrastructure improvements:
-  * Updated dependencies. [#3155](https://github.com/microsoft/STL/pull/3155) [#3077](https://github.com/microsoft/STL/pull/3077)
+  * Updated dependencies. [#3155](https://github.com/microsoft/STL/pull/3155)
     + Updated build compiler to VS 2022 17.4 Preview 3.
-    + Updated Boost.Math to 1.80.0 (now also used by the MSVC-internal build).
+    + Updated Boost.Math to 1.80.0 (now also used by the MSVC-internal build). [#3077](https://github.com/microsoft/STL/pull/3077)
     + Updated Clang to 15.0.1 (now required).
+    + Updated Google Benchmark to 1.7.0. [#3151](https://github.com/microsoft/STL/pull/3151)
     + Updated Python to 3.10.8.
 - Updated `_MSVC_STL_UPDATE`. [#3147](https://github.com/microsoft/STL/pull/3147)
 
