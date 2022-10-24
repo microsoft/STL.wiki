@@ -32,6 +32,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Fixed bugs:
   * Fixed compiler errors in `reference_wrapper`, `thread`, and `variant` involving incomplete types. [#3101](https://github.com/microsoft/STL/pull/3101) [#3148](https://github.com/microsoft/STL/pull/3148)
   * When `chrono::time_zone::get_info()` throws an exception, fixed it to report `GetLastError()` as intended, instead of `"The operation completed successfully."` [#3122](https://github.com/microsoft/STL/pull/3122)
+  * Fixed incorrect results returned by `ellint_2()`. [#3077](https://github.com/microsoft/STL/pull/3077)
 - Improved performance:
   * Optimized `gcd()` to avoid a redundant shift. [#3127](https://github.com/microsoft/STL/pull/3127)
 - Improved throughput:
@@ -45,8 +46,9 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Improved Python scripts. [#3123](https://github.com/microsoft/STL/pull/3123)
   * Removed compiler bug workarounds. [#3155](https://github.com/microsoft/STL/pull/3155)
 - Infrastructure improvements:
-  * Updated dependencies. [#3155](https://github.com/microsoft/STL/pull/3155)
+  * Updated dependencies. [#3155](https://github.com/microsoft/STL/pull/3155) [#3077](https://github.com/microsoft/STL/pull/3077)
     + Updated build compiler to VS 2022 17.4 Preview 3.
+    + Updated Boost.Math to 1.80.0 (now also used by the MSVC-internal build).
     + Updated Clang to 15.0.1 (now required).
     + Updated Python to 3.10.8.
 - Updated `_MSVC_STL_UPDATE`. [#3147](https://github.com/microsoft/STL/pull/3147)
