@@ -46,6 +46,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Optimized `gcd()` to avoid a redundant shift. [#3127](https://github.com/microsoft/STL/pull/3127)
 - Improved throughput:
   * `<format>` now includes fewer headers. [#3128](https://github.com/microsoft/STL/pull/3128)
+  * Moved random number generator machinery out of `<xutility>`, one of the STL's central internal headers. [#3157](https://github.com/microsoft/STL/pull/3157)
 - Enhanced behavior:
   * Improved `<format>`'s compiler error messages for unformattable types. [#3080](https://github.com/microsoft/STL/pull/3080)
 - Improved test coverage:
