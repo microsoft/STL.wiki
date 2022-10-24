@@ -27,6 +27,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 * VS 2022 17.6 Preview 2 (upcoming)
 
 # Expected in VS 2022 17.5 Preview 2
+- Merged C++23 features:
+  * [P2322R6](https://wg21.link/P2322R6) [#3099](https://github.com/microsoft/STL/pull/3099) `ranges::fold_left`, `ranges::fold_right`, etc.
 - Merged **partial** C++23 features:
   * [P2278R4](https://wg21.link/P2278R4) `cbegin` Should Always Return A Constant Iterator:
     + The "Iterators" section, including `basic_const_iterator`, `make_const_iterator()`, and `make_const_sentinel()`. [#3043](https://github.com/microsoft/STL/pull/3043)
