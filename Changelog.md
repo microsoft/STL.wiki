@@ -28,6 +28,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 
 # Expected in VS 2022 17.5 Preview 2
 - Merged **partial** C++23 features:
+  * [P2278R4](https://wg21.link/P2278R4) `cbegin` Should Always Return A Constant Iterator:
+    + The "Iterators" section, including `basic_const_iterator`, `make_const_iterator()`, and `make_const_sentinel()`. [#3043](https://github.com/microsoft/STL/pull/3043)
   * [P2321R2](https://wg21.link/P2321R2) `zip`:
     + `views::zip`. [#3035](https://github.com/microsoft/STL/pull/3035)
     + Note: `views::zip_transform`, `views::adjacent`, and `views::adjacent_transform` are the parts that remain to be implemented.
