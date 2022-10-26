@@ -60,7 +60,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Removed compiler bug workarounds. [#3155](https://github.com/microsoft/STL/pull/3155)
   * Moved `<atomic>` implementation details, preparing for later changes. [#3124](https://github.com/microsoft/STL/pull/3124)
   * Removed unnecessary partial specializations of `common_type` for the STL's internal 128-bit integer-class types. [#3153](https://github.com/microsoft/STL/pull/3153)
-  * Various cleanups (described in detail in the PRs, not repeated here). [#3177](https://github.com/microsoft/STL/pull/3177)
+  * Various cleanups (described in detail in the PRs, not repeated here). [#3177](https://github.com/microsoft/STL/pull/3177) [#3178](https://github.com/microsoft/STL/pull/3178)
 - Infrastructure improvements:
   * Updated dependencies. [#3155](https://github.com/microsoft/STL/pull/3155)
     + Updated build compiler to VS 2022 17.4 Preview 3.
