@@ -65,6 +65,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Updated Clang to 15.0.1 (now required).
     + Updated Google Benchmark to 1.7.0. [#3151](https://github.com/microsoft/STL/pull/3151)
     + Updated Python to 3.10.8.
+  * Added GitHub Actions to allow contributors to move their PR cards in the Code Reviews project. [#2584](https://github.com/microsoft/STL/pull/2584)
 - Updated `_MSVC_STL_UPDATE`. [#3147](https://github.com/microsoft/STL/pull/3147)
 
 # Expected in VS 2022 17.5 Preview 1
