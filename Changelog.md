@@ -54,6 +54,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Improved test coverage:
   * Updated our LLVM submodule reference, including new tests, and updates to the `any`/`optional`/`variant` shared test code. [#2976](https://github.com/microsoft/STL/pull/2976)
   * Fixed bogus test code discovered by Clang 15. [#3135](https://github.com/microsoft/STL/pull/3135)
+  * Fixed the off-by-default "exhaustive" mode of the parallel `is_partitioned()` test. [#3174](https://github.com/microsoft/STL/pull/3174)
 - Code cleanups:
   * Improved Python scripts. [#3123](https://github.com/microsoft/STL/pull/3123)
   * Removed compiler bug workarounds. [#3155](https://github.com/microsoft/STL/pull/3155)
