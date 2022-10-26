@@ -41,7 +41,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed compiler errors in `reference_wrapper`, `thread`, and `variant` involving incomplete types. [#3101](https://github.com/microsoft/STL/pull/3101) [#3148](https://github.com/microsoft/STL/pull/3148)
   * When `chrono::time_zone::get_info()` throws an exception, fixed it to report `GetLastError()` as intended, instead of `"The operation completed successfully."` [#3122](https://github.com/microsoft/STL/pull/3122)
   * Fixed incorrect results returned by `ellint_2()`. [#3077](https://github.com/microsoft/STL/pull/3077)
-  * Fixed `error_category`'s default constructor to be `constexpr`. [#3139](https://github.com/microsoft/STL/pull/3139)
+  * Fixed `error_category`'s default constructor to be `constexpr`. [#3139](https://github.com/microsoft/STL/pull/3139) [#3176](https://github.com/microsoft/STL/pull/3176)
   * Fixed all headers to avoid emitting the off-by-default "warning C5262: implicit fall-through occurs here; are you missing a `break` statement? Use `[[fallthrough]]` when a `break` statement is intentionally omitted between `case`s". [#3162](https://github.com/microsoft/STL/pull/3162)
   * Fixed compiler errors in certain `<ranges>` scenarios by properly constraining *`movable-box`*'s copy constructors. [#3171](https://github.com/microsoft/STL/pull/3171)
 - Improved performance:
