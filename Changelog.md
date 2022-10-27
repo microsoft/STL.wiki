@@ -47,6 +47,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Improved performance:
   * Optimized `gcd()` to avoid a redundant shift. [#3127](https://github.com/microsoft/STL/pull/3127)
   * Optimized `locale::classic()` for a 10x speedup (times, not percent). [#3048](https://github.com/microsoft/STL/pull/3048)
+  * Added an attribute to `move()`, `forward()`, `move_if_noexcept()`, and `forward_like()` that will allow the MSVC compiler to intrinsically implement them without emitting function calls. [#3182](https://github.com/microsoft/STL/pull/3182)
 - Improved throughput:
   * `<format>` now includes fewer headers. [#3128](https://github.com/microsoft/STL/pull/3128)
   * Moved random number generator machinery out of `<xutility>`, one of the STL's central internal headers. [#3157](https://github.com/microsoft/STL/pull/3157)
