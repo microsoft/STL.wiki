@@ -20,9 +20,9 @@ To uninstall, delete:
      ```pwsh
      Connect-AzAccount
      ```
-   * To check the installed versions of Azure PowerShell:
+   * To check the latest installed version of Azure PowerShell:
      ```pwsh
-     Get-InstalledModule -Name Az -AllVersions | Select-Object -Property Name, Version
+     ((Get-InstalledModule -Name Az -AllVersions).Version | Sort-Object -Descending { [version] $_ })[0]
      ```
    * To update Azure PowerShell:
      ```pwsh
