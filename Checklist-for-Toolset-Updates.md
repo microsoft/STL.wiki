@@ -11,7 +11,7 @@ To uninstall, delete:
 -->
 
 1. [Install PowerShell 7.x.](https://github.com/PowerShell/PowerShell/releases/latest) This installs `pwsh.exe`.
-   * Use PowerShell 7.2.7 until [Azure/azure-powershell#20059](https://github.com/Azure/azure-powershell/issues/20059) is fixed.
+   * Use PowerShell 7.2.7 until [Azure/azure-powershell#18721](https://github.com/Azure/azure-powershell/issues/18721) is fixed.
 2. [Install Azure PowerShell.](https://docs.microsoft.com/en-us/powershell/azure/install-az-ps)
    * To install:
      ```pwsh
