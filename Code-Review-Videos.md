@@ -60,7 +60,7 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 | [#2806][] (part 2): [P1206R7][] Conversions<br>From Ranges To Containers                                    | 2022-07-07 | Coming soon... |
 | [#2661][]: [P2387R3][] Pipe for<br>user defined range adaptors                                              | 2022-07-14 | Coming soon... |
 | [#2981][]: [P1899R3][]: `views::stride`                                                                     | 2022-08-04 | Coming soon... |
-| [#2211][]: `[[nodiscard]]` messages                                                                         | 2022-08-25 | Coming soon... |
+| [#2211][]: `[[nodiscard]]` messages                                                                         | 2022-08-25 | https://youtu.be/FwLRIvUV584 |
 | [#3099][]: Folding algorithms                                                                               | 2022-09-15 | Coming soon... |
 | [#3035][]: [P2321R2][]: Added `std::views::zip`.                                                            | 2022-10-13 | Coming soon... |
 | [#3164][]: Re-enable ASAN string annotations                                                                | 2022-11-03 | Coming soon... |
