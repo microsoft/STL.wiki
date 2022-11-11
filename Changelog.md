@@ -29,6 +29,12 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Enhanced behavior:
   * The STL now supports `/clr` for C++11 multithreading (`mutex`, `condition_variable`, `future`, etc.) and C++17 parallel algorithms. Additionally, the STL now allows `/clr` to be used in C++20 mode, although this is not yet supported for production use. [#3194](https://github.com/microsoft/STL/pull/3194)
     + See tracking issue [#3193](https://github.com/microsoft/STL/issues/3193) for a list of compiler bugs that affect these newly enabled `/clr` scenarios.
+- Code cleanups:
+  * Removed compiler bug workarounds. [#3202](https://github.com/microsoft/STL/pull/3202)
+- Infrastructure improvements:
+  * Updated dependencies. [#3202](https://github.com/microsoft/STL/pull/3202)
+    + Updated build compiler to VS 2022 17.5 Preview 1.
+    + Updated Python to 3.11.0.
 
 # Expected in VS 2022 17.5 Preview 2
 - Merged C++23 features:
