@@ -97,6 +97,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Merged C++23 features:
   * [P2465R3](https://wg21.link/P2465R3) [#3108](https://github.com/microsoft/STL/pull/3108) Standard Library Modules `std` And `std.compat`
     + Initially supported for MSVC only; see tracking issue [#1694](https://github.com/microsoft/STL/issues/1694) for lists of known compiler bugs and upcoming fixes.
+    + Build system support is a work in progress; currently, build systems must be manually taught to compile `std.ixx` (and `std.compat.ixx` if needed).
     + IntelliSense support is a work in progress; STL test coverage is not yet enabled.
     + Will be supported for Clang after compiler support for modules is available; see [Clang's C++20 implementation status](https://clang.llvm.org/cxx_status.html#cxx20).
   * [P2508R1](https://wg21.link/P2508R1) [#3074](https://github.com/microsoft/STL/pull/3074) `basic_format_string`, `format_string`, `wformat_string`
