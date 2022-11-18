@@ -33,6 +33,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + The "Ranges" and "Span" sections. [#3187](https://github.com/microsoft/STL/pull/3187)
 - Merged LWG issue resolutions:
   * [LWG-3823](https://wg21.link/lwg3823) [#3231](https://github.com/microsoft/STL/pull/3231) Unnecessary precondition for `is_aggregate`
+- Fixed bugs:
+  * Fixed linker errors when using `time_put<wchar_t>` from the Standard Library Modules. [#3232](https://github.com/microsoft/STL/pull/3232)
 - Enhanced behavior:
   * The STL now supports `/clr` for C++11 multithreading (`mutex`, `condition_variable`, `future`, etc.) and C++17 parallel algorithms. Additionally, the STL now allows `/clr` to be used in C++20 mode, although this is not yet supported for production use. [#3194](https://github.com/microsoft/STL/pull/3194)
     + See tracking issue [#3193](https://github.com/microsoft/STL/issues/3193) for a list of compiler bugs that affect these newly enabled `/clr` scenarios.
