@@ -31,6 +31,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Merged **partial** C++23 features:
   * [P2278R4](https://wg21.link/P2278R4) `cbegin` Should Always Return A Constant Iterator:
     + The "Ranges" and "Span" sections. [#3187](https://github.com/microsoft/STL/pull/3187)
+- Merged LWG issue resolutions:
+  * [LWG-3823](https://wg21.link/lwg3823) [#3231](https://github.com/microsoft/STL/pull/3231) Unnecessary precondition for `is_aggregate`
 - Enhanced behavior:
   * The STL now supports `/clr` for C++11 multithreading (`mutex`, `condition_variable`, `future`, etc.) and C++17 parallel algorithms. Additionally, the STL now allows `/clr` to be used in C++20 mode, although this is not yet supported for production use. [#3194](https://github.com/microsoft/STL/pull/3194)
     + See tracking issue [#3193](https://github.com/microsoft/STL/issues/3193) for a list of compiler bugs that affect these newly enabled `/clr` scenarios.
