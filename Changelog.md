@@ -35,6 +35,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [LWG-3823](https://wg21.link/lwg3823) [#3231](https://github.com/microsoft/STL/pull/3231) Unnecessary precondition for `is_aggregate`
 - Fixed bugs:
   * Fixed linker errors when using `time_put<wchar_t>` from the Standard Library Modules. [#3232](https://github.com/microsoft/STL/pull/3232)
+  * Fixed another unintentionally dllexported symbol in the import library. [#3233](https://github.com/microsoft/STL/pull/3233)
+    + This would emit a spurious message "Creating library `meow.lib` and object `meow.exp`" (while building `meow.exe`) when using `<stacktrace>` or importing the Standard Library Modules.
 - Enhanced behavior:
   * The STL now supports `/clr` for C++11 multithreading (`mutex`, `condition_variable`, `future`, etc.) and C++17 parallel algorithms. Additionally, the STL now allows `/clr` to be used in C++20 mode, although this is not yet supported for production use. [#3194](https://github.com/microsoft/STL/pull/3194)
     + See tracking issue [#3193](https://github.com/microsoft/STL/issues/3193) for a list of compiler bugs that affect these newly enabled `/clr` scenarios.
@@ -688,7 +690,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed `time_put::do_put` to avoid crashing when the invalid parameter handler has been changed to not end execution. [#1563](https://github.com/microsoft/STL/pull/1563)
   * Fixed a compiler error in `ranges::take_view`. [#1844](https://github.com/microsoft/STL/pull/1844)
   * Fixed improper partitioning of forward ranges in the parallel algorithms. [#1753](https://github.com/microsoft/STL/pull/1753)
-  * Fixed an unintentionally exported symbol in the import library. [#1927](https://github.com/microsoft/STL/pull/1927)
+  * Fixed an unintentionally dllexported symbol in the import library. [#1927](https://github.com/microsoft/STL/pull/1927)
   * Fixed a bug in which `ranges::unique_copy` would fail to compile with a non-input output iterator. [#1933](https://github.com/microsoft/STL/pull/1933)
   * Fixed a compiler error when calling `format_to()` in a specialization of `formatter` (see [#1961](https://github.com/microsoft/STL/issues/1961) for an example). [#1874](https://github.com/microsoft/STL/pull/1874)
   * Fixed compiler errors when calling `views::drop` and `views::take` with types that aren't integers, but are convertible to integers (e.g. `integral_constant`). [#1958](https://github.com/microsoft/STL/pull/1958)
