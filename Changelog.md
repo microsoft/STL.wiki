@@ -42,6 +42,10 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + This ABI break was introduced by [#1735](https://github.com/microsoft/STL/pull/1735) activating the Small String Optimization for `constexpr` `basic_string` in VS 2022 17.4.
     + The affected scenarios involved mixing VS 2022 17.3 (or earlier) with VS 2022 17.4 (or later, until this fix).
     + We're working on backporting this fix to VS 2022 17.4.x and VS 2022 17.5.
+  * Fixed a binary compatibility break in `ppltasks.cpp` powering `std::async()`, which could lead to crashes caused by an `invalid_operation` exception slamming into `noexcept`. [#3255](https://github.com/microsoft/STL/pull/3255)
+    + This ABI break was introduced by [#2654](https://github.com/microsoft/STL/pull/2654), and appeared in VS 2022 17.4 when the VCRedist was "unlocked".
+    + The affected scenarios involved building with VS 2015 (or possibly early versions of VS 2017), using "Single-Threaded Apartments", and running on an end user's machine with the VS 2022 17.4 VCRedist installed.
+    + We're working on backporting this fix to VS 2022 17.4.x and VS 2022 17.5.
 - Enhanced behavior:
   * The STL now supports `/clr` for C++11 multithreading (`mutex`, `condition_variable`, `future`, etc.) and C++17 parallel algorithms. Additionally, the STL now allows `/clr` to be used in C++20 mode, although this is not yet supported for production use. [#3194](https://github.com/microsoft/STL/pull/3194)
     + See tracking issue [#3193](https://github.com/microsoft/STL/issues/3193) for a list of compiler bugs that affect these newly enabled `/clr` scenarios.
