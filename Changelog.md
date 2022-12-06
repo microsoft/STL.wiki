@@ -37,6 +37,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [LWG-3515](https://wg21.link/lwg3515) [#3236](https://github.com/microsoft/STL/pull/3236) \[stacktrace.basic.nonmem\]: `operator<<` should be less templatized
   * [LWG-3545](https://wg21.link/lwg3545) [#3242](https://github.com/microsoft/STL/pull/3242) `std::pointer_traits` should be SFINAE-friendly
   * [LWG-3646](https://wg21.link/lwg3646) [#3261](https://github.com/microsoft/STL/pull/3261) `std::ranges::view_interface::size` returns a signed type
+  * [LWG-3746](https://wg21.link/lwg3746) [#3265](https://github.com/microsoft/STL/pull/3265) `optional`'s spaceship with `U` with a type derived from `optional` causes infinite constraint meta-recursion
   * [LWG-3823](https://wg21.link/lwg3823) [#3231](https://github.com/microsoft/STL/pull/3231) Unnecessary precondition for `is_aggregate`
 - Fixed bugs:
   * Fixed linker errors when using `time_put<wchar_t>` from the Standard Library Modules. [#3232](https://github.com/microsoft/STL/pull/3232)
