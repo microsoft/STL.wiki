@@ -53,6 +53,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + The affected scenarios involved mixing certain signed and unsigned types; for example, finding/counting occurrences of the `int` `-1` in a range of `unsigned int` elements should consider the element `0xFFFF'FFFFu` to be equal (due to C++'s usual arithmetic conversions), but it was incorrectly considered to be non-equal.
     + We're working on backporting this fix to VS 2022 17.4.x and VS 2022 17.5.
   * Fixed the visualizer for `optional<T>` to work when `T` has a custom visualizer. [#3243](https://github.com/microsoft/STL/pull/3243)
+  * Fixed compiler warnings when passing `long double` to `copysign()`. [#3253](https://github.com/microsoft/STL/pull/3253)
 - Improved performance:
   * Avoided constructing unnecessary `string`s in `locale::operator==()`. [#3250](https://github.com/microsoft/STL/pull/3250)
 - Improved throughput:
