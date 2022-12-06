@@ -34,6 +34,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + The "Ranges" and "Span" sections. [#3187](https://github.com/microsoft/STL/pull/3187)
 - Merged LWG issue resolutions:
   * [LWG-3515](https://wg21.link/lwg3515) [#3236](https://github.com/microsoft/STL/pull/3236) \[stacktrace.basic.nonmem\]: `operator<<` should be less templatized
+  * [LWG-3545](https://wg21.link/lwg3545) [#3242](https://github.com/microsoft/STL/pull/3242) `std::pointer_traits` should be SFINAE-friendly
   * [LWG-3823](https://wg21.link/lwg3823) [#3231](https://github.com/microsoft/STL/pull/3231) Unnecessary precondition for `is_aggregate`
 - Fixed bugs:
   * Fixed linker errors when using `time_put<wchar_t>` from the Standard Library Modules. [#3232](https://github.com/microsoft/STL/pull/3232)
