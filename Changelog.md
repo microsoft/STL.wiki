@@ -28,6 +28,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 # Expected in VS 2022 17.6 Preview 1
 - Merged C++23 features:
   * [P2467R1](https://wg21.link/P2467R1) [#3065](https://github.com/microsoft/STL/pull/3065) `ios_base::noreplace`: Exclusive Mode For `fstream`s
+  * [P2602R2](https://wg21.link/P2602R2) [#3215](https://github.com/microsoft/STL/pull/3215) Poison Pills Are Too Toxic
 - Merged **partial** C++23 features:
   * [P2278R4](https://wg21.link/P2278R4) `cbegin` Should Always Return A Constant Iterator:
     + The "Ranges" and "Span" sections. [#3187](https://github.com/microsoft/STL/pull/3187)
