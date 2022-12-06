@@ -58,6 +58,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Avoided constructing unnecessary `string`s in `locale::operator==()`. [#3250](https://github.com/microsoft/STL/pull/3250)
 - Improved throughput:
   * Moved user-defined literals for the STL's internal 128-bit integer-class types from product code to test code. [#3252](https://github.com/microsoft/STL/pull/3252)
+  * Removed unnecessary `operator==` and `operator!=` overloads for internal types in C++20 mode. [#3256](https://github.com/microsoft/STL/pull/3256)
 - Enhanced behavior:
   * The STL now supports `/clr` for C++11 multithreading (`mutex`, `condition_variable`, `future`, etc.) and C++17 parallel algorithms. Additionally, the STL now allows `/clr` to be used in C++20 mode, although this is not yet supported for production use. [#3194](https://github.com/microsoft/STL/pull/3194) [#3201](https://github.com/microsoft/STL/pull/3201)
     + See tracking issue [#3193](https://github.com/microsoft/STL/issues/3193) for a list of compiler bugs that affect these newly enabled `/clr` scenarios.
