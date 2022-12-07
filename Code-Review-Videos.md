@@ -64,10 +64,7 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 | [#3099][]: Folding algorithms                                                                               | 2022-09-15 | Coming soon... |
 | [#3035][]: [P2321R2][]: Added `std::views::zip`.                                                            | 2022-10-13 | Coming soon... |
 | [#3164][]: Re-enable ASAN string annotations                                                                | 2022-11-03 | Coming soon... |
-<!-- Skipping 2022-11-10 -->
-<!-- Skipping 2022-11-17 -->
-<!-- Skipping 2022-11-24 -->
-<!-- Skipping 2022-12-01 -->
+<!-- 2022-12-08: https://github.com/microsoft/STL/pull/3268 -->
 
 [#1131]: https://github.com/microsoft/STL/pull/1131
 [#1502]: https://github.com/microsoft/STL/pull/1502
