@@ -64,7 +64,7 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 | [#3099][]: Folding algorithms                                                                               | 2022-09-15 | Coming soon... |
 | [#3035][]: [P2321R2][]: Added `std::views::zip`.                                                            | 2022-10-13 | Coming soon... |
 | [#3164][]: Re-enable ASAN string annotations                                                                | 2022-11-03 | Coming soon... |
-<!-- 2022-12-08: https://github.com/microsoft/STL/pull/3268 -->
+| [#3268][]: [P1223R5][]: find_last, et al.                                                                   | 2022-12-08 | Coming soon... |
 
 [#1131]: https://github.com/microsoft/STL/pull/1131
 [#1502]: https://github.com/microsoft/STL/pull/1502
@@ -110,6 +110,7 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 [#3035]: https://github.com/microsoft/STL/pull/3035
 [#3099]: https://github.com/microsoft/STL/pull/3099
 [#3164]: https://github.com/microsoft/STL/pull/3164
+[#3268]: https://github.com/microsoft/STL/pull/3268
 
 [P0323R12]: https://wg21.link/P0323R12
 [P0448R4]: https://wg21.link/P0448R4
@@ -118,6 +119,7 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 [P0980R1]: https://wg21.link/P0980R1
 [P1072R10]: https://wg21.link/P1072R10
 [P1206R7]: https://wg21.link/P1206R7
+[P1223R5]: https://wg21.link/P1223R5
 [P1425R4]: https://wg21.link/P1425R4
 [P1518R2]: https://wg21.link/P1518R2
 [P1899R3]: https://wg21.link/P1899R3
@@ -127,3 +129,4 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 [P2387R3]: https://wg21.link/P2387R3
 [P2440R1]: https://wg21.link/P2440R1
 [P2441R2]: https://wg21.link/P2441R2
+
