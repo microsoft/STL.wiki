@@ -1,8 +1,8 @@
 # Table of Contents
 - [VC Redist Lockdown](#vc-redist-lockdown)
 - [Expected in VS 2022 17.6 Preview 1](#expected-in-vs-2022-176-preview-1)
-- [Expected in VS 2022 17.5 Preview 2](#expected-in-vs-2022-175-preview-2)
-- [VS 2022 17.5 Preview 1](#vs-2022-175-preview-1) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.5 Preview 2](#vs-2022-175-preview-2) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.5 Preview 1](#vs-2022-175-preview-1)
 - [VS 2022 17.4](#vs-2022-174) - latest production version, see the [VS 2022 Release Notes][]
 - [VS 2022 17.3](#vs-2022-173)
 - [VS 2022 17.2](#vs-2022-172)
@@ -82,7 +82,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Updated Python to 3.11.0.
 - Updated `_MSVC_STL_UPDATE`. [#3191](https://github.com/microsoft/STL/pull/3191) [#3264](https://github.com/microsoft/STL/pull/3264)
 
-# Expected in VS 2022 17.5 Preview 2
+# VS 2022 17.5 Preview 2
 - Merged C++23 features:
   * [P2322R6](https://wg21.link/P2322R6) [#3099](https://github.com/microsoft/STL/pull/3099) `ranges::fold_left`, `ranges::fold_right`, etc.
 - Merged **partial** C++23 features:
