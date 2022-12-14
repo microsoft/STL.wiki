@@ -5,9 +5,6 @@ This is a one-time process on your development machine:
 <!--
 To install the last known good version:
 Install-Module -Name Az -Scope CurrentUser -Repository PSGallery -Force -RequiredVersion 6.6.0
-
-To uninstall, delete:
-%OneDrive%\Documents\PowerShell
 -->
 
 1. [Install PowerShell 7.x.](https://github.com/PowerShell/PowerShell/releases/latest) This installs `pwsh.exe`.
@@ -27,6 +24,10 @@ To uninstall, delete:
    * To update Azure PowerShell:
      ```pwsh
      Update-Module -Name Az -Scope CurrentUser
+     ```
+   * If you ever need to uninstall Azure PowerShell (unusual), delete:
+     ```
+     %OneDrive%\Documents\PowerShell
      ```
 
 Toolset Update
