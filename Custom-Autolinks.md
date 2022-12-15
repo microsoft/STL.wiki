@@ -12,7 +12,7 @@ This repo supports [custom autolinks](https://docs.github.com/en/github/writing-
 | WG21-N&lt;num&gt;  | WG21 N-numbered documents    | [WG21-N4190](https://wg21.link/N4190) |
 | WG21-P&lt;num&gt;  | WG21 P-numbered proposals    | [WG21-P1209](https://wg21.link/P1209) |
 
-Note that GitHub's custom autolink syntax doesn't support R-numbered revisions, so you'll need to use https://wg21.link manually if you want to cite [P0896R0](https://wg21.link/P0896R0) versus [P0896R4](https://wg21.link/P0896R4).
+GitHub's custom autolink syntax now supports alphanumeric identifiers, so you can cite R-numbered revisions like [WG21-P0896R0](https://wg21.link/P0896R0) or [WG21-P0896R4](https://wg21.link/P0896R4).
 
 # Search Engines
 
