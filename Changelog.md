@@ -76,6 +76,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Added visualizers for `error_category` and `error_code`. [#3204](https://github.com/microsoft/STL/pull/3204)
   * Improved the output of `source_location::function_name()`. [#3206](https://github.com/microsoft/STL/pull/3206)
     + For example, it now returns `"int __cdecl square(int)"` instead of `"square"`.
+  * When iterator debugging detects bogus usage of an invalidated `vector` iterator, it now displays an assertion message instead of abruptly crashing. [#3282](https://github.com/microsoft/STL/pull/3282)
 - Improved documentation:
   * Clarified the error message when including the internal header `<__msvc_cxx_stdatomic.hpp>` in C mode. [#3192](https://github.com/microsoft/STL/pull/3192)
 - Improved test coverage:
