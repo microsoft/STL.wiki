@@ -60,6 +60,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed compiler warnings when passing `long double` to `copysign()`. [#3253](https://github.com/microsoft/STL/pull/3253)
   * Re-enabled ASan (Address Sanitizer) annotations in `<string>` after fixing significant bugs. [#3164](https://github.com/microsoft/STL/pull/3164)
     + Also fixed ASan annotations in `<vector>` that were failing when `pmr::vector` was used with `pmr::monotonic_buffer_resource` on x86.
+  * Fixed compiler errors when passing `ranges` types to `std::copy()`. [#3270](https://github.com/microsoft/STL/pull/3270)
 - Improved performance:
   * Avoided constructing unnecessary `string`s in `locale::operator==()`. [#3250](https://github.com/microsoft/STL/pull/3250)
   * Activated `count()`'s vectorized implementation for more eligible iterators in C++14/17 modes. [#3262](https://github.com/microsoft/STL/pull/3262)
