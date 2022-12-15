@@ -64,6 +64,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Also fixed ASan annotations in `<vector>` that were failing when `pmr::vector` was used with `pmr::monotonic_buffer_resource` on x86.
   * Fixed compiler errors when passing `ranges` types to `std::copy()`. [#3270](https://github.com/microsoft/STL/pull/3270)
   * Fixed `shared_future<void>`'s move assignment operator to be `noexcept` as required by the Standard. [#3284](https://github.com/microsoft/STL/pull/3284)
+  * Fixed Clang compiler errors involving intrinsics by including `<intrin.h>`, which is a header that Clang recognizes and supports. [#3285](https://github.com/microsoft/STL/pull/3285)
 - Improved performance:
   * Avoided constructing unnecessary `string`s in `locale::operator==()`. [#3250](https://github.com/microsoft/STL/pull/3250)
   * Activated `count()`'s vectorized implementation for more eligible iterators in C++14/17 modes. [#3262](https://github.com/microsoft/STL/pull/3262)
