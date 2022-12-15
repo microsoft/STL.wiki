@@ -73,13 +73,14 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Improved test coverage:
   * Enabled `<stdatomic.h>` test coverage for Clang. [#3186](https://github.com/microsoft/STL/pull/3186)
 - Code cleanups:
-  * Removed compiler bug workarounds. [#3202](https://github.com/microsoft/STL/pull/3202)
+  * Removed compiler bug workarounds. [#3202](https://github.com/microsoft/STL/pull/3202) [#3288](https://github.com/microsoft/STL/pull/3288)
   * Removed comments that were citing proposed resolutions for LWG issues, now that those issues have been officially resolved by the November 2022 meeting. [#3238](https://github.com/microsoft/STL/pull/3238)
   * Improved consistency in preprocessor comments. [#3208](https://github.com/microsoft/STL/pull/3208)
 - Infrastructure improvements:
-  * Updated dependencies. [#3202](https://github.com/microsoft/STL/pull/3202)
-    + Updated build compiler to VS 2022 17.5 Preview 1.
-    + Updated Python to 3.11.0.
+  * Updated dependencies. [#3202](https://github.com/microsoft/STL/pull/3202) [#3288](https://github.com/microsoft/STL/pull/3288)
+    + Updated build compiler to VS 2022 17.5 Preview 2 (now required).
+    + Updated CMake to 3.25 (now required).
+    + Updated Python to 3.11.1.
 - Updated `_MSVC_STL_UPDATE`. [#3191](https://github.com/microsoft/STL/pull/3191) [#3264](https://github.com/microsoft/STL/pull/3264)
 
 # VS 2022 17.5 Preview 2
