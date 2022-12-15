@@ -28,11 +28,9 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 # Expected in VS 2022 17.6 Preview 1
 - Merged C++23 features:
   * [P2167R3](https://wg21.link/P2167R3) [#3258](https://github.com/microsoft/STL/pull/3258) Improving *`boolean-testable`* Usage
+  * [P2278R4](https://wg21.link/P2278R4) [#3187](https://github.com/microsoft/STL/pull/3187) [#3234](https://github.com/microsoft/STL/pull/3234) `cbegin` Should Always Return A Constant Iterator
   * [P2467R1](https://wg21.link/P2467R1) [#3065](https://github.com/microsoft/STL/pull/3065) `ios_base::noreplace`: Exclusive Mode For `fstream`s
   * [P2602R2](https://wg21.link/P2602R2) [#3215](https://github.com/microsoft/STL/pull/3215) Poison Pills Are Too Toxic
-- Merged **partial** C++23 features:
-  * [P2278R4](https://wg21.link/P2278R4) `cbegin` Should Always Return A Constant Iterator:
-    + The "Ranges" and "Span" sections. [#3187](https://github.com/microsoft/STL/pull/3187)
 - Merged LWG issue resolutions:
   * [LWG-3515](https://wg21.link/lwg3515) [#3236](https://github.com/microsoft/STL/pull/3236) \[stacktrace.basic.nonmem\]: `operator<<` should be less templatized
   * [LWG-3545](https://wg21.link/lwg3545) [#3242](https://github.com/microsoft/STL/pull/3242) `std::pointer_traits` should be SFINAE-friendly
