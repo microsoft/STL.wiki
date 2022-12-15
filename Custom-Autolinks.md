@@ -4,6 +4,7 @@ This repo supports [custom autolinks](https://docs.github.com/en/github/writing-
 
 |            Pattern | Notes | Example |
 |--------------------|-------|---------|
+| CMake-&lt;num&gt;  | CMake bugs                   | [CMake-24249](https://gitlab.kitware.com/cmake/cmake/-/issues/24249) |
 | DevCom-&lt;num&gt; | Developer Community bugs     | [DevCom-724444](https://developercommunity.visualstudio.com/t/724444) |
 | LLVM-&lt;num&gt;   | Pre-GitHub Clang/LLVM/libc++ bugs       | [LLVM-41915](https://llvm.org/PR41915) |
 | LLVM-D&lt;num&gt;  | Clang/LLVM/libcxx patches    | [LLVM-D73138](https://reviews.llvm.org/D73138) |
@@ -19,6 +20,7 @@ You can add custom "search engines" to your browser settings for quickly accessi
 
 | Search Engine       | Keyword   | Query URL                                          |
 |---------------------|-----------|----------------------------------------------------|
+| CMake               | `cmake`   | `https://gitlab.kitware.com/cmake/cmake/-/issues/%s` |
 | Developer Community | `devcom`  | `https://developercommunity.visualstudio.com/t/%s` |
 | LLVM Bugs           | `llvm`    | `https://llvm.org/PR%s`                            |
 | LWG Issues          | `lwg`     | `https://cplusplus.github.io/LWG/issue%s`          |
