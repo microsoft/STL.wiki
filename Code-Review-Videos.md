@@ -65,6 +65,7 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 | [#3035][]: [P2321R2][]: Added `std::views::zip`.                                                            | 2022-10-13 | Coming soon... |
 | [#3164][]: Re-enable ASAN string annotations                                                                | 2022-11-03 | Coming soon... |
 | [#3268][]: [P1223R5][]: find_last, et al.                                                                   | 2022-12-08 | Coming soon... |
+<!-- Skipping 2022-01-05 -->
 
 [#1131]: https://github.com/microsoft/STL/pull/1131
 [#1502]: https://github.com/microsoft/STL/pull/1502
