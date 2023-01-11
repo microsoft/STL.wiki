@@ -30,6 +30,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 # Expected in VS 2022 17.6 Preview 2
 - Improved test coverage:
   * Updated the modules tests after a compiler bugfix for `source_location`. [#3339](https://github.com/microsoft/STL/pull/3339)
+- Infrastructure improvements:
+  * Updated dependencies. [#3340](https://github.com/microsoft/STL/pull/3340)
 
 # Expected in VS 2022 17.6 Preview 1
 - Merged C++23 features:
