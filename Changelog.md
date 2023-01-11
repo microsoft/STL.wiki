@@ -31,6 +31,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Fixed bugs:
   * Fixed `numeric_limits` to correctly report that `is_signed` is `true` for the STL's internal 128-bit signed-integer-class type. [#3291](https://github.com/microsoft/STL/pull/3291)
   * Fixed `<stacktrace>` to correctly pass `SYMOPT_FAIL_CRITICAL_ERRORS` to the Windows API. [#3292](https://github.com/microsoft/STL/pull/3292)
+  * Fixed `<charconv>` (and headers that include it, like `<chrono>` and `<format>`) to avoid emitting warning C4365 "signed/unsigned mismatch" when being compiled with `/J`. [#3295](https://github.com/microsoft/STL/pull/3295)
+    + Note: We strongly discourage any use of the [`/J` compiler option](https://learn.microsoft.com/en-us/cpp/build/reference/j-default-char-type-is-unsigned?view=msvc-170), as it's a recipe for One Definition Rule violations and it doesn't improve Standard conformance.
 - Improved test coverage:
   * Updated the modules tests after a compiler bugfix for `source_location`. [#3339](https://github.com/microsoft/STL/pull/3339)
 - Code cleanups:
