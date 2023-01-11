@@ -278,7 +278,6 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed compiler errors in `chrono::abs()` in certain unusual situations. [#2988](https://github.com/microsoft/STL/pull/2988)
   * Fixed `<format>` to always print NaNs as `"nan"`, `"-nan"`, or uppercase versions as required by the Standard, never `"-nan(ind)"`. [#3001](https://github.com/microsoft/STL/pull/3001)
   * Fixed `ranges::shuffle` and `ranges::sample` to accept `uniform_random_bit_generator`s that don't provide `result_type`. [#3002](https://github.com/microsoft/STL/pull/3002)
-  * Fixed linker errors involving `_Init_locks::operator=` in unusual situations. [#3011](https://github.com/microsoft/STL/pull/3011) <!-- ***** NOTE: Fuse with #2302 when VS 2022 17.4 is released! ***** -->
   * Fixed `vector<bool>::insert(where, first, last)` and `vector<bool>::insert_range(where, range)` to meet the Standard's complexity requirements. [#3021](https://github.com/microsoft/STL/pull/3021)
   * Fixed how `chunk_view` and `stride_view` iterators validate their preconditions. [#3023](https://github.com/microsoft/STL/pull/3023)
   * Fixed a compiler warning emitted by the unusual scenario of `basic_string_view<char_like_struct>`. [#3032](https://github.com/microsoft/STL/pull/3032)
@@ -336,6 +335,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * `<cstdlib>` now makes its `using`-declarations for `std::getenv()` and `std::system()` available to UWP apps. [#2850](https://github.com/microsoft/STL/pull/2850)
   * `<filesystem>` and `<experimental/filesystem>` now use [`GetTempPath2W()`](https://docs.microsoft.com/en-us/windows/win32/api/fileapi/nf-fileapi-gettemppath2w) when it's available on Windows 11. [#2302](https://github.com/microsoft/STL/pull/2302)
     + This is a security improvement for processes running as SYSTEM; there's no behavioral change for ordinary processes.
+    + Follow-up: Fixed linker errors involving `_Init_locks::operator=` in unusual situations. [#3011](https://github.com/microsoft/STL/pull/3011)
   * Added a couple of warning numbers for easier lookup: [#2061](https://github.com/microsoft/STL/pull/2061)
     + STL4038 warns "The contents of `<meow>` are available only with C++NN or later."
     + STL4039 warns "The contents of `<coroutine>` are not available with `/await`."
