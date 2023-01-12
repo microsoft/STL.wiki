@@ -56,6 +56,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Simplified `promise` and `packaged_task` by defaulting some of their special member functions. [#3315](https://github.com/microsoft/STL/pull/3315)
 - Infrastructure improvements:
   * Updated dependencies. [#3340](https://github.com/microsoft/STL/pull/3340)
+    + Updated Boost.Math to 1.81.0. [#3312](https://github.com/microsoft/STL/pull/3312)
 
 # Expected in VS 2022 17.6 Preview 1
 - Merged C++23 features:
