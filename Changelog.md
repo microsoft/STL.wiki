@@ -38,7 +38,9 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed `<charconv>` (and headers that include it, like `<chrono>` and `<format>`) to avoid emitting warning C4365 "signed/unsigned mismatch" when being compiled with `/J`. [#3295](https://github.com/microsoft/STL/pull/3295)
     + Note: We strongly discourage any use of the [`/J` compiler option](https://learn.microsoft.com/en-us/cpp/build/reference/j-default-char-type-is-unsigned?view=msvc-170), as it's a recipe for One Definition Rule violations and it doesn't improve Standard conformance.
   * Fixed `ranges::cbegin`, `ranges::cend`, `ranges::crbegin`, `ranges::crend`, and `ranges::cdata` to behave like their non-`const` counterparts when given array rvalues. [#3316](https://github.com/microsoft/STL/pull/3316)
-  * Added compiler bug workarounds for Clang to fix compiler errors in `<expected>` machinery. [#3326](https://github.com/microsoft/STL/pull/3326)
+  * Added compiler bug workarounds:
+    + For Clang in `<expected>`. [#3326](https://github.com/microsoft/STL/pull/3326)
+    + For Clang in `<ranges>`. [#3328](https://github.com/microsoft/STL/pull/3328)
 - Enhanced behavior:
   * Changed `<mutex>` to use scope guards instead of `throw;`, making debugging easier when exceptions are thrown. [#3321](https://github.com/microsoft/STL/pull/3321)
   * Strengthened the exception specifications for `mutex::unlock()`, `recursive_mutex::unlock()`, and `unique_lock`'s move assignment operator. [#3321](https://github.com/microsoft/STL/pull/3321)
