@@ -38,6 +38,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Code cleanups:
   * Various cleanups (described in detail in the PRs, not repeated here). [#3293](https://github.com/microsoft/STL/pull/3293) [#3300](https://github.com/microsoft/STL/pull/3300)
   * Removed unused internal machinery. [#3299](https://github.com/microsoft/STL/pull/3299)
+  * Simplified `promise` and `packaged_task` by defaulting some of their special member functions. [#3315](https://github.com/microsoft/STL/pull/3315)
 - Infrastructure improvements:
   * Updated dependencies. [#3340](https://github.com/microsoft/STL/pull/3340)
 
