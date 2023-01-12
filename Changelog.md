@@ -41,6 +41,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Added compiler bug workarounds:
     + For Clang in `<expected>`. [#3326](https://github.com/microsoft/STL/pull/3326)
     + For Clang in `<ranges>`. [#3328](https://github.com/microsoft/STL/pull/3328)
+    + For MSVC modules in `<filesystem>`. [#3331](https://github.com/microsoft/STL/pull/3331)
 - Enhanced behavior:
   * Changed `<mutex>` to use scope guards instead of `throw;`, making debugging easier when exceptions are thrown. [#3321](https://github.com/microsoft/STL/pull/3321)
   * Strengthened the exception specifications for `mutex::unlock()`, `recursive_mutex::unlock()`, and `unique_lock`'s move assignment operator. [#3321](https://github.com/microsoft/STL/pull/3321)
