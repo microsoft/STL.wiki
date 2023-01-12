@@ -31,6 +31,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Merged LWG issue resolutions:
   * [LWG-3736](https://wg21.link/lwg3736) [#3318](https://github.com/microsoft/STL/pull/3318) `move_iterator` missing `disable_sized_sentinel_for` specialization
   * [LWG-3737](https://wg21.link/lwg3737) [#3320](https://github.com/microsoft/STL/pull/3320) `take_view::`*`sentinel`* should provide `operator-`
+  * [LWG-3778](https://wg21.link/lwg3778) [#3332](https://github.com/microsoft/STL/pull/3332) `vector<bool>` missing exception specifications
   * [LWG-3785](https://wg21.link/lwg3785) [#3319](https://github.com/microsoft/STL/pull/3319) `ranges::to` is over-constrained on the destination type being a range
 - Fixed bugs:
   * Fixed `numeric_limits` to correctly report that `is_signed` is `true` for the STL's internal 128-bit signed-integer-class type. [#3291](https://github.com/microsoft/STL/pull/3291)
