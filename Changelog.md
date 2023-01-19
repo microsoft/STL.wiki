@@ -82,15 +82,15 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed a binary compatibility break in `basic_string`, which could lead to missing null terminators causing crashes and other runtime misbehavior, when linking code that was built with different versions of the STL. [#3235](https://github.com/microsoft/STL/pull/3235)
     + This ABI break was introduced by [#1735](https://github.com/microsoft/STL/pull/1735) activating the Small String Optimization for `constexpr` `basic_string` in VS 2022 17.4.
     + The affected scenarios involved mixing VS 2022 17.3 (or earlier) with VS 2022 17.4 (or later, until this fix).
-    + We backported this fix to VS 2022 17.4.5 (expected) and VS 2022 17.5 Preview 3.
+    + We backported this fix to VS 2022 17.4.5 and VS 2022 17.5 Preview 3.
   * Fixed a binary compatibility break in `ppltasks.cpp` powering `std::async()`, which could lead to crashes caused by an `invalid_operation` exception slamming into `noexcept`. [#3255](https://github.com/microsoft/STL/pull/3255)
     + This ABI break was introduced by [#2654](https://github.com/microsoft/STL/pull/2654), and appeared in VS 2022 17.4 when the VCRedist was "unlocked".
     + The affected scenarios involved building with VS 2015 (or possibly early versions of VS 2017), using "Single-Threaded Apartments", and running on an end user's machine with the VS 2022 17.4 VCRedist installed.
-    + We backported this fix to VS 2022 17.4.5 (expected) and VS 2022 17.5 (expected).
+    + We backported this fix to VS 2022 17.4.5. We're working on backporting it to VS 2022 17.5.
   * Fixed incorrect results from `find()`, `count()`, `ranges::find()`, and `ranges::count()`. [#3247](https://github.com/microsoft/STL/pull/3247)
     + This fixed a regression that was introduced by [#2434](https://github.com/microsoft/STL/pull/2434) in VS 2022 17.3.
     + The affected scenarios involved mixing certain signed and unsigned types; for example, finding/counting occurrences of the `int` `-1` in a range of `unsigned int` elements should consider the element `0xFFFF'FFFFu` to be equal (due to C++'s usual arithmetic conversions), but it was incorrectly considered to be non-equal.
-    + We backported this fix to VS 2022 17.4.5 (expected) and VS 2022 17.5 Preview 3.
+    + We backported this fix to VS 2022 17.4.5 and VS 2022 17.5 Preview 3.
   * Fixed the visualizer for `optional<T>` to work when `T` has a custom visualizer. [#3243](https://github.com/microsoft/STL/pull/3243)
   * Fixed compiler warnings when passing `long double` to `copysign()`. [#3253](https://github.com/microsoft/STL/pull/3253)
   * Re-enabled ASan (Address Sanitizer) annotations in `<string>` after fixing significant bugs. [#3164](https://github.com/microsoft/STL/pull/3164)
