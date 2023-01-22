@@ -28,6 +28,9 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 * VS 2022 17.6 Preview 2
 
 # Expected in VS 2022 17.6 Preview 2
+- Merged **partial** C++23 features:
+  * [P2165R4](https://wg21.link/P2165R4) Compatibility Between `tuple`, `pair`, And *tuple-like* Objects:
+    + Changes to `pair`. [#3323](https://github.com/microsoft/STL/pull/3323)
 - Merged LWG issue resolutions:
   * [LWG-3736](https://wg21.link/lwg3736) [#3318](https://github.com/microsoft/STL/pull/3318) `move_iterator` missing `disable_sized_sentinel_for` specialization
   * [LWG-3737](https://wg21.link/lwg3737) [#3320](https://github.com/microsoft/STL/pull/3320) `take_view::`*`sentinel`* should provide `operator-`
