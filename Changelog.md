@@ -60,11 +60,12 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Various member functions and `swap()` overloads for stream types. [#3314](https://github.com/microsoft/STL/pull/3314)
 - Improved test coverage:
   * Updated the modules tests after a compiler bugfix for `source_location`. [#3339](https://github.com/microsoft/STL/pull/3339)
+  * Added more tests for `views::elements`. [#3350](https://github.com/microsoft/STL/pull/3350)
 - Code cleanups:
   * Various cleanups (described in detail in the PRs, not repeated here). [#3293](https://github.com/microsoft/STL/pull/3293) [#3300](https://github.com/microsoft/STL/pull/3300)
   * Removed unused internal machinery. [#3299](https://github.com/microsoft/STL/pull/3299)
   * Simplified `promise` and `packaged_task` by defaulting some of their special member functions. [#3315](https://github.com/microsoft/STL/pull/3315)
-  * Removed compiler bug workarounds. [#3351](https://github.com/microsoft/STL/pull/3351)
+  * Removed compiler bug workarounds. [#3351](https://github.com/microsoft/STL/pull/3351) [#3350](https://github.com/microsoft/STL/pull/3350)
 - Infrastructure improvements:
   * Updated dependencies. [#3340](https://github.com/microsoft/STL/pull/3340) [#3351](https://github.com/microsoft/STL/pull/3351)
     + Updated build compiler to VS 2022 17.5 Preview 3.
