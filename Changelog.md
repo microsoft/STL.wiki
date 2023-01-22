@@ -61,7 +61,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Improved test coverage:
   * Updated the modules tests after a compiler bugfix for `source_location`. [#3339](https://github.com/microsoft/STL/pull/3339)
   * Added more tests for `views::elements`. [#3350](https://github.com/microsoft/STL/pull/3350)
-  * Updated our LLVM submodule reference, including new tests. [#3344](https://github.com/microsoft/STL/pull/3344)
+  * Updated our LLVM submodule reference, including new tests. [#3344](https://github.com/microsoft/STL/pull/3344) [#3357](https://github.com/microsoft/STL/pull/3357)
 - Code cleanups:
   * Various cleanups (described in detail in the PRs, not repeated here). [#3293](https://github.com/microsoft/STL/pull/3293) [#3300](https://github.com/microsoft/STL/pull/3300)
   * Removed unused internal machinery. [#3299](https://github.com/microsoft/STL/pull/3299)
