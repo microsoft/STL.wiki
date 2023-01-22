@@ -54,8 +54,10 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Various cleanups (described in detail in the PRs, not repeated here). [#3293](https://github.com/microsoft/STL/pull/3293) [#3300](https://github.com/microsoft/STL/pull/3300)
   * Removed unused internal machinery. [#3299](https://github.com/microsoft/STL/pull/3299)
   * Simplified `promise` and `packaged_task` by defaulting some of their special member functions. [#3315](https://github.com/microsoft/STL/pull/3315)
+  * Removed compiler bug workarounds. [#3351](https://github.com/microsoft/STL/pull/3351)
 - Infrastructure improvements:
-  * Updated dependencies. [#3340](https://github.com/microsoft/STL/pull/3340)
+  * Updated dependencies. [#3340](https://github.com/microsoft/STL/pull/3340) [#3351](https://github.com/microsoft/STL/pull/3351)
+    + Updated build compiler to VS 2022 17.5 Preview 3.
     + Updated Boost.Math to 1.81.0. [#3312](https://github.com/microsoft/STL/pull/3312)
 
 # Expected in VS 2022 17.6 Preview 1
