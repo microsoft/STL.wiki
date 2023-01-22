@@ -45,6 +45,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + For MSVC modules in `<filesystem>`. [#3331](https://github.com/microsoft/STL/pull/3331)
   * Fixed `constexpr` `basic_string` to correctly start the lifetimes of its elements, avoiding compiler errors. [#3334](https://github.com/microsoft/STL/pull/3334)
   * Fixed `views::istream` constraints to precisely follow the Standard. [#3335](https://github.com/microsoft/STL/pull/3335)
+  * Implemented C++17's parallel specialized `<memory>` algorithms. [#3145](https://github.com/microsoft/STL/pull/3145)
+    + These were mistakenly omitted when [P0040R3](https://wg21.link/P0040R3) Extending Memory Management Tools and [P0024R2](https://wg21.link/P0024R2) Parallel Algorithms were implemented (in VS 2017 15.3 and 15.7, respectively).
 - Enhanced behavior:
   * Changed `<mutex>` to use scope guards instead of `throw;`, making debugging easier when exceptions are thrown. [#3321](https://github.com/microsoft/STL/pull/3321)
   * Strengthened the exception specifications for `mutex::unlock()`, `recursive_mutex::unlock()`, and `unique_lock`'s move assignment operator. [#3321](https://github.com/microsoft/STL/pull/3321)
