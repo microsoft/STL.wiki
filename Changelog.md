@@ -58,6 +58,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Strengthened the exception specifications for:
     + `mutex::unlock()`, `recursive_mutex::unlock()`, and `unique_lock`'s move assignment operator. [#3321](https://github.com/microsoft/STL/pull/3321)
     + Various member functions and `swap()` overloads for stream types. [#3314](https://github.com/microsoft/STL/pull/3314)
+  * Added `modules/modules.json` to support build systems. [#3358](https://github.com/microsoft/STL/pull/3358)
 - Improved test coverage:
   * Updated the modules tests after a compiler bugfix for `source_location`. [#3339](https://github.com/microsoft/STL/pull/3339)
   * Added more tests for `views::elements`. [#3350](https://github.com/microsoft/STL/pull/3350)
