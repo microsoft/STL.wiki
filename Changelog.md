@@ -101,7 +101,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed a binary compatibility break in `ppltasks.cpp` powering `std::async()`, which could lead to crashes caused by an `invalid_operation` exception slamming into `noexcept`. [#3255](https://github.com/microsoft/STL/pull/3255)
     + This ABI break was introduced by [#2654](https://github.com/microsoft/STL/pull/2654), and appeared in VS 2022 17.4 when the VCRedist was "unlocked".
     + The affected scenarios involved building with VS 2015 (or possibly early versions of VS 2017), using "Single-Threaded Apartments", and running on an end user's machine with the VS 2022 17.4 VCRedist installed.
-    + We backported this fix to VS 2022 17.4.5. We're working on backporting it to VS 2022 17.5.
+    + We backported this fix to VS 2022 17.4.5 and VS 2022 17.5.
   * Fixed incorrect results from `find()`, `count()`, `ranges::find()`, and `ranges::count()`. [#3247](https://github.com/microsoft/STL/pull/3247)
     + This fixed a regression that was introduced by [#2434](https://github.com/microsoft/STL/pull/2434) in VS 2022 17.3.
     + The affected scenarios involved mixing certain signed and unsigned types; for example, finding/counting occurrences of the `int` `-1` in a range of `unsigned int` elements should consider the element `0xFFFF'FFFFu` to be equal (due to C++'s usual arithmetic conversions), but it was incorrectly considered to be non-equal.
