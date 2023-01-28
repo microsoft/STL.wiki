@@ -30,6 +30,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 # Expected in VS 2022 17.6 Preview 2
 - Merged C++23 features:
   * [P2404R3](https://wg21.link/P2404R3) [#3345](https://github.com/microsoft/STL/pull/3345) Move-Only Types For Comparison Concepts
+  * [P2474R2](https://wg21.link/P2474R2) [#3142](https://github.com/microsoft/STL/pull/3142) `views::repeat`
 - Merged **partial** C++23 features:
   * [P2165R4](https://wg21.link/P2165R4) Compatibility Between `tuple`, `pair`, And *tuple-like* Objects:
     + Changes to `pair`. [#3323](https://github.com/microsoft/STL/pull/3323)
