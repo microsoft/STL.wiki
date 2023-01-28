@@ -34,6 +34,9 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Merged **partial** C++23 features:
   * [P2165R4](https://wg21.link/P2165R4) Compatibility Between `tuple`, `pair`, And *tuple-like* Objects:
     + Changes to `pair`. [#3323](https://github.com/microsoft/STL/pull/3323)
+  * [P2321R2](https://wg21.link/P2321R2) `zip`:
+    + `views::zip_transform`. [#3322](https://github.com/microsoft/STL/pull/3322)
+    + Note: `views::adjacent` and `views::adjacent_transform` remain to be implemented.
 - Merged LWG issue resolutions:
   * [LWG-3736](https://wg21.link/lwg3736) [#3318](https://github.com/microsoft/STL/pull/3318) `move_iterator` missing `disable_sized_sentinel_for` specialization
   * [LWG-3737](https://wg21.link/lwg3737) [#3320](https://github.com/microsoft/STL/pull/3320) `take_view::`*`sentinel`* should provide `operator-`
