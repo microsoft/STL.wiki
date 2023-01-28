@@ -161,7 +161,7 @@ C++20 features generally require the [`/std:c++latest` compiler option][].
   * [P1007R3](https://wg21.link/P1007R3) [#1306](https://github.com/microsoft/STL/pull/1306) `assume_aligned()`
   * [P1020R1](https://wg21.link/P1020R1) [#1315](https://github.com/microsoft/STL/pull/1315) Smart Pointer Creation With Default Initialization
   * [P1771R1](https://wg21.link/P1771R1) [#1495](https://github.com/microsoft/STL/pull/1495) [#1514](https://github.com/microsoft/STL/pull/1514) `[[nodiscard]]` For Constructors
-- Merged **partial** C++20 features:
+- Merged *partial* C++20 features:
   * [P0355R7](https://wg21.link/P0355R7) `<chrono>` Calendars And Time Zones:
     + [#1341](https://github.com/microsoft/STL/pull/1341) `operator<<(basic_ostream&, const duration&)`
   * [P0896R4](https://wg21.link/P0896R4) Ranges:
@@ -285,7 +285,7 @@ C++20 features generally require the [`/std:c++latest` compiler option][].
     + [#593](https://github.com/microsoft/STL/pull/593) [#1143](https://github.com/microsoft/STL/pull/1143) [#1179](https://github.com/microsoft/STL/pull/1179) `std::atomic::wait`
     + [P1644R0](https://wg21.link/P1644R0) [#1136](https://github.com/microsoft/STL/pull/1136) Adding wait/notify To `atomic<shared_ptr<T>>`, `atomic<weak_ptr<T>>`
     + [#1057](https://github.com/microsoft/STL/pull/1057) `<barrier>`, `<latch>`, and `<semaphore>`
-- Merged **partial** C++20 features:
+- Merged *partial* C++20 features:
   * [P0896R4](https://wg21.link/P0896R4) Ranges:
     + [#888](https://github.com/microsoft/STL/pull/888) algorithm `ranges::move`
     + [#892](https://github.com/microsoft/STL/pull/892) algorithm `ranges::is_permutation`
@@ -458,7 +458,7 @@ C++20 features generally require the [`/std:c++latest` compiler option][].
   * [P1956R1](https://wg21.link/P1956R1) [#524](https://github.com/microsoft/STL/pull/524) `<bit>` `has_single_bit()`, `bit_ceil()`, `bit_floor()`, `bit_width()`
   * [P1976R2](https://wg21.link/P1976R2) [#500](https://github.com/microsoft/STL/pull/500) Explicit Constructors For Fixed-Extent `span` From Dynamic-Extent Ranges
   * [P2116R0](https://wg21.link/P2116R0) [#587](https://github.com/microsoft/STL/pull/587) Removing `tuple`-Like Protocol Support From Fixed-Extent `span`
-- Merged **partial** C++20 features:
+- Merged *partial* C++20 features:
   * [P0768R1](https://wg21.link/P0768R1) [#515](https://github.com/microsoft/STL/pull/515) Library Support For The Spaceship Comparison Operator `<=>`; includes `lexicographical_compare_three_way`.
   * [P0784R7](https://wg21.link/P0784R7) [#501](https://github.com/microsoft/STL/pull/501) Library Support For More `constexpr` Containers; includes `construct_at`.
   * [P0896R4](https://wg21.link/P0896R4) Ranges:
@@ -478,7 +478,7 @@ C++20 features generally require the [`/std:c++latest` compiler option][].
   * [LWG-3329](https://wg21.link/lwg3329) [#512](https://github.com/microsoft/STL/pull/512) `totally_ordered_with` both directly and indirectly requires `common_reference_with`
   * [LWG-3330](https://wg21.link/lwg3330) [#513](https://github.com/microsoft/STL/pull/513) Include `<compare>` from most library headers
   * [LWG-3390](https://wg21.link/lwg3390) [#567](https://github.com/microsoft/STL/pull/567) `make_move_iterator()` cannot be used to construct a `move_iterator` for a move-only iterator
-- Merged **proposed** resolutions for LWG issues that were eventually accepted at the November 2020 virtual plenary meeting:
+- Merged *proposed* resolutions for LWG issues that were eventually accepted at the November 2020 virtual plenary meeting:
   * [LWG-3420](https://wg21.link/lwg3420) [#786](https://github.com/microsoft/STL/pull/786) _`cpp17-iterator`_ should check that the type looks like an iterator first
   * [LWG-3446](https://wg21.link/lwg3446) [#834](https://github.com/microsoft/STL/pull/834) `indirectly_readable_traits` ambiguity for types with both `value_type` and `element_type`
 - Fixed bugs:
@@ -598,7 +598,7 @@ C++20 features generally require the [`/std:c++latest` compiler option][].
   * [P1964R2](https://wg21.link/P1964R2) [#565](https://github.com/microsoft/STL/pull/565) Replacing `boolean` With _`boolean-testable`_
   * [P2091R0](https://wg21.link/P2091R0) [#565](https://github.com/microsoft/STL/pull/565) Fixing Issues With Range Access CPOs
   * [P2102R0](https://wg21.link/P2102R0) [#565](https://github.com/microsoft/STL/pull/565) Making "Implicit Expression Variations" More Explicit
-- Merged **partial** C++20 features:
+- Merged *partial* C++20 features:
   * [P0768R1](https://wg21.link/P0768R1) Library Support For The Spaceship Comparison Operator `<=>`
     + [#402](https://github.com/microsoft/STL/pull/402) Deprecated `std::rel_ops`.
   * [P0896R4](https://wg21.link/P0896R4) Ranges:
@@ -684,7 +684,7 @@ C++20 features generally require the [`/std:c++latest` compiler option][].
   * [LWG-3199](https://wg21.link/lwg3199) [#353](https://github.com/microsoft/STL/pull/353) `istream >> bitset<0>` fails
   * [LWG-3257](https://wg21.link/lwg3257) [#353](https://github.com/microsoft/STL/pull/353) Missing feature testing macro update from P0858
   * [LWG-3266](https://wg21.link/lwg3266) [#353](https://github.com/microsoft/STL/pull/353) `to_chars(bool)` should be deleted
-- Merged **proposed** resolutions for LWG issues (not yet accepted for the C++ Working Draft, but we've chosen to implement this speculatively):
+- Merged *proposed* resolutions for LWG issues (not yet accepted for the C++ Working Draft, but we've chosen to implement this speculatively):
   * [LWG-3268](https://wg21.link/lwg3268) [#151](https://github.com/microsoft/STL/pull/151) `memory_order::memory_order_meow` broken in C++20
 - Fixed bugs:
   * Restored `swap(unique_ptr&, unique_ptr&)` which was mistakenly removed. [#170](https://github.com/microsoft/STL/pull/170)
