@@ -31,7 +31,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Merged C++23 features:
   * [P2404R3](https://wg21.link/P2404R3) [#3345](https://github.com/microsoft/STL/pull/3345) Move-Only Types For Comparison Concepts
   * [P2474R2](https://wg21.link/P2474R2) [#3142](https://github.com/microsoft/STL/pull/3142) `views::repeat`
-- Merged **partial** C++23 features:
+- Merged *partial* C++23 features:
   * [P2165R4](https://wg21.link/P2165R4) Compatibility Between `tuple`, `pair`, And *tuple-like* Objects:
     + Changes to `pair`. [#3323](https://github.com/microsoft/STL/pull/3323)
   * [P2321R2](https://wg21.link/P2321R2) `zip`:
@@ -155,7 +155,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 # VS 2022 17.5 Preview 2
 - Merged C++23 features:
   * [P2322R6](https://wg21.link/P2322R6) [#3099](https://github.com/microsoft/STL/pull/3099) `ranges::fold_left`, `ranges::fold_right`, etc.
-- Merged **partial** C++23 features:
+- Merged *partial* C++23 features:
   * [P2278R4](https://wg21.link/P2278R4) `cbegin` Should Always Return A Constant Iterator:
     + The "Iterators" section, including `basic_const_iterator`, `make_const_iterator()`, and `make_const_sentinel()`. [#3043](https://github.com/microsoft/STL/pull/3043)
   * [P2321R2](https://wg21.link/P2321R2) `zip`:
@@ -440,7 +440,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [P2273R3](https://wg21.link/P2273R3) [#2582](https://github.com/microsoft/STL/pull/2582) `constexpr` `unique_ptr`
   * [P2442R1](https://wg21.link/P2442R1) [#2670](https://github.com/microsoft/STL/pull/2670) [#2685](https://github.com/microsoft/STL/pull/2685) Windowing Range Adaptors: `views::chunk`, `views::slide`
   * [P2443R1](https://wg21.link/P2443R1) [#2565](https://github.com/microsoft/STL/pull/2565) `views::chunk_by`
-- Merged **partial** C++23 features:
+- Merged *partial* C++23 features:
   * [P2321R2](https://wg21.link/P2321R2) `zip`:
     + Changes to `tuple`, `pair`, and `vector<bool>::reference`. [#2687](https://github.com/microsoft/STL/pull/2687)
 - Merged LWG issue resolutions:
@@ -783,7 +783,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [LWG-3548](https://wg21.link/lwg3548) [#2007](https://github.com/microsoft/STL/pull/2007) `shared_ptr` construction from `unique_ptr` should move (not copy) the deleter
   * [LWG-3553](https://wg21.link/lwg3553) [#1990](https://github.com/microsoft/STL/pull/1990) Useless constraint in `split_view::`*`outer-iterator`*`::value_type::begin()`
   * [LWG-3555](https://wg21.link/lwg3555) [#1989](https://github.com/microsoft/STL/pull/1989) `{transform,elements}_view::`*`iterator`*`::iterator_concept` should consider `const`-qualification of the underlying range
-- Merged **partial** LWG issue resolutions:
+- Merged *partial* LWG issue resolutions:
   * [P2259R1](https://wg21.link/P2259R1) [#1939](https://github.com/microsoft/STL/pull/1939) Repairing Input Range Adaptors And `counted_iterator`
     + The `counted_iterator` part is implemented; the input range adaptors part is not yet implemented.
 - Fixed bugs:
