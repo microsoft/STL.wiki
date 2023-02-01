@@ -68,6 +68,8 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 | [#3322][]: [P2321R2][]: Added `std::views::zip_transform`.                                                  | 2023-01-12 | Coming soon... |
 <!-- Skipping 2023-01-19 -->
 <!-- Skipping 2023-01-26 -->
+<!-- 2023-02-02 [#3361][]: Implement [P2505R5][] Monadic Functions For `std::expected` -->
+<!-- FUTURE [#3337][]: [P2093R14][]: Formatted Output -->
 
 [#1131]: https://github.com/microsoft/STL/pull/1131
 [#1502]: https://github.com/microsoft/STL/pull/1502
