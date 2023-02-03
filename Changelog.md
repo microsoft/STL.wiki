@@ -45,6 +45,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [LWG-3798](https://wg21.link/lwg3798) [#3359](https://github.com/microsoft/STL/pull/3359) Rvalue reference and `iterator_category`
 - Merged *proposed* resolutions for LWG issues (not yet accepted for the C++ Working Draft, but we've chosen to implement this speculatively):
   * [LWG-3857](https://wg21.link/lwg3857) [#3348](https://github.com/microsoft/STL/pull/3348) `basic_string_view` should allow explicit conversion when only traits vary
+  * [LWG-3867](https://wg21.link/lwg3867) [#3367](https://github.com/microsoft/STL/pull/3367) Should `std::basic_osyncstream`'s move assignment operator be `noexcept`?
 - Fixed bugs:
   * Fixed `numeric_limits` to correctly report that `is_signed` is `true` for the STL's internal 128-bit signed-integer-class type. [#3291](https://github.com/microsoft/STL/pull/3291)
   * Fixed `<stacktrace>` to correctly pass `SYMOPT_FAIL_CRITICAL_ERRORS` to the Windows API. [#3292](https://github.com/microsoft/STL/pull/3292)
