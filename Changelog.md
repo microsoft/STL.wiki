@@ -61,6 +61,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + These were mistakenly omitted when [P0040R3](https://wg21.link/P0040R3) Extending Memory Management Tools and [P0024R2](https://wg21.link/P0024R2) Parallel Algorithms were implemented (in VS 2017 15.3 and 15.7, respectively).
   * Fixed `vector<bool, Alloc>` on 32-bit platforms with 64-bit `difference_type`s to support storing more than 2<sup>32</sup> bits. [#3342](https://github.com/microsoft/STL/pull/3342)
   * Fixed a compiler error when calling `ranges::prev` on an `iota_view` iterator in debug mode. [#3356](https://github.com/microsoft/STL/pull/3356)
+  * Fixed `ranges::minmax` to avoid moving from an element twice when called with a single-element range of `move_iterator`s. [#3366](https://github.com/microsoft/STL/pull/3366)
 - Enhanced behavior:
   * Changed `<mutex>` to use scope guards instead of `throw;`, making debugging easier when exceptions are thrown. [#3321](https://github.com/microsoft/STL/pull/3321)
   * Strengthened the exception specifications for:
