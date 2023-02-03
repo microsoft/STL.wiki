@@ -74,7 +74,9 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Code cleanups:
   * Various cleanups (described in detail in the PRs, not repeated here). [#3293](https://github.com/microsoft/STL/pull/3293) [#3300](https://github.com/microsoft/STL/pull/3300)
   * Removed unused internal machinery. [#3299](https://github.com/microsoft/STL/pull/3299)
-  * Simplified `promise` and `packaged_task` by defaulting some of their special member functions. [#3315](https://github.com/microsoft/STL/pull/3315)
+  * Simplified types by defaulting some of their special member functions:
+    + `promise` and `packaged_task`. [#3315](https://github.com/microsoft/STL/pull/3315)
+    + `shared_mutex`, `shared_timed_mutex`, and `shared_lock`. [#3352](https://github.com/microsoft/STL/pull/3352)
   * Removed compiler bug workarounds. [#3351](https://github.com/microsoft/STL/pull/3351) [#3350](https://github.com/microsoft/STL/pull/3350)
 - Infrastructure improvements:
   * Updated dependencies. [#3340](https://github.com/microsoft/STL/pull/3340) [#3351](https://github.com/microsoft/STL/pull/3351)
