@@ -63,6 +63,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed `vector<bool, Alloc>` on 32-bit platforms with 64-bit `difference_type`s to support storing more than 2<sup>32</sup> bits. [#3342](https://github.com/microsoft/STL/pull/3342)
   * Fixed a compiler error when calling `ranges::prev` on an `iota_view` iterator in debug mode. [#3356](https://github.com/microsoft/STL/pull/3356)
   * Fixed `ranges::minmax` to avoid moving from an element twice when called with a single-element range of `move_iterator`s. [#3366](https://github.com/microsoft/STL/pull/3366)
+  * Fixed a minor conformance issue in the `std.ixx` Standard Library Module. [#3373](https://github.com/microsoft/STL/pull/3373)
+    + When `module;` introduces a global module fragment, it is required to be the first thing in the file other than comments, although MSVC doesn't enforce this rule yet.
 - Enhanced behavior:
   * Changed `<mutex>` to use scope guards instead of `throw;`, making debugging easier when exceptions are thrown. [#3321](https://github.com/microsoft/STL/pull/3321)
   * Strengthened the exception specifications for:
