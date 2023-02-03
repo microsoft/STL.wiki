@@ -82,6 +82,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + `promise` and `packaged_task`. [#3315](https://github.com/microsoft/STL/pull/3315)
     + `shared_mutex`, `shared_timed_mutex`, and `shared_lock`. [#3352](https://github.com/microsoft/STL/pull/3352)
   * Removed compiler bug workarounds. [#3351](https://github.com/microsoft/STL/pull/3351) [#3350](https://github.com/microsoft/STL/pull/3350)
+  * Changed more temporary objects to be constructed with braces instead of parentheses. [#3277](https://github.com/microsoft/STL/pull/3277)
 - Infrastructure improvements:
   * Updated dependencies. [#3340](https://github.com/microsoft/STL/pull/3340) [#3351](https://github.com/microsoft/STL/pull/3351)
     + Updated build compiler to VS 2022 17.5 Preview 3.
