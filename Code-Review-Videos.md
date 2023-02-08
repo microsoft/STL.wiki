@@ -66,9 +66,8 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 | [#3164][]: Re-enable ASAN string annotations                                                                | 2022-11-03 | Coming soon... |
 | [#3268][]: [P1223R5][]: find_last, et al.                                                                   | 2022-12-08 | Coming soon... |
 | [#3322][]: [P2321R2][]: Added `std::views::zip_transform`.                                                  | 2023-01-12 | Coming soon... |
-<!-- Skipping 2023-01-19 -->
-<!-- Skipping 2023-01-26 -->
-<!-- 2023-02-02 [#3361][]: Implement [P2505R5][] Monadic Functions For `std::expected` -->
+| [#3361][]: Implement [P2505R5][] Monadic Functions<br>For `std::expected`                                   | 2023-02-07 | Coming soon... | 
+<!-- Skipping 2023-02-09 -->
 <!-- FUTURE [#3337][]: [P2093R14][]: Formatted Output -->
 
 [#1131]: https://github.com/microsoft/STL/pull/1131
@@ -117,6 +116,7 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 [#3164]: https://github.com/microsoft/STL/pull/3164
 [#3268]: https://github.com/microsoft/STL/pull/3268
 [#3322]: https://github.com/microsoft/STL/pull/3322
+[#3361]: https://github.com/microsoft/STL/pull/3361
 
 [P0323R12]: https://wg21.link/P0323R12
 [P0448R4]: https://wg21.link/P0448R4
@@ -135,3 +135,4 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 [P2387R3]: https://wg21.link/P2387R3
 [P2440R1]: https://wg21.link/P2440R1
 [P2441R2]: https://wg21.link/P2441R2
+[P2505R5]: https://wg21.link/P2505R5
