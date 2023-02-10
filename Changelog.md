@@ -32,6 +32,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 # Expected in VS 2022 17.7 Preview 1
 - Merged C++23 features:
   * [P2505R5](https://wg21.link/P2505R5) [#3361](https://github.com/microsoft/STL/pull/3361) Monadic Functions For `expected`
+- Fixed bugs:
+  * Changed the STL's usage of a compiler-specific custom attribute to defend against macros. [#3380](https://github.com/microsoft/STL/pull/3380)
 
 # Expected in VS 2022 17.6 Preview 3
 - Improved performance:
