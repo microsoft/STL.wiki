@@ -42,7 +42,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Enhanced behavior:
   * Refactored `ranges::minmax` and `ranges::minmax_element` to detect the single-element case naturally. [#3384](https://github.com/microsoft/STL/pull/3384)
 - Code cleanups:
-  * Various cleanups (described in detail in the PRs, not repeated here). [#3394](https://github.com/microsoft/STL/pull/3394)
+  * Updated comments after a compiler bug was fixed. [#3394](https://github.com/microsoft/STL/pull/3394)
 
 # Expected in VS 2022 17.6 Preview 3
 - Improved performance:
