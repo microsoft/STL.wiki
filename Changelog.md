@@ -43,6 +43,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Refactored `ranges::minmax` and `ranges::minmax_element` to detect the single-element case naturally. [#3384](https://github.com/microsoft/STL/pull/3384)
 - Code cleanups:
   * Updated comments after a compiler bug was fixed. [#3394](https://github.com/microsoft/STL/pull/3394)
+  * Updated tests and separately compiled sources to directly use the `[[nodiscard]]` attribute. [#3397](https://github.com/microsoft/STL/pull/3397)
 - Updated `_MSVC_STL_UPDATE`. [#3395](https://github.com/microsoft/STL/pull/3395)
 
 # Expected in VS 2022 17.6 Preview 3
