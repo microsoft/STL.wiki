@@ -50,6 +50,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Refactored `ranges::minmax` and `ranges::minmax_element` to detect the single-element case naturally. [#3384](https://github.com/microsoft/STL/pull/3384)
   * Strengthened the exception specifications for:
     + Various non-member and member functions in `<condition_variable>`, `<mutex>`, `<shared_mutex>`, and `<thread>`. [#3388](https://github.com/microsoft/STL/pull/3388)
+  * Changed the STL's user-defined literals to be consistently defined as `operator""meow` without a space, because [CWG-2521](https://cplusplus.github.io/CWG/issues/2521.html) is deprecating the form `operator"" woof` with a space. [#3453](https://github.com/microsoft/STL/pull/3453)
 - Improved test coverage:
   * Added more tests for `views::drop`, `views::drop_while`, `views::take`, and `views::take_while`. [#3390](https://github.com/microsoft/STL/pull/3390)
 - Code cleanups:
