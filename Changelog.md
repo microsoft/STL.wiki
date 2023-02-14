@@ -35,6 +35,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Merged LWG issue resolutions:
   * [LWG-3810](https://wg21.link/lwg3810) [#3421](https://github.com/microsoft/STL/pull/3421) CTAD for `std::basic_format_args`
   * [LWG-3848](https://wg21.link/lwg3848) [#3410](https://github.com/microsoft/STL/pull/3410) `slide_view` missing `base` accessor
+  * [LWG-3850](https://wg21.link/lwg3850) [#3423](https://github.com/microsoft/STL/pull/3423) `views::as_const` on `empty_view<T>` should return `empty_view<const T>`
 - Fixed bugs:
   * Changed the STL's usage of a compiler-specific custom attribute to defend against macros. [#3380](https://github.com/microsoft/STL/pull/3380)
   * Fixed Clang `-Wdeprecated` warnings that said "out-of-line definition of constexpr static data member is redundant in C++17 and is deprecated". [#3381](https://github.com/microsoft/STL/pull/3381)
