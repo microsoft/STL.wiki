@@ -43,6 +43,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Refactored `ranges::minmax` and `ranges::minmax_element` to detect the single-element case naturally. [#3384](https://github.com/microsoft/STL/pull/3384)
   * Strengthened the exception specifications for:
     + Various non-member and member functions in `<condition_variable>`, `<mutex>`, `<shared_mutex>`, and `<thread>`. [#3388](https://github.com/microsoft/STL/pull/3388)
+- Improved test coverage:
+  * Added more tests for `views::drop`, `views::drop_while`, `views::take`, and `views::take_while`. [#3390](https://github.com/microsoft/STL/pull/3390)
 - Code cleanups:
   * Updated comments after a compiler bug was fixed. [#3394](https://github.com/microsoft/STL/pull/3394)
   * Updated tests and separately compiled sources to directly use the `[[nodiscard]]` attribute. [#3397](https://github.com/microsoft/STL/pull/3397)
