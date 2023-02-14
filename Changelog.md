@@ -32,6 +32,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 # Expected in VS 2022 17.7 Preview 1
 - Merged C++23 features:
   * [P2505R5](https://wg21.link/P2505R5) [#3361](https://github.com/microsoft/STL/pull/3361) Monadic Functions For `expected`
+  * [P2711R1](https://wg21.link/P2711R1) [#3451](https://github.com/microsoft/STL/pull/3451) Making Multi-Param Constructors Of Views `explicit`
 - Merged LWG issue resolutions:
   * [LWG-3810](https://wg21.link/lwg3810) [#3421](https://github.com/microsoft/STL/pull/3421) CTAD for `std::basic_format_args`
   * [LWG-3848](https://wg21.link/lwg3848) [#3410](https://github.com/microsoft/STL/pull/3410) `slide_view` missing `base` accessor
