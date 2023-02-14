@@ -36,6 +36,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [P2711R1](https://wg21.link/P2711R1) [#3451](https://github.com/microsoft/STL/pull/3451) Making Multi-Param Constructors Of Views `explicit`
 - Merged LWG issue resolutions:
   * [LWG-3769](https://wg21.link/lwg3769) [#3459](https://github.com/microsoft/STL/pull/3459) `basic_const_iterator::operator==` causes infinite constraint recursion
+  * [LWG-3772](https://wg21.link/lwg3772) [#3462](https://github.com/microsoft/STL/pull/3462) `repeat_view`'s piecewise constructor is missing preconditions
   * [LWG-3810](https://wg21.link/lwg3810) [#3421](https://github.com/microsoft/STL/pull/3421) CTAD for `std::basic_format_args`
   * [LWG-3848](https://wg21.link/lwg3848) [#3410](https://github.com/microsoft/STL/pull/3410) `slide_view` missing `base` accessor
   * [LWG-3850](https://wg21.link/lwg3850) [#3423](https://github.com/microsoft/STL/pull/3423) `views::as_const` on `empty_view<T>` should return `empty_view<const T>`
