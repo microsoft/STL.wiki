@@ -41,6 +41,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Used `if constexpr` instead of overloads in internal machinery. [#3389](https://github.com/microsoft/STL/pull/3389)
 - Enhanced behavior:
   * Refactored `ranges::minmax` and `ranges::minmax_element` to detect the single-element case naturally. [#3384](https://github.com/microsoft/STL/pull/3384)
+  * Strengthened the exception specifications for:
+    + Various non-member and member functions in `<condition_variable>`, `<mutex>`, `<shared_mutex>`, and `<thread>`. [#3388](https://github.com/microsoft/STL/pull/3388)
 - Code cleanups:
   * Updated comments after a compiler bug was fixed. [#3394](https://github.com/microsoft/STL/pull/3394)
   * Updated tests and separately compiled sources to directly use the `[[nodiscard]]` attribute. [#3397](https://github.com/microsoft/STL/pull/3397)
