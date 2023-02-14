@@ -50,6 +50,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Updated tests and separately compiled sources to directly use the `[[nodiscard]]` attribute. [#3397](https://github.com/microsoft/STL/pull/3397)
 - Infrastructure improvements:
   * Added GitHub Actions to automatically add PR cards to the Code Reviews project. [#3393](https://github.com/microsoft/STL/pull/3393)
+  * Fixed the build system to properly pass options when assembling the "alias objects". [#3402](https://github.com/microsoft/STL/pull/3402)
 - Updated `_MSVC_STL_UPDATE`. [#3395](https://github.com/microsoft/STL/pull/3395)
 
 # Expected in VS 2022 17.6 Preview 3
