@@ -60,6 +60,9 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Infrastructure improvements:
   * Added GitHub Actions to automatically add PR cards to the Code Reviews project. [#3393](https://github.com/microsoft/STL/pull/3393)
   * Fixed the build system to properly pass options when assembling the "alias objects". [#3402](https://github.com/microsoft/STL/pull/3402)
+  * Updated dependencies. [#3467](https://github.com/microsoft/STL/pull/3467)
+    + Updated build compiler to VS 2022 17.5 Preview 6.
+    + Updated Python to 3.11.2.
 - Updated `_MSVC_STL_UPDATE`. [#3395](https://github.com/microsoft/STL/pull/3395)
 
 # Expected in VS 2022 17.6 Preview 2
