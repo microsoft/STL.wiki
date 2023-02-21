@@ -5,11 +5,11 @@ This repo supports [custom autolinks](https://docs.github.com/en/github/writing-
 |            Pattern | Notes | Example |
 |--------------------|-------|---------|
 | CMake-&lt;num&gt;  | CMake bugs                   | [CMake-24249](https://gitlab.kitware.com/cmake/cmake/-/issues/24249) |
+| CWG-&lt;num&gt;    | Core Working Group issues    | [CWG-2628](https://cplusplus.github.io/CWG/issues/2628.html) |
 | DevCom-&lt;num&gt; | Developer Community bugs     | [DevCom-724444](https://developercommunity.visualstudio.com/t/724444) |
 | LLVM-&lt;num&gt;   | Pre-GitHub Clang/LLVM/libc++ bugs       | [LLVM-41915](https://llvm.org/PR41915) |
 | LLVM-D&lt;num&gt;  | Clang/LLVM/libcxx patches    | [LLVM-D73138](https://reviews.llvm.org/D73138) |
 | LWG-&lt;num&gt;    | Library Working Group issues | [LWG-3080](https://cplusplus.github.io/LWG/issue3080) |
-| CWG-&lt;num&gt;    | Core Working Group issues    | [CWG-2628](https://cplusplus.github.io/CWG/issues/2628.html) |
 | WG21-N&lt;num&gt;  | WG21 N-numbered documents    | [WG21-N4190](https://wg21.link/N4190) |
 | WG21-P&lt;num&gt;  | WG21 P-numbered proposals    | [WG21-P1209](https://wg21.link/P1209) |
 
