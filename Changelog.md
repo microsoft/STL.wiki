@@ -25,6 +25,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 * VS 2022 17.8 Preview 1
 
 # Expected in VS 2022 17.6 Preview 3
+<!-- *** Remember to fuse GH-3358 and GH-3488! *** -->
 - Merged C++23 features:
   * [P2505R5](https://wg21.link/P2505R5) [#3361](https://github.com/microsoft/STL/pull/3361) Monadic Functions For `expected`
   * [P2588R3](https://wg21.link/P2588R3) [#3455](https://github.com/microsoft/STL/pull/3455) `barrier`'s Phase Completion Guarantees
@@ -50,6 +51,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Strengthened the exception specifications for:
     + Various non-member and member functions in `<condition_variable>`, `<mutex>`, `<shared_mutex>`, and `<thread>`. [#3388](https://github.com/microsoft/STL/pull/3388)
   * Changed the STL's user-defined literals to be consistently defined as `operator""meow` without a space, because [CWG-2521](https://cplusplus.github.io/CWG/issues/2521.html) is deprecating the form `operator"" woof` with a space. [#3453](https://github.com/microsoft/STL/pull/3453)
+  * Finalized the format of `modules/modules.json`. [#3488](https://github.com/microsoft/STL/pull/3488)
 - Improved test coverage:
   * Added more tests for `views::drop`, `views::drop_while`, `views::take`, and `views::take_while`. [#3390](https://github.com/microsoft/STL/pull/3390)
 - Code cleanups:
