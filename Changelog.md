@@ -1,5 +1,6 @@
 # Table of Contents
 - [VC Redist Lockdown](#vc-redist-lockdown)
+- [Expected in VS 2022 17.7 Preview 1](#expected-in-vs-2022-177-preview-1)
 - [Expected in VS 2022 17.6 Preview 3](#expected-in-vs-2022-176-preview-3)
 - [Expected in VS 2022 17.6 Preview 2](#expected-in-vs-2022-176-preview-2)
 - [Expected in VS 2022 17.6 Preview 1](#expected-in-vs-2022-176-preview-1)
@@ -23,6 +24,10 @@ C++20 and C++23 features generally require the [`/std:c++20` and `/std:c++latest
 To reduce the frequency of required reboots when updating VS (and VS Previews), we "lock down" the Visual C++ Redistributable containing the STL's `msvcp140.dll`. (Most of the STL is header-only, so most changes are unaffected.) Approximately twice a year, specific VS Previews will be "unlocked", so the VC Redist will contain updated DLLs. This will be the next unlocked release:
 
 * VS 2022 17.8 Preview 1
+
+# Expected in VS 2022 17.7 Preview 1
+- Infrastructure improvements:
+  * The internal test runner now understands compile-only tests and `libcxx/expected_results.txt`. Consequently, (1) compile-only tests (`test.compile.pass.cpp`) no longer need a redundant `int main() {} // COMPILE-ONLY`, and (2) we no longer need to redundantly update `libcxx/skipped_tests.txt` (which has been removed) identically to `libcxx/expected_results.txt`. [#3484](https://github.com/microsoft/STL/pull/3484)
 
 # Expected in VS 2022 17.6 Preview 3
 <!-- *** Remember to fuse GH-3358 and GH-3488! *** -->
