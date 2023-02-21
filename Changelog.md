@@ -3,10 +3,9 @@
 - [Expected in VS 2022 17.7 Preview 1](#expected-in-vs-2022-177-preview-1)
 - [Expected in VS 2022 17.6 Preview 3](#expected-in-vs-2022-176-preview-3)
 - [Expected in VS 2022 17.6 Preview 2](#expected-in-vs-2022-176-preview-2)
-- [Expected in VS 2022 17.6 Preview 1](#expected-in-vs-2022-176-preview-1)
-- [VS 2022 17.5 Preview 2](#vs-2022-175-preview-2) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
-- [VS 2022 17.5 Preview 1](#vs-2022-175-preview-1)
-- [VS 2022 17.4](#vs-2022-174) - latest production version, see the [VS 2022 Release Notes][]
+- [VS 2022 17.6 Preview 1](#vs-2022-176-preview-1) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.5](#vs-2022-175) - latest production version, see the [VS 2022 Release Notes][]
+- [VS 2022 17.4](#vs-2022-174)
 - [VS 2022 17.3](#vs-2022-173)
 - [VS 2022 17.2](#vs-2022-172)
 - [VS 2022 17.1](#vs-2022-171)
@@ -136,7 +135,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Updated Boost.Math to 1.81.0. [#3312](https://github.com/microsoft/STL/pull/3312)
 - Updated `_MSVC_STL_UPDATE`. [#3362](https://github.com/microsoft/STL/pull/3362)
 
-# Expected in VS 2022 17.6 Preview 1
+# VS 2022 17.6 Preview 1
 - Merged C++23 features:
   * [P1223R5](https://wg21.link/P1223R5) [#3268](https://github.com/microsoft/STL/pull/3268) `ranges::find_last`, `ranges::find_last_if`, `ranges::find_last_if_not`
   * [P2167R3](https://wg21.link/P2167R3) [#3258](https://github.com/microsoft/STL/pull/3258) Improving *`boolean-testable`* Usage
@@ -206,63 +205,24 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Updated Python to 3.11.1.
 - Updated `_MSVC_STL_UPDATE`. [#3191](https://github.com/microsoft/STL/pull/3191) [#3264](https://github.com/microsoft/STL/pull/3264)
 
-# VS 2022 17.5 Preview 2
+# VS 2022 17.5
 - Merged C++23 features:
   * [P2322R6](https://wg21.link/P2322R6) [#3099](https://github.com/microsoft/STL/pull/3099) `ranges::fold_left`, `ranges::fold_right`, etc.
-- Merged *partial* C++23 features:
-  * [P2278R4](https://wg21.link/P2278R4) `cbegin` Should Always Return A Constant Iterator:
-    + The "Iterators" section, including `basic_const_iterator`, `make_const_iterator()`, and `make_const_sentinel()`. [#3043](https://github.com/microsoft/STL/pull/3043)
-  * [P2321R2](https://wg21.link/P2321R2) `zip`:
-    + `views::zip`. [#3035](https://github.com/microsoft/STL/pull/3035)
-    + Note: `views::zip_transform`, `views::adjacent`, and `views::adjacent_transform` are the parts that remain to be implemented.
-- Merged *proposed* resolutions for LWG issues (not yet accepted for the C++ Working Draft, but we've chosen to implement this speculatively):
-  * [LWG-3788](https://wg21.link/lwg3788) [#3130](https://github.com/microsoft/STL/pull/3130) `jthread::operator=(jthread&&)` postconditions are unimplementable under self-assignment
-- Fixed bugs:
-  * Fixed compiler errors in `reference_wrapper`, `thread`, and `variant` involving incomplete types. [#3101](https://github.com/microsoft/STL/pull/3101) [#3148](https://github.com/microsoft/STL/pull/3148)
-  * When `chrono::time_zone::get_info()` throws an exception, fixed it to report `GetLastError()` as intended, instead of `"The operation completed successfully."` [#3122](https://github.com/microsoft/STL/pull/3122)
-  * Fixed incorrect results returned by `ellint_2()`. [#3077](https://github.com/microsoft/STL/pull/3077)
-  * Fixed `error_category`'s default constructor to be `constexpr`. [#3139](https://github.com/microsoft/STL/pull/3139) [#3176](https://github.com/microsoft/STL/pull/3176)
-  * Fixed all headers to avoid emitting the off-by-default "warning C5262: implicit fall-through occurs here; are you missing a `break` statement? Use `[[fallthrough]]` when a `break` statement is intentionally omitted between `case`s". [#3162](https://github.com/microsoft/STL/pull/3162)
-  * Fixed compiler errors in certain `<ranges>` scenarios by properly constraining *`movable-box`*'s copy constructors. [#3171](https://github.com/microsoft/STL/pull/3171)
-- Improved performance:
-  * Optimized `gcd()` to avoid a redundant shift. [#3127](https://github.com/microsoft/STL/pull/3127)
-  * Optimized `locale::classic()` for a 10x speedup (times, not percent). [#3048](https://github.com/microsoft/STL/pull/3048)
-  * Added an attribute to `move()`, `forward()`, `move_if_noexcept()`, and `forward_like()` that will allow the MSVC compiler to intrinsically implement them without emitting function calls. [#3182](https://github.com/microsoft/STL/pull/3182)
-- Improved throughput:
-  * `<format>` now includes fewer headers. [#3128](https://github.com/microsoft/STL/pull/3128)
-  * Moved random number generator machinery out of `<xutility>`, one of the STL's central internal headers. [#3157](https://github.com/microsoft/STL/pull/3157)
-- Enhanced behavior:
-  * Improved `<format>`'s compiler error messages for unformattable types. [#3080](https://github.com/microsoft/STL/pull/3080)
-- Improved test coverage:
-  * Updated our LLVM submodule reference, including new tests, and updates to the `any`/`optional`/`variant` shared test code. [#2976](https://github.com/microsoft/STL/pull/2976)
-  * Fixed bogus test code discovered by Clang 15. [#3135](https://github.com/microsoft/STL/pull/3135)
-  * Fixed the off-by-default "exhaustive" mode of the parallel `is_partitioned()` test. [#3174](https://github.com/microsoft/STL/pull/3174)
-- Code cleanups:
-  * Improved Python scripts. [#3123](https://github.com/microsoft/STL/pull/3123)
-  * Removed compiler bug workarounds. [#3155](https://github.com/microsoft/STL/pull/3155)
-  * Moved `<atomic>` implementation details, preparing for later changes. [#3124](https://github.com/microsoft/STL/pull/3124)
-  * Removed unnecessary partial specializations of `common_type` for the STL's internal 128-bit integer-class types. [#3153](https://github.com/microsoft/STL/pull/3153)
-  * Various cleanups (described in detail in the PRs, not repeated here). [#3177](https://github.com/microsoft/STL/pull/3177) [#3178](https://github.com/microsoft/STL/pull/3178)
-- Infrastructure improvements:
-  * Updated dependencies. [#3155](https://github.com/microsoft/STL/pull/3155)
-    + Updated build compiler to VS 2022 17.4 Preview 3.
-    + Updated Boost.Math to 1.80.0 (now also used by the MSVC-internal build). [#3077](https://github.com/microsoft/STL/pull/3077)
-    + Updated Clang to 15.0.1 (now required).
-    + Updated Google Benchmark to 1.7.0. [#3151](https://github.com/microsoft/STL/pull/3151)
-    + Updated Python to 3.10.8.
-  * Added GitHub Actions to allow contributors to move their PR cards in the Code Reviews project. [#2584](https://github.com/microsoft/STL/pull/2584)
-- Updated `_MSVC_STL_UPDATE`. [#3147](https://github.com/microsoft/STL/pull/3147)
-
-# VS 2022 17.5 Preview 1
-- Merged C++23 features:
   * [P2465R3](https://wg21.link/P2465R3) [#3108](https://github.com/microsoft/STL/pull/3108) Standard Library Modules `std` And `std.compat`
     + Initially supported for MSVC only; see tracking issue [#1694](https://github.com/microsoft/STL/issues/1694) for lists of known compiler bugs and upcoming fixes.
     + Build system support is a work in progress; currently, build systems must be manually taught to compile `std.ixx` so you can reference `std.ifc` and link `std.obj`. (Similarly for building `std.compat.ixx` into `std.compat.ifc` and `std.compat.obj`.)
     + IntelliSense support is a work in progress; STL test coverage is not yet enabled.
     + Will be supported for Clang after compiler support for modules is available; see [Clang's C++20 implementation status](https://clang.llvm.org/cxx_status.html#cxx20).
   * [P2508R1](https://wg21.link/P2508R1) [#3074](https://github.com/microsoft/STL/pull/3074) `basic_format_string`, `format_string`, `wformat_string`
+- Merged *partial* C++23 features:
+  * [P2278R4](https://wg21.link/P2278R4) `cbegin` Should Always Return A Constant Iterator:
+    + The "Iterators" section, including `basic_const_iterator`, `make_const_iterator()`, and `make_const_sentinel()`. [#3043](https://github.com/microsoft/STL/pull/3043)
+  * [P2321R2](https://wg21.link/P2321R2) `zip`:
+    + `views::zip`. [#3035](https://github.com/microsoft/STL/pull/3035)
+    + Note: `views::zip_transform`, `views::adjacent`, and `views::adjacent_transform` are the parts that remain to be implemented.
 - Merged LWG issue resolutions:
   * [LWG-3711](https://wg21.link/lwg3711) [#2949](https://github.com/microsoft/STL/pull/2949) Missing preconditions for `slide_view` constructor
+  * [LWG-3788](https://wg21.link/lwg3788) [#3130](https://github.com/microsoft/STL/pull/3130) `jthread::operator=(jthread&&)` postconditions are unimplementable under self-assignment
 - Fixed bugs:
   * Fixed compiler warnings when using Standard Library Header Units. [#3069](https://github.com/microsoft/STL/pull/3069)
   * Removed a non-Standard member function `locale::c_str()`. [#3088](https://github.com/microsoft/STL/pull/3088)
@@ -271,29 +231,52 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed compiler errors when building the Standard Library Modules with static RTTI disabled. [#3115](https://github.com/microsoft/STL/pull/3115)
     + Now, building `std.ixx` with `/GR- /D_HAS_STATIC_RTTI=0` will succeed, and `std::any` will simply be unavailable (as it inherently requires static RTTI).
     + Additionally, including `<any>` with static RTTI disabled will emit a warning message but not an error, and the feature-test macro `__cpp_lib_any` will indicate (by its absence) that the feature is unavailable.
+  * Fixed compiler errors in `reference_wrapper`, `thread`, and `variant` involving incomplete types. [#3101](https://github.com/microsoft/STL/pull/3101) [#3148](https://github.com/microsoft/STL/pull/3148)
+  * When `chrono::time_zone::get_info()` throws an exception, fixed it to report `GetLastError()` as intended, instead of `"The operation completed successfully."` [#3122](https://github.com/microsoft/STL/pull/3122)
+  * Fixed incorrect results returned by `ellint_2()`. [#3077](https://github.com/microsoft/STL/pull/3077)
+  * Fixed `error_category`'s default constructor to be `constexpr`. [#3139](https://github.com/microsoft/STL/pull/3139) [#3176](https://github.com/microsoft/STL/pull/3176)
+  * Fixed all headers to avoid emitting the off-by-default "warning C5262: implicit fall-through occurs here; are you missing a `break` statement? Use `[[fallthrough]]` when a `break` statement is intentionally omitted between `case`s". [#3162](https://github.com/microsoft/STL/pull/3162)
+  * Fixed compiler errors in certain `<ranges>` scenarios by properly constraining *`movable-box`*'s copy constructors. [#3171](https://github.com/microsoft/STL/pull/3171)
 - Improved performance:
   * Added support for unwrapping to `move_sentinel`. [#3098](https://github.com/microsoft/STL/pull/3098)
   * Improved the performance of `uniform_int_distribution` by implementing Daniel Lemire's algorithm [Fast Random Integer Generation in an Interval](https://arxiv.org/abs/1805.10941). [#3012](https://github.com/microsoft/STL/pull/3012)
+  * Optimized `gcd()` to avoid a redundant shift. [#3127](https://github.com/microsoft/STL/pull/3127)
+  * Optimized `locale::classic()` for a 10x speedup (times, not percent). [#3048](https://github.com/microsoft/STL/pull/3048)
+  * Added an attribute to `move()`, `forward()`, `move_if_noexcept()`, and `forward_like()` that will allow the MSVC compiler to intrinsically implement them without emitting function calls. [#3182](https://github.com/microsoft/STL/pull/3182)
 - Improved throughput:
   * Significantly improved compile times for `<variant>` `visit()`. [#3070](https://github.com/microsoft/STL/pull/3070)
+  * `<format>` now includes fewer headers. [#3128](https://github.com/microsoft/STL/pull/3128)
+  * Moved random number generator machinery out of `<xutility>`, one of the STL's central internal headers. [#3157](https://github.com/microsoft/STL/pull/3157)
 - Enhanced behavior:
   * Clarified `get_future()`'s `[[nodiscard("message")]]`. [#3068](https://github.com/microsoft/STL/pull/3068)
   * The internal headers `<xatomic.h>`, `<xbit_ops.h>`, and `<xerrc.h>` are now [core headers](https://github.com/microsoft/STL/wiki/The-Difference-Between-Core-And-Non-Core-Headers). [#3116](https://github.com/microsoft/STL/pull/3116)
+  * Improved `<format>`'s compiler error messages for unformattable types. [#3080](https://github.com/microsoft/STL/pull/3080)
 - Improved test coverage:
   * Added test coverage for `<variant>` `visit()` invoking pointers to members. [#3070](https://github.com/microsoft/STL/pull/3070)
   * Expanded test coverage for `forward_like()`. [#3072](https://github.com/microsoft/STL/pull/3072)
   * Updated test coverage for `views::as_rvalue`. [#3089](https://github.com/microsoft/STL/pull/3089)
   * Expanded test coverage for `bind_front()` and `bind_back()`. [#3117](https://github.com/microsoft/STL/pull/3117)
+  * Updated our LLVM submodule reference, including new tests, and updates to the `any`/`optional`/`variant` shared test code. [#2976](https://github.com/microsoft/STL/pull/2976)
+  * Fixed bogus test code discovered by Clang 15. [#3135](https://github.com/microsoft/STL/pull/3135)
+  * Fixed the off-by-default "exhaustive" mode of the parallel `is_partitioned()` test. [#3174](https://github.com/microsoft/STL/pull/3174)
 - Code cleanups:
-  * Various cleanups (described in detail in the PRs, not repeated here). [#3082](https://github.com/microsoft/STL/pull/3082) [#3083](https://github.com/microsoft/STL/pull/3083) [#3084](https://github.com/microsoft/STL/pull/3084) [#3085](https://github.com/microsoft/STL/pull/3085) [#3086](https://github.com/microsoft/STL/pull/3086) [#3090](https://github.com/microsoft/STL/pull/3090) [#3091](https://github.com/microsoft/STL/pull/3091) [#3092](https://github.com/microsoft/STL/pull/3092) [#3093](https://github.com/microsoft/STL/pull/3093)
+  * Various cleanups (described in detail in the PRs, not repeated here). [#3082](https://github.com/microsoft/STL/pull/3082) [#3083](https://github.com/microsoft/STL/pull/3083) [#3084](https://github.com/microsoft/STL/pull/3084) [#3085](https://github.com/microsoft/STL/pull/3085) [#3086](https://github.com/microsoft/STL/pull/3086) [#3090](https://github.com/microsoft/STL/pull/3090) [#3091](https://github.com/microsoft/STL/pull/3091) [#3092](https://github.com/microsoft/STL/pull/3092) [#3093](https://github.com/microsoft/STL/pull/3093) [#3177](https://github.com/microsoft/STL/pull/3177) [#3178](https://github.com/microsoft/STL/pull/3178)
+  * Improved Python scripts. [#3123](https://github.com/microsoft/STL/pull/3123)
+  * Removed compiler bug workarounds. [#3155](https://github.com/microsoft/STL/pull/3155)
+  * Moved `<atomic>` implementation details, preparing for later changes. [#3124](https://github.com/microsoft/STL/pull/3124)
+  * Removed unnecessary partial specializations of `common_type` for the STL's internal 128-bit integer-class types. [#3153](https://github.com/microsoft/STL/pull/3153)
 - Infrastructure improvements:
   * The PR/CI system now uses spot VMs again. [#3071](https://github.com/microsoft/STL/pull/3071)
   * Configured Azure Pipelines to avoid running checks for draft PRs. [#3078](https://github.com/microsoft/STL/pull/3078)
-  * Updated dependencies. [#3104](https://github.com/microsoft/STL/pull/3104)
-    + Updated build compiler to VS 2022 17.4 Preview 2.
+  * Added GitHub Actions to allow contributors to move their PR cards in the Code Reviews project. [#2584](https://github.com/microsoft/STL/pull/2584)
+  * Updated dependencies. [#3104](https://github.com/microsoft/STL/pull/3104) [#3155](https://github.com/microsoft/STL/pull/3155)
+    + Updated build compiler to VS 2022 17.4 Preview 3.
+    + Updated Boost.Math to 1.80.0 (now also used by the MSVC-internal build). [#3077](https://github.com/microsoft/STL/pull/3077)
+    + Updated Clang to 15.0.1 (now required).
     + Updated CMake to 3.24 (now required).
-    + Updated Python to 3.10.7.
-- Updated `_MSVC_STL_UPDATE`. [#3073](https://github.com/microsoft/STL/pull/3073)
+    + Updated Google Benchmark to 1.7.0. [#3151](https://github.com/microsoft/STL/pull/3151)
+    + Updated Python to 3.10.8.
+- Updated `_MSVC_STL_UPDATE`. [#3073](https://github.com/microsoft/STL/pull/3073) [#3147](https://github.com/microsoft/STL/pull/3147)
 
 # VS 2022 17.4
 - Merged C++23 features:
