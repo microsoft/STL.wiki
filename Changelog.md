@@ -25,6 +25,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 * VS 2022 17.8 Preview 1
 
 # Expected in VS 2022 17.7 Preview 1
+- Merged C++23 features:
+  * [P2609R3](https://wg21.link/P2609R3) [#3486](https://github.com/microsoft/STL/pull/3486) Relaxing Ranges Just A Smidge
 - Merged LWG issue resolutions:
   * [LWG-2309](https://wg21.link/lwg2309) [#3469](https://github.com/microsoft/STL/pull/3469) `mutex::lock()` should not throw `device_or_resource_busy`
   * [LWG-3833](https://wg21.link/lwg3833) [#3477](https://github.com/microsoft/STL/pull/3477) Remove specialization `template<size_t N> struct formatter<const charT[N], charT>`
