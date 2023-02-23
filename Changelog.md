@@ -29,6 +29,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [LWG-2309](https://wg21.link/lwg2309) [#3469](https://github.com/microsoft/STL/pull/3469) `mutex::lock()` should not throw `device_or_resource_busy`
   * [LWG-3833](https://wg21.link/lwg3833) [#3477](https://github.com/microsoft/STL/pull/3477) Remove specialization `template<size_t N> struct formatter<const charT[N], charT>`
   * [LWG-3847](https://wg21.link/lwg3847) [#3479](https://github.com/microsoft/STL/pull/3479) `ranges::to` can still return views
+  * [LWG-3860](https://wg21.link/lwg3860) [#3480](https://github.com/microsoft/STL/pull/3480) `range_common_reference_t` is missing
   * [LWG-3862](https://wg21.link/lwg3862) [#3471](https://github.com/microsoft/STL/pull/3471) `basic_const_iterator`'s `common_type` specialization is underconstrained
   * [LWG-3865](https://wg21.link/lwg3865) [#3476](https://github.com/microsoft/STL/pull/3476) Sorting a range of `pair`s
   * [LWG-3872](https://wg21.link/lwg3872) [#3470](https://github.com/microsoft/STL/pull/3470) `basic_const_iterator` should have custom `iter_move`
