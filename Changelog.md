@@ -35,6 +35,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [LWG-3872](https://wg21.link/lwg3872) [#3470](https://github.com/microsoft/STL/pull/3470) `basic_const_iterator` should have custom `iter_move`
 - Fixed bugs:
   * Fixed the `ios_base` constants (e.g. `ios_base::binary`, `ios_base::failbit`, `ios_base::hex`) to have the correct bitmask types. [#3405](https://github.com/microsoft/STL/pull/3405)
+  * Fixed compiler errors found with Clang 16. [#3483](https://github.com/microsoft/STL/pull/3483)
 - Code cleanups:
   * Removed compiler (and CMake) bug workarounds. [#3490](https://github.com/microsoft/STL/pull/3490)
 - Infrastructure improvements:
