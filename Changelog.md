@@ -25,8 +25,13 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 * VS 2022 17.8 Preview 1
 
 # Expected in VS 2022 17.7 Preview 1
+- Code cleanups:
+  * Removed compiler (and CMake) bug workarounds. [#3490](https://github.com/microsoft/STL/pull/3490)
 - Infrastructure improvements:
   * The internal test runner now understands compile-only tests and `libcxx/expected_results.txt`. Consequently, (1) compile-only tests (`test.compile.pass.cpp`) no longer need a redundant `int main() {} // COMPILE-ONLY`, and (2) we no longer need to redundantly update `libcxx/skipped_tests.txt` (which has been removed) identically to `libcxx/expected_results.txt`. [#3484](https://github.com/microsoft/STL/pull/3484)
+  * Updated dependencies. [#3490](https://github.com/microsoft/STL/pull/3490)
+    + Updated build compiler to VS 2022 17.6 Preview 1 (now required).
+    + Updated CMake to 3.25.2 (now required).
 
 # Expected in VS 2022 17.6 Preview 3
 <!-- *** Remember to fuse GH-3358 and GH-3488! *** -->
