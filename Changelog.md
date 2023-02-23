@@ -27,6 +27,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 # Expected in VS 2022 17.7 Preview 1
 - Merged LWG issue resolutions:
   * [LWG-2309](https://wg21.link/lwg2309) [#3469](https://github.com/microsoft/STL/pull/3469) `mutex::lock()` should not throw `device_or_resource_busy`
+  * [LWG-3862](https://wg21.link/lwg3862) [#3471](https://github.com/microsoft/STL/pull/3471) `basic_const_iterator`'s `common_type` specialization is underconstrained
   * [LWG-3872](https://wg21.link/lwg3872) [#3470](https://github.com/microsoft/STL/pull/3470) `basic_const_iterator` should have custom `iter_move`
 - Fixed bugs:
   * Fixed the `ios_base` constants (e.g. `ios_base::binary`, `ios_base::failbit`, `ios_base::hex`) to have the correct bitmask types. [#3405](https://github.com/microsoft/STL/pull/3405)
