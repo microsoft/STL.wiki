@@ -34,6 +34,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [LWG-3860](https://wg21.link/lwg3860) [#3480](https://github.com/microsoft/STL/pull/3480) `range_common_reference_t` is missing
   * [LWG-3862](https://wg21.link/lwg3862) [#3471](https://github.com/microsoft/STL/pull/3471) `basic_const_iterator`'s `common_type` specialization is underconstrained
   * [LWG-3865](https://wg21.link/lwg3865) [#3476](https://github.com/microsoft/STL/pull/3476) Sorting a range of `pair`s
+  * [LWG-3869](https://wg21.link/lwg3869) [#3487](https://github.com/microsoft/STL/pull/3487) Deprecate `std::errc` constants related to UNIX STREAMS
   * [LWG-3872](https://wg21.link/lwg3872) [#3470](https://github.com/microsoft/STL/pull/3470) `basic_const_iterator` should have custom `iter_move`
   * [LWG-3875](https://wg21.link/lwg3875) [#3485](https://github.com/microsoft/STL/pull/3485) `std::ranges::repeat_view<T, IntegerClass>::`*`iterator`* may be ill-formed
 - Fixed bugs:
