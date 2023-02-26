@@ -67,7 +67,7 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 | [#3268][]: [P1223R5][]: find_last, et al.                                                                   | 2022-12-08 | Coming soon... |
 | [#3322][]: [P2321R2][]: Added `std::views::zip_transform`.                                                  | 2023-01-12 | Coming soon... |
 | [#3361][]: Implement [P2505R5][] Monadic Functions<br>For `std::expected`                                   | 2023-02-07 | Coming soon... | 
-<!-- 2023-02-23 #3353 \[vector.bool\] Optimize copy / move algorithms -->
+| [#3353][]: \[vector.bool\] Optimize<br>copy / move algorithms                                               | 2023-02-23 | Coming soon... | 
 <!-- FUTURE [#3337][]: [P2093R14][]: Formatted Output -->
 
 [#1131]: https://github.com/microsoft/STL/pull/1131
@@ -116,6 +116,7 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 [#3164]: https://github.com/microsoft/STL/pull/3164
 [#3268]: https://github.com/microsoft/STL/pull/3268
 [#3322]: https://github.com/microsoft/STL/pull/3322
+[#3353]: https://github.com/microsoft/STL/pull/3353
 [#3361]: https://github.com/microsoft/STL/pull/3361
 
 [P0323R12]: https://wg21.link/P0323R12
