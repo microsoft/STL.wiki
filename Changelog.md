@@ -47,6 +47,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed `<ranges>` to avoid using list-initialization when the difference between braces and parentheses is observable. [#3493](https://github.com/microsoft/STL/pull/3493)
 - Enhanced behavior:
   * Silenced [CodeQL](https://codeql.github.com/) warnings. [#3489](https://github.com/microsoft/STL/pull/3489)
+  * Silenced occurrences (in `bitset::reference` and test code) of MSVC's new off-by-default warning C5267 for deprecated implicit copy constructors/assignment operators. [#3497](https://github.com/microsoft/STL/pull/3497)
 - Code cleanups:
   * Removed compiler (and CMake) bug workarounds. [#3490](https://github.com/microsoft/STL/pull/3490)
 - Infrastructure improvements:
