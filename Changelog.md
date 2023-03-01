@@ -111,7 +111,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Changes to `pair`. [#3323](https://github.com/microsoft/STL/pull/3323)
   * [P2321R2](https://wg21.link/P2321R2) `zip`:
     + `views::zip_transform`. [#3322](https://github.com/microsoft/STL/pull/3322)
-    + Note: `views::adjacent` and `views::adjacent_transform` remain to be implemented.
+    + *Note:* `views::adjacent` and `views::adjacent_transform` remain to be implemented.
 - Merged LWG issue resolutions:
   * [LWG-3736](https://wg21.link/lwg3736) [#3318](https://github.com/microsoft/STL/pull/3318) `move_iterator` missing `disable_sized_sentinel_for` specialization
   * [LWG-3737](https://wg21.link/lwg3737) [#3320](https://github.com/microsoft/STL/pull/3320) `take_view::`*`sentinel`* should provide `operator-`
@@ -125,7 +125,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed `numeric_limits` to correctly report that `is_signed` is `true` for the STL's internal 128-bit signed-integer-class type. [#3291](https://github.com/microsoft/STL/pull/3291)
   * Fixed `<stacktrace>` to correctly pass `SYMOPT_FAIL_CRITICAL_ERRORS` to the Windows API. [#3292](https://github.com/microsoft/STL/pull/3292)
   * Fixed `<charconv>` (and headers that include it, like `<chrono>` and `<format>`) to avoid emitting warning C4365 "signed/unsigned mismatch" when being compiled with `/J`. [#3295](https://github.com/microsoft/STL/pull/3295)
-    + Note: We strongly discourage any use of the [`/J` compiler option](https://learn.microsoft.com/en-us/cpp/build/reference/j-default-char-type-is-unsigned?view=msvc-170), as it's a recipe for One Definition Rule violations and it doesn't improve Standard conformance.
+    + *Note:* We strongly discourage any use of the [`/J` compiler option](https://learn.microsoft.com/en-us/cpp/build/reference/j-default-char-type-is-unsigned?view=msvc-170), as it's a recipe for One Definition Rule violations and it doesn't improve Standard conformance.
   * Fixed `ranges::cbegin`, `ranges::cend`, `ranges::crbegin`, `ranges::crend`, and `ranges::cdata` to behave like their non-`const` counterparts when given array rvalues. [#3316](https://github.com/microsoft/STL/pull/3316)
   * Added compiler bug workarounds:
     + For Clang in `<expected>`. [#3326](https://github.com/microsoft/STL/pull/3326)
@@ -250,7 +250,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + The "Iterators" section, including `basic_const_iterator`, `make_const_iterator()`, and `make_const_sentinel()`. [#3043](https://github.com/microsoft/STL/pull/3043)
   * [P2321R2](https://wg21.link/P2321R2) `zip`:
     + `views::zip`. [#3035](https://github.com/microsoft/STL/pull/3035)
-    + Note: `views::zip_transform`, `views::adjacent`, and `views::adjacent_transform` are the parts that remain to be implemented.
+    + *Note:* `views::zip_transform`, `views::adjacent`, and `views::adjacent_transform` are the parts that remain to be implemented.
 - Merged LWG issue resolutions:
   * [LWG-3711](https://wg21.link/lwg3711) [#2949](https://github.com/microsoft/STL/pull/2949) Missing preconditions for `slide_view` constructor
   * [LWG-3788](https://wg21.link/lwg3788) [#3130](https://github.com/microsoft/STL/pull/3130) `jthread::operator=(jthread&&)` postconditions are unimplementable under self-assignment
