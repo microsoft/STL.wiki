@@ -35,6 +35,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [LWG-3204](https://wg21.link/lwg3204) [#3494](https://github.com/microsoft/STL/pull/3494) `sub_match::swap` only swaps the base class
   * [LWG-3655](https://wg21.link/lwg3655) [#3495](https://github.com/microsoft/STL/pull/3495) The *`INVOKE`* operation and `union` types
   * [LWG-3677](https://wg21.link/lwg3677) [#3396](https://github.com/microsoft/STL/pull/3396) Is a *cv*-qualified `pair` specially handled in uses-allocator construction?
+  * [LWG-3720](https://wg21.link/lwg3720) [#3511](https://github.com/microsoft/STL/pull/3511) Restrict the valid types of *arg-id* for *width* and *precision* in *std-format-spec*
   * [LWG-3733](https://wg21.link/lwg3733) [#3496](https://github.com/microsoft/STL/pull/3496) `ranges::to` misuses *`cpp17-input-iterator`*
   * [LWG-3734](https://wg21.link/lwg3734) [#3503](https://github.com/microsoft/STL/pull/3503) Inconsistency in `inout_ptr` and `out_ptr` for empty case
   * [LWG-3821](https://wg21.link/lwg3821) [#3509](https://github.com/microsoft/STL/pull/3509) `uses_allocator_construction_args` should have overload for *`pair-like`*
