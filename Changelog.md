@@ -31,6 +31,10 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [P2609R3](https://wg21.link/P2609R3) [#3486](https://github.com/microsoft/STL/pull/3486) Relaxing Ranges Just A Smidge
   * [P2655R3](https://wg21.link/P2655R3) [#3513](https://github.com/microsoft/STL/pull/3513) `common_reference_t` Of `reference_wrapper` Should Be A Reference Type
   * [P2770R0](https://wg21.link/P2770R0) [#3466](https://github.com/microsoft/STL/pull/3466) Stashing Stashing Iterators For Proper Flattening
+- Merged *partial* C++23 features:
+  * [P2321R2](https://wg21.link/P2321R2) `zip`:
+    + `views::adjacent` and `views::pairwise`. [#3508](https://github.com/microsoft/STL/pull/3508)
+    + *Note:* `views::adjacent_transform` remains to be implemented.
 - Merged LWG issue resolutions:
   * [LWG-2195](https://wg21.link/lwg2195) [#3506](https://github.com/microsoft/STL/pull/3506) Missing constructors for `match_results`
   * [LWG-2309](https://wg21.link/lwg2309) [#3469](https://github.com/microsoft/STL/pull/3469) `mutex::lock()` should not throw `device_or_resource_busy`
