@@ -37,6 +37,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [LWG-3677](https://wg21.link/lwg3677) [#3396](https://github.com/microsoft/STL/pull/3396) Is a *cv*-qualified `pair` specially handled in uses-allocator construction?
   * [LWG-3733](https://wg21.link/lwg3733) [#3496](https://github.com/microsoft/STL/pull/3496) `ranges::to` misuses *`cpp17-input-iterator`*
   * [LWG-3734](https://wg21.link/lwg3734) [#3503](https://github.com/microsoft/STL/pull/3503) Inconsistency in `inout_ptr` and `out_ptr` for empty case
+  * [LWG-3821](https://wg21.link/lwg3821) [#3509](https://github.com/microsoft/STL/pull/3509) `uses_allocator_construction_args` should have overload for *`pair-like`*
   * [LWG-3833](https://wg21.link/lwg3833) [#3477](https://github.com/microsoft/STL/pull/3477) Remove specialization `template<size_t N> struct formatter<const charT[N], charT>`
   * [LWG-3847](https://wg21.link/lwg3847) [#3479](https://github.com/microsoft/STL/pull/3479) `ranges::to` can still return views
   * [LWG-3860](https://wg21.link/lwg3860) [#3480](https://github.com/microsoft/STL/pull/3480) `range_common_reference_t` is missing
