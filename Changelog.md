@@ -66,7 +66,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Silenced occurrences (in `bitset::reference` and test code) of MSVC's new off-by-default warning C5267 for deprecated implicit copy constructors/assignment operators. [#3497](https://github.com/microsoft/STL/pull/3497)
 - Code cleanups:
   * Removed compiler (and CMake) bug workarounds. [#3490](https://github.com/microsoft/STL/pull/3490) [#3499](https://github.com/microsoft/STL/pull/3499)
-  * Various cleanups (described in detail in the PRs, not repeated here). [#3406](https://github.com/microsoft/STL/pull/3406) [#3539](https://github.com/microsoft/STL/pull/3539) [#3543](https://github.com/microsoft/STL/pull/3543)
+  * Various cleanups (described in detail in the PRs, not repeated here). [#3406](https://github.com/microsoft/STL/pull/3406) [#3539](https://github.com/microsoft/STL/pull/3539) [#3543](https://github.com/microsoft/STL/pull/3543) [#3523](https://github.com/microsoft/STL/pull/3523)
 - Infrastructure improvements:
   * The internal test runner now understands compile-only tests and `libcxx/expected_results.txt`. Consequently, (1) compile-only tests (`test.compile.pass.cpp`) no longer need a redundant `int main() {} // COMPILE-ONLY`, and (2) we no longer need to redundantly update `libcxx/skipped_tests.txt` (which has been removed) identically to `libcxx/expected_results.txt`. [#3484](https://github.com/microsoft/STL/pull/3484)
   * Updated dependencies. [#3490](https://github.com/microsoft/STL/pull/3490)
