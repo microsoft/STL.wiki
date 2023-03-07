@@ -9,7 +9,6 @@
 
 * Merge GitHub and MSVC PRs at the same time, after both of their tests have passed.
   + When mirroring multiple GitHub PRs, the MSVC PR should be a semi-linear merge. Any NON-GitHub changes should be separate commits in the MSVC PR.
-  + When changes affect ASAN (e.g. in `<string>` and `<vector>`), add `asandev` to the reviewers for the MSVC PR.
   + When updating `stl/debugger/STL.natvis`, simultaneously update [VS's `src/vc/CppEE/src/Visualizers/STL.natvis`](https://devdiv.visualstudio.com/DevDiv/_git/VS?version=GBmain&path=%2Fsrc%2Fvc%2FCppEE%2Fsrc%2FVisualizers%2FSTL.natvis).
 * Verify that the PR is [linked](https://docs.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue) to the issues that it resolves.
   + When [linking issues using keywords](https://docs.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword), remember that the Words Of Power are important and they must be repeated when closing multiple issues.
@@ -160,5 +159,6 @@ PRs with submodule changes require special handling, not described here.
 16. If any MSVC-internal changes are necessary, organize them in one or more separate commits, with subjects saying "NON-GitHub: TITLE".
 17. You can now perform local builds, run Contest, and create an MSVC-PR.
 18. Use the `GH-NNNN TITLE` list to prepare Markdown-formatted PR notes. As previously mentioned, you should highlight any merge conflict resolutions.
-19. Select "semi-linear merge" when merging to the MSVC repo (unless you're mirroring only one GitHub PR). This preserves the fine-grained commit structure, and makes it possible/easy to cherry-pick later.
-20. After merging all PRs to the GitHub repo, it's a good idea to verify that GitHub and MSVC are binary-identical. The easy way to do this is to copy each repo, excluding their submodules, to separate working directories. Then `git diff --no-index GITHUB_DIR MSVC_DIR` will detect any differences. (`git` feature request: the ability to exclude specified subdirectories would allow this comparison to be performed in-place.)
+19. When changes affect ASAN (e.g. in `<string>` and `<vector>`), add `asandev` to the reviewers for the MSVC PR.
+20. Select "semi-linear merge" when merging to the MSVC repo (unless you're mirroring only one GitHub PR). This preserves the fine-grained commit structure, and makes it possible/easy to cherry-pick later.
+21. After merging all PRs to the GitHub repo, it's a good idea to verify that GitHub and MSVC are binary-identical. The easy way to do this is to copy each repo, excluding their submodules, to separate working directories. Then `git diff --no-index GITHUB_DIR MSVC_DIR` will detect any differences. (`git` feature request: the ability to exclude specified subdirectories would allow this comparison to be performed in-place.)
