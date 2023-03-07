@@ -63,6 +63,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed `pmr::unsynchronized_pool_resource` to respect `pmr::pool_options::max_blocks_per_chunk` when it's smaller than the default initial number of blocks per chunk. [#3510](https://github.com/microsoft/STL/pull/3510)
 - Improved performance:
   * Slightly optimized `mutex` and `recursive_mutex` construction by avoiding a Windows API call. [#3522](https://github.com/microsoft/STL/pull/3522)
+  * Slightly optimized `unique_ptr` move assignment by avoiding an unnecessary branch. [#3540](https://github.com/microsoft/STL/pull/3540)
 - Enhanced behavior:
   * Silenced [CodeQL](https://codeql.github.com/) warnings. [#3489](https://github.com/microsoft/STL/pull/3489)
   * Silenced occurrences (in `bitset::reference` and test code) of MSVC's new off-by-default warning C5267 for deprecated implicit copy constructors/assignment operators. [#3497](https://github.com/microsoft/STL/pull/3497)
