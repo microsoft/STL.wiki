@@ -63,7 +63,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed `<ranges>` to avoid using list-initialization when the difference between braces and parentheses is observable. [#3493](https://github.com/microsoft/STL/pull/3493)
   * Fixed `pmr::unsynchronized_pool_resource` to respect `pmr::pool_options::max_blocks_per_chunk` when it's smaller than the default initial number of blocks per chunk. [#3510](https://github.com/microsoft/STL/pull/3510)
   * Fixed technically undefined behavior in `<regex>` and `<sstream>` found by Clang/LLVM's Undefined Behavior Sanitizer (UBSan). [#3452](https://github.com/microsoft/STL/pull/3452)
-  * Fixed compiler errors when calling `ranges::equal` with ranges involving `iota_view`. [#3551](https://github.com/microsoft/STL/pull/3551)
+  * Fixed compiler errors when calling `ranges::equal` with ranges involving `views::iota`. [#3551](https://github.com/microsoft/STL/pull/3551)
 - Improved performance:
   * Slightly optimized `mutex` and `recursive_mutex` construction by avoiding a Windows API call. [#3522](https://github.com/microsoft/STL/pull/3522)
   * Slightly optimized `unique_ptr` move assignment by avoiding an unnecessary branch. [#3540](https://github.com/microsoft/STL/pull/3540)
@@ -72,6 +72,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Silenced occurrences (in `bitset::reference` and test code) of MSVC's new off-by-default warning C5267 for deprecated implicit copy constructors/assignment operators. [#3497](https://github.com/microsoft/STL/pull/3497)
 - Improved test coverage:
   * Added test coverage with Clang/LLVM's Undefined Behavior Sanitizer (UBSan). [#3452](https://github.com/microsoft/STL/pull/3452)
+  * Added more tests for `views::empty`, `views::iota`, `views::istream`, `views::repeat`, and `views::single`. [#3553](https://github.com/microsoft/STL/pull/3553)
 - Code cleanups:
   * Removed compiler (and CMake) bug workarounds. [#3490](https://github.com/microsoft/STL/pull/3490) [#3499](https://github.com/microsoft/STL/pull/3499)
   * Various cleanups (described in detail in the PRs, not repeated here). [#3406](https://github.com/microsoft/STL/pull/3406) [#3523](https://github.com/microsoft/STL/pull/3523) [#3524](https://github.com/microsoft/STL/pull/3524) [#3525](https://github.com/microsoft/STL/pull/3525) [#3526](https://github.com/microsoft/STL/pull/3526) [#3527](https://github.com/microsoft/STL/pull/3527) [#3528](https://github.com/microsoft/STL/pull/3528) [#3529](https://github.com/microsoft/STL/pull/3529) [#3530](https://github.com/microsoft/STL/pull/3530) [#3531](https://github.com/microsoft/STL/pull/3531) [#3532](https://github.com/microsoft/STL/pull/3532) [#3533](https://github.com/microsoft/STL/pull/3533) [#3539](https://github.com/microsoft/STL/pull/3539) [#3543](https://github.com/microsoft/STL/pull/3543) [#3547](https://github.com/microsoft/STL/pull/3547)
