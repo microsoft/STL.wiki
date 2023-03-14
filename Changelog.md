@@ -2,8 +2,8 @@
 - [VC Redist Lockdown](#vc-redist-lockdown)
 - [Expected in VS 2022 17.7 Preview 1](#expected-in-vs-2022-177-preview-1)
 - [Expected in VS 2022 17.6 Preview 3](#expected-in-vs-2022-176-preview-3)
-- [Expected in VS 2022 17.6 Preview 2](#expected-in-vs-2022-176-preview-2)
-- [VS 2022 17.6 Preview 1](#vs-2022-176-preview-1) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.6 Preview 2](#vs-2022-176-preview-2) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.6 Preview 1](#vs-2022-176-preview-1)
 - [VS 2022 17.5](#vs-2022-175) - latest production version, see the [VS 2022 Release Notes][]
 - [VS 2022 17.4](#vs-2022-174)
 - [VS 2022 17.3](#vs-2022-173)
@@ -127,7 +127,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Updated Python to 3.11.2.
 - Updated `_MSVC_STL_UPDATE`. [#3395](https://github.com/microsoft/STL/pull/3395)
 
-# Expected in VS 2022 17.6 Preview 2
+# VS 2022 17.6 Preview 2
 - Merged C++23 features:
   * [P2404R3](https://wg21.link/P2404R3) [#3345](https://github.com/microsoft/STL/pull/3345) Move-Only Types For Comparison Concepts
   * [P2474R2](https://wg21.link/P2474R2) [#3142](https://github.com/microsoft/STL/pull/3142) `views::repeat`
