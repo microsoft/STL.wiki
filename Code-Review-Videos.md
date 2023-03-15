@@ -68,9 +68,7 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 | [#3322][]: [P2321R2][]: Added `std::views::zip_transform`.                                                  | 2023-01-12 | Coming soon... |
 | [#3361][]: Implement [P2505R5][] Monadic Functions<br>For `std::expected`                                   | 2023-02-07 | Coming soon... | 
 | [#3353][]: \[vector.bool\] Optimize<br>copy / move algorithms                                               | 2023-02-23 | Coming soon... | 
-<!-- Skipping 2023-03-02 -->
-<!-- Skipping 2023-03-09 -->
-<!-- FUTURE [#3337][]: [P2093R14][]: Formatted Output -->
+| [#3337][]: [P2093R14][]: Formatted Output                                                                   | 2023-03-16 | Coming soon... | 
 
 [#1131]: https://github.com/microsoft/STL/pull/1131
 [#1502]: https://github.com/microsoft/STL/pull/1502
@@ -118,6 +116,7 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 [#3164]: https://github.com/microsoft/STL/pull/3164
 [#3268]: https://github.com/microsoft/STL/pull/3268
 [#3322]: https://github.com/microsoft/STL/pull/3322
+[#3337]: https://github.com/microsoft/STL/pull/3337
 [#3353]: https://github.com/microsoft/STL/pull/3353
 [#3361]: https://github.com/microsoft/STL/pull/3361
 
@@ -133,6 +132,7 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 [P1518R2]: https://wg21.link/P1518R2
 [P1899R3]: https://wg21.link/P1899R3
 [P2077R3]: https://wg21.link/P2077R3
+[P2093R14]: https://wg21.link/P2093R14
 [P2321R2]: https://wg21.link/P2321R2
 [P2328R1]: https://wg21.link/P2328R1
 [P2387R3]: https://wg21.link/P2387R3
