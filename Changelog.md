@@ -28,14 +28,13 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Merged C++23 features:
   * [P2164R9](https://wg21.link/P2164R9) [#3472](https://github.com/microsoft/STL/pull/3472) `views::enumerate`
   * [P2165R4](https://wg21.link/P2165R4) [#3372](https://github.com/microsoft/STL/pull/3372) Compatibility Between `tuple`, `pair`, And *tuple-like* Objects
+  * [P2321R2](https://wg21.link/P2321R2) `zip`, completed by implementing:
+    + `views::adjacent` and `views::pairwise`. [#3508](https://github.com/microsoft/STL/pull/3508)
+    + `views::adjacent_transform` and `views::pairwise_transform`. [#3546](https://github.com/microsoft/STL/pull/3546)
   * [P2609R3](https://wg21.link/P2609R3) [#3486](https://github.com/microsoft/STL/pull/3486) Relaxing Ranges Just A Smidge
   * [P2652R2](https://wg21.link/P2652R2) [#3542](https://github.com/microsoft/STL/pull/3542) Disallowing User Specialization Of `allocator_traits`
   * [P2655R3](https://wg21.link/P2655R3) [#3513](https://github.com/microsoft/STL/pull/3513) `common_reference_t` Of `reference_wrapper` Should Be A Reference Type
   * [P2770R0](https://wg21.link/P2770R0) [#3466](https://github.com/microsoft/STL/pull/3466) Stashing Stashing Iterators For Proper Flattening
-- Merged *partial* C++23 features:
-  * [P2321R2](https://wg21.link/P2321R2) `zip`:
-    + `views::adjacent` and `views::pairwise`. [#3508](https://github.com/microsoft/STL/pull/3508)
-    + *Note:* `views::adjacent_transform` remains to be implemented.
 - Merged LWG issue resolutions:
   * [LWG-2195](https://wg21.link/lwg2195) [#3506](https://github.com/microsoft/STL/pull/3506) Missing constructors for `match_results`
   * [LWG-2309](https://wg21.link/lwg2309) [#3469](https://github.com/microsoft/STL/pull/3469) `mutex::lock()` should not throw `device_or_resource_busy`
