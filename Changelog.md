@@ -68,6 +68,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed technically undefined behavior in `<regex>` and `<sstream>` found by Clang/LLVM's Undefined Behavior Sanitizer (UBSan). [#3452](https://github.com/microsoft/STL/pull/3452)
   * Fixed compiler errors when calling `ranges::equal` with ranges involving `views::iota`. [#3551](https://github.com/microsoft/STL/pull/3551)
   * Fixed the STL's iterator unwrapping machinery to avoid requiring a `_Prevent_inheriting_unwrap` typedef. [#3566](https://github.com/microsoft/STL/pull/3566)
+  * Fixed spurious warnings from Clang's `-Wzero-as-null-pointer-constant` when comparing the spaceship operator's return types (`partial_ordering`, `weak_ordering`, `strong_ordering`) with literal `0`. [#3581](https://github.com/microsoft/STL/pull/3581)
 - Improved performance:
   * Slightly optimized `mutex` and `recursive_mutex` construction by avoiding a Windows API call. [#3522](https://github.com/microsoft/STL/pull/3522)
   * Slightly optimized `unique_ptr` move assignment by avoiding an unnecessary branch. [#3540](https://github.com/microsoft/STL/pull/3540)
