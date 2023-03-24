@@ -26,6 +26,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 
 # Expected in VS 2022 17.7 Preview 1
 - Merged C++23 features:
+  * [P2093R14](https://wg21.link/P2093R14) [#3337](https://github.com/microsoft/STL/pull/3337) `<print>`: Formatted Output
+    + [P2539R4](https://wg21.link/P2539R4) Synchronizing `print()` With The Underlying Stream
   * [P2164R9](https://wg21.link/P2164R9) [#3472](https://github.com/microsoft/STL/pull/3472) `views::enumerate`
   * [P2165R4](https://wg21.link/P2165R4) [#3372](https://github.com/microsoft/STL/pull/3372) Compatibility Between `tuple`, `pair`, And *tuple-like* Objects
   * [P2321R2](https://wg21.link/P2321R2) `zip`, completed by implementing:
