@@ -80,6 +80,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Improved test coverage:
   * Added test coverage with Clang/LLVM's Undefined Behavior Sanitizer (UBSan). [#3452](https://github.com/microsoft/STL/pull/3452)
   * Added more tests for `views::empty`, `views::iota`, `views::istream`, `views::repeat`, and `views::single`. [#3553](https://github.com/microsoft/STL/pull/3553)
+  * Fixed nonconformant code in the test for Standard Library Header Units and Modules. [#3588](https://github.com/microsoft/STL/pull/3588)
 - Code cleanups:
   * Removed compiler (and CMake) bug workarounds. [#3490](https://github.com/microsoft/STL/pull/3490) [#3499](https://github.com/microsoft/STL/pull/3499)
   * Various cleanups (described in detail in the PRs, not repeated here). [#3406](https://github.com/microsoft/STL/pull/3406) [#3523](https://github.com/microsoft/STL/pull/3523) [#3524](https://github.com/microsoft/STL/pull/3524) [#3525](https://github.com/microsoft/STL/pull/3525) [#3526](https://github.com/microsoft/STL/pull/3526) [#3527](https://github.com/microsoft/STL/pull/3527) [#3528](https://github.com/microsoft/STL/pull/3528) [#3529](https://github.com/microsoft/STL/pull/3529) [#3530](https://github.com/microsoft/STL/pull/3530) [#3531](https://github.com/microsoft/STL/pull/3531) [#3532](https://github.com/microsoft/STL/pull/3532) [#3533](https://github.com/microsoft/STL/pull/3533) [#3539](https://github.com/microsoft/STL/pull/3539) [#3543](https://github.com/microsoft/STL/pull/3543) [#3547](https://github.com/microsoft/STL/pull/3547)
