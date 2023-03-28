@@ -28,6 +28,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 # Expected in VS 2022 17.7 Preview 2
 - Merged LWG issue resolutions:
   * [LWG-3870](https://wg21.link/lwg3870) [#3475](https://github.com/microsoft/STL/pull/3475) Remove *`voidify`*
+- Fixed bugs:
+  * Fixed `bind()` function objects to have constrained function call operators, so they interact properly with `is_invocable` and related scenarios. [#3577](https://github.com/microsoft/STL/pull/3577)
 
 # Expected in VS 2022 17.7 Preview 1
 - Merged C++23 features:
