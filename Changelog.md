@@ -27,6 +27,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 
 # Expected in VS 2022 17.7 Preview 2
 - Merged LWG issue resolutions:
+  * [LWG-3836](https://wg21.link/lwg3836) [#3587](https://github.com/microsoft/STL/pull/3587) `std::expected<bool, E1>` conversion constructor `expected(const expected<U, G>&)` should take precedence over `expected(U&&)` with `operator bool`
   * [LWG-3870](https://wg21.link/lwg3870) [#3475](https://github.com/microsoft/STL/pull/3475) Remove *`voidify`*
 - Fixed bugs:
   * Fixed `bind()` function objects to have constrained function call operators, so they interact properly with `is_invocable` and related scenarios. [#3577](https://github.com/microsoft/STL/pull/3577)
