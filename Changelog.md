@@ -32,6 +32,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed `bind()` function objects to have constrained function call operators, so they interact properly with `is_invocable` and related scenarios. [#3577](https://github.com/microsoft/STL/pull/3577)
 - Improved performance:
   * Optimized `chrono::time_zone::to_sys` and `chrono::time_zone::to_local`, with a speedup of approximately 3x (times, not percent). [#3579](https://github.com/microsoft/STL/pull/3579)
+- Enhanced behavior:
+  * Enabled `<source_location>` for Clang. [#3584](https://github.com/microsoft/STL/pull/3584)
 
 # Expected in VS 2022 17.7 Preview 1
 - Merged C++23 features:
