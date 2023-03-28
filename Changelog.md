@@ -26,7 +26,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 * VS 2022 17.8 Preview 1
 
 # Expected in VS 2022 17.7 Preview 2
-- No changes yet.
+- Merged LWG issue resolutions:
+  * [LWG-3870](https://wg21.link/lwg3870) [#3475](https://github.com/microsoft/STL/pull/3475) Remove *`voidify`*
 
 # Expected in VS 2022 17.7 Preview 1
 - Merged C++23 features:
