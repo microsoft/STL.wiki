@@ -62,7 +62,7 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 | [#2981][]: [P1899R3][]: `views::stride`                                                                     | 2022-08-04 | Coming soon... |
 | [#2211][]: `[[nodiscard]]` messages                                                                         | 2022-08-25 | https://youtu.be/FwLRIvUV584 |
 | [#3099][]: Folding algorithms                                                                               | 2022-09-15 | Coming soon... |
-| [#3035][]: [P2321R2][]: Added `std::views::zip`.                                                            | 2022-10-13 | Coming soon... |
+| [#3035][]: [P2321R2][]: Added `std::views::zip`.                                                            | 2022-10-13 | https://youtu.be/mHQ5fn_9sXA |
 | [#3164][]: Re-enable ASAN string annotations                                                                | 2022-11-03 | Coming soon... |
 | [#3268][]: [P1223R5][]: find_last, et al.                                                                   | 2022-12-08 | Coming soon... |
 | [#3322][]: [P2321R2][]: Added `std::views::zip_transform`.                                                  | 2023-01-12 | Coming soon... |
