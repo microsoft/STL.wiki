@@ -37,6 +37,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Enhanced behavior:
   * Enabled `<source_location>` for Clang. [#3584](https://github.com/microsoft/STL/pull/3584)
   * Removed the non-Standard `xtime` type from `<chrono>`. [#3594](https://github.com/microsoft/STL/pull/3594)
+- Code cleanups:
+  * Various cleanups (described in detail in the PRs, not repeated here). [#2116](https://github.com/microsoft/STL/pull/2116)
 
 # Expected in VS 2022 17.7 Preview 1
 - Merged C++23 features:
