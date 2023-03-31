@@ -19,7 +19,7 @@ Install-Module -Name Az -Scope CurrentUser -Repository PSGallery -Force -Require
      ```
    * To check the latest installed version of Azure PowerShell:
      ```pwsh
-     ((Get-InstalledModule -Name Az -AllVersions).Version | Sort-Object -Descending { [version] $_ })[0]
+     (Get-InstalledModule -Name Az -AllVersions).Version
      ```
    * To update Azure PowerShell:
      ```pwsh
