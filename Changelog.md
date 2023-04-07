@@ -44,6 +44,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Added documentation about the STL's import library. [#2141](https://github.com/microsoft/STL/pull/2141)
 - Code cleanups:
   * Various cleanups (described in detail in the PRs, not repeated here). [#2116](https://github.com/microsoft/STL/pull/2116) [#3598](https://github.com/microsoft/STL/pull/3598)
+- Infrastructure improvements:
+  * Enforced the usage of only [core headers](https://github.com/microsoft/STL/wiki/The-Difference-Between-Core-And-Non-Core-Headers) when building the STL's import library. [#3621](https://github.com/microsoft/STL/pull/3621)
 
 # Expected in VS 2022 17.7 Preview 1
 - Merged C++23 features:
