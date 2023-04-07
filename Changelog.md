@@ -36,6 +36,9 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Reverted [#2654](https://github.com/microsoft/STL/pull/2654) (which affected `<future>`'s use of `<ppltasks.h>` in Desktop XAML apps) because it introduced an `ole32.dll` dependency that broke multiple scenarios. [#3607](https://github.com/microsoft/STL/pull/3607)
     + We backported this revert to VS 2022 17.6.
   * Fixed `views::cartesian_product` to avoid compiler errors in pathological scenarios. [#3609](https://github.com/microsoft/STL/pull/3609)
+  * Fixed incorrect results for ranges larger than 4 GB passed to the vectorized implementations of `min_element()`, `max_element()`, and `minmax_element()`. [#3619](https://github.com/microsoft/STL/pull/3619)
+    + This also affected `ranges::min_element`, `ranges::max_element`, `ranges::minmax_element`, `ranges::min`, `ranges::max`, `ranges::minmax`, and the `min()`, `max()`, and `minmax()` overloads for `initializer_list`.
+    + This fixed a regression that was introduced by [#2447](https://github.com/microsoft/STL/pull/2447) [#2821](https://github.com/microsoft/STL/pull/2821) [#2825](https://github.com/microsoft/STL/pull/2825) in VS 2022 17.4.
 - Improved performance:
   * Optimized `chrono::time_zone::to_sys` and `chrono::time_zone::to_local`, with a speedup of approximately 3x (times, not percent). [#3579](https://github.com/microsoft/STL/pull/3579)
   * Optimized `type_index::operator<=>` to avoid calling the comparison function twice. [#3600](https://github.com/microsoft/STL/pull/3600)
