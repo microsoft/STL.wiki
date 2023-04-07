@@ -69,7 +69,7 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 | [#3361][]: Implement [P2505R5][] Monadic Functions<br>For `std::expected`                                   | 2023-02-07 | Coming soon... | 
 | [#3353][]: \[vector.bool\] Optimize<br>copy / move algorithms                                               | 2023-02-23 | Coming soon... | 
 | [#3337][]: [P2093R14][]: Formatted Output                                                                   | 2023-03-16 | Coming soon... | 
-<!-- 2023-04-06 #3364 -->
+| [#3364][]: Implement [LWG-2381][] Inconsistency<br>in parsing floating point numbers                        | 2023-04-06 | Coming soon... | 
 
 [#1131]: https://github.com/microsoft/STL/pull/1131
 [#1502]: https://github.com/microsoft/STL/pull/1502
@@ -120,6 +120,9 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 [#3337]: https://github.com/microsoft/STL/pull/3337
 [#3353]: https://github.com/microsoft/STL/pull/3353
 [#3361]: https://github.com/microsoft/STL/pull/3361
+[#3364]: https://github.com/microsoft/STL/pull/3364
+
+[LWG-2381]: https://wg21.link/lwg2381
 
 [P0323R12]: https://wg21.link/P0323R12
 [P0448R4]: https://wg21.link/P0448R4
