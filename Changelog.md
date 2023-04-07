@@ -44,6 +44,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Optimized `type_index::operator<=>` to avoid calling the comparison function twice. [#3600](https://github.com/microsoft/STL/pull/3600)
 - Improved throughput:
   * `<optional>` and `<variant>` now include fewer headers. [#3624](https://github.com/microsoft/STL/pull/3624)
+  * Moved internal machinery into `<regex>` where it's needed. [#3625](https://github.com/microsoft/STL/pull/3625)
 - Enhanced behavior:
   * Enabled `<source_location>` for Clang. [#3584](https://github.com/microsoft/STL/pull/3584)
   * Removed the non-Standard `xtime` type from `<chrono>`. [#3594](https://github.com/microsoft/STL/pull/3594)
