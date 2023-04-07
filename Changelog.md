@@ -42,10 +42,12 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Enhanced behavior:
   * Enabled `<source_location>` for Clang. [#3584](https://github.com/microsoft/STL/pull/3584)
   * Removed the non-Standard `xtime` type from `<chrono>`. [#3594](https://github.com/microsoft/STL/pull/3594)
-- Improved documentation:
-  * Added documentation about the STL's import library. [#2141](https://github.com/microsoft/STL/pull/2141)
+- Improved test coverage:
+  * Added test coverage for C++23's customization point objects. [#3610](https://github.com/microsoft/STL/pull/3610)
 - Code cleanups:
   * Various cleanups (described in detail in the PRs, not repeated here). [#2116](https://github.com/microsoft/STL/pull/2116) [#3598](https://github.com/microsoft/STL/pull/3598)
+- Improved documentation:
+  * Added documentation about the STL's import library. [#2141](https://github.com/microsoft/STL/pull/2141)
 - Infrastructure improvements:
   * Enforced the usage of only [core headers](https://github.com/microsoft/STL/wiki/The-Difference-Between-Core-And-Non-Core-Headers) when building the STL's import library. [#3621](https://github.com/microsoft/STL/pull/3621)
 
