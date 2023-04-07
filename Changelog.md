@@ -46,6 +46,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * `<optional>` and `<variant>` now include fewer headers. [#3624](https://github.com/microsoft/STL/pull/3624)
   * Moved internal machinery into `<regex>` where it's needed. [#3625](https://github.com/microsoft/STL/pull/3625)
   * C++20 `<chrono>` now avoids including `<algorithm>`. [#3626](https://github.com/microsoft/STL/pull/3626)
+  * `<compare>` now avoids including `<bit>`. [#3627](https://github.com/microsoft/STL/pull/3627)
 - Enhanced behavior:
   * Enabled `<source_location>` for Clang. [#3584](https://github.com/microsoft/STL/pull/3584)
   * Removed the non-Standard `xtime` type from `<chrono>`. [#3594](https://github.com/microsoft/STL/pull/3594)
