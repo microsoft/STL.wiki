@@ -2,8 +2,8 @@
 - [VC Redist Lockdown](#vc-redist-lockdown)
 - [Expected in VS 2022 17.7 Preview 2](#expected-in-vs-2022-177-preview-2)
 - [Expected in VS 2022 17.7 Preview 1](#expected-in-vs-2022-177-preview-1)
-- [Expected in VS 2022 17.6 Preview 3](#expected-in-vs-2022-176-preview-3)
-- [VS 2022 17.6 Preview 2](#vs-2022-176-preview-2) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.6 Preview 3](#vs-2022-176-preview-3) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.6 Preview 2](#vs-2022-176-preview-2)
 - [VS 2022 17.6 Preview 1](#vs-2022-176-preview-1)
 - [VS 2022 17.5](#vs-2022-175) - latest production version, see the [VS 2022 Release Notes][]
 - [VS 2022 17.4](#vs-2022-174)
@@ -130,7 +130,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Updated CMake to 3.25.2 (now required).
 - Updated `_MSVC_STL_UPDATE`. [#3518](https://github.com/microsoft/STL/pull/3518)
 
-# Expected in VS 2022 17.6 Preview 3
+# VS 2022 17.6 Preview 3
 <!-- *** Remember to fuse GH-3358 and GH-3488! *** -->
 - Merged C++23 features:
   * [P2505R5](https://wg21.link/P2505R5) [#3361](https://github.com/microsoft/STL/pull/3361) Monadic Functions For `expected`
