@@ -70,6 +70,7 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 | [#3353][]: \[vector.bool\] Optimize<br>copy / move algorithms                                               | 2023-02-23 | Coming soon... | 
 | [#3337][]: [P2093R14][]: Formatted Output                                                                   | 2023-03-16 | Coming soon... | 
 | [#3364][]: Implement [LWG-2381][] Inconsistency<br>in parsing floating point numbers                        | 2023-04-06 | Coming soon... | 
+<!-- Skipping 2023-04-13 -->
 
 [#1131]: https://github.com/microsoft/STL/pull/1131
 [#1502]: https://github.com/microsoft/STL/pull/1502
