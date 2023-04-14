@@ -56,10 +56,15 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Added more tests for `ranges::ref_view`, `ranges::subrange`, `views::common`, `views::filter`, `views::join`, `views::reverse`, and `views::transform`. [#3612](https://github.com/microsoft/STL/pull/3612)
 - Code cleanups:
   * Various cleanups (described in detail in the PRs, not repeated here). [#2116](https://github.com/microsoft/STL/pull/2116) [#3598](https://github.com/microsoft/STL/pull/3598)
+  * Removed many compiler bug workarounds. [#3651](https://github.com/microsoft/STL/pull/3651)
 - Improved documentation:
   * Added documentation about the STL's import library. [#2141](https://github.com/microsoft/STL/pull/2141)
 - Infrastructure improvements:
   * Enforced the usage of only [core headers](https://github.com/microsoft/STL/wiki/The-Difference-Between-Core-And-Non-Core-Headers) when building the STL's import library. [#3621](https://github.com/microsoft/STL/pull/3621)
+  * Updated dependencies. [#3651](https://github.com/microsoft/STL/pull/3651)
+    + Updated build compiler to VS 2022 17.6 Preview 3.
+    + Updated CMake to 3.26.0 (now required).
+    + Updated Python to 3.11.3.
 
 # Expected in VS 2022 17.7 Preview 1
 - Merged C++23 features:
