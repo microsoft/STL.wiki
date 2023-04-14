@@ -48,6 +48,16 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Moved internal machinery into `<regex>` where it's needed. [#3625](https://github.com/microsoft/STL/pull/3625)
   * C++20 `<chrono>` now avoids including `<algorithm>`. [#3626](https://github.com/microsoft/STL/pull/3626)
   * `<compare>` now avoids including `<bit>`. [#3627](https://github.com/microsoft/STL/pull/3627)
+  * Refactored a central internal header so that the rest of the STL includes fewer headers and provides less machinery beyond what's required. [#3623](https://github.com/microsoft/STL/pull/3623)
+    + Common **source-breaking** impact:
+      - Need to include `<cstdlib>` for `exit`, `quick_exit`, etc.
+      - Need to include `<initializer_list>` for `initializer_list`.
+        * Sometimes `initializer_list` is used implicitly when only braces appear in the source code.
+      - Need to include `<functional>` for `unary_function` and `binary_function`.
+        * Note that `unary_function` and `binary_function` were deprecated in C++11 and removed in C++17, so it's best to stop using them completely.
+    + Uncommon source-breaking impact:
+      - Need to include `<memory>` for `addressof`.
+      - Need to include `<functional>` for `less`, `less_equal`, `greater`, `greater_equal`, `equal_to`, `not_equal_to`, `plus`, `minus`, and `multiplies`.
 - Enhanced behavior:
   * Enabled `<source_location>` for Clang. [#3584](https://github.com/microsoft/STL/pull/3584)
   * Removed the non-Standard `xtime` type from `<chrono>`. [#3594](https://github.com/microsoft/STL/pull/3594)
