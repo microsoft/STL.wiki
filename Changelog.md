@@ -83,6 +83,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Updated build compiler to VS 2022 17.6 Preview 3.
     + Updated CMake to 3.26.0 (now required).
     + Updated Python to 3.11.3.
+    + Updated Boost.Math to 1.82.0. [#3657](https://github.com/microsoft/STL/pull/3657)
 - Updated `_MSVC_STL_UPDATE`. [#3643](https://github.com/microsoft/STL/pull/3643)
 
 # Expected in VS 2022 17.7 Preview 1
