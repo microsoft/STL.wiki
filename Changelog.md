@@ -54,7 +54,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Moved internal machinery into `<regex>` where it's needed. [#3625](https://github.com/microsoft/STL/pull/3625)
   * C++20 `<chrono>` now avoids including `<algorithm>`. [#3626](https://github.com/microsoft/STL/pull/3626)
   * `<compare>` now avoids including `<bit>`. [#3627](https://github.com/microsoft/STL/pull/3627)
-  * Refactored a central internal header so that the rest of the STL includes fewer headers and provides less machinery beyond what's required. [#3623](https://github.com/microsoft/STL/pull/3623)
+  * Refactored a central internal header so that the rest of the STL includes fewer headers and provides less machinery beyond what's required. [#3623](https://github.com/microsoft/STL/pull/3623) [#3654](https://github.com/microsoft/STL/pull/3654)
     + Common **source-breaking** impact:
       - Need to include `<cstdlib>` for `exit`, `quick_exit`, etc.
       - Need to include `<initializer_list>` for `initializer_list`.
