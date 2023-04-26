@@ -70,8 +70,7 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 | [#3353][]: \[vector.bool\] Optimize<br>copy / move algorithms                                               | 2023-02-23 | Coming soon... | 
 | [#3337][]: [P2093R14][]: Formatted Output                                                                   | 2023-03-16 | Coming soon... | 
 | [#3364][]: Implement [LWG-2381][] Inconsistency<br>in parsing floating point numbers                        | 2023-04-06 | Coming soon... | 
-<!-- Skipping 2023-04-13 -->
-<!-- Skipping 2023-04-20 -->
+| [#3656][]: Implement the `?` format specifier<br>for strings and characters                                 | 2023-04-27 | Coming soon... | 
 
 [#1131]: https://github.com/microsoft/STL/pull/1131
 [#1502]: https://github.com/microsoft/STL/pull/1502
@@ -123,6 +122,7 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 [#3353]: https://github.com/microsoft/STL/pull/3353
 [#3361]: https://github.com/microsoft/STL/pull/3361
 [#3364]: https://github.com/microsoft/STL/pull/3364
+[#3656]: https://github.com/microsoft/STL/pull/3656
 
 [LWG-2381]: https://wg21.link/lwg2381
 
