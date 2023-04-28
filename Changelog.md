@@ -45,6 +45,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + This avoids compiler errors when comparing `shared_ptr<const int>` to `shared_ptr<void>`.
   * Added a space to `chrono::ambiguous_local_time`'s message to exactly match the Standard. [#3650](https://github.com/microsoft/STL/pull/3650)
   * Fixed compiler errors when formatting unusual `chrono::duration` types. [#3649](https://github.com/microsoft/STL/pull/3649)
+  * Fixed `optional::transform()` to avoid terminating when the callable object throws an exception. [#3668](https://github.com/microsoft/STL/pull/3668)
 - Improved performance:
   * Optimized `chrono::time_zone::to_sys` and `chrono::time_zone::to_local`, with a speedup of approximately 3x (times, not percent). [#3579](https://github.com/microsoft/STL/pull/3579)
   * Optimized `type_index::operator<=>` to avoid calling the comparison function twice. [#3600](https://github.com/microsoft/STL/pull/3600)
