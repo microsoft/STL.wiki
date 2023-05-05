@@ -49,6 +49,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed `optional::transform()` to avoid terminating when the callable object throws an exception. [#3668](https://github.com/microsoft/STL/pull/3668)
   * Fixed `<charconv>` floating-point `from_chars()` to correctly handle two scenarios involving exponents with large absolute values. [#3670](https://github.com/microsoft/STL/pull/3670)
   * Fixed iostreams floating-point parsing to produce correct results for many different scenarios. [#3364](https://github.com/microsoft/STL/pull/3364)
+  * Fixed compiler errors when importing the Standard Library Modules and calling `typeid(T).name()`. [#3677](https://github.com/microsoft/STL/pull/3677)
 - Improved performance:
   * Optimized `chrono::time_zone::to_sys` and `chrono::time_zone::to_local`, with a speedup of approximately 3x (times, not percent). [#3579](https://github.com/microsoft/STL/pull/3579)
   * Optimized `type_index::operator<=>` to avoid calling the comparison function twice. [#3600](https://github.com/microsoft/STL/pull/3600)
