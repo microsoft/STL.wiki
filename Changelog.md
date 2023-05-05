@@ -30,6 +30,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [P2572R1](https://wg21.link/P2572R1) [#3629](https://github.com/microsoft/STL/pull/3629) `std::format` Fill Character Allowances
   * [P2614R2](https://wg21.link/P2614R2) [#3482](https://github.com/microsoft/STL/pull/3482) Deprecating `float_denorm_style`, `numeric_limits::has_denorm`, `numeric_limits::has_denorm_loss`
 - Merged LWG issue resolutions:
+  * [LWG-2381](https://wg21.link/lwg2381) [#3364](https://github.com/microsoft/STL/pull/3364) Inconsistency in parsing floating point numbers
   * [LWG-3836](https://wg21.link/lwg3836) [#3587](https://github.com/microsoft/STL/pull/3587) `std::expected<bool, E1>` conversion constructor `expected(const expected<U, G>&)` should take precedence over `expected(U&&)` with `operator bool`
   * [LWG-3870](https://wg21.link/lwg3870) [#3475](https://github.com/microsoft/STL/pull/3475) Remove *`voidify`*
   * [LWG-3887](https://wg21.link/lwg3887) [#3589](https://github.com/microsoft/STL/pull/3589) Version macro for `allocate_at_least`
@@ -47,6 +48,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed compiler errors when formatting unusual `chrono::duration` types. [#3649](https://github.com/microsoft/STL/pull/3649)
   * Fixed `optional::transform()` to avoid terminating when the callable object throws an exception. [#3668](https://github.com/microsoft/STL/pull/3668)
   * Fixed `<charconv>` floating-point `from_chars()` to correctly handle two scenarios involving exponents with large absolute values. [#3670](https://github.com/microsoft/STL/pull/3670)
+  * Fixed iostreams floating-point parsing to produce correct results for many different scenarios. [#3364](https://github.com/microsoft/STL/pull/3364)
 - Improved performance:
   * Optimized `chrono::time_zone::to_sys` and `chrono::time_zone::to_local`, with a speedup of approximately 3x (times, not percent). [#3579](https://github.com/microsoft/STL/pull/3579)
   * Optimized `type_index::operator<=>` to avoid calling the comparison function twice. [#3600](https://github.com/microsoft/STL/pull/3600)
