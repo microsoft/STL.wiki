@@ -29,6 +29,7 @@ older  | older            | none
 `1933` | VS 2022 17.3     | `202205L`
 `1934` | VS 2022 17.4     | `202208L`
 `1935` | VS 2022 17.5     | `202210L`
+`1936` | VS 2022 17.6     | `202302L`
 
 [feature_test]: https://isocpp.org/std/standing-documents/sd-6-sg10-feature-test-recommendations
 [yvals_core]: https://github.com/microsoft/STL/blob/main/stl/inc/yvals_core.h
