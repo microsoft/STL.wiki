@@ -30,6 +30,12 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed some nasty corner cases in `cartesian_product_view`. [#3678](https://github.com/microsoft/STL/pull/3678)
   * Fixed some issues with parsing numbers with grouping separators. [#3684](https://github.com/microsoft/STL/pull/3684)
   * Fixed a bug that could result in `unordered_meow` containers allocating too few buckets. [#3687](https://github.com/microsoft/STL/pull/3687)
+- Code cleanups:
+  * Removed many compiler bug workarounds. [#3711](https://github.com/microsoft/STL/pull/3711)
+- Infrastructure improvements:
+  * Updated dependencies. [#3711](https://github.com/microsoft/STL/pull/3711)
+    + Updated build compiler to VS 2022 17.7 Preview 1.
+    + Updated Clang to 16.0.1 (now required).
 
 # Expected in VS 2022 17.7 Preview 2
 - Merged C++23 features:
