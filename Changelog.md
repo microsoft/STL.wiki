@@ -28,6 +28,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Implement the `?` format specifier for strings and characters. [#3656](https://github.com/microsoft/STL/pull/3656)
 - Fixed bugs:
   * Fixed some nasty corner cases in `cartesian_product_view`. [#3678](https://github.com/microsoft/STL/pull/3678)
+  * Fixed some issues with parsing numbers with grouping separators. [#3684](https://github.com/microsoft/STL/pull/3684)
 
 # Expected in VS 2022 17.7 Preview 2
 - Merged C++23 features:
