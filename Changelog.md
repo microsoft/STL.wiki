@@ -23,7 +23,9 @@ C++20 and C++23 features generally require the [`/std:c++20` and `/std:c++latest
 To reduce the frequency of required reboots when updating VS (and VS Previews), we "lock down" the Visual C++ Redistributable containing the STL's `msvcp140.dll`. (Most of the STL is header-only, so most changes are unaffected.) Approximately twice a year, specific VS Previews will be "unlocked", so the VC Redist will contain updated DLLs. VS 2022 17.7 Preview 3 will be the next unlocked release.
 
 # Expected in VS 2022 17.7 Preview 3
-- No changes yet.
+- Merged *partial* C++23 features:
+  * [P2286R8](https://wg21.link/P2286R8) Formatting Ranges:
+    + Implement the `?` format specifier for strings and characters. [#3656](https://github.com/microsoft/STL/pull/3656)
 
 # Expected in VS 2022 17.7 Preview 2
 - Merged C++23 features:
