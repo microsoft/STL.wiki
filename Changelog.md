@@ -1,5 +1,6 @@
 # Table of Contents
 - [VC Redist Lockdown](#vc-redist-lockdown)
+- [Expected in VS 2022 17.8 Preview 1](#expected-in-vs-2022-178-preview-1)
 - [Expected in VS 2022 17.7 Preview 3](#expected-in-vs-2022-177-preview-3)
 - [Expected in VS 2022 17.7 Preview 2](#expected-in-vs-2022-177-preview-2)
 - [VS 2022 17.7 Preview 1](#vs-2022-177-preview-1) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
@@ -21,6 +22,9 @@ C++20 and C++23 features generally require the [`/std:c++20` and `/std:c++latest
 
 ## VC Redist Lockdown
 To reduce the frequency of required reboots when updating VS (and VS Previews), we "lock down" the Visual C++ Redistributable containing the STL's `msvcp140.dll`. (Most of the STL is header-only, so most changes are unaffected.) Approximately twice a year, specific VS Previews will be "unlocked", so the VC Redist will contain updated DLLs. VS 2022 17.7 Preview 3 will be the next unlocked release.
+
+# Expected in VS 2022 17.8 Preview 1
+- No changes yet.
 
 # Expected in VS 2022 17.7 Preview 3
 - Merged *partial* C++23 features:
