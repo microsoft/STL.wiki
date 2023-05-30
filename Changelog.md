@@ -31,6 +31,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Moved machinery: [#3719](https://github.com/microsoft/STL/pull/3719)
     + Moved `integer_sequence`, `make_integer_sequence`, `index_sequence`, `make_index_sequence`, and `index_sequence_for` from `<type_traits>` to `<utility>`, which is where the Standard provides them.
     + Moved `allocator_arg`, `allocator_arg_t`, `uses_allocator`, and `uses_allocator_v` so that they're dragged in by slightly fewer headers. (The Standard provides them in `<memory>`.)
+- Enhanced behavior:
+  * Added precondition checking in debug mode to the `iota_view(value)` constructor. [#3731](https://github.com/microsoft/STL/pull/3731)
 - Code cleanups:
   * Removed compiler bug workarounds. [#3722](https://github.com/microsoft/STL/pull/3722)
 
