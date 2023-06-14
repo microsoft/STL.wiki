@@ -2,7 +2,6 @@
 - [VC Redist Lockdown](#vc-redist-lockdown)
 - [Expected in VS 2022 17.8 Preview 1](#expected-in-vs-2022-178-preview-1)
 - [Expected in VS 2022 17.7 Preview 3](#expected-in-vs-2022-177-preview-3)
-- [Expected in VS 2022 17.7 Preview 2](#expected-in-vs-2022-177-preview-2)
 - [VS 2022 17.7 Preview 1](#vs-2022-177-preview-1) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
 - [VS 2022 17.6](#vs-2022-176) - latest production version, see the [VS 2022 Release Notes][]
 - [VS 2022 17.5](#vs-2022-175)
@@ -42,28 +41,14 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Removed compiler bug workarounds. [#3722](https://github.com/microsoft/STL/pull/3722)
 
 # Expected in VS 2022 17.7 Preview 3
-- Merged *partial* C++23 features:
-  * [P2286R8](https://wg21.link/P2286R8) Formatting Ranges:
-    + Implemented the `?` format specifier for strings and characters. [#3656](https://github.com/microsoft/STL/pull/3656)
-- Fixed bugs:
-  * Fixed some nasty corner cases in `cartesian_product_view`. [#3678](https://github.com/microsoft/STL/pull/3678)
-  * Fixed some issues with parsing numbers with grouping separators. [#3684](https://github.com/microsoft/STL/pull/3684)
-  * Fixed a bug that could result in `unordered_meow` containers allocating too few buckets. [#3687](https://github.com/microsoft/STL/pull/3687)
-- Improved throughput:
-  * When the STL needs to call `swap` via Argument-Dependent Lookup, it now does so directly; the internal helper function `_Swap_adl` has been removed. [#3700](https://github.com/microsoft/STL/pull/3700)
-- Code cleanups:
-  * Removed many compiler bug workarounds. [#3711](https://github.com/microsoft/STL/pull/3711)
-- Infrastructure improvements:
-  * Updated dependencies. [#3711](https://github.com/microsoft/STL/pull/3711)
-    + Updated build compiler to VS 2022 17.7 Preview 1.
-    + Updated Clang to 16.0.1 (now required).
-
-# Expected in VS 2022 17.7 Preview 2
 - Merged C++23 features:
   * [P2374R4](https://wg21.link/P2374R4) [#3561](https://github.com/microsoft/STL/pull/3561) `views::cartesian_product`
     + [P2540R1](https://wg21.link/P2540R1) Empty Product For Certain Views
   * [P2572R1](https://wg21.link/P2572R1) [#3629](https://github.com/microsoft/STL/pull/3629) `std::format` Fill Character Allowances
   * [P2614R2](https://wg21.link/P2614R2) [#3482](https://github.com/microsoft/STL/pull/3482) Deprecating `float_denorm_style`, `numeric_limits::has_denorm`, `numeric_limits::has_denorm_loss`
+- Merged *partial* C++23 features:
+  * [P2286R8](https://wg21.link/P2286R8) Formatting Ranges:
+    + Implemented the `?` format specifier for strings and characters. [#3656](https://github.com/microsoft/STL/pull/3656)
 - Merged LWG issue resolutions:
   * [LWG-2381](https://wg21.link/lwg2381) [#3364](https://github.com/microsoft/STL/pull/3364) Inconsistency in parsing floating point numbers
   * [LWG-3836](https://wg21.link/lwg3836) [#3587](https://github.com/microsoft/STL/pull/3587) `std::expected<bool, E1>` conversion constructor `expected(const expected<U, G>&)` should take precedence over `expected(U&&)` with `operator bool`
@@ -85,6 +70,9 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed `<charconv>` floating-point `from_chars()` to correctly handle two scenarios involving exponents with large absolute values. [#3670](https://github.com/microsoft/STL/pull/3670)
   * Fixed iostreams floating-point parsing to produce correct results for many different scenarios. [#3364](https://github.com/microsoft/STL/pull/3364)
   * Fixed compiler errors when importing the Standard Library Modules and calling `typeid(T).name()`. [#3677](https://github.com/microsoft/STL/pull/3677)
+  * Fixed some nasty corner cases in `cartesian_product_view`. [#3678](https://github.com/microsoft/STL/pull/3678)
+  * Fixed some issues with parsing numbers with grouping separators. [#3684](https://github.com/microsoft/STL/pull/3684)
+  * Fixed a bug that could result in `unordered_meow` containers allocating too few buckets. [#3687](https://github.com/microsoft/STL/pull/3687)
 - Improved performance:
   * Optimized `chrono::time_zone::to_sys` and `chrono::time_zone::to_local`, with a speedup of approximately 3x (times, not percent). [#3579](https://github.com/microsoft/STL/pull/3579)
   * Optimized `type_index::operator<=>` to avoid calling the comparison function twice. [#3600](https://github.com/microsoft/STL/pull/3600)
@@ -105,6 +93,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Uncommon source-breaking impact:
       - Need to include `<memory>` for `addressof`.
       - Need to include `<functional>` for `less`, `less_equal`, `greater`, `greater_equal`, `equal_to`, `not_equal_to`, `plus`, `minus`, and `multiplies`.
+  * When the STL needs to call `swap` via Argument-Dependent Lookup, it now does so directly; the internal helper function `_Swap_adl` has been removed. [#3700](https://github.com/microsoft/STL/pull/3700)
 - Enhanced behavior:
   * Enabled `<source_location>` for Clang. [#3584](https://github.com/microsoft/STL/pull/3584)
   * Removed the non-Standard `xtime` type from `<chrono>`. [#3594](https://github.com/microsoft/STL/pull/3594)
@@ -115,13 +104,14 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Added more tests for `ranges::ref_view`, `ranges::subrange`, `views::common`, `views::filter`, `views::join`, `views::reverse`, and `views::transform`. [#3612](https://github.com/microsoft/STL/pull/3612)
 - Code cleanups:
   * Various cleanups (described in detail in the PRs, not repeated here). [#2116](https://github.com/microsoft/STL/pull/2116) [#3598](https://github.com/microsoft/STL/pull/3598) [#3633](https://github.com/microsoft/STL/pull/3633) [#3639](https://github.com/microsoft/STL/pull/3639) [#3658](https://github.com/microsoft/STL/pull/3658)
-  * Removed many compiler bug workarounds. [#3651](https://github.com/microsoft/STL/pull/3651)
+  * Removed many compiler bug workarounds. [#3651](https://github.com/microsoft/STL/pull/3651) [#3711](https://github.com/microsoft/STL/pull/3711)
 - Improved documentation:
   * Added documentation about the STL's import library. [#2141](https://github.com/microsoft/STL/pull/2141)
 - Infrastructure improvements:
   * Enforced the usage of only [core headers](https://github.com/microsoft/STL/wiki/The-Difference-Between-Core-And-Non-Core-Headers) when building the STL's import library. [#3621](https://github.com/microsoft/STL/pull/3621)
-  * Updated dependencies. [#3651](https://github.com/microsoft/STL/pull/3651)
-    + Updated build compiler to VS 2022 17.6 Preview 3.
+  * Updated dependencies. [#3651](https://github.com/microsoft/STL/pull/3651) [#3711](https://github.com/microsoft/STL/pull/3711)
+    + Updated build compiler to VS 2022 17.7 Preview 1.
+    + Updated Clang to 16.0.1 (now required).
     + Updated CMake to 3.26.0 (now required).
     + Updated Python to 3.11.3.
     + Updated Boost.Math to 1.82.0. [#3657](https://github.com/microsoft/STL/pull/3657)
