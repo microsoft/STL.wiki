@@ -41,6 +41,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + *Note:* The STL has always attempted to be `/W4 /analyze` clean, but does not yet attempt to be clean with respect to all additional static analysis rulesets.
 - Code cleanups:
   * Removed compiler bug workarounds. [#3722](https://github.com/microsoft/STL/pull/3722) [#3769](https://github.com/microsoft/STL/pull/3769)
+  * Improved SFINAE to follow modern conventions. [#3736](https://github.com/microsoft/STL/pull/3736)
 - Infrastructure improvements:
   * Updated dependencies. [#3769](https://github.com/microsoft/STL/pull/3769)
     + Updated build compiler to VS 2022 17.7 Preview 2.
