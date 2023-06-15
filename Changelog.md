@@ -38,6 +38,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed `condition_variable_any::wait_until()` to handle `time_point`s with unsigned representations instead of waiting forever. [#3761](https://github.com/microsoft/STL/pull/3761)
 - Improved performance:
   * Changed some helper member functions to be `static`, slightly improving debug codegen. [#3755](https://github.com/microsoft/STL/pull/3755)
+  * `basic_string`, `basic_stringbuf`, `basic_syncbuf`, `deque`, and `vector` now take advantage of allocators that provide `allocate_at_least()`. [#3712](https://github.com/microsoft/STL/pull/3712)
 - Improved throughput:
   * Moved machinery: [#3719](https://github.com/microsoft/STL/pull/3719)
     + Moved `integer_sequence`, `make_integer_sequence`, `index_sequence`, `make_index_sequence`, and `index_sequence_for` from `<type_traits>` to `<utility>`, which is where the Standard provides them.
