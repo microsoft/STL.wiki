@@ -36,6 +36,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed `chrono::hh_mm_ss` formatting to accept values of 24 hours or more. [#3727](https://github.com/microsoft/STL/pull/3727)
   * Changed the STL's usage of compiler-specific custom attributes to further defend against macros. [#3760](https://github.com/microsoft/STL/pull/3760)
   * Fixed `condition_variable_any::wait_until()` to handle `time_point`s with unsigned representations instead of waiting forever. [#3761](https://github.com/microsoft/STL/pull/3761)
+  * Fixed `counting_semaphore` to add compile-time enforcement of the Standard's mandates. [#3747](https://github.com/microsoft/STL/pull/3747)
 - Improved performance:
   * Changed some helper member functions to be `static`, slightly improving debug codegen. [#3755](https://github.com/microsoft/STL/pull/3755)
   * `basic_string`, `basic_stringbuf`, `basic_syncbuf`, `deque`, and `vector` now take advantage of allocators that provide `allocate_at_least()`. [#3712](https://github.com/microsoft/STL/pull/3712)
