@@ -29,6 +29,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed linker errors when linking x64 object files into ARM64EC programs. [#3732](https://github.com/microsoft/STL/pull/3732)
   * Fixed the debug mode check in `cartesian_product_view::size()` to always accept empty views. [#3733](https://github.com/microsoft/STL/pull/3733)
   * Fixed `formatter<char, wchar_t>` to format the `char` as a character instead of an integer. [#3723](https://github.com/microsoft/STL/pull/3723)
+  * The STL now avoids dragging in the non-reserved name `ISA_AVAILABILITY`. [#3721](https://github.com/microsoft/STL/pull/3721)
 - Improved throughput:
   * Moved machinery: [#3719](https://github.com/microsoft/STL/pull/3719)
     + Moved `integer_sequence`, `make_integer_sequence`, `index_sequence`, `make_index_sequence`, and `index_sequence_for` from `<type_traits>` to `<utility>`, which is where the Standard provides them.
