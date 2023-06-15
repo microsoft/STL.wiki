@@ -48,6 +48,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Updated dependencies. [#3769](https://github.com/microsoft/STL/pull/3769)
     + Updated build compiler to VS 2022 17.7 Preview 2.
     + Updated Python to 3.11.4.
+- Updated `_MSVC_STL_UPDATE`. [#3742](https://github.com/microsoft/STL/pull/3742)
 
 # Expected in VS 2022 17.7 Preview 3
 - Merged C++23 features:
