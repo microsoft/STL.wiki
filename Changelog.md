@@ -53,6 +53,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Strengthened the exception specifications for:
     + Internal `<ranges>` machinery used in `join_view` iterators and `lazy_split_view`. [#3762](https://github.com/microsoft/STL/pull/3762)
     + `basic_string_view::compare(const charT*)`. [#3738](https://github.com/microsoft/STL/pull/3738)
+  * Improved the visualizer for `vector<char>` and the other character types. [#3772](https://github.com/microsoft/STL/pull/3772)
 - Improved test coverage:
   * Added properly functioning test coverage for `ranges::owning_view`. [#3753](https://github.com/microsoft/STL/pull/3753)
 - Code cleanups:
