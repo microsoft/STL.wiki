@@ -49,6 +49,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + *Note:* The STL has always attempted to be `/W4 /analyze` clean, but does not yet attempt to be clean with respect to all additional static analysis rulesets.
   * Strengthened the exception specifications for:
     + Internal `<ranges>` machinery used in `join_view` iterators and `lazy_split_view`. [#3762](https://github.com/microsoft/STL/pull/3762)
+    + `basic_string_view::compare(const charT*)`. [#3738](https://github.com/microsoft/STL/pull/3738)
 - Code cleanups:
   * Removed compiler bug workarounds. [#3722](https://github.com/microsoft/STL/pull/3722) [#3769](https://github.com/microsoft/STL/pull/3769)
   * Improved SFINAE to follow modern conventions. [#3736](https://github.com/microsoft/STL/pull/3736)
