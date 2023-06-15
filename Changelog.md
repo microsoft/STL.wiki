@@ -38,7 +38,11 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed static analysis warnings. [#3734](https://github.com/microsoft/STL/pull/3734) [#3743](https://github.com/microsoft/STL/pull/3743)
     + *Note:* The STL has always attempted to be `/W4 /analyze` clean, but does not yet attempt to be clean with respect to all additional static analysis rulesets.
 - Code cleanups:
-  * Removed compiler bug workarounds. [#3722](https://github.com/microsoft/STL/pull/3722)
+  * Removed compiler bug workarounds. [#3722](https://github.com/microsoft/STL/pull/3722) [#3769](https://github.com/microsoft/STL/pull/3769)
+- Infrastructure improvements:
+  * Updated dependencies. [#3769](https://github.com/microsoft/STL/pull/3769)
+    + Updated build compiler to VS 2022 17.7 Preview 2.
+    + Updated Python to 3.11.4.
 
 # Expected in VS 2022 17.7 Preview 3
 - Merged C++23 features:
