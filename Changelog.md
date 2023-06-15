@@ -46,6 +46,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Moved `allocator_arg`, `allocator_arg_t`, `uses_allocator`, and `uses_allocator_v` so that they're dragged in by slightly fewer headers. (The Standard provides them in `<memory>`.)
 - Enhanced behavior:
   * Added precondition checking in debug mode to the `iota_view(value)` constructor. [#3731](https://github.com/microsoft/STL/pull/3731)
+  * Improved precondition checking in debug mode for `barrier`. [#3757](https://github.com/microsoft/STL/pull/3757)
   * Fixed static analysis warnings. [#3734](https://github.com/microsoft/STL/pull/3734) [#3743](https://github.com/microsoft/STL/pull/3743)
     + *Note:* The STL has always attempted to be `/W4 /analyze` clean, but does not yet attempt to be clean with respect to all additional static analysis rulesets.
   * Strengthened the exception specifications for:
