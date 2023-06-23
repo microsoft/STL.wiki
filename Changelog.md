@@ -46,9 +46,9 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed compiler errors when `visit_format_arg()` is called with highly unusual visitors. [#3787](https://github.com/microsoft/STL/pull/3787)
   * Fixed incorrect output when `format()` is asked to format a floating-point value in the alternate form without a type specifier. [#3815](https://github.com/microsoft/STL/pull/3815)
   * Added a compiler bug workaround for MSVC modules, allowing `<format>` machinery to work with `/utf-8` via `import std;`. [#3816](https://github.com/microsoft/STL/pull/3816)
+  * Fixed a subtle bug affecting `constexpr basic_string`'s copy assignment operator, where it wasn't starting element lifetimes for the unused capacity. [#3712](https://github.com/microsoft/STL/pull/3712) [#3819](https://github.com/microsoft/STL/pull/3819)
 - Improved performance:
   * Changed some helper member functions to be `static`, slightly improving debug codegen. [#3755](https://github.com/microsoft/STL/pull/3755)
-  * `basic_string`, `basic_stringbuf`, `basic_syncbuf`, `deque`, and `vector` now take advantage of allocators that provide `allocate_at_least()`. [#3712](https://github.com/microsoft/STL/pull/3712)
   * `mutex` and `condition_variable` now avoid virtual function calls within their implementations. [#3770](https://github.com/microsoft/STL/pull/3770)
 - Improved throughput:
   * Moved machinery: [#3719](https://github.com/microsoft/STL/pull/3719)
