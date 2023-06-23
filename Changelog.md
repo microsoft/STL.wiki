@@ -26,6 +26,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Merged LWG issue resolutions:
   * [LWG-3631](https://wg21.link/lwg3631) [#3745](https://github.com/microsoft/STL/pull/3745) `basic_format_arg(T&&)` should use `remove_cvref_t<T>` throughout
   * [LWG-3843](https://wg21.link/lwg3843) [#3737](https://github.com/microsoft/STL/pull/3737) `std::expected<T, E>::value() &` assumes `E` is copy constructible
+  * [LWG-3904](https://wg21.link/lwg3904) [#3781](https://github.com/microsoft/STL/pull/3781) `lazy_split_view::`*`outer-iterator`*'s `const`-converting constructor isn't setting *`trailing_empty_`*
 - Fixed bugs:
   * Fixed the `deque(size_type)` constructor to properly destroy elements when constructing one of them throws an exception. [#3720](https://github.com/microsoft/STL/pull/3720)
   * Removed a non-Standard operator `basic_istream >> setfill(c)`. [#3725](https://github.com/microsoft/STL/pull/3725)
