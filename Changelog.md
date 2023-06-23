@@ -68,6 +68,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Removed compiler bug workarounds. [#3722](https://github.com/microsoft/STL/pull/3722) [#3769](https://github.com/microsoft/STL/pull/3769)
   * Improved SFINAE to follow modern conventions. [#3736](https://github.com/microsoft/STL/pull/3736)
   * Various cleanups (described in detail in the PRs, not repeated here). [#3758](https://github.com/microsoft/STL/pull/3758) [#3759](https://github.com/microsoft/STL/pull/3759) [#3765](https://github.com/microsoft/STL/pull/3765) [#3768](https://github.com/microsoft/STL/pull/3768)
+  * Removed comments that were citing proposed resolutions for LWG issues, now that those issues have been officially resolved by the June 2023 meeting. [#3784](https://github.com/microsoft/STL/pull/3784) [#3785](https://github.com/microsoft/STL/pull/3785)
 - Infrastructure improvements:
   * Updated dependencies. [#3769](https://github.com/microsoft/STL/pull/3769)
     + Updated build compiler to VS 2022 17.7 Preview 2.
