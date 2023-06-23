@@ -44,6 +44,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + This Standardese was updated by [N2349](https://wg21.link/N2349) in C++11.
   * Fixed `fstream` so that calling `seekp(0, ios::cur)` now has the Standard-mandated effects of allowing the stream to switch between input and output or vice versa. [#3773](https://github.com/microsoft/STL/pull/3773)
   * Fixed compiler errors when `visit_format_arg()` is called with highly unusual visitors. [#3787](https://github.com/microsoft/STL/pull/3787)
+  * Fixed incorrect output when `format()` is asked to format a floating-point value in the alternate form without a type specifier. [#3815](https://github.com/microsoft/STL/pull/3815)
 - Improved performance:
   * Changed some helper member functions to be `static`, slightly improving debug codegen. [#3755](https://github.com/microsoft/STL/pull/3755)
   * `basic_string`, `basic_stringbuf`, `basic_syncbuf`, `deque`, and `vector` now take advantage of allocators that provide `allocate_at_least()`. [#3712](https://github.com/microsoft/STL/pull/3712)
