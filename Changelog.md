@@ -42,7 +42,6 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed a bug, affecting UWP apps only, where locking a `mutex` could throw a bogus exception. [#3763](https://github.com/microsoft/STL/pull/3763)
   * Fixed the signatures of `char_traits` member functions to exactly match the Standard. [#3739](https://github.com/microsoft/STL/pull/3739)
     + This Standardese was updated by [N2349](https://wg21.link/N2349) in C++11.
-  * Fixed `fstream` so that calling `seekp(0, ios::cur)` now has the Standard-mandated effects of allowing the stream to switch between input and output or vice versa. [#3773](https://github.com/microsoft/STL/pull/3773)
   * Fixed compiler errors when `visit_format_arg()` is called with highly unusual visitors. [#3787](https://github.com/microsoft/STL/pull/3787)
   * Fixed incorrect output when `format()` is asked to format a floating-point value in the alternate form without a type specifier. [#3815](https://github.com/microsoft/STL/pull/3815)
   * Added a compiler bug workaround for MSVC modules, allowing `<format>` machinery to work with `/utf-8` via `import std;`. [#3816](https://github.com/microsoft/STL/pull/3816)
@@ -67,6 +66,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * The STL now avoids conflicting with non-Standard macros of reserved names that were defined by old versions of the ICU library. [#3776](https://github.com/microsoft/STL/pull/3776)
 - Improved test coverage:
   * Added properly functioning test coverage for `ranges::owning_view`. [#3753](https://github.com/microsoft/STL/pull/3753)
+  * Added test coverage for calling `tellg()` while reading an LF file in text mode. [#3773](https://github.com/microsoft/STL/pull/3773) [#3841](https://github.com/microsoft/STL/pull/3841)
 - Code cleanups:
   * Removed compiler bug workarounds. [#3722](https://github.com/microsoft/STL/pull/3722) [#3769](https://github.com/microsoft/STL/pull/3769)
   * Improved SFINAE to follow modern conventions. [#3736](https://github.com/microsoft/STL/pull/3736)
