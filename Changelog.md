@@ -2,8 +2,8 @@
 - [VC Redist Lockdown](#vc-redist-lockdown)
 - [Expected in VS 2022 17.8 Preview 2](#expected-in-vs-2022-178-preview-2)
 - [Expected in VS 2022 17.8 Preview 1](#expected-in-vs-2022-178-preview-1)
-- [Expected in VS 2022 17.7 Preview 3](#expected-in-vs-2022-177-preview-3)
-- [VS 2022 17.7 Preview 1](#vs-2022-177-preview-1) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.7 Preview 3](#vs-2022-177-preview-3) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.7 Preview 1](#vs-2022-177-preview-1)
 - [VS 2022 17.6](#vs-2022-176) - latest production version, see the [VS 2022 Release Notes][]
 - [VS 2022 17.5](#vs-2022-175)
 - [VS 2022 17.4](#vs-2022-174)
@@ -82,7 +82,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Updated Python to 3.11.4.
 - Updated `_MSVC_STL_UPDATE`. [#3742](https://github.com/microsoft/STL/pull/3742)
 
-# Expected in VS 2022 17.7 Preview 3
+# VS 2022 17.7 Preview 3
 - Merged C++23 features:
   * [P2374R4](https://wg21.link/P2374R4) [#3561](https://github.com/microsoft/STL/pull/3561) `views::cartesian_product`
     + [P2540R1](https://wg21.link/P2540R1) Empty Product For Certain Views
