@@ -53,6 +53,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Added test coverage for [LWG-2682](https://wg21.link/lwg2682) `filesystem::copy()` won't create a symlink to a directory. [#3827](https://github.com/microsoft/STL/pull/3827)
 - Code cleanups:
   * Removed compiler bug workarounds. [#3866](https://github.com/microsoft/STL/pull/3866)
+  * Marked internal machinery as `[[noreturn]]`. [#3865](https://github.com/microsoft/STL/pull/3865)
 - Infrastructure improvements:
   * Updated dependencies. [#3866](https://github.com/microsoft/STL/pull/3866)
     + Updated build compiler to VS 2022 17.7 Preview 3.
