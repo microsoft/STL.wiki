@@ -24,6 +24,10 @@ C++20 and C++23 features generally require the [`/std:c++20` and `/std:c++latest
 To reduce the frequency of required reboots when updating VS (and VS Previews), we "lock down" the Visual C++ Redistributable containing the STL's `msvcp140.dll`. (Most of the STL is header-only, so most changes are unaffected.) Approximately twice a year, specific VS Previews will be "unlocked", so the VC Redist will contain updated DLLs. VS 2022 17.8 Preview 1 will be the next unlocked release.
 
 # Expected in VS 2022 17.8 Preview 2
+- Enhanced behavior:
+  * Updated `stdext::checked_array_iterator` and `stdext::unchecked_array_iterator`: [#3818](https://github.com/microsoft/STL/pull/3818)
+    + Added `const`ness conversions.
+    + Deprecated these iterators, which have been superseded by `std::span` and `gsl::span`.
 - Code cleanups:
   * Removed compiler bug workarounds. [#3866](https://github.com/microsoft/STL/pull/3866)
 - Infrastructure improvements:
