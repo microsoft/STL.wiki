@@ -34,6 +34,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + This is an obscure corner case, because such calls are guaranteed to return null.
 - Improved performance:
   * Optimized `steady_clock::now()` when `QueryPerformanceFrequency()` is exactly 24 MHz, which is very common for ARM64. [#3832](https://github.com/microsoft/STL/pull/3832)
+  * Optimized `filesystem::path::lexically_normal()`. [#3850](https://github.com/microsoft/STL/pull/3850)
 - Enhanced behavior:
   * Updated `stdext::checked_array_iterator` and `stdext::unchecked_array_iterator`: [#3818](https://github.com/microsoft/STL/pull/3818)
     + Added `const`ness conversions.
