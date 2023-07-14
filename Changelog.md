@@ -25,6 +25,9 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 
 # Expected in VS 2022 17.8 Preview 2
 - Merged C++26 features:
+  * [P2013R5](https://wg21.link/P2013R5) [#3837](https://github.com/microsoft/STL/pull/3837) Freestanding Language: Optional `::operator new`
+  * [P2198R7](https://wg21.link/P2198R7) [#3837](https://github.com/microsoft/STL/pull/3837) Freestanding Feature-Test Macros And Implementation-Defined Extensions
+  * [P2338R4](https://wg21.link/P2338R4) [#3837](https://github.com/microsoft/STL/pull/3837) Freestanding Library: Character Primitives And The C Library
   * [P2538R1](https://wg21.link/P2538R1) [#3822](https://github.com/microsoft/STL/pull/3822) ADL-Proof `projected`
 - Improved performance:
   * Optimized `steady_clock::now()` when `QueryPerformanceFrequency()` is exactly 24 MHz, which is very common for ARM64. [#3832](https://github.com/microsoft/STL/pull/3832)
