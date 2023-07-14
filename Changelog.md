@@ -29,6 +29,9 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [P2198R7](https://wg21.link/P2198R7) [#3837](https://github.com/microsoft/STL/pull/3837) Freestanding Feature-Test Macros And Implementation-Defined Extensions
   * [P2338R4](https://wg21.link/P2338R4) [#3837](https://github.com/microsoft/STL/pull/3837) Freestanding Library: Character Primitives And The C Library
   * [P2538R1](https://wg21.link/P2538R1) [#3822](https://github.com/microsoft/STL/pull/3822) ADL-Proof `projected`
+- Fixed bugs:
+  * Fixed Clang compiler errors when calling `function::target<FunctionType>()` on `const function` objects. [#3844](https://github.com/microsoft/STL/pull/3844)
+    + This is an obscure corner case, because such calls are guaranteed to return null.
 - Improved performance:
   * Optimized `steady_clock::now()` when `QueryPerformanceFrequency()` is exactly 24 MHz, which is very common for ARM64. [#3832](https://github.com/microsoft/STL/pull/3832)
 - Enhanced behavior:
