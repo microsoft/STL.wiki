@@ -46,6 +46,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Deprecated these iterators, which have been superseded by `std::span` and `gsl::span`.
   * Added "lifetimebound" attributes to `minmax` and `ranges::minmax`, allowing MSVC code analysis and Clang `-Wdangling` to detect dangling references in improper usage. [#3831](https://github.com/microsoft/STL/pull/3831)
   * Improved how `views::cartesian_product` detects ranges with maximum sizes that are known at compile time. [#3839](https://github.com/microsoft/STL/pull/3839)
+  * Strengthened the exception specifications for:
+    + Constructors of `locale::facet` and related base classes. [#3855](https://github.com/microsoft/STL/pull/3855)
 - Improved test coverage:
   * Added test coverage for [LWG-2295](https://wg21.link/lwg2295) Locale name when the provided `Facet` is a `nullptr`. [#3823](https://github.com/microsoft/STL/pull/3823)
   * Added test coverage for [LWG-2682](https://wg21.link/lwg2682) `filesystem::copy()` won't create a symlink to a directory. [#3827](https://github.com/microsoft/STL/pull/3827)
