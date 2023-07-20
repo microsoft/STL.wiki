@@ -41,7 +41,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Improved performance:
   * Optimized `steady_clock::now()` when `QueryPerformanceFrequency()` is exactly 24 MHz, which is very common for ARM64. [#3832](https://github.com/microsoft/STL/pull/3832)
   * Optimized `filesystem::path::lexically_normal()`. [#3850](https://github.com/microsoft/STL/pull/3850)
-  * `basic_string`, `basic_stringbuf`, `basic_syncbuf`, `deque`, and `vector` now take advantage of allocators that provide `allocate_at_least()`. [#3864](https://github.com/microsoft/STL/pull/3864)
+  * `basic_string`, `basic_stringbuf`, `basic_syncbuf`, `deque`, and `vector` now take advantage of allocators that provide `allocate_at_least()`. [#3864](https://github.com/microsoft/STL/pull/3864) [#3891](https://github.com/microsoft/STL/pull/3891)
   * Optimized `<format>` slightly. [#3826](https://github.com/microsoft/STL/pull/3826)
   * Optimized `bitset::to_string()`. [#3838](https://github.com/microsoft/STL/pull/3838)
   * Added an attribute to `as_const()`, `to_integer()`, and `to_underlying()` that allows the MSVC compiler to intrinsically implement them without emitting function calls. [#3664](https://github.com/microsoft/STL/pull/3664)
