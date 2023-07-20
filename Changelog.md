@@ -42,6 +42,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * `basic_string`, `basic_stringbuf`, `basic_syncbuf`, `deque`, and `vector` now take advantage of allocators that provide `allocate_at_least()`. [#3864](https://github.com/microsoft/STL/pull/3864)
   * Optimized `<format>` slightly. [#3826](https://github.com/microsoft/STL/pull/3826)
   * Optimized `bitset::to_string()`. [#3838](https://github.com/microsoft/STL/pull/3838)
+  * Added an attribute to `as_const()`, `to_integer()`, and `to_underlying()` that allows the MSVC compiler to intrinsically implement them without emitting function calls. [#3664](https://github.com/microsoft/STL/pull/3664)
 - Enhanced behavior:
   * Updated `stdext::checked_array_iterator` and `stdext::unchecked_array_iterator`: [#3818](https://github.com/microsoft/STL/pull/3818)
     + Added `const`ness conversions.
