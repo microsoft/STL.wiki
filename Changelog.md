@@ -36,6 +36,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Improved function call operator overload resolution for the `bind()`, `bind_front()`, and `bind_back()` function objects. [#3775](https://github.com/microsoft/STL/pull/3775)
   * Fixed iostreams with imbued locales to print NaNs correctly. [#3868](https://github.com/microsoft/STL/pull/3868)
   * Fixed an incorrect `noexcept` within the implementation of `filesystem::current_path()` and `filesystem::current_path(error_code&)`. [#3869](https://github.com/microsoft/STL/pull/3869)
+  * Fixed `shared_ptr<void>` to not be constructible from `void*`. [#3873](https://github.com/microsoft/STL/pull/3873)
 - Improved performance:
   * Optimized `steady_clock::now()` when `QueryPerformanceFrequency()` is exactly 24 MHz, which is very common for ARM64. [#3832](https://github.com/microsoft/STL/pull/3832)
   * Optimized `filesystem::path::lexically_normal()`. [#3850](https://github.com/microsoft/STL/pull/3850)
