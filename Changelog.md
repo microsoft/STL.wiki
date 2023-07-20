@@ -34,7 +34,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + This is an obscure corner case, because such calls are guaranteed to return null.
   * Fixed compiler errors when using `array<T, 0>` in `constexpr` contexts. [#3863](https://github.com/microsoft/STL/pull/3863)
   * Improved function call operator overload resolution for the `bind()`, `bind_front()`, and `bind_back()` function objects. [#3775](https://github.com/microsoft/STL/pull/3775)
-  * Fixed iostreams with imbued locales to print NaNs correctly. [#3868](https://github.com/microsoft/STL/pull/3868)
+  * Fixed iostreams with imbued locales to print infinities and NaNs correctly. [#3868](https://github.com/microsoft/STL/pull/3868) [#3877](https://github.com/microsoft/STL/pull/3877)
   * Fixed an incorrect `noexcept` within the implementation of `filesystem::current_path()` and `filesystem::current_path(error_code&)`. [#3869](https://github.com/microsoft/STL/pull/3869)
   * Fixed `shared_ptr<void>` to not be constructible from `void*`. [#3873](https://github.com/microsoft/STL/pull/3873)
 - Improved performance:
