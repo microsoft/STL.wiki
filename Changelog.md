@@ -56,7 +56,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Improved how `views::cartesian_product` detects ranges with maximum sizes that are known at compile time. [#3839](https://github.com/microsoft/STL/pull/3839)
   * Strengthened the exception specifications for:
     + Constructors of `locale::facet` and related base classes. [#3855](https://github.com/microsoft/STL/pull/3855)
-    + `<complex>`. [#3880](https://github.com/microsoft/STL/pull/3880)
+    + Many functions in `<complex>`. [#3880](https://github.com/microsoft/STL/pull/3880)
+    + Many functions in `<random>`, some functions in `<valarray>`, and 3-arg `hypot()` in `<cmath>`. [#3887](https://github.com/microsoft/STL/pull/3887)
 - Improved test coverage:
   * Added test coverage for [LWG-2295](https://wg21.link/lwg2295) Locale name when the provided `Facet` is a `nullptr`. [#3823](https://github.com/microsoft/STL/pull/3823)
   * Added test coverage for [LWG-2682](https://wg21.link/lwg2682) `filesystem::copy()` won't create a symlink to a directory. [#3827](https://github.com/microsoft/STL/pull/3827)
