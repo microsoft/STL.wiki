@@ -69,6 +69,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Marked internal machinery as `[[noreturn]]`. [#3865](https://github.com/microsoft/STL/pull/3865) [#3882](https://github.com/microsoft/STL/pull/3882)
   * Removed unnecessary `typename` keywords in C++20 mode and later. [#3892](https://github.com/microsoft/STL/pull/3892) [#3893](https://github.com/microsoft/STL/pull/3893) [#3894](https://github.com/microsoft/STL/pull/3894)
   * Improved type safety by using an `enum class` for internal machinery within `<condition_variable>`, `<mutex>`, and `<thread>`. [#3897](https://github.com/microsoft/STL/pull/3897)
+  * Improved the consistency of code that should never be called. [#3905](https://github.com/microsoft/STL/pull/3905)
 - Infrastructure improvements:
   * Updated dependencies. [#3866](https://github.com/microsoft/STL/pull/3866)
     + Updated build compiler to VS 2022 17.7 Preview 3.
