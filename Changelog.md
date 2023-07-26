@@ -63,6 +63,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Improved test coverage:
   * Added test coverage for [LWG-2295](https://wg21.link/lwg2295) Locale name when the provided `Facet` is a `nullptr`. [#3823](https://github.com/microsoft/STL/pull/3823)
   * Added test coverage for [LWG-2682](https://wg21.link/lwg2682) `filesystem::copy()` won't create a symlink to a directory. [#3827](https://github.com/microsoft/STL/pull/3827)
+  * Updated tests to use lvalue references for the LHS of `is_assignable_v` and `is_nothrow_assignable_v`. [#3898](https://github.com/microsoft/STL/pull/3898)
 - Code cleanups:
   * Removed compiler bug workarounds. [#3866](https://github.com/microsoft/STL/pull/3866)
   * Marked internal machinery as `[[noreturn]]`. [#3865](https://github.com/microsoft/STL/pull/3865) [#3882](https://github.com/microsoft/STL/pull/3882)
