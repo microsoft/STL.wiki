@@ -33,6 +33,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Improved the visualizer for `mutex` and `recursive_mutex`. [#3848](https://github.com/microsoft/STL/pull/3848)
 - Improved documentation:
   * Added comments where the Standard requires `terminate()` to be called. [#3907](https://github.com/microsoft/STL/pull/3907)
+- Infrastructure improvements:
+  * Modernized code format validation to use `<print>`. [#3919](https://github.com/microsoft/STL/pull/3919)
 - Build system improvements:
   + Added `CMakePresets.json` to simplify the process of building the repo. [#3730](https://github.com/microsoft/STL/pull/3730)
 - Updated `_MSVC_STL_UPDATE`. [#3918](https://github.com/microsoft/STL/pull/3918)
