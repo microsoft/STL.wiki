@@ -2,10 +2,9 @@
 - [VC Redist Lockdown](#vc-redist-lockdown)
 - [Expected in VS 2022 17.8 Preview 3](#expected-in-vs-2022-178-preview-3)
 - [Expected in VS 2022 17.8 Preview 2](#expected-in-vs-2022-178-preview-2)
-- [Expected in VS 2022 17.8 Preview 1](#expected-in-vs-2022-178-preview-1)
-- [VS 2022 17.7 Preview 3](#vs-2022-177-preview-3) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
-- [VS 2022 17.7 Preview 1](#vs-2022-177-preview-1)
-- [VS 2022 17.6](#vs-2022-176) - latest production version, see the [VS 2022 Release Notes][]
+- [VS 2022 17.8 Preview 1](#vs-2022-178-preview-1) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.7](#vs-2022-177) - latest production version, see the [VS 2022 Release Notes][]
+- [VS 2022 17.6](#vs-2022-176)
 - [VS 2022 Changelog][]
 - [VS 2019 Changelog][]
 
@@ -90,7 +89,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Updated Clang to 16.0.5.
 - Updated `_MSVC_STL_UPDATE`. [#3851](https://github.com/microsoft/STL/pull/3851)
 
-# Expected in VS 2022 17.8 Preview 1
+# VS 2022 17.8 Preview 1
 - Merged LWG issue resolutions:
   * [LWG-3631](https://wg21.link/lwg3631) [#3745](https://github.com/microsoft/STL/pull/3745) `basic_format_arg(T&&)` should use `remove_cvref_t<T>` throughout
   * [LWG-3843](https://wg21.link/lwg3843) [#3737](https://github.com/microsoft/STL/pull/3737) `std::expected<T, E>::value() &` assumes `E` is copy constructible
@@ -147,21 +146,64 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Updated Python to 3.11.4.
 - Updated `_MSVC_STL_UPDATE`. [#3742](https://github.com/microsoft/STL/pull/3742)
 
-# VS 2022 17.7 Preview 3
+# VS 2022 17.7
 - Merged C++23 features:
+  * [P1467R9](https://wg21.link/P1467R9) [#3583](https://github.com/microsoft/STL/pull/3583) Extended Floating-Point Types
+    + *Note:* This means that we provide the `<stdfloat>` header containing an empty `namespace std {}`, as we don't support any optional extended floating-point types.
+  * [P2093R14](https://wg21.link/P2093R14) [#3337](https://github.com/microsoft/STL/pull/3337) `<print>`: Formatted Output
+    + [P2539R4](https://wg21.link/P2539R4) Synchronizing `print()` With The Underlying Stream
+  * [P2164R9](https://wg21.link/P2164R9) [#3472](https://github.com/microsoft/STL/pull/3472) `views::enumerate`
+  * [P2165R4](https://wg21.link/P2165R4) [#3372](https://github.com/microsoft/STL/pull/3372) Compatibility Between `tuple`, `pair`, And *tuple-like* Objects
+  * [P2321R2](https://wg21.link/P2321R2) `zip`, completed by implementing:
+    + `views::adjacent` and `views::pairwise`. [#3508](https://github.com/microsoft/STL/pull/3508)
+    + `views::adjacent_transform` and `views::pairwise_transform`. [#3546](https://github.com/microsoft/STL/pull/3546)
   * [P2374R4](https://wg21.link/P2374R4) [#3561](https://github.com/microsoft/STL/pull/3561) `views::cartesian_product`
     + [P2540R1](https://wg21.link/P2540R1) Empty Product For Certain Views
   * [P2572R1](https://wg21.link/P2572R1) [#3629](https://github.com/microsoft/STL/pull/3629) `std::format` Fill Character Allowances
+  * [P2609R3](https://wg21.link/P2609R3) [#3486](https://github.com/microsoft/STL/pull/3486) Relaxing Ranges Just A Smidge
   * [P2614R2](https://wg21.link/P2614R2) [#3482](https://github.com/microsoft/STL/pull/3482) Deprecating `float_denorm_style`, `numeric_limits::has_denorm`, `numeric_limits::has_denorm_loss`
+  * [P2652R2](https://wg21.link/P2652R2) [#3542](https://github.com/microsoft/STL/pull/3542) Disallowing User Specialization Of `allocator_traits`
+  * [P2655R3](https://wg21.link/P2655R3) [#3513](https://github.com/microsoft/STL/pull/3513) `common_reference_t` Of `reference_wrapper` Should Be A Reference Type
+  * [P2736R2](https://wg21.link/P2736R2) [#3556](https://github.com/microsoft/STL/pull/3556) Referencing The Unicode Standard
+    + `<format>` now understands Unicode 15.
+  * [P2770R0](https://wg21.link/P2770R0) [#3466](https://github.com/microsoft/STL/pull/3466) Stashing Stashing Iterators For Proper Flattening
 - Merged *partial* C++23 features:
   * [P2286R8](https://wg21.link/P2286R8) Formatting Ranges:
     + Implemented the `?` format specifier for strings and characters. [#3656](https://github.com/microsoft/STL/pull/3656)
 - Merged LWG issue resolutions:
+  * [LWG-2195](https://wg21.link/lwg2195) [#3506](https://github.com/microsoft/STL/pull/3506) Missing constructors for `match_results`
+  * [LWG-2309](https://wg21.link/lwg2309) [#3469](https://github.com/microsoft/STL/pull/3469) `mutex::lock()` should not throw `device_or_resource_busy`
   * [LWG-2381](https://wg21.link/lwg2381) [#3364](https://github.com/microsoft/STL/pull/3364) Inconsistency in parsing floating point numbers
+  * [LWG-3204](https://wg21.link/lwg3204) [#3494](https://github.com/microsoft/STL/pull/3494) `sub_match::swap` only swaps the base class
+  * [LWG-3655](https://wg21.link/lwg3655) [#3495](https://github.com/microsoft/STL/pull/3495) The *`INVOKE`* operation and `union` types
+  * [LWG-3677](https://wg21.link/lwg3677) [#3396](https://github.com/microsoft/STL/pull/3396) Is a *cv*-qualified `pair` specially handled in uses-allocator construction?
+  * [LWG-3720](https://wg21.link/lwg3720) [#3511](https://github.com/microsoft/STL/pull/3511) Restrict the valid types of *arg-id* for *width* and *precision* in *std-format-spec*
+  * [LWG-3733](https://wg21.link/lwg3733) [#3496](https://github.com/microsoft/STL/pull/3496) `ranges::to` misuses *`cpp17-input-iterator`*
+  * [LWG-3734](https://wg21.link/lwg3734) [#3503](https://github.com/microsoft/STL/pull/3503) Inconsistency in `inout_ptr` and `out_ptr` for empty case
+  * [LWG-3821](https://wg21.link/lwg3821) [#3509](https://github.com/microsoft/STL/pull/3509) `uses_allocator_construction_args` should have overload for *`pair-like`*
+  * [LWG-3833](https://wg21.link/lwg3833) [#3477](https://github.com/microsoft/STL/pull/3477) Remove specialization `template<size_t N> struct formatter<const charT[N], charT>`
   * [LWG-3836](https://wg21.link/lwg3836) [#3587](https://github.com/microsoft/STL/pull/3587) `std::expected<bool, E1>` conversion constructor `expected(const expected<U, G>&)` should take precedence over `expected(U&&)` with `operator bool`
+  * [LWG-3847](https://wg21.link/lwg3847) [#3479](https://github.com/microsoft/STL/pull/3479) `ranges::to` can still return views
+  * [LWG-3851](https://wg21.link/lwg3851) [#3517](https://github.com/microsoft/STL/pull/3517) `chunk_view::`*`inner-iterator`* missing custom `iter_move` and `iter_swap`
+  * [LWG-3860](https://wg21.link/lwg3860) [#3480](https://github.com/microsoft/STL/pull/3480) `range_common_reference_t` is missing
+  * [LWG-3862](https://wg21.link/lwg3862) [#3471](https://github.com/microsoft/STL/pull/3471) `basic_const_iterator`'s `common_type` specialization is underconstrained
+  * [LWG-3865](https://wg21.link/lwg3865) [#3476](https://github.com/microsoft/STL/pull/3476) Sorting a range of `pair`s
+    + This can be a **source-breaking change** in unusual scenarios.
+  * [LWG-3869](https://wg21.link/lwg3869) [#3487](https://github.com/microsoft/STL/pull/3487) Deprecate `std::errc` constants related to UNIX STREAMS
   * [LWG-3870](https://wg21.link/lwg3870) [#3475](https://github.com/microsoft/STL/pull/3475) Remove *`voidify`*
+  * [LWG-3872](https://wg21.link/lwg3872) [#3470](https://github.com/microsoft/STL/pull/3470) `basic_const_iterator` should have custom `iter_move`
+  * [LWG-3875](https://wg21.link/lwg3875) [#3485](https://github.com/microsoft/STL/pull/3485) `std::ranges::repeat_view<T, IntegerClass>::`*`iterator`* may be ill-formed
+  * [LWG-3877](https://wg21.link/lwg3877) [#3504](https://github.com/microsoft/STL/pull/3504) Incorrect constraints on `const`-qualified monadic overloads for `std::expected`
   * [LWG-3887](https://wg21.link/lwg3887) [#3589](https://github.com/microsoft/STL/pull/3589) Version macro for `allocate_at_least`
 - Fixed bugs:
+  * Fixed the `ios_base` constants (e.g. `ios_base::binary`, `ios_base::failbit`, `ios_base::hex`) to have the correct bitmask types. [#3405](https://github.com/microsoft/STL/pull/3405)
+  * Fixed compiler errors found with Clang 16. [#3483](https://github.com/microsoft/STL/pull/3483)
+  * Fixed `<ranges>` to avoid using list-initialization when the difference between braces and parentheses is observable. [#3493](https://github.com/microsoft/STL/pull/3493)
+  * Fixed `pmr::unsynchronized_pool_resource` to respect `pmr::pool_options::max_blocks_per_chunk` when it's smaller than the default initial number of blocks per chunk. [#3510](https://github.com/microsoft/STL/pull/3510)
+  * Fixed technically undefined behavior in `<regex>` and `<sstream>` found by Clang/LLVM's Undefined Behavior Sanitizer (UBSan). [#3452](https://github.com/microsoft/STL/pull/3452)
+  * Fixed compiler errors when calling `ranges::equal` with ranges involving `views::iota`. [#3551](https://github.com/microsoft/STL/pull/3551)
+  * Fixed the STL's iterator unwrapping machinery to avoid requiring a `_Prevent_inheriting_unwrap` typedef. [#3566](https://github.com/microsoft/STL/pull/3566)
+  * Fixed spurious warnings from Clang's `-Wzero-as-null-pointer-constant` when comparing the spaceship operator's return types (`partial_ordering`, `weak_ordering`, `strong_ordering`) with literal `0`. [#3581](https://github.com/microsoft/STL/pull/3581)
   * Fixed `bind()` function objects to have constrained function call operators, so they interact properly with `is_invocable` and related scenarios. [#3577](https://github.com/microsoft/STL/pull/3577)
   * Reverted [#2654](https://github.com/microsoft/STL/pull/2654) (which affected `<future>`'s use of `<ppltasks.h>` in Desktop XAML apps) because it introduced an `ole32.dll` dependency that broke multiple scenarios. [#3607](https://github.com/microsoft/STL/pull/3607)
     + We backported this revert to VS 2022 17.6.
@@ -181,6 +223,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed some issues with parsing numbers with grouping separators. [#3684](https://github.com/microsoft/STL/pull/3684)
   * Fixed a bug that could result in `unordered_meow` containers allocating too few buckets. [#3687](https://github.com/microsoft/STL/pull/3687)
 - Improved performance:
+  * Slightly optimized `mutex` and `recursive_mutex` construction by avoiding a Windows API call. [#3522](https://github.com/microsoft/STL/pull/3522)
+  * Slightly optimized `unique_ptr` move assignment by avoiding an unnecessary branch. [#3540](https://github.com/microsoft/STL/pull/3540)
   * Optimized `chrono::time_zone::to_sys` and `chrono::time_zone::to_local`, with a speedup of approximately 3x (times, not percent). [#3579](https://github.com/microsoft/STL/pull/3579)
   * Optimized `type_index::operator<=>` to avoid calling the comparison function twice. [#3600](https://github.com/microsoft/STL/pull/3600)
   * Inserted the `VZEROUPPER` instruction at the end of every AVX2 codepath in the STL's vectorized algorithms, improving performance in non-optimized debug mode when the compiler doesn't automatically insert this instruction. [#3630](https://github.com/microsoft/STL/pull/3630)
@@ -202,96 +246,35 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
       - Need to include `<functional>` for `less`, `less_equal`, `greater`, `greater_equal`, `equal_to`, `not_equal_to`, `plus`, `minus`, and `multiplies`.
   * When the STL needs to call `swap` via Argument-Dependent Lookup, it now does so directly; the internal helper function `_Swap_adl` has been removed. [#3700](https://github.com/microsoft/STL/pull/3700)
 - Enhanced behavior:
+  * Silenced [CodeQL](https://codeql.github.com/) warnings. [#3489](https://github.com/microsoft/STL/pull/3489) [#3585](https://github.com/microsoft/STL/pull/3585)
+  * Silenced occurrences (in `bitset::reference` and test code) of MSVC's new off-by-default warning C5267 for deprecated implicit copy constructors/assignment operators. [#3497](https://github.com/microsoft/STL/pull/3497)
   * Enabled `<source_location>` for Clang. [#3584](https://github.com/microsoft/STL/pull/3584)
   * Removed the non-Standard `xtime` type from `<chrono>`. [#3594](https://github.com/microsoft/STL/pull/3594)
   * Added `static_assert`s to containers, container adaptors, and `allocator` to improve the error messages when they're given non-object types. [#2436](https://github.com/microsoft/STL/pull/2436) [#3660](https://github.com/microsoft/STL/pull/3660)
     + `allocator<void>` is still permitted as a special case.
 - Improved test coverage:
+  * Added test coverage with Clang/LLVM's Undefined Behavior Sanitizer (UBSan). [#3452](https://github.com/microsoft/STL/pull/3452)
+  * Added more tests for `views::empty`, `views::iota`, `views::istream`, `views::repeat`, and `views::single`. [#3553](https://github.com/microsoft/STL/pull/3553)
+  * Fixed nonconformant code in the test for Standard Library Header Units and Modules. [#3588](https://github.com/microsoft/STL/pull/3588)
   * Added test coverage for C++23's customization point objects. [#3610](https://github.com/microsoft/STL/pull/3610)
   * Added more tests for `ranges::ref_view`, `ranges::subrange`, `views::common`, `views::filter`, `views::join`, `views::reverse`, and `views::transform`. [#3612](https://github.com/microsoft/STL/pull/3612)
 - Code cleanups:
-  * Various cleanups (described in detail in the PRs, not repeated here). [#2116](https://github.com/microsoft/STL/pull/2116) [#3598](https://github.com/microsoft/STL/pull/3598) [#3633](https://github.com/microsoft/STL/pull/3633) [#3639](https://github.com/microsoft/STL/pull/3639) [#3658](https://github.com/microsoft/STL/pull/3658)
-  * Removed many compiler bug workarounds. [#3651](https://github.com/microsoft/STL/pull/3651) [#3711](https://github.com/microsoft/STL/pull/3711)
+  * Removed many compiler (and CMake) bug workarounds. [#3490](https://github.com/microsoft/STL/pull/3490) [#3499](https://github.com/microsoft/STL/pull/3499) [#3651](https://github.com/microsoft/STL/pull/3651) [#3711](https://github.com/microsoft/STL/pull/3711)
+  * Various cleanups (described in detail in the PRs, not repeated here). [#2116](https://github.com/microsoft/STL/pull/2116) [#3406](https://github.com/microsoft/STL/pull/3406) [#3523](https://github.com/microsoft/STL/pull/3523) [#3524](https://github.com/microsoft/STL/pull/3524) [#3525](https://github.com/microsoft/STL/pull/3525) [#3526](https://github.com/microsoft/STL/pull/3526) [#3527](https://github.com/microsoft/STL/pull/3527) [#3528](https://github.com/microsoft/STL/pull/3528) [#3529](https://github.com/microsoft/STL/pull/3529) [#3530](https://github.com/microsoft/STL/pull/3530) [#3531](https://github.com/microsoft/STL/pull/3531) [#3532](https://github.com/microsoft/STL/pull/3532) [#3533](https://github.com/microsoft/STL/pull/3533) [#3539](https://github.com/microsoft/STL/pull/3539) [#3543](https://github.com/microsoft/STL/pull/3543) [#3547](https://github.com/microsoft/STL/pull/3547) [#3598](https://github.com/microsoft/STL/pull/3598) [#3633](https://github.com/microsoft/STL/pull/3633) [#3639](https://github.com/microsoft/STL/pull/3639) [#3658](https://github.com/microsoft/STL/pull/3658)
+  * Removed comments that were citing proposed resolutions for LWG issues, now that those issues have been officially resolved by the February 2023 meeting. [#3554](https://github.com/microsoft/STL/pull/3554)
+  * Simplified code by calling `fill_n()` instead of `fill()` when possible. [#3578](https://github.com/microsoft/STL/pull/3578)
 - Improved documentation:
   * Added documentation about the STL's import library. [#2141](https://github.com/microsoft/STL/pull/2141)
 - Infrastructure improvements:
+  * The internal test runner now understands compile-only tests and `libcxx/expected_results.txt`. Consequently, (1) compile-only tests (`test.compile.pass.cpp`) no longer need a redundant `int main() {} // COMPILE-ONLY`, and (2) we no longer need to redundantly update `libcxx/skipped_tests.txt` (which has been removed) identically to `libcxx/expected_results.txt`. [#3484](https://github.com/microsoft/STL/pull/3484)
   * Enforced the usage of only [core headers](https://github.com/microsoft/STL/wiki/The-Difference-Between-Core-And-Non-Core-Headers) when building the STL's import library. [#3621](https://github.com/microsoft/STL/pull/3621)
-  * Updated dependencies. [#3651](https://github.com/microsoft/STL/pull/3651) [#3711](https://github.com/microsoft/STL/pull/3711)
-    + Updated build compiler to VS 2022 17.7 Preview 1.
+  * Updated dependencies. [#3490](https://github.com/microsoft/STL/pull/3490) [#3651](https://github.com/microsoft/STL/pull/3651) [#3711](https://github.com/microsoft/STL/pull/3711)
+    + Updated build compiler to VS 2022 17.7 Preview 1 (17.6 now required).
     + Updated Clang to 16.0.1 (now required).
     + Updated CMake to 3.26.0 (now required).
     + Updated Python to 3.11.3.
     + Updated Boost.Math to 1.82.0. [#3657](https://github.com/microsoft/STL/pull/3657)
-- Updated `_MSVC_STL_UPDATE`. [#3643](https://github.com/microsoft/STL/pull/3643) [#3680](https://github.com/microsoft/STL/pull/3680)
-
-# VS 2022 17.7 Preview 1
-- Merged C++23 features:
-  * [P1467R9](https://wg21.link/P1467R9) [#3583](https://github.com/microsoft/STL/pull/3583) Extended Floating-Point Types
-    + *Note:* This means that we provide the `<stdfloat>` header containing an empty `namespace std {}`, as we don't support any optional extended floating-point types.
-  * [P2093R14](https://wg21.link/P2093R14) [#3337](https://github.com/microsoft/STL/pull/3337) `<print>`: Formatted Output
-    + [P2539R4](https://wg21.link/P2539R4) Synchronizing `print()` With The Underlying Stream
-  * [P2164R9](https://wg21.link/P2164R9) [#3472](https://github.com/microsoft/STL/pull/3472) `views::enumerate`
-  * [P2165R4](https://wg21.link/P2165R4) [#3372](https://github.com/microsoft/STL/pull/3372) Compatibility Between `tuple`, `pair`, And *tuple-like* Objects
-  * [P2321R2](https://wg21.link/P2321R2) `zip`, completed by implementing:
-    + `views::adjacent` and `views::pairwise`. [#3508](https://github.com/microsoft/STL/pull/3508)
-    + `views::adjacent_transform` and `views::pairwise_transform`. [#3546](https://github.com/microsoft/STL/pull/3546)
-  * [P2609R3](https://wg21.link/P2609R3) [#3486](https://github.com/microsoft/STL/pull/3486) Relaxing Ranges Just A Smidge
-  * [P2652R2](https://wg21.link/P2652R2) [#3542](https://github.com/microsoft/STL/pull/3542) Disallowing User Specialization Of `allocator_traits`
-  * [P2655R3](https://wg21.link/P2655R3) [#3513](https://github.com/microsoft/STL/pull/3513) `common_reference_t` Of `reference_wrapper` Should Be A Reference Type
-  * [P2736R2](https://wg21.link/P2736R2) [#3556](https://github.com/microsoft/STL/pull/3556) Referencing The Unicode Standard
-    + `<format>` now understands Unicode 15.
-  * [P2770R0](https://wg21.link/P2770R0) [#3466](https://github.com/microsoft/STL/pull/3466) Stashing Stashing Iterators For Proper Flattening
-- Merged LWG issue resolutions:
-  * [LWG-2195](https://wg21.link/lwg2195) [#3506](https://github.com/microsoft/STL/pull/3506) Missing constructors for `match_results`
-  * [LWG-2309](https://wg21.link/lwg2309) [#3469](https://github.com/microsoft/STL/pull/3469) `mutex::lock()` should not throw `device_or_resource_busy`
-  * [LWG-3204](https://wg21.link/lwg3204) [#3494](https://github.com/microsoft/STL/pull/3494) `sub_match::swap` only swaps the base class
-  * [LWG-3655](https://wg21.link/lwg3655) [#3495](https://github.com/microsoft/STL/pull/3495) The *`INVOKE`* operation and `union` types
-  * [LWG-3677](https://wg21.link/lwg3677) [#3396](https://github.com/microsoft/STL/pull/3396) Is a *cv*-qualified `pair` specially handled in uses-allocator construction?
-  * [LWG-3720](https://wg21.link/lwg3720) [#3511](https://github.com/microsoft/STL/pull/3511) Restrict the valid types of *arg-id* for *width* and *precision* in *std-format-spec*
-  * [LWG-3733](https://wg21.link/lwg3733) [#3496](https://github.com/microsoft/STL/pull/3496) `ranges::to` misuses *`cpp17-input-iterator`*
-  * [LWG-3734](https://wg21.link/lwg3734) [#3503](https://github.com/microsoft/STL/pull/3503) Inconsistency in `inout_ptr` and `out_ptr` for empty case
-  * [LWG-3821](https://wg21.link/lwg3821) [#3509](https://github.com/microsoft/STL/pull/3509) `uses_allocator_construction_args` should have overload for *`pair-like`*
-  * [LWG-3833](https://wg21.link/lwg3833) [#3477](https://github.com/microsoft/STL/pull/3477) Remove specialization `template<size_t N> struct formatter<const charT[N], charT>`
-  * [LWG-3847](https://wg21.link/lwg3847) [#3479](https://github.com/microsoft/STL/pull/3479) `ranges::to` can still return views
-  * [LWG-3851](https://wg21.link/lwg3851) [#3517](https://github.com/microsoft/STL/pull/3517) `chunk_view::`*`inner-iterator`* missing custom `iter_move` and `iter_swap`
-  * [LWG-3860](https://wg21.link/lwg3860) [#3480](https://github.com/microsoft/STL/pull/3480) `range_common_reference_t` is missing
-  * [LWG-3862](https://wg21.link/lwg3862) [#3471](https://github.com/microsoft/STL/pull/3471) `basic_const_iterator`'s `common_type` specialization is underconstrained
-  * [LWG-3865](https://wg21.link/lwg3865) [#3476](https://github.com/microsoft/STL/pull/3476) Sorting a range of `pair`s
-    + This can be a **source-breaking change** in unusual scenarios.
-  * [LWG-3869](https://wg21.link/lwg3869) [#3487](https://github.com/microsoft/STL/pull/3487) Deprecate `std::errc` constants related to UNIX STREAMS
-  * [LWG-3872](https://wg21.link/lwg3872) [#3470](https://github.com/microsoft/STL/pull/3470) `basic_const_iterator` should have custom `iter_move`
-  * [LWG-3875](https://wg21.link/lwg3875) [#3485](https://github.com/microsoft/STL/pull/3485) `std::ranges::repeat_view<T, IntegerClass>::`*`iterator`* may be ill-formed
-  * [LWG-3877](https://wg21.link/lwg3877) [#3504](https://github.com/microsoft/STL/pull/3504) Incorrect constraints on `const`-qualified monadic overloads for `std::expected`
-- Fixed bugs:
-  * Fixed the `ios_base` constants (e.g. `ios_base::binary`, `ios_base::failbit`, `ios_base::hex`) to have the correct bitmask types. [#3405](https://github.com/microsoft/STL/pull/3405)
-  * Fixed compiler errors found with Clang 16. [#3483](https://github.com/microsoft/STL/pull/3483)
-  * Fixed `<ranges>` to avoid using list-initialization when the difference between braces and parentheses is observable. [#3493](https://github.com/microsoft/STL/pull/3493)
-  * Fixed `pmr::unsynchronized_pool_resource` to respect `pmr::pool_options::max_blocks_per_chunk` when it's smaller than the default initial number of blocks per chunk. [#3510](https://github.com/microsoft/STL/pull/3510)
-  * Fixed technically undefined behavior in `<regex>` and `<sstream>` found by Clang/LLVM's Undefined Behavior Sanitizer (UBSan). [#3452](https://github.com/microsoft/STL/pull/3452)
-  * Fixed compiler errors when calling `ranges::equal` with ranges involving `views::iota`. [#3551](https://github.com/microsoft/STL/pull/3551)
-  * Fixed the STL's iterator unwrapping machinery to avoid requiring a `_Prevent_inheriting_unwrap` typedef. [#3566](https://github.com/microsoft/STL/pull/3566)
-  * Fixed spurious warnings from Clang's `-Wzero-as-null-pointer-constant` when comparing the spaceship operator's return types (`partial_ordering`, `weak_ordering`, `strong_ordering`) with literal `0`. [#3581](https://github.com/microsoft/STL/pull/3581)
-- Improved performance:
-  * Slightly optimized `mutex` and `recursive_mutex` construction by avoiding a Windows API call. [#3522](https://github.com/microsoft/STL/pull/3522)
-  * Slightly optimized `unique_ptr` move assignment by avoiding an unnecessary branch. [#3540](https://github.com/microsoft/STL/pull/3540)
-- Enhanced behavior:
-  * Silenced [CodeQL](https://codeql.github.com/) warnings. [#3489](https://github.com/microsoft/STL/pull/3489) [#3585](https://github.com/microsoft/STL/pull/3585)
-  * Silenced occurrences (in `bitset::reference` and test code) of MSVC's new off-by-default warning C5267 for deprecated implicit copy constructors/assignment operators. [#3497](https://github.com/microsoft/STL/pull/3497)
-- Improved test coverage:
-  * Added test coverage with Clang/LLVM's Undefined Behavior Sanitizer (UBSan). [#3452](https://github.com/microsoft/STL/pull/3452)
-  * Added more tests for `views::empty`, `views::iota`, `views::istream`, `views::repeat`, and `views::single`. [#3553](https://github.com/microsoft/STL/pull/3553)
-  * Fixed nonconformant code in the test for Standard Library Header Units and Modules. [#3588](https://github.com/microsoft/STL/pull/3588)
-- Code cleanups:
-  * Removed compiler (and CMake) bug workarounds. [#3490](https://github.com/microsoft/STL/pull/3490) [#3499](https://github.com/microsoft/STL/pull/3499)
-  * Various cleanups (described in detail in the PRs, not repeated here). [#3406](https://github.com/microsoft/STL/pull/3406) [#3523](https://github.com/microsoft/STL/pull/3523) [#3524](https://github.com/microsoft/STL/pull/3524) [#3525](https://github.com/microsoft/STL/pull/3525) [#3526](https://github.com/microsoft/STL/pull/3526) [#3527](https://github.com/microsoft/STL/pull/3527) [#3528](https://github.com/microsoft/STL/pull/3528) [#3529](https://github.com/microsoft/STL/pull/3529) [#3530](https://github.com/microsoft/STL/pull/3530) [#3531](https://github.com/microsoft/STL/pull/3531) [#3532](https://github.com/microsoft/STL/pull/3532) [#3533](https://github.com/microsoft/STL/pull/3533) [#3539](https://github.com/microsoft/STL/pull/3539) [#3543](https://github.com/microsoft/STL/pull/3543) [#3547](https://github.com/microsoft/STL/pull/3547)
-  * Removed comments that were citing proposed resolutions for LWG issues, now that those issues have been officially resolved by the February 2023 meeting. [#3554](https://github.com/microsoft/STL/pull/3554)
-  * Simplified code by calling `fill_n()` instead of `fill()` when possible. [#3578](https://github.com/microsoft/STL/pull/3578)
-- Infrastructure improvements:
-  * The internal test runner now understands compile-only tests and `libcxx/expected_results.txt`. Consequently, (1) compile-only tests (`test.compile.pass.cpp`) no longer need a redundant `int main() {} // COMPILE-ONLY`, and (2) we no longer need to redundantly update `libcxx/skipped_tests.txt` (which has been removed) identically to `libcxx/expected_results.txt`. [#3484](https://github.com/microsoft/STL/pull/3484)
-  * Updated dependencies. [#3490](https://github.com/microsoft/STL/pull/3490)
-    + Updated build compiler to VS 2022 17.6 Preview 1 (now required).
-    + Updated CMake to 3.25.2 (now required).
-- Updated `_MSVC_STL_UPDATE`. [#3518](https://github.com/microsoft/STL/pull/3518)
+- Updated `_MSVC_STL_UPDATE`. [#3518](https://github.com/microsoft/STL/pull/3518) [#3643](https://github.com/microsoft/STL/pull/3643) [#3680](https://github.com/microsoft/STL/pull/3680)
 
 # VS 2022 17.6
 - Merged C++23 features:
