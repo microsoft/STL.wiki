@@ -28,10 +28,14 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Improved how parallel algorithms perform compile-time iterator type checking. [#3899](https://github.com/microsoft/STL/pull/3899)
   * The STL now calls `abort()` instead of `terminate()` for unrecoverable conditions, when the Standard doesn't require `terminate()` to be called. [#3906](https://github.com/microsoft/STL/pull/3906) [#3909](https://github.com/microsoft/STL/pull/3909)
   * Improved the visualizer for `mutex` and `recursive_mutex`. [#3848](https://github.com/microsoft/STL/pull/3848)
+- Code cleanups:
+  * Removed compiler bug workarounds. [#3939](https://github.com/microsoft/STL/pull/3939)
 - Improved documentation:
   * Added comments where the Standard requires `terminate()` to be called. [#3907](https://github.com/microsoft/STL/pull/3907)
 - Infrastructure improvements:
   * Modernized code format validation to use `<print>`. [#3919](https://github.com/microsoft/STL/pull/3919)
+  * Updated dependencies. [#3939](https://github.com/microsoft/STL/pull/3939)
+    + Updated build compiler to VS 2022 17.8 Preview 1.
 - Build system improvements:
   + Added `CMakePresets.json` to simplify the process of building the repo. [#3730](https://github.com/microsoft/STL/pull/3730)
 - Updated `_MSVC_STL_UPDATE`. [#3918](https://github.com/microsoft/STL/pull/3918)
