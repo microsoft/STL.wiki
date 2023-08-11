@@ -24,6 +24,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [P2693R1](https://wg21.link/P2693R1) [#3861](https://github.com/microsoft/STL/pull/3861) Formatting `thread::id` And `stacktrace`
 - Fixed bugs:
   * Fixed `<stacktrace>`'s internal use of `snprintf()` in extreme situations. [#3916](https://github.com/microsoft/STL/pull/3916)
+  * Fixed an extremely obscure runtime correctness bug in `basic_string`'s copy assignment operator, specific to non-equal `propagate_on_container_copy_assignment` allocators. [#3862](https://github.com/microsoft/STL/pull/3862)
 - Enhanced behavior:
   * Improved how parallel algorithms perform compile-time iterator type checking. [#3899](https://github.com/microsoft/STL/pull/3899)
   * The STL now calls `abort()` instead of `terminate()` for unrecoverable conditions, when the Standard doesn't require `terminate()` to be called. [#3906](https://github.com/microsoft/STL/pull/3906) [#3909](https://github.com/microsoft/STL/pull/3909)
@@ -32,6 +33,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Removed compiler bug workarounds. [#3939](https://github.com/microsoft/STL/pull/3939)
   * Various cleanups (described in detail in the PRs, not repeated here). [#3912](https://github.com/microsoft/STL/pull/3912) [#3927](https://github.com/microsoft/STL/pull/3927) [#3935](https://github.com/microsoft/STL/pull/3935)
   * Removed unused code. [#3936](https://github.com/microsoft/STL/pull/3936)
+  * Improved the clarity and maintainability of `basic_string`'s implementation. [#3862](https://github.com/microsoft/STL/pull/3862)
 - Improved documentation:
   * Added comments where the Standard requires `terminate()` to be called. [#3907](https://github.com/microsoft/STL/pull/3907)
   * Improved the consistency of preprocessor comments. [#3900](https://github.com/microsoft/STL/pull/3900)
