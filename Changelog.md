@@ -33,6 +33,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Improved how parallel algorithms perform compile-time iterator type checking. [#3899](https://github.com/microsoft/STL/pull/3899)
   * The STL now calls `abort()` instead of `terminate()` for unrecoverable conditions, when the Standard doesn't require `terminate()` to be called. [#3906](https://github.com/microsoft/STL/pull/3906) [#3909](https://github.com/microsoft/STL/pull/3909)
   * Improved the visualizer for `mutex` and `recursive_mutex`. [#3848](https://github.com/microsoft/STL/pull/3848)
+- Improved test coverage:
+  * Added more tests for `views::as_const`, `views::stride`, and `views::zip`. [#3920](https://github.com/microsoft/STL/pull/3920)
 - Code cleanups:
   * Removed compiler bug workarounds. [#3939](https://github.com/microsoft/STL/pull/3939)
   * Various cleanups (described in detail in the PRs, not repeated here). [#3912](https://github.com/microsoft/STL/pull/3912) [#3927](https://github.com/microsoft/STL/pull/3927) [#3935](https://github.com/microsoft/STL/pull/3935)
