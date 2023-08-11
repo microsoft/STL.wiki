@@ -21,6 +21,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 
 # Expected in VS 2022 17.8 Preview 3
 - Merged C++23 features:
+  * [P2675R1](https://wg21.link/P2675R1) [#3903](https://github.com/microsoft/STL/pull/3903) Improving `std::format`'s Width Estimation
   * [P2693R1](https://wg21.link/P2693R1) [#3861](https://github.com/microsoft/STL/pull/3861) Formatting `thread::id` And `stacktrace`
 - Fixed bugs:
   * Fixed `<stacktrace>`'s internal use of `snprintf()` in extreme situations. [#3916](https://github.com/microsoft/STL/pull/3916)
