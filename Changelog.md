@@ -29,6 +29,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed an extremely obscure runtime correctness bug in `basic_string`'s copy assignment operator, specific to non-equal `propagate_on_container_copy_assignment` allocators. [#3862](https://github.com/microsoft/STL/pull/3862)
 - Improved performance:
   * Optimized `bitset::to_string()`. [#3904](https://github.com/microsoft/STL/pull/3904)
+- Improved throughput:
+  * In C++17 mode and later, improved Clang throughput for an internal helper wrapping `is_same_v`. [#3933](https://github.com/microsoft/STL/pull/3933)
 - Enhanced behavior:
   * Improved how parallel algorithms perform compile-time iterator type checking. [#3899](https://github.com/microsoft/STL/pull/3899)
   * The STL now calls `abort()` instead of `terminate()` for unrecoverable conditions, when the Standard doesn't require `terminate()` to be called. [#3906](https://github.com/microsoft/STL/pull/3906) [#3909](https://github.com/microsoft/STL/pull/3909)
