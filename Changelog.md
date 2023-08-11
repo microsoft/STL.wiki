@@ -30,7 +30,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Improved the visualizer for `mutex` and `recursive_mutex`. [#3848](https://github.com/microsoft/STL/pull/3848)
 - Code cleanups:
   * Removed compiler bug workarounds. [#3939](https://github.com/microsoft/STL/pull/3939)
-  * Various cleanups (described in detail in the PRs, not repeated here). [#3935](https://github.com/microsoft/STL/pull/3935)
+  * Various cleanups (described in detail in the PRs, not repeated here). [#3935](https://github.com/microsoft/STL/pull/3935) [#3912](https://github.com/microsoft/STL/pull/3912)
 - Improved documentation:
   * Added comments where the Standard requires `terminate()` to be called. [#3907](https://github.com/microsoft/STL/pull/3907)
   * Improved the consistency of preprocessor comments. [#3900](https://github.com/microsoft/STL/pull/3900)
