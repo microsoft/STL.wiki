@@ -45,7 +45,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Improved the clarity and maintainability of `basic_string`'s implementation. [#3862](https://github.com/microsoft/STL/pull/3862)
 - Improved documentation:
   * Added comments where the Standard requires `terminate()` to be called. [#3907](https://github.com/microsoft/STL/pull/3907)
-  * Improved the consistency of preprocessor comments. [#3900](https://github.com/microsoft/STL/pull/3900)
+  * Improved the consistency of preprocessor comments. [#3900](https://github.com/microsoft/STL/pull/3900) [#3951](https://github.com/microsoft/STL/pull/3951)
 - Infrastructure improvements:
   * Modernized code format validation to use `<print>`. [#3919](https://github.com/microsoft/STL/pull/3919)
   * Updated dependencies. [#3939](https://github.com/microsoft/STL/pull/3939)
