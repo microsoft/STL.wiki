@@ -53,6 +53,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Modernized code format validation to use `<print>`. [#3919](https://github.com/microsoft/STL/pull/3919)
   * Updated dependencies. [#3939](https://github.com/microsoft/STL/pull/3939)
     + Updated build compiler to VS 2022 17.8 Preview 1.
+    + Updated Boost.Math to 1.83.0. [#3952](https://github.com/microsoft/STL/pull/3952)
 - Build system improvements:
   + Added `CMakePresets.json` to simplify the process of building the repo. [#3730](https://github.com/microsoft/STL/pull/3730) [#3930](https://github.com/microsoft/STL/pull/3930)
 - Updated `_MSVC_STL_UPDATE`. [#3918](https://github.com/microsoft/STL/pull/3918)
