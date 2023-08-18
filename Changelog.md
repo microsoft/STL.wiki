@@ -40,6 +40,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Improved test coverage:
   * Added more tests for `views::as_const`, `views::stride`, and `views::zip`. [#3920](https://github.com/microsoft/STL/pull/3920)
   * Test code now consistently uses `override` to avoid mistakes, following the same convention as product code. [#3934](https://github.com/microsoft/STL/pull/3934)
+  * Fixed precondition violations in `is_permutation()` tests. [#3967](https://github.com/microsoft/STL/pull/3967)
 - Code cleanups:
   * Removed compiler bug workarounds. [#3939](https://github.com/microsoft/STL/pull/3939)
   * Various cleanups (described in detail in the PRs, not repeated here). [#3912](https://github.com/microsoft/STL/pull/3912) [#3927](https://github.com/microsoft/STL/pull/3927) [#3935](https://github.com/microsoft/STL/pull/3935)
