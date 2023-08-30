@@ -76,6 +76,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed `mutex`'s constructor to be `constexpr`. [#3824](https://github.com/microsoft/STL/pull/3824)
     + *Note:* Programs that aren't following the documented [restrictions on binary compatibility](https://learn.microsoft.com/en-us/cpp/porting/binary-compat-2015-2017?view=msvc-170) may encounter null dereferences in `mutex` machinery. You **must** follow this rule:
       > When you mix binaries built by different supported versions of the toolset, the Redistributable version must be at least as new as the latest toolset used by any app component.
+    + *Also Note:* This change was made opt-in for 17.8 by [#4000](https://github.com/microsoft/STL/pull/4000) to avoid breakage for UWP apps since we failed to update the VCLibraries UWP framework package for this change in a timely manner. We expect to rectify this situation for 17.9, but in the meantime non-UWP code can opt-in by defining `_ENABLE_CONSTEXPR_MUTEX_CONSTRUCTOR`.
   * Fixed a complicated modules scenario by removing `#pragma once` from all STL headers. [#3895](https://github.com/microsoft/STL/pull/3895)
     + `#pragma once` is no longer needed to improve throughput because modern compilers automatically detect the idempotency guard idiom.
 - Improved performance:
