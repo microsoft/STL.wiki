@@ -23,7 +23,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 # Expected in VS 2022 17.9 Preview 1
 - Nothing yet
 
-<!-- Remember to fuse GH-3838 and GH-3904 -->
+<!-- Remember to fuse GH-3838 and GH-3904 when coalescing the 17.8 changes -->
 # Expected in VS 2022 17.8 Preview 3
 - Merged C++23 features:
   * [P2675R1](https://wg21.link/P2675R1) [#3903](https://github.com/microsoft/STL/pull/3903) Improving `std::format`'s Width Estimation
