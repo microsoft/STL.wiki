@@ -46,6 +46,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Various cleanups (described in detail in the PRs, not repeated here). [#3912](https://github.com/microsoft/STL/pull/3912) [#3927](https://github.com/microsoft/STL/pull/3927) [#3935](https://github.com/microsoft/STL/pull/3935)
   * Removed unused code. [#3936](https://github.com/microsoft/STL/pull/3936)
   * Improved the clarity and maintainability of `basic_string`'s implementation. [#3862](https://github.com/microsoft/STL/pull/3862)
+  * Deprecated the non-standard `<cvt/meow>` headers and their providing character encoding conversion machinery. Users should prefer to call [`MultiByteToWideChar()`](https://docs.microsoft.com/en-us/windows/win32/api/stringapiset/nf-stringapiset-multibytetowidechar) and [`WideCharToMultiByte()`](https://docs.microsoft.com/en-us/windows/win32/api/stringapiset/nf-stringapiset-widechartomultibyte). [#3924](https://github.com/microsoft/STL/pull/3924)
 - Improved documentation:
   * Added comments where the Standard requires `terminate()` to be called. [#3907](https://github.com/microsoft/STL/pull/3907)
   * Improved the consistency of preprocessor comments. [#3900](https://github.com/microsoft/STL/pull/3900) [#3951](https://github.com/microsoft/STL/pull/3951)
