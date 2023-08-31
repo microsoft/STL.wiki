@@ -24,6 +24,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Merged C++23 features:
   * [P2675R1](https://wg21.link/P2675R1) [#3903](https://github.com/microsoft/STL/pull/3903) Improving `std::format`'s Width Estimation
   * [P2693R1](https://wg21.link/P2693R1) [#3861](https://github.com/microsoft/STL/pull/3861) Formatting `thread::id` And `stacktrace`
+- Merged C++20 extension:
+  * The C++23 named modules `std` and `std.compat` are now available when compiling in C++20 mode. (This extension should eventually be portable to the major Standard Library implementations via an informal agreement between implementers.) [#3977](https://github.com/microsoft/STL/pull/3977)
 - Fixed bugs:
   * Fixed `<stacktrace>`'s internal use of `snprintf()` in extreme situations. [#3916](https://github.com/microsoft/STL/pull/3916)
   * Fixed an extremely obscure runtime correctness bug in `basic_string`'s copy assignment operator, specific to non-equal `propagate_on_container_copy_assignment` allocators. [#3862](https://github.com/microsoft/STL/pull/3862)
