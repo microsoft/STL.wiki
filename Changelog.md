@@ -28,6 +28,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Code cleanups:
   * Removed unused code. [#3964](https://github.com/microsoft/STL/pull/3964)
   * Various cleanups (described in detail in the PRs, not repeated here). [#3973](https://github.com/microsoft/STL/pull/3973)
+- Updated `_MSVC_STL_UPDATE`. [#4003](https://github.com/microsoft/STL/pull/4003)
 
 <!-- Remember to fuse GH-3838 and GH-3904 when coalescing the 17.8 changes -->
 # Expected in VS 2022 17.8 Preview 3
