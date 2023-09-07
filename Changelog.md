@@ -27,6 +27,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + We're working on backporting this fix to VS 2022 17.8.
 - Code cleanups:
   * Removed unused code. [#3964](https://github.com/microsoft/STL/pull/3964)
+  * Removed compiler bug workarounds. [#4012](https://github.com/microsoft/STL/pull/4012)
   * Various cleanups (described in detail in the PRs, not repeated here). [#3973](https://github.com/microsoft/STL/pull/3973)
 - Updated `_MSVC_STL_UPDATE`. [#4003](https://github.com/microsoft/STL/pull/4003)
 
