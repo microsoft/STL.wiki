@@ -2,8 +2,8 @@
 - [VC Redist Lockdown](#vc-redist-lockdown)
 - [Expected in VS 2022 17.9 Preview 1](#expected-in-vs-2022-179-preview-1)
 - [Expected in VS 2022 17.8 Preview 3](#expected-in-vs-2022-178-preview-3)
-- [Expected in VS 2022 17.8 Preview 2](#expected-in-vs-2022-178-preview-2)
-- [VS 2022 17.8 Preview 1](#vs-2022-178-preview-1) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.8 Preview 2](#vs-2022-178-preview-2) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.8 Preview 1](#vs-2022-178-preview-1)
 - [VS 2022 17.7](#vs-2022-177) - latest production version, see the [VS 2022 Release Notes][]
 - [VS 2022 17.6](#vs-2022-176)
 - [VS 2022 Changelog][]
@@ -78,7 +78,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   + Added `CMakePresets.json` to simplify the process of building the repo. [#3730](https://github.com/microsoft/STL/pull/3730) [#3930](https://github.com/microsoft/STL/pull/3930)
 - Updated `_MSVC_STL_UPDATE`. [#3918](https://github.com/microsoft/STL/pull/3918)
 
-# Expected in VS 2022 17.8 Preview 2
+# VS 2022 17.8 Preview 2
 - Merged C++26 features:
   * [P2013R5](https://wg21.link/P2013R5) [#3837](https://github.com/microsoft/STL/pull/3837) Freestanding Language: Optional `::operator new`
   * [P2198R7](https://wg21.link/P2198R7) [#3837](https://github.com/microsoft/STL/pull/3837) Freestanding Feature-Test Macros And Implementation-Defined Extensions
