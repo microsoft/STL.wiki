@@ -26,6 +26,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + This fixed a regression that was introduced by [#3364](https://github.com/microsoft/STL/pull/3364) in VS 2022 17.7.
     + We're working on backporting this fix to VS 2022 17.8.
   * Fixed compiler errors when using `expected` together with `any`. [#4013](https://github.com/microsoft/STL/pull/4013)
+- Enhanced behavior:
+  * Added debug checks to `<valarray>` binary operations, verifying that the operands have the same size. [#3911](https://github.com/microsoft/STL/pull/3911)
 - Code cleanups:
   * Removed unused code. [#3964](https://github.com/microsoft/STL/pull/3964)
   * Removed compiler bug workarounds. [#4012](https://github.com/microsoft/STL/pull/4012)
