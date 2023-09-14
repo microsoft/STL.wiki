@@ -39,7 +39,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Code cleanups:
   * Removed unused code. [#3964](https://github.com/microsoft/STL/pull/3964) [#4005](https://github.com/microsoft/STL/pull/4005)
   * Removed compiler bug workarounds. [#4012](https://github.com/microsoft/STL/pull/4012)
-  * Various cleanups (described in detail in the PRs, not repeated here). [#3973](https://github.com/microsoft/STL/pull/3973)
+  * Various cleanups (described in detail in the PRs, not repeated here). [#3973](https://github.com/microsoft/STL/pull/3973) [#4015](https://github.com/microsoft/STL/pull/4015)
 - Infrastructure improvements:
   * Updated dependencies.
     + Updated Google Benchmark to 1.8.3. [#4021](https://github.com/microsoft/STL/pull/4021)
