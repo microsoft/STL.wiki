@@ -22,7 +22,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 
 # Expected in VS 2022 17.9 Preview 1
 - Merged C++23 features:
-  * [P0009R18](https://wg21.link/P0009R18) [#3972](https://github.com/microsoft/STL/pull/3972) `<mdspan>`
+  * [P0009R18](https://wg21.link/P0009R18) [#3972](https://github.com/microsoft/STL/pull/3972) [#4037](https://github.com/microsoft/STL/pull/4037) `<mdspan>`
     + [P2599R2](https://wg21.link/P2599R2) `mdspan`: `index_type`, `size_type`
     + [P2604R0](https://wg21.link/P2604R0) `mdspan`: `data_handle_type`, `data_handle()`, `exhaustive`
     + [P2613R1](https://wg21.link/P2613R1) `mdspan`: `empty()`
