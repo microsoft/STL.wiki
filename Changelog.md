@@ -27,6 +27,9 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + [P2604R0](https://wg21.link/P2604R0) `mdspan`: `data_handle_type`, `data_handle()`, `exhaustive`
     + [P2613R1](https://wg21.link/P2613R1) `mdspan`: `empty()`
     + [P2763R1](https://wg21.link/P2763R1) Fixing `layout_stride`'s Default Constructor For Fully Static Extents
+- Merged *partial* C++23 features:
+  * [P2286R8](https://wg21.link/P2286R8) Formatting Ranges:
+    + Implemented `formatter::set_debug_format()`. [#3913](https://github.com/microsoft/STL/pull/3913)
 - Fixed bugs:
   * Fixed incorrect results from iostreams floating-point parsing (e.g. `"1e-07"` was incorrectly parsed as `1e-06`). [#3982](https://github.com/microsoft/STL/pull/3982)
     + This fixed a regression that was introduced by [#3364](https://github.com/microsoft/STL/pull/3364) in VS 2022 17.7.
