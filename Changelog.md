@@ -46,6 +46,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Improved the STL's error messages so that error logs will record specific `static_assert`s like "error STL1000: Unexpected compiler version, expected Clang 16.0.0 or newer." instead of just "Error in C++ Standard Library usage." [#4020](https://github.com/microsoft/STL/pull/4020)
   * Silenced `/Wall` warnings when building the Standard Library Modules. [#4026](https://github.com/microsoft/STL/pull/4026)
     + *Note:* `/Wall` is not intended for regular production use, as it contains a large number of extremely noisy and low-value warnings. In general, the STL does not attempt to be `/Wall` clean.
+  * Changed `num_get::do_get()` to tolerate 80-bit `long double` by removing a `static_assert` that was added in 2018.
+    + *Note:* 80-bit `long double` remains unsupported by MSVC.
 - Code cleanups:
   * Removed unused code. [#3964](https://github.com/microsoft/STL/pull/3964) [#4005](https://github.com/microsoft/STL/pull/4005)
   * Removed compiler bug workarounds. [#4012](https://github.com/microsoft/STL/pull/4012) [#4028](https://github.com/microsoft/STL/pull/4028)
