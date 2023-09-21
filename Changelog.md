@@ -52,6 +52,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Removed unused code. [#3964](https://github.com/microsoft/STL/pull/3964) [#4005](https://github.com/microsoft/STL/pull/4005)
   * Removed compiler bug workarounds. [#4012](https://github.com/microsoft/STL/pull/4012) [#4028](https://github.com/microsoft/STL/pull/4028) [#4039](https://github.com/microsoft/STL/pull/4039)
   * Various cleanups (described in detail in the PRs, not repeated here). [#3973](https://github.com/microsoft/STL/pull/3973) [#4015](https://github.com/microsoft/STL/pull/4015) [#3974](https://github.com/microsoft/STL/pull/3974) [#4036](https://github.com/microsoft/STL/pull/4036) [#3940](https://github.com/microsoft/STL/pull/3940)
+- Improved documentation:
+  * Improved the consistency of preprocessor comments. [#3950](https://github.com/microsoft/STL/pull/3950)
 - Infrastructure improvements:
   * Updated dependencies. [#4028](https://github.com/microsoft/STL/pull/4028)
     + Updated build compiler to VS 2022 17.8 Preview 2 (now required). [#4039](https://github.com/microsoft/STL/pull/4039)
