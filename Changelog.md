@@ -32,6 +32,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + It will return detailed information for Clang 17.
     + Added an "escape hatch" for all compilers: define `_USE_DETAILED_FUNCTION_NAME_IN_SOURCE_LOCATION` to `0`.
     + For example, given `template <typename T> void cats()` called with `cats<vector<int>>()`, MSVC's detailed info (implemented in VS 2022 17.6) is `"void __cdecl cats<class std::vector<int,class std::allocator<int> >>(void)"`. Clang 17's detailed info is `"void __cdecl cats(void) [T = std::vector<int>]"`. The escape hatch will return the basic info `"cats"`.
+- Updated `_MSVC_STL_UPDATE`. [#4062](https://github.com/microsoft/STL/pull/4062)
 
 # Expected in VS 2022 17.9 Preview 1
 - Merged C++23 features:
