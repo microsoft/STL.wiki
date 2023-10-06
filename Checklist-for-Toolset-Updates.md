@@ -45,7 +45,7 @@ Toolset Update
      ```
 3. Run `$/azure-devops/create-1es-hosted-pool.ps1`. This should take approximately 40 minutes.
    * Update this page if the expected time seems to be consistently wrong.
-4. Update `$/azure-pipelines.yml` to point to the new pool.
+4. Update `$/azure-devops/config.yml` to point to the new pool.
 5. Update `$/README.md` to mention any new toolset/dependency versions.
 6. Create/update a PR from your branch to microsoft/STL.
    * You must manually grant permission:
