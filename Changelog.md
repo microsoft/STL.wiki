@@ -2,8 +2,8 @@
 - [VC Redist Lockdown](#vc-redist-lockdown)
 - [Expected in VS 2022 17.9 Preview 2](#expected-in-vs-2022-179-preview-2)
 - [Expected in VS 2022 17.9 Preview 1](#expected-in-vs-2022-179-preview-1)
-- [Expected in VS 2022 17.8 Preview 3](#expected-in-vs-2022-178-preview-3)
-- [VS 2022 17.8 Preview 2](#vs-2022-178-preview-2) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.8 Preview 3](#vs-2022-178-preview-3) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.8 Preview 2](#vs-2022-178-preview-2)
 - [VS 2022 17.8 Preview 1](#vs-2022-178-preview-1)
 - [VS 2022 17.7](#vs-2022-177) - latest production version, see the [VS 2022 Release Notes][]
 - [VS 2022 17.6](#vs-2022-176)
@@ -94,7 +94,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Updated `_MSVC_STL_UPDATE`. [#4003](https://github.com/microsoft/STL/pull/4003) [#4062](https://github.com/microsoft/STL/pull/4062)
 
 <!-- Remember to fuse GH-3838 and GH-3904 when coalescing the 17.8 changes -->
-# Expected in VS 2022 17.8 Preview 3
+# VS 2022 17.8 Preview 3
 - Merged C++23 features:
   * [P2675R1](https://wg21.link/P2675R1) [#3903](https://github.com/microsoft/STL/pull/3903) Improving `std::format`'s Width Estimation
   * [P2693R1](https://wg21.link/P2693R1) [#3861](https://github.com/microsoft/STL/pull/3861) Formatting `thread::id` And `stacktrace`
