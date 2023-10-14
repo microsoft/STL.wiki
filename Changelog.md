@@ -27,6 +27,12 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed `allocate_shared()` for unbounded arrays to handle fancy pointers. [#4074](https://github.com/microsoft/STL/pull/4074)
 - Improved test coverage:
   * Fixed the ASan-Daily-CI pipeline. [#4075](https://github.com/microsoft/STL/pull/4075)
+- Code cleanups:
+  * Removed compiler bug workarounds. [#4083](https://github.com/microsoft/STL/pull/4083)
+- Infrastructure improvements:
+  * Updated dependencies. [#4083](https://github.com/microsoft/STL/pull/4083)
+    + Updated build compiler to VS 2022 17.8 Preview 3.
+    + Updated Python to 3.12.0 (now required).
 
 # Expected in VS 2022 17.9 Preview 1
 - Merged C++23 features:
