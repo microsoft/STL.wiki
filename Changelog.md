@@ -27,6 +27,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed `allocate_shared()` for unbounded arrays to handle fancy pointers. [#4074](https://github.com/microsoft/STL/pull/4074)
 - Improved test coverage:
   * Fixed the ASan-Daily-CI pipeline. [#4075](https://github.com/microsoft/STL/pull/4075)
+  * The test harness now cleans up emitted files as it runs. [#4086](https://github.com/microsoft/STL/pull/4086)
 - Code cleanups:
   * Removed compiler bug workarounds. [#4083](https://github.com/microsoft/STL/pull/4083)
 - Infrastructure improvements:
