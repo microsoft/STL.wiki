@@ -36,6 +36,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Improved test coverage:
   * Fixed the ASan-Daily-CI pipeline. [#4075](https://github.com/microsoft/STL/pull/4075)
   * The test harness now cleans up emitted files as it runs. [#4086](https://github.com/microsoft/STL/pull/4086)
+  * Simplified the feature-test macro test. [#4103](https://github.com/microsoft/STL/pull/4103)
 - Code cleanups:
   * Removed compiler bug workarounds. [#4083](https://github.com/microsoft/STL/pull/4083)
   * Improved how `<format>` uses the compiler macro `_MSVC_EXECUTION_CHARACTER_SET`. [#4076](https://github.com/microsoft/STL/pull/4076)
