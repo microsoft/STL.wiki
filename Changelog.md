@@ -29,6 +29,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed `this_thread::sleep_until()` to consistently use the given `time_point`'s clock type, instead of also depending on the system clock. This also fixed `this_thread::sleep_for()` to consistently use `steady_clock`. [#3914](https://github.com/microsoft/STL/pull/3914)
 - Improved performance:
   * Optimized `basic_string`'s range constructors to use `memmove()` for contiguous ranges when possible. [#4073](https://github.com/microsoft/STL/pull/4073)
+  * Added a vectorized implementation of `ranges::find_last`. [#3925](https://github.com/microsoft/STL/pull/3925)
 - Improved test coverage:
   * Fixed the ASan-Daily-CI pipeline. [#4075](https://github.com/microsoft/STL/pull/4075)
   * The test harness now cleans up emitted files as it runs. [#4086](https://github.com/microsoft/STL/pull/4086)
