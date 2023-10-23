@@ -123,7 +123,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed ASan annotations in `basic_string::assign()` and `basic_string::resize_and_overwrite()`. [#3956](https://github.com/microsoft/STL/pull/3956)
 - Improved performance:
   * Optimized `bitset::to_string()`. [#3904](https://github.com/microsoft/STL/pull/3904)
-  * Made a tiny tweak to `valarray` (access the stored size directly instead of via calling `size()`) to help the compiler better auto-vectorize. [#3968](https://github.com/microsoft/STL/pull/3968)
+  * Made a tiny tweak to `valarray` (access the stored size directly instead of via calling `size()`) to improve debug codegen. [#3968](https://github.com/microsoft/STL/pull/3968)
 - Improved throughput:
   * In C++17 mode and later, improved Clang throughput for an internal helper wrapping `is_same_v`. [#3933](https://github.com/microsoft/STL/pull/3933)
 - Enhanced behavior:
