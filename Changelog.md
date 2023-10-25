@@ -33,6 +33,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Enhanced behavior:
   * Changed the `ranges` algorithms to be ordinary function objects. [#4098](https://github.com/microsoft/STL/pull/4098)
     + For example, this allows code like `views::transform(ranges::distance)` to compile.
+  * Marked internal `extern "C"` functions as `noexcept`. [#4106](https://github.com/microsoft/STL/pull/4106)
+    + This improves codegen for [`/EHs`](https://learn.microsoft.com/en-us/cpp/build/reference/eh-exception-handling-model?view=msvc-170) (versus `/EHsc`, where `extern "C"` already implies `noexcept`).
 - Improved test coverage:
   * Fixed the ASan-Daily-CI pipeline. [#4075](https://github.com/microsoft/STL/pull/4075)
   * The test harness now cleans up emitted files as it runs. [#4086](https://github.com/microsoft/STL/pull/4086)
