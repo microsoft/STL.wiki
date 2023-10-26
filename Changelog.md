@@ -23,6 +23,9 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 
 <!-- Remember to fuse GH-4069 and GH-4075 when coalescing the 17.9 changes -->
 # Expected in VS 2022 17.9 Preview 2
+- Merged *partial* C++23 features:
+  * [P2286R8](https://wg21.link/P2286R8) Formatting Ranges:
+    + Implemented `formattable`, `range_format`, and `format_kind`. [#4116](https://github.com/microsoft/STL/pull/4116)
 - Fixed bugs:
   * Fixed `allocate_shared()` for unbounded arrays to handle fancy pointers. [#4074](https://github.com/microsoft/STL/pull/4074)
   * Fixed the implementation of [P0408R7](https://wg21.link/P0408R7) Efficient Access To `basic_stringbuf`'s Buffer to properly destroy fancy pointers. [#4047](https://github.com/microsoft/STL/pull/4047)
