@@ -53,7 +53,6 @@ ABI-Breaking Developer Community Tickets
 * [After calling std::promise::set_value_at_thread_exit, std::future::wait_for is blocked until promise's thread exits](https://developercommunity.visualstudio.com/t/After-calling-std::promise::set_value_at/10205605)
 * [multiline C++](https://developercommunity.visualstudio.com/t/multiline-C/268592)
 * [VC++: std::exception::what has wrong signature](https://developercommunity.visualstudio.com/t/VC:-std::exception::what-has-wrong-sig/785027)
-* [crash in clangcl (only 32)](https://developercommunity.visualstudio.com/t/crash-in-clangcl-only-32/1244327?preview=true)
 * [TLS is not initialized correctly](https://developercommunity.visualstudio.com/t/It-seems-TLS-is-not-initialized-correctl/256895)
 * [Debug version of STL is not excepion safe and causes terminate() to be called under low memory](https://developercommunity.visualstudio.com/t/Debug-version-of-STL-is-not-excepion-saf/77779)
 * [regex engine is extremely poor, resulting in stack overflows and other runtime failures with reasonable input](https://developercommunity.visualstudio.com/t/MSConnect-781649regex:-regex-engine-/246256)
