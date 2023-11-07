@@ -61,6 +61,4 @@ Developer Community Feedback Tickets that would break the ABI if fixed
 * [C++ iostreams over 2 GB doesn't work on x64 platform](https://developercommunity.visualstudio.com/t/C-iostreams-over-2-GB-doesnt--wor/320893)
 * [regex complexity exception](https://developercommunity.visualstudio.com/t/regex-complexity-exception/86665)
 * [Std::regex_error at memory location](https://developercommunity.visualstudio.com/t/std::regex_error-at-memory-location/249123)
-* 
-
 
