@@ -44,3 +44,23 @@ Compiler Work
 * Fix Empty Base Class Optimization
 * Avoid ABI-breaking options (e.g. `/vd2`, `/vmg`, `/J`)
 * How do we detect/prevent mixing?
+
+Developer Community Feedback Tickets that would break the ABI if fixed
+===
+* [Bogus std::this_thread::sleep_for implementation](https://developercommunity.visualstudio.com/t/Bogus-std::this_thread::sleep_for-implem/58530)
+* [std::this_thread::sleep_for depends on system time](https://developercommunity.visualstudio.com/t/std::this_thread::sleep_for-depends-on-s/61684)
+* [Intermittent incorrect status returned by std::condition_variable::wait_for](https://developercommunity.visualstudio.com/t/Intermittent-incorrect-status-returned-b/1389806)
+* [After calling std::promise::set_value_at_thread_exit, std::future::wait_for is blocked until promise's thread exits](https://developercommunity.visualstudio.com/t/After-calling-std::promise::set_value_at/10205605)
+* [multiline C++](https://developercommunity.visualstudio.com/t/multiline-C/268592)
+* [VC++: std::exception::what has wrong signature](https://developercommunity.visualstudio.com/t/VC:-std::exception::what-has-wrong-sig/785027)
+* [crash in clangcl (only 32)](https://developercommunity.visualstudio.com/t/crash-in-clangcl-only-32/1244327?preview=true)
+* [TLS is not initialized correctly](https://developercommunity.visualstudio.com/t/It-seems-TLS-is-not-initialized-correctl/256895)
+* [Debug version of STL is not excepion safe and causes terminate() to be called under low memory](https://developercommunity.visualstudio.com/t/Debug-version-of-STL-is-not-excepion-saf/77779)
+* [regex engine is extremely poor, resulting in stack overflows and other runtime failures with reasonable input](https://developercommunity.visualstudio.com/t/MSConnect-781649regex:-regex-engine-/246256)
+* [size of std::mutex class on x64_86 is 80 bytes](https://developercommunity.visualstudio.com/t/c-size-of-std::mutex-class-on-x64_86/334696)
+* [C++ iostreams over 2 GB doesn't work on x64 platform](https://developercommunity.visualstudio.com/t/C-iostreams-over-2-GB-doesnt--wor/320893)
+* [regex complexity exception](https://developercommunity.visualstudio.com/t/regex-complexity-exception/86665)
+* [Std::regex_error at memory location](https://developercommunity.visualstudio.com/t/std::regex_error-at-memory-location/249123)
+* 
+
+
