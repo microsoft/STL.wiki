@@ -27,6 +27,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Fixed bugs:
   * Removed `noexcept` from an internal function declaration that was conflicting with ASan. [#4150](https://github.com/microsoft/STL/pull/4150)
   * Fixed `<format>`'s compile-time format string checking to detect when user-defined `formatter` specializations reject omitted format specifications like `"{}"`. [#4078](https://github.com/microsoft/STL/pull/4078)
+- Enhanced behavior:
+  * The C++17 Standard added `invoke()` and the C++20 Standard made it `constexpr`. Previously, MSVC made non-`constexpr` `invoke()` unconditionally available, and `constexpr` `invoke()` available in C++17 mode, as minor extensions. Now, `constexpr` `invoke()` is unconditionally available. [#4080](https://github.com/microsoft/STL/issues/4080)
 
 <!-- Remember to fuse GH-4069 and GH-4075 when coalescing the 17.9 changes -->
 # Expected in VS 2022 17.9 Preview 2
