@@ -26,6 +26,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 # Expected in VS 2022 17.9 Preview 3
 - Fixed bugs:
   * Removed `noexcept` from an internal function declaration that was conflicting with ASan. [#4150](https://github.com/microsoft/STL/pull/4150)
+  * Fixed `<format>`'s compile-time format string checking to detect when user-defined `formatter` specializations reject omitted format specifications like `"{}"`. [#4078](https://github.com/microsoft/STL/pull/4078)
 
 <!-- Remember to fuse GH-4069 and GH-4075 when coalescing the 17.9 changes -->
 # Expected in VS 2022 17.9 Preview 2
