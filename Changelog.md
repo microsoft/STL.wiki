@@ -20,7 +20,7 @@ C++20 and C++23 features generally require the [`/std:c++20` and `/std:c++latest
 [std_options]: https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=msvc-170
 
 ## VC Redist Lockdown
-To reduce the frequency of required reboots when updating VS (and VS Previews), we "lock down" the Visual C++ Redistributable containing the STL's `msvcp140.dll`. (Most of the STL is header-only, so most changes are unaffected.) Approximately twice a year, specific VS Previews will be "unlocked", so the VC Redist will contain updated DLLs. VS 2022 17.8 Preview 3 will be the next unlocked redist, then the next Long-Term Support release will be unlocked (it can be Preview 1 if we need).
+To reduce the frequency of required reboots when updating VS (and VS Previews), we "lock down" the Visual C++ Redistributable containing the STL's `msvcp140.dll`. (Most of the STL is header-only, so most changes are unaffected.) Approximately twice a year, specific VS Previews will be "unlocked", so the VC Redist will contain updated DLLs. VS 2022 17.8 Preview 3 was the last unlocked redist, then the next Long-Term Support release will be unlocked (it can be Preview 1 if we need).
 
 <!-- Remember to fuse GH-4150 into the entry for GH-4106 when coalescing the 17.9 changes -->
 # Expected in VS 2022 17.9 Preview 3
