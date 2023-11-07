@@ -48,7 +48,6 @@ Compiler Work
 ABI-Breaking Developer Community Tickets
 ===
 * [Bogus std::this_thread::sleep_for implementation](https://developercommunity.visualstudio.com/t/Bogus-std::this_thread::sleep_for-implem/58530)
-* [std::this_thread::sleep_for depends on system time](https://developercommunity.visualstudio.com/t/std::this_thread::sleep_for-depends-on-s/61684)
 * [Intermittent incorrect status returned by std::condition_variable::wait_for](https://developercommunity.visualstudio.com/t/Intermittent-incorrect-status-returned-b/1389806)
 * [After calling std::promise::set_value_at_thread_exit, std::future::wait_for is blocked until promise's thread exits](https://developercommunity.visualstudio.com/t/After-calling-std::promise::set_value_at/10205605)
 * [multiline C++](https://developercommunity.visualstudio.com/t/multiline-C/268592)
