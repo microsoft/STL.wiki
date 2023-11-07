@@ -22,8 +22,10 @@ C++20 and C++23 features generally require the [`/std:c++20` and `/std:c++latest
 ## VC Redist Lockdown
 To reduce the frequency of required reboots when updating VS (and VS Previews), we "lock down" the Visual C++ Redistributable containing the STL's `msvcp140.dll`. (Most of the STL is header-only, so most changes are unaffected.) Approximately twice a year, specific VS Previews will be "unlocked", so the VC Redist will contain updated DLLs. VS 2022 17.8 Preview 3 will be the next unlocked redist, then the next Long-Term Support release will be unlocked (it can be Preview 1 if we need).
 
+<!-- Remember to fuse GH-4150 into the entry for GH-4106 when coalescing the 17.9 changes -->
 # Expected in VS 2022 17.9 Preview 3
-- No changes yet.
+- Fixed bugs:
+  * Removed `noexcept` from an internal function declaration that was conflicting with ASan. [#4150](https://github.com/microsoft/STL/pull/4150)
 
 <!-- Remember to fuse GH-4069 and GH-4075 when coalescing the 17.9 changes -->
 # Expected in VS 2022 17.9 Preview 2
