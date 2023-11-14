@@ -11,11 +11,11 @@
 
 C++20 and C++23 features generally require the [`/std:c++20` and `/std:c++latest`][std_options] compiler options, respectively.
 
-[VS 2022 Preview Release Notes]: https://docs.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview
-[VS 2022 Release Notes]: https://docs.microsoft.com/en-us/visualstudio/releases/2022/release-notes
+[VS 2022 Preview Release Notes]: https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview
+[VS 2022 Release Notes]: https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes
 [VS 2022 Changelog]: https://github.com/microsoft/STL/wiki/VS-2022-Changelog
 [VS 2019 Changelog]: https://github.com/microsoft/STL/wiki/VS-2019-Changelog
-[std_options]: https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=msvc-170
+[std_options]: https://learn.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=msvc-170
 
 ## VC Redist Lockdown
 To reduce the frequency of required reboots when updating VS (and VS Previews), we "lock down" the Visual C++ Redistributable containing the STL's `msvcp140.dll`. (Most of the STL is header-only, so most changes are unaffected.) Approximately twice a year, specific VS Previews will be "unlocked", so the VC Redist will contain updated DLLs. VS 2022 17.8 Preview 3 was the last unlocked redist, then the next Long-Term Support release will be unlocked (it can be Preview 1 if we need).
@@ -245,7 +245,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Removed unused code. [#3936](https://github.com/microsoft/STL/pull/3936)
   * Improved the clarity and maintainability of `basic_string`'s implementation. [#3862](https://github.com/microsoft/STL/pull/3862)
   * Deprecated the non-standard `<cvt/meow>` headers and their provided character encoding conversion machinery. [#3924](https://github.com/microsoft/STL/pull/3924)
-    + Users should prefer to call [`MultiByteToWideChar()`](https://docs.microsoft.com/en-us/windows/win32/api/stringapiset/nf-stringapiset-multibytetowidechar) and [`WideCharToMultiByte()`](https://docs.microsoft.com/en-us/windows/win32/api/stringapiset/nf-stringapiset-widechartomultibyte).
+    + Users should prefer to call [`MultiByteToWideChar()`](https://learn.microsoft.com/en-us/windows/win32/api/stringapiset/nf-stringapiset-multibytetowidechar) and [`WideCharToMultiByte()`](https://learn.microsoft.com/en-us/windows/win32/api/stringapiset/nf-stringapiset-widechartomultibyte).
 - Improved documentation:
   * Added comments where the Standard requires `terminate()` to be called. [#3907](https://github.com/microsoft/STL/pull/3907)
   * Improved the consistency of preprocessor comments. [#3900](https://github.com/microsoft/STL/pull/3900) [#3951](https://github.com/microsoft/STL/pull/3951)
