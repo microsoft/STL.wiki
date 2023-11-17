@@ -25,6 +25,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Merged LWG issue resolutions:
   * [LWG-3749](https://wg21.link/lwg3749) [#4190](https://github.com/microsoft/STL/pull/4190) `common_iterator` should handle integer-class difference types
   * [LWG-3949](https://wg21.link/lwg3949) [#4204](https://github.com/microsoft/STL/pull/4204) `atomic<bool>`'s trivial destructor dropped in C++17 spec wording
+  * [LWG-3953](https://wg21.link/lwg3953) [#4167](https://github.com/microsoft/STL/pull/4167) `iter_move` for `common_iterator` and `counted_iterator` should return `decltype(auto)`
 - Fixed bugs:
   * Removed `noexcept` from an internal function declaration that was conflicting with ASan. [#4150](https://github.com/microsoft/STL/pull/4150)
   * Fixed `<format>`'s compile-time format string checking to detect when user-defined `formatter` specializations reject omitted format specifications like `"{}"`. [#4078](https://github.com/microsoft/STL/pull/4078)
