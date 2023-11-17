@@ -1,6 +1,6 @@
 # Table of Contents
 - [VC Redist Lockdown](#vc-redist-lockdown)
-- [Expected in VS 2022 17.9 Preview 3](#expected-in-vs-2022-179-preview-3)
+- [Expected in VS 2022 17.10 Preview 1](#expected-in-vs-2022-1710-preview-1)
 - [Expected in VS 2022 17.9 Preview 2](#expected-in-vs-2022-179-preview-2)
 - [VS 2022 17.9 Preview 1](#vs-2022-179-preview-1) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
 - [VS 2022 17.8](#vs-2022-178) - latest production version, see the [VS 2022 Release Notes][]
@@ -20,8 +20,7 @@ C++20 and C++23 features generally require the [`/std:c++20` and `/std:c++latest
 ## VC Redist Lockdown
 To reduce the frequency of required reboots when updating VS (and VS Previews), we "lock down" the Visual C++ Redistributable containing the STL's `msvcp140.dll`. (Most of the STL is header-only, so most changes are unaffected.) Approximately twice a year, specific VS Previews will be "unlocked", so the VC Redist will contain updated DLLs. VS 2022 17.8 Preview 3 was the last unlocked redist, then the next Long-Term Support release will be unlocked (it can be Preview 1 if we need).
 
-<!-- Remember to fuse GH-4150 into the entry for GH-4106 when coalescing the 17.9 changes -->
-# Expected in VS 2022 17.9 Preview 3
+# Expected in VS 2022 17.10 Preview 1
 - Merged C++26 features:
   * [P2937R0](https://wg21.link/P2937R0) [#4203](https://github.com/microsoft/STL/pull/4203) Freestanding Library: Remove `strtok`
 - Merged C++23 features:
