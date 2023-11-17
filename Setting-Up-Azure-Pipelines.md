@@ -2,7 +2,7 @@
 
 ## Teardown
 1. [vclibs / STL / Pipelines][]
-    * Hover over "microsoft.STL", click vertical ellipsis, Delete.
+    * Hover over "STL-CI", click vertical ellipsis, Delete.
     * Type the name of the pipeline to confirm.
 2. [vclibs / STL / Settings / Service connections][]
     * Click "STL", click vertical ellipsis, Delete.
