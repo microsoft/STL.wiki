@@ -33,6 +33,10 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + The other order, `import std;` before `#include <meow>`, will still cause compiler errors. We're working on a long-term solution.
 - Code cleanups:
   * Various cleanups (described in detail in the PRs, not repeated here). [#4143](https://github.com/microsoft/STL/pull/4143) [#4145](https://github.com/microsoft/STL/pull/4145) [#4146](https://github.com/microsoft/STL/pull/4146) [#4147](https://github.com/microsoft/STL/pull/4147) [#4149](https://github.com/microsoft/STL/pull/4149) [#4151](https://github.com/microsoft/STL/pull/4151)
+  * Removed compiler bug workarounds. [#4197](https://github.com/microsoft/STL/pull/4197)
+- Infrastructure improvements:
+  * Updated dependencies. [#4197](https://github.com/microsoft/STL/pull/4197)
+    + Updated build compiler to VS 2022 17.9 Preview 1 (now required).
 
 <!-- Remember to fuse GH-4069 and GH-4075 when coalescing the 17.9 changes -->
 # Expected in VS 2022 17.9 Preview 2
