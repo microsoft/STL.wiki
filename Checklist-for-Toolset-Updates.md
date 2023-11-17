@@ -49,7 +49,7 @@ Toolset Update
 5. Update `$/README.md` to mention any new toolset/dependency versions.
 6. Create/update a PR from your branch to microsoft/STL.
    * You must manually grant permission:
-     1. Click **Details** for the microsoft.STL check.
+     1. Click **Details** for the STL-CI check.
      2. Click **View more details on Azure Pipelines**.
      3. Click **View** on the banner that says, "This pipeline needs permission to access a resource before this run can continue to Code Format".
      4. Click **Permit**.
