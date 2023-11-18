@@ -39,3 +39,4 @@ We also have custom autolinks to Microsoft-internal bugs and pull requests, like
 |---------------|-----------|-------------------------------------------------------------------|
 | MSVC PRs      | `msvc-pr` | `https://devdiv.visualstudio.com/DevDiv/_git/msvc/pullrequest/%s` |
 | VSO Bugs      | `vso`     | `https://devdiv.visualstudio.com/DevDiv/_workitems/edit/%s`       |
+| VS PRs        | `vs-pr`   | `https://devdiv.visualstudio.com/DevDiv/_git/VS/pullrequest/%s`   |
