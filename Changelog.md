@@ -44,7 +44,9 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed `<format>`'s compile-time format string checking:
     + To detect when user-defined `formatter` specializations reject omitted format specifications like `"{}"`. [#4078](https://github.com/microsoft/STL/pull/4078)
     + To require that dynamic width and precision arguments have integral types. [#4155](https://github.com/microsoft/STL/pull/4155)
-  * Fixed compiler errors involving incomplete types in non-modifying algorithms. [#4138](https://github.com/microsoft/STL/pull/4138)
+  * Fixed compiler errors involving incomplete types in:
+    + Non-modifying algorithms. [#4138](https://github.com/microsoft/STL/pull/4138)
+    + `erase()`, `erase_if()`, `remove()`, `remove_if()`. [#4217](https://github.com/microsoft/STL/pull/4217)
   * Fixed `ranges::to` to properly reject certain invalid uses with compiler errors, instead of trapping compilers in infinite loops of doom. [#4142](https://github.com/microsoft/STL/pull/4142)
   * Fixed compiler errors involving range adaptor closure objects in unusual scenarios. [#4211](https://github.com/microsoft/STL/pull/4211)
   * Fixed incorrect output from iostreams (like `"i.nf"`) when printing infinity and NaN values with `setprecision(0) << showpoint << fixed`. [#4212](https://github.com/microsoft/STL/pull/4212)
