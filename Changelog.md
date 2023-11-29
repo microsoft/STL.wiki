@@ -25,6 +25,9 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [P2937R0](https://wg21.link/P2937R0) [#4203](https://github.com/microsoft/STL/pull/4203) Freestanding Library: Remove `strtok`
 - Merged C++23 features:
   * [P2836R1](https://wg21.link/P2836R1) [#4188](https://github.com/microsoft/STL/pull/4188) `basic_const_iterator` Should Follow Its Underlying Type's Convertibility
+- Merged *partial* C++23 features:
+  * [P2286R8](https://wg21.link/P2286R8) Formatting Ranges:
+    + Implemented `formatter<vector<bool>::reference>`. [#4133](https://github.com/microsoft/STL/pull/4133)
 - Merged C++20 Defect Reports:
   * [P2909R4](https://wg21.link/P2909R4) [#4189](https://github.com/microsoft/STL/pull/4189) Fix Formatting Of Code Units As Integers
 - Merged LWG issue resolutions:
