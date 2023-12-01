@@ -57,7 +57,7 @@ Ask an STL maintainer to do this for you if you change the set of files in a pul
 
   Update this list to get new *sources* picked up by the Visual Studio installers (for example, `C:\Program Files (x86)\Microsoft Visual Studio\2019\Enterprise\VC\Tools\MSVC\14.24.28314\crt\src`).
 
-* **src/vctools/crt/copy_crt/copy_crt_early.nativeproj**
+* **src/vctools/crt/copy_crt/copy_crt_early.vcxproj**
 
   When adding *headers*, this is used by parts of the build that consume the "live" headers.
 
