@@ -61,6 +61,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed compiler errors in `<mdspan>` when constructing unusual mappings. [#4236](https://github.com/microsoft/STL/pull/4236)
   * Fixed `ranges::ssize` to be conditionally `noexcept` as required by the Standard. [#4231](https://github.com/microsoft/STL/pull/4231)
   * Fixed how `vector`s with extremely unusual fancy pointers interact with ranges algorithms. [#4244](https://github.com/microsoft/STL/pull/4244)
+  * Fixed compiler errors when constructing `locale{nullptr}`. [#4245](https://github.com/microsoft/STL/pull/4245)
+    + Rejoice, for now you can get a guaranteed `runtime_error`!
 - Improved performance:
   * Improved `<atomic>` performance: [#4222](https://github.com/microsoft/STL/pull/4222)
     + For ARM64, significantly improved the performance of `atomic<T>::load()` (taking no arguments, requesting sequential consistency), matching how [#3399](https://github.com/microsoft/STL/pull/3399) in VS 2022 17.6 improved `atomic<T>::load(memory_order_seq_cst)`.
