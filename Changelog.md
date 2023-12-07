@@ -60,6 +60,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed sign-compare warnings in `<mdspan>` when using `extents` with different index types. [#4227](https://github.com/microsoft/STL/pull/4227)
   * Fixed compiler errors in `<mdspan>` when constructing unusual mappings. [#4236](https://github.com/microsoft/STL/pull/4236)
   * Fixed `ranges::ssize` to be conditionally `noexcept` as required by the Standard. [#4231](https://github.com/microsoft/STL/pull/4231)
+  * Fixed how `vector`s with extremely unusual fancy pointers interact with ranges algorithms. [#4244](https://github.com/microsoft/STL/pull/4244)
 - Improved performance:
   * Improved `<atomic>` performance: [#4222](https://github.com/microsoft/STL/pull/4222)
     + For ARM64, significantly improved the performance of `atomic<T>::load()` (taking no arguments, requesting sequential consistency), matching how [#3399](https://github.com/microsoft/STL/pull/3399) in VS 2022 17.6 improved `atomic<T>::load(memory_order_seq_cst)`.
