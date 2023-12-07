@@ -56,6 +56,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed truncation warnings in `basic_stringbuf`'s constructor involving unusual allocators with size types other than `size_t`. [#4228](https://github.com/microsoft/STL/pull/4228)
   * Fixed `<atomic>` correctness issues for ARM64 CHPE (`_M_HYBRID_X86_ARM64`). [#4222](https://github.com/microsoft/STL/pull/4222)
   * Fixed sign-compare warnings in `<mdspan>` when using `extents` with different index types. [#4227](https://github.com/microsoft/STL/pull/4227)
+  * Fixed `ranges::ssize` to be conditionally `noexcept` as required by the Standard. [#4231](https://github.com/microsoft/STL/pull/4231)
 - Improved performance:
   * Improved `<atomic>` performance: [#4222](https://github.com/microsoft/STL/pull/4222)
     + For ARM64, significantly improved the performance of `atomic<T>::load()` (taking no arguments, requesting sequential consistency), matching how [#3399](https://github.com/microsoft/STL/pull/3399) in VS 2022 17.6 improved `atomic<T>::load(memory_order_seq_cst)`.
