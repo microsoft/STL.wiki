@@ -69,7 +69,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Infrastructure improvements:
   * Updated dependencies. [#4197](https://github.com/microsoft/STL/pull/4197) [#4206](https://github.com/microsoft/STL/pull/4206)
     + Updated build compiler to VS 2022 17.9 Preview 1 (now required).
-- Updated `_MSVC_STL_UPDATE`. [#4213](https://github.com/microsoft/STL/pull/4213)
+- Updated `_MSVC_STL_UPDATE`. [#4213](https://github.com/microsoft/STL/pull/4213) [#4226](https://github.com/microsoft/STL/pull/4226)
 
 <!-- Remember to fuse GH-4069 and GH-4075 when coalescing the 17.9 changes -->
 # Expected in VS 2022 17.9 Preview 2
