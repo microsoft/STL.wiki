@@ -53,6 +53,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed compiler errors involving range adaptor closure objects in unusual scenarios. [#4211](https://github.com/microsoft/STL/pull/4211)
   * Fixed incorrect output from iostreams (like `"i.nf"`) when printing infinity and NaN values with `setprecision(0) << showpoint << fixed`. [#4212](https://github.com/microsoft/STL/pull/4212)
   * Fixed compiler errors in `basic_stringbuf::overflow()` involving unusual allocators with size types other than `size_t`. [#4219](https://github.com/microsoft/STL/pull/4219)
+  * Fixed truncation warnings in `basic_stringbuf`'s constructor involving unusual allocators with size types other than `size_t`. [#4228](https://github.com/microsoft/STL/pull/4228)
   * Fixed `<atomic>` correctness issues for ARM64 CHPE (`_M_HYBRID_X86_ARM64`). [#4222](https://github.com/microsoft/STL/pull/4222)
   * Fixed sign-compare warnings in `<mdspan>` when using `extents` with different index types. [#4227](https://github.com/microsoft/STL/pull/4227)
 - Improved performance:
