@@ -2,8 +2,8 @@
 - [VC Redist Lockdown](#vc-redist-lockdown)
 - [Expected in VS 2022 17.10 Preview 2](#expected-in-vs-2022-1710-preview-2)
 - [Expected in VS 2022 17.10 Preview 1](#expected-in-vs-2022-1710-preview-1)
-- [Expected in VS 2022 17.9 Preview 2](#expected-in-vs-2022-179-preview-2)
-- [VS 2022 17.9 Preview 1](#vs-2022-179-preview-1) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.9 Preview 2](#vs-2022-179-preview-2) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.9 Preview 1](#vs-2022-179-preview-1)
 - [VS 2022 17.8](#vs-2022-178) - latest production version, see the [VS 2022 Release Notes][]
 - [VS 2022 17.7](#vs-2022-177)
 - [VS 2022 17.6](#vs-2022-176)
@@ -88,7 +88,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Updated `_MSVC_STL_UPDATE`. [#4213](https://github.com/microsoft/STL/pull/4213) [#4226](https://github.com/microsoft/STL/pull/4226)
 
 <!-- Remember to fuse GH-4069 and GH-4075 when coalescing the 17.9 changes -->
-# Expected in VS 2022 17.9 Preview 2
+# VS 2022 17.9 Preview 2
 - Merged *partial* C++23 features:
   * [P2286R8](https://wg21.link/P2286R8) Formatting Ranges:
     + Implemented `formattable`, `range_format`, and `format_kind`. [#4116](https://github.com/microsoft/STL/pull/4116)
