@@ -1,6 +1,5 @@
 # Table of Contents
 - [VC Redist Lockdown](#vc-redist-lockdown)
-- [Expected in VS 2022 17.10 Preview 2](#expected-in-vs-2022-1710-preview-2)
 - [Expected in VS 2022 17.10 Preview 1](#expected-in-vs-2022-1710-preview-1)
 - [VS 2022 17.9 Preview 2](#vs-2022-179-preview-2) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
 - [VS 2022 17.9 Preview 1](#vs-2022-179-preview-1)
@@ -19,10 +18,7 @@ C++20 and C++23 features generally require the [`/std:c++20` and `/std:c++latest
 [std_options]: https://learn.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=msvc-170
 
 ## VC Redist Lockdown
-To reduce the frequency of required reboots when updating VS (and VS Previews), we "lock down" the Visual C++ Redistributable containing the STL's `msvcp140.dll`. (Most of the STL is header-only, so most changes are unaffected.) Approximately twice a year, specific VS Previews will be "unlocked", so the VC Redist will contain updated DLLs. VS 2022 17.10 will be unlocked (it can be Preview 1 if we need).
-
-# Expected in VS 2022 17.10 Preview 2
-- No changes yet.
+To reduce the frequency of required reboots when updating VS (and VS Previews), we "lock down" the Visual C++ Redistributable containing the STL's `msvcp140.dll`. (Most of the STL is header-only, so most changes are unaffected.) Approximately twice a year, specific VS Previews will be "unlocked", so the VC Redist will contain updated DLLs. VS 2022 17.10 Preview 2 will be unlocked.
 
 # Expected in VS 2022 17.10 Preview 1
 - Merged C++26 features:
