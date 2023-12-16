@@ -78,7 +78,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + The other order, `import std;` before `#include <meow>`, will still cause compiler errors. We're working on a long-term solution.
 - Improved test coverage:
   * Updated the ASan-Daily-CI pipeline. [#4240](https://github.com/microsoft/STL/pull/4240)
-  * Updated our LLVM submodule, including new tests. [#4263](https://github.com/microsoft/STL/pull/4263)
+  * Updated our LLVM submodule, including new tests. [#4263](https://github.com/microsoft/STL/pull/4263) [#4267](https://github.com/microsoft/STL/pull/4267)
 - Code cleanups:
   * Various cleanups (described in detail in the PRs, not repeated here). [#4143](https://github.com/microsoft/STL/pull/4143) [#4145](https://github.com/microsoft/STL/pull/4145) [#4146](https://github.com/microsoft/STL/pull/4146) [#4147](https://github.com/microsoft/STL/pull/4147) [#4149](https://github.com/microsoft/STL/pull/4149) [#4151](https://github.com/microsoft/STL/pull/4151) [#4192](https://github.com/microsoft/STL/pull/4192) [#4229](https://github.com/microsoft/STL/pull/4229) [#4230](https://github.com/microsoft/STL/pull/4230)
   * Removed unnecessary `typename` keywords in C++20 mode and later. [#4191](https://github.com/microsoft/STL/pull/4191)
