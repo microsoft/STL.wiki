@@ -27,7 +27,7 @@
       * In the right pane, under "Comments" activate the "Require a team member's comment before building a pull request" checkbox.
       * Radio buttons appear below, defaulting to "On all pull requests" which you probably want.
       * Click "Save and queue" from the menu across the top pane, or drop it down and select "Save".
-- In `README.md`, update the `[Pipelines]` link, as the `definitionId` will have changed.
+- In `README.md`, update the `[Meow-link]` links, as the `definitionId`s will have changed.
 
 [vclibs / STL / Pipelines]: https://dev.azure.com/vclibs/STL/_build?view=folders
 [vclibs / STL / Settings / Service connections]: https://dev.azure.com/vclibs/STL/_settings/adminservices
