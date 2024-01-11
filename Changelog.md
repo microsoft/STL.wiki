@@ -75,6 +75,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed `atomic` by adding `atomic& operator=(const atomic&) volatile = delete;` as required by the Standard. [#4287](https://github.com/microsoft/STL/pull/4287)
   * Fixed compiler errors in parallel `transform_reduce()` when performing narrowing conversions. [#4260](https://github.com/microsoft/STL/pull/4260)
     + As usual, asking the STL to perform conversions on your behalf may emit sign/truncation compiler warnings; this is by design.
+  * Fixed compiler errors during `constexpr` evaluation of `vector<bool>` caused by improper casting in iterator debugging machinery. [#4276](https://github.com/microsoft/STL/pull/4276)
 - Improved performance:
   * Improved `<atomic>` performance: [#4222](https://github.com/microsoft/STL/pull/4222)
     + For ARM64, significantly improved the performance of `atomic<T>::load()` (taking no arguments, requesting sequential consistency), matching how [#3399](https://github.com/microsoft/STL/pull/3399) in VS 2022 17.6 improved `atomic<T>::load(memory_order_seq_cst)`.
