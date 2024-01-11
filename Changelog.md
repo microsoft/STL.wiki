@@ -87,7 +87,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Removed unnecessary `typename` keywords in C++20 mode and later. [#4191](https://github.com/microsoft/STL/pull/4191)
   * Removed compiler bug workarounds. [#4197](https://github.com/microsoft/STL/pull/4197) [#4259](https://github.com/microsoft/STL/pull/4259)
 - Infrastructure improvements:
-  * Updated dependencies. [#4197](https://github.com/microsoft/STL/pull/4197) [#4206](https://github.com/microsoft/STL/pull/4206) [#4259](https://github.com/microsoft/STL/pull/4259)
+  * Updated dependencies. [#4197](https://github.com/microsoft/STL/pull/4197) [#4206](https://github.com/microsoft/STL/pull/4206) [#4259](https://github.com/microsoft/STL/pull/4259) [#4303](https://github.com/microsoft/STL/pull/4303)
     + Updated build compiler to VS 2022 17.9 Preview 2 (now required).
     + Updated Clang to 17.0.3 (now required).
     + Updated Python to 3.12.1.
