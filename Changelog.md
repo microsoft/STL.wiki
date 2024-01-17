@@ -35,6 +35,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Improved test coverage:
   * Minor test improvements, including printing exit codes in both decimal and hex. [#4309](https://github.com/microsoft/STL/pull/4309)
   * Improved output for "unresolved" test failures. [#4323](https://github.com/microsoft/STL/pull/4323)
+  * Added support for building the STL's separately compiled code with ASan instrumentation and enabled this in the STL-ASan-CI pipeline. [#4313](https://github.com/microsoft/STL/pull/4313)
 
 # Expected in VS 2022 17.10 Preview 1
 - Merged C++26 features:
