@@ -21,9 +21,12 @@ C++20 and C++23 features generally require the [`/std:c++20` and `/std:c++latest
 ## VC Redist Lockdown
 To reduce the frequency of required reboots when updating VS (and VS Previews), we "lock down" the Visual C++ Redistributable containing the STL's `msvcp140.dll`. (Most of the STL is header-only, so most changes are unaffected.) Approximately twice a year, specific VS Previews will be "unlocked", so the VC Redist will contain updated DLLs. VS 2022 17.10 Preview 2 will be unlocked.
 
+<!-- Remember to fuse "incomplete types" when coalescing the 17.10 changes -->
 # Expected in VS 2022 17.10 Preview 2
 - Fixed bugs:
   * Fixed truncation warnings when using `views::repeat`. [#4255](https://github.com/microsoft/STL/pull/4255)
+  * Fixed compiler errors involving incomplete types in:
+    + `atomic` and `atomic_ref`. [#4221](https://github.com/microsoft/STL/pull/4221)
 - Improved test coverage:
   * Minor test improvements, including printing exit codes in both decimal and hex. [#4309](https://github.com/microsoft/STL/pull/4309)
   * Improved output for "unresolved" test failures. [#4323](https://github.com/microsoft/STL/pull/4323)
