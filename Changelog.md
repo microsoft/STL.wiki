@@ -29,6 +29,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + `atomic` and `atomic_ref`. [#4221](https://github.com/microsoft/STL/pull/4221)
     + Modifying algorithms. [#4256](https://github.com/microsoft/STL/pull/4256)
     + Container operations taking iterator pairs. [#4258](https://github.com/microsoft/STL/pull/4258)
+    + `is_nothrow_convertible`. [#4318](https://github.com/microsoft/STL/pull/4318)
+  * Fixed compiler errors when defining variadic alias templates for `is_nothrow_convertible`. [#4318](https://github.com/microsoft/STL/pull/4318)
   * Fixed `filesystem::is_empty()` and `filesystem::directory_iterator` to handle empty volumes (before they've been assigned a drive letter). [#4311](https://github.com/microsoft/STL/pull/4311)
 - Improved test coverage:
   * Minor test improvements, including printing exit codes in both decimal and hex. [#4309](https://github.com/microsoft/STL/pull/4309)
