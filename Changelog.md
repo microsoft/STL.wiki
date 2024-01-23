@@ -234,7 +234,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [P2675R1](https://wg21.link/P2675R1) [#3903](https://github.com/microsoft/STL/pull/3903) Improving `std::format`'s Width Estimation
   * [P2693R1](https://wg21.link/P2693R1) [#3861](https://github.com/microsoft/STL/pull/3861) Formatting `thread::id` And `stacktrace`
 - Merged C++20 extension:
-  * The C++23 named modules `std` and `std.compat` are now available when compiling in C++20 mode. (This extension should eventually be portable to the major Standard Library implementations via an informal agreement between implementers.) [#3977](https://github.com/microsoft/STL/pull/3977)
+  * The C++23 named modules `std` and `std.compat` are now available when compiling in C++20 mode. (This extension should eventually be portable to the major Standard Library implementations via an informal agreement between implementers.) (The library support exists, but build systems - including the Visual Studio IDE - will need changes to support `import std` in C++20.) [#3977](https://github.com/microsoft/STL/pull/3977)
 - Merged LWG issue resolutions:
   * [LWG-3631](https://wg21.link/lwg3631) [#3745](https://github.com/microsoft/STL/pull/3745) `basic_format_arg(T&&)` should use `remove_cvref_t<T>` throughout
   * [LWG-3843](https://wg21.link/lwg3843) [#3737](https://github.com/microsoft/STL/pull/3737) `std::expected<T, E>::value() &` assumes `E` is copy constructible
