@@ -50,7 +50,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Minor test improvements, including printing exit codes in both decimal and hex. [#4309](https://github.com/microsoft/STL/pull/4309)
   * Improved output for "unresolved" test failures. [#4323](https://github.com/microsoft/STL/pull/4323)
   * Added support for building the STL's separately compiled code with ASan instrumentation and enabled this in the STL-ASan-CI pipeline. [#4313](https://github.com/microsoft/STL/pull/4313)
-  * Updated notes for skipped tests in the `libcxx` test suite. [#4328](https://github.com/microsoft/STL/pull/4328)
+  * Updated notes for skipped tests in the `libcxx` test suite. [#4328](https://github.com/microsoft/STL/pull/4328) [#4336](https://github.com/microsoft/STL/pull/4336)
   * Updated CTest to avoid running 2N tests in parallel, where N is the number of cores available. [#4335](https://github.com/microsoft/STL/pull/4335)
 
 # Expected in VS 2022 17.10 Preview 1
