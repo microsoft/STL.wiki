@@ -25,6 +25,10 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 <!-- Remember to fuse "Updated notes for skipped tests" into "Updated our LLVM submodule" when coalescing the 17.10 changes -->
 # Expected in VS 2022 17.10 Preview 2
 - Fixed bugs:
+  * Fixed `mutex`'s constructor to be `constexpr`. [#3824](https://github.com/microsoft/STL/pull/3824) [#4000](https://github.com/microsoft/STL/pull/4000) [#4339](https://github.com/microsoft/STL/pull/4339)
+    + *Note:* Programs that aren't following the documented [restrictions on binary compatibility](https://learn.microsoft.com/en-us/cpp/porting/binary-compat-2015-2017?view=msvc-170) may encounter null dereferences in `mutex` machinery. You **must** follow this rule:
+      > When you mix binaries built by different supported versions of the toolset, the Redistributable version must be at least as new as the latest toolset used by any app component.
+    + You can define `_DISABLE_CONSTEXPR_MUTEX_CONSTRUCTOR` as an escape hatch.
   * Fixed truncation warnings when using `views::repeat`. [#4255](https://github.com/microsoft/STL/pull/4255)
   * Fixed compiler errors involving incomplete types in:
     + `atomic` and `atomic_ref`. [#4221](https://github.com/microsoft/STL/pull/4221)
@@ -282,10 +286,6 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed iostreams with imbued locales to print infinities and NaNs correctly. [#3868](https://github.com/microsoft/STL/pull/3868) [#3877](https://github.com/microsoft/STL/pull/3877)
   * Fixed incorrect `noexcept`s within the implementations of `filesystem::current_path()`, `filesystem::current_path(error_code&)`, `read_symlink(const path&)`, and `read_symlink(const path&, error_code&)`. [#3869](https://github.com/microsoft/STL/pull/3869) [#3881](https://github.com/microsoft/STL/pull/3881)
   * Fixed `shared_ptr<void>` to not be constructible from `void*`. [#3873](https://github.com/microsoft/STL/pull/3873)
-  * Fixed `mutex`'s constructor to be `constexpr`. [#3824](https://github.com/microsoft/STL/pull/3824)
-    + *Note:* Programs that aren't following the documented [restrictions on binary compatibility](https://learn.microsoft.com/en-us/cpp/porting/binary-compat-2015-2017?view=msvc-170) may encounter null dereferences in `mutex` machinery. You **must** follow this rule:
-      > When you mix binaries built by different supported versions of the toolset, the Redistributable version must be at least as new as the latest toolset used by any app component.
-    + *Also Note:* This change was made opt-in for 17.8 by [#4000](https://github.com/microsoft/STL/pull/4000) to avoid breakage for UWP apps since we failed to update the VCLibraries UWP framework package for this change in a timely manner. We expect to rectify this situation for 17.9, but in the meantime non-UWP code can opt-in by defining `_ENABLE_CONSTEXPR_MUTEX_CONSTRUCTOR`.
   * Fixed a complicated modules scenario by removing `#pragma once` from all STL headers. [#3895](https://github.com/microsoft/STL/pull/3895)
     + `#pragma once` is no longer needed to improve throughput because modern compilers automatically detect the idempotency guard idiom.
   * Fixed `<stacktrace>`'s internal use of `snprintf()` in extreme situations. [#3916](https://github.com/microsoft/STL/pull/3916)
