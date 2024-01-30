@@ -36,6 +36,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Container operations taking iterator pairs. [#4258](https://github.com/microsoft/STL/pull/4258)
     + `is_nothrow_convertible`. [#4318](https://github.com/microsoft/STL/pull/4318)
     + Comparison operators. [#4334](https://github.com/microsoft/STL/pull/4334)
+    + Merge algorithms, set operations, heap operations, and permutation generators. [#4347](https://github.com/microsoft/STL/pull/4347)
   * Fixed compiler errors when defining variadic alias templates for `is_nothrow_convertible`. [#4318](https://github.com/microsoft/STL/pull/4318)
   * Fixed `filesystem::is_empty()` and `filesystem::directory_iterator` to handle empty volumes (before they've been assigned a drive letter). [#4311](https://github.com/microsoft/STL/pull/4311)
   * Fixed compiler errors in algorithms involving highly unusual types. [#4233](https://github.com/microsoft/STL/pull/4233)
