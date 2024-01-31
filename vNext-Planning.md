@@ -32,6 +32,7 @@ More Work
 * `[[no_unique_address]]` will be [unconditionally available](https://devblogs.microsoft.com/cppblog/msvc-cpp20-and-the-std-cpp20-switch/#c20-no_unique_address), allowing us to replace `_Compressed_pair` and improve the representations of more types.
 * `iomanip.cpp` doesn't need to be separately compiled
 * Unnecessary padding in `_Ctypevec` (was [#426](https://github.com/microsoft/STL/issues/426))
+* Likely unnecessary padding in `basic_istream`
 * Ensure that `future<const T>` and `promise<const T>` work with the overhauled representation (was [#2599](https://github.com/microsoft/STL/issues/2599))
 
 Compiler Work
