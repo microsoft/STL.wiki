@@ -69,6 +69,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Enabled compiler warnings when building the STL's benchmarks. [#4356](https://github.com/microsoft/STL/pull/4356)
 - Code cleanups:
   * Removed compiler bug workarounds. [#4340](https://github.com/microsoft/STL/pull/4340)
+- Updated `_MSVC_STL_UPDATE`. [#4361](https://github.com/microsoft/STL/pull/4361)
 
 # Expected in VS 2022 17.10 Preview 1
 - Merged C++26 features:
