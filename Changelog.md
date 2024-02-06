@@ -23,7 +23,8 @@ C++20 and C++23 features generally require the [`/std:c++20` and `/std:c++latest
 To reduce the frequency of required reboots when updating VS (and VS Previews), we "lock down" the Visual C++ Redistributable containing the STL's `msvcp140.dll`. (Most of the STL is header-only, so most changes are unaffected.) Approximately twice a year, specific VS Previews will be "unlocked", so the VC Redist will contain updated DLLs. VS 2022 17.10 Preview 2 will be unlocked.
 
 # Expected in VS 2022 17.10 Preview 3
-- No changes yet.
+- Improved test coverage:
+  * Fixed sporadic "unresolved" test failures. [#4366](https://github.com/microsoft/STL/pull/4366)
 
 <!-- Remember to fuse "incomplete types" when coalescing the 17.10 changes -->
 <!-- Remember to fuse "Updated our LLVM submodule" when coalescing the 17.10 changes -->
