@@ -22,9 +22,11 @@ C++20 and C++23 features generally require the [`/std:c++20` and `/std:c++latest
 ## VC Redist Lockdown
 To reduce the frequency of required reboots when updating VS (and VS Previews), we "lock down" the Visual C++ Redistributable containing the STL's `msvcp140.dll`. (Most of the STL is header-only, so most changes are unaffected.) Approximately twice a year, specific VS Previews will be "unlocked", so the VC Redist will contain updated DLLs. VS 2022 17.10 Preview 2 will be unlocked.
 
+# VS 2022 17.10
+
 <!-- Remember to fuse "incomplete types" when coalescing the 17.10 changes -->
 <!-- Remember to fuse "test coverage of the EDG compiler" when coalescing the 17.10 changes -->
-# Expected in VS 2022 17.10 Preview 3
+## Expected in VS 2022 17.10 Preview 3
 - Fixed bugs:
   * Fixed compiler errors involving incomplete types in:
     + Sorting and related algorithms. [#4367](https://github.com/microsoft/STL/pull/4367)
@@ -42,7 +44,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 
 <!-- Remember to fuse "incomplete types" when coalescing the 17.10 changes -->
 <!-- Remember to fuse "Updated our LLVM submodule" when coalescing the 17.10 changes -->
-# Expected in VS 2022 17.10 Preview 2
+## Expected in VS 2022 17.10 Preview 2
 - Fixed bugs:
   * Fixed `mutex`'s constructor to be `constexpr`. [#3824](https://github.com/microsoft/STL/pull/3824) [#4000](https://github.com/microsoft/STL/pull/4000) [#4339](https://github.com/microsoft/STL/pull/4339)
     + *Note:* Programs that aren't following the documented [restrictions on binary compatibility](https://learn.microsoft.com/en-us/cpp/porting/binary-compat-2015-2017?view=msvc-170) may encounter null dereferences in `mutex` machinery. You **must** follow this rule:
@@ -90,7 +92,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Removed compiler bug workarounds. [#4340](https://github.com/microsoft/STL/pull/4340)
 - Updated `_MSVC_STL_UPDATE`. [#4361](https://github.com/microsoft/STL/pull/4361)
 
-# Expected in VS 2022 17.10 Preview 1
+## Expected in VS 2022 17.10 Preview 1
 - Merged C++26 features:
   * [P2510R3](https://wg21.link/P2510R3) [#4198](https://github.com/microsoft/STL/pull/4198) Formatting Pointers
   * [P2937R0](https://wg21.link/P2937R0) [#4203](https://github.com/microsoft/STL/pull/4203) Freestanding Library: Remove `strtok`
@@ -176,8 +178,10 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Updated Boost.Math to 1.84.0. [#4280](https://github.com/microsoft/STL/pull/4280)
 - Updated `_MSVC_STL_UPDATE`. [#4213](https://github.com/microsoft/STL/pull/4213) [#4226](https://github.com/microsoft/STL/pull/4226) [#4293](https://github.com/microsoft/STL/pull/4293)
 
+# VS 2022 17.9
+
 <!-- Remember to fuse GH-4069 and GH-4075 when coalescing the 17.9 changes -->
-# VS 2022 17.9 Preview 2
+## VS 2022 17.9 Preview 2
 - Merged *partial* C++23 features:
   * [P2286R8](https://wg21.link/P2286R8) Formatting Ranges:
     + Implemented `formattable`, `range_format`, and `format_kind`. [#4116](https://github.com/microsoft/STL/pull/4116)
@@ -210,7 +214,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Updated build compiler to VS 2022 17.8 Preview 3.
     + Updated Python to 3.12.0 (now required).
 
-# VS 2022 17.9 Preview 1
+## VS 2022 17.9 Preview 1
 - Merged C++23 features:
   * [P0009R18](https://wg21.link/P0009R18) [#3972](https://github.com/microsoft/STL/pull/3972) [#4037](https://github.com/microsoft/STL/pull/4037) `<mdspan>`
     + [P2599R2](https://wg21.link/P2599R2) `mdspan`: `index_type`, `size_type`
