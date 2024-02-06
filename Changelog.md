@@ -24,6 +24,9 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 
 <!-- Remember to fuse "test coverage of the EDG compiler" when coalescing the 17.10 changes -->
 # Expected in VS 2022 17.10 Preview 3
+- Improved performance:
+  * Slightly improved performance by taking advantage of [P1169R4](https://wg21.link/P1169R4) `static operator()` in the STL's stateless function objects and lambdas. [#4358](https://github.com/microsoft/STL/pull/4358)
+    + This is conditional on compiler feature availability (currently implemented by Clang), but not on Standard mode. Like C++17 `if constexpr` and C++20 `explicit(bool)`, compilers will support C++23 `static operator()` in earlier Standard modes (emitting warnings that Future Technology is being used, which the STL internally suppresses).
 - Improved test coverage:
   * Fixed sporadic "unresolved" test failures. [#4366](https://github.com/microsoft/STL/pull/4366)
   * Simplified our command-line test coverage of the EDG compiler front-end. [#4297](https://github.com/microsoft/STL/pull/4297)
@@ -208,7 +211,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + [P2604R0](https://wg21.link/P2604R0) `mdspan`: `data_handle_type`, `data_handle()`, `exhaustive`
     + [P2613R1](https://wg21.link/P2613R1) `mdspan`: `empty()`
     + [P2763R1](https://wg21.link/P2763R1) Fixing `layout_stride`'s Default Constructor For Fully Static Extents
-  * [P1169R4](https://wg21.link/P1169R4) [#4053](https://github.com/microsoft/STL/pull/4053) `static` `operator()`
+  * [P1169R4](https://wg21.link/P1169R4) [#4053](https://github.com/microsoft/STL/pull/4053) `static operator()`
     + This updates CTAD (class template argument deduction) for `std::function` and `packaged_task` to work with a C++23 Core Language feature, currently supported for Clang only. When MSVC and IntelliSense implement this Core feature, this will automatically "light up" the STL's CTAD for them too.
 - Merged *partial* C++23 features:
   * [P2286R8](https://wg21.link/P2286R8) Formatting Ranges:
