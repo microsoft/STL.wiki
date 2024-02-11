@@ -1,7 +1,7 @@
 The following are lists of files that need to be updated whenever we add a header file, source file, or binary to the STL.
 
 * "Headers" are consumed directly or indirectly by users. Headers can be **public**, which means we intend for customers to include them directly and we consider their names and contents contractual, like `<vector>`. We also have private headers which are internal implementation details, like `<xutility>`.
-* "Sources" are compiled into msvcp140.dll/libcpmt.lib/etc. For example, filesystem.cpp and xmath.hpp. 
+* "Sources" are compiled into msvcp140.dll/libcpmt.lib/etc. For example, filesystem.cpp and xmath.hpp.
 * "Binaries" are arch/flavor-specific DLLs (and their PDBs). For example, bin\i386\onecore\msvcp140_codecvt_ids.dll and bin\i386\msvcp140_codecvt_ids.i386.onecore.pdb.
 
 Adds, renames, and deletes are handled identically, except that the IDE's list of extensionless headers should generally never stop mentioning names.
@@ -27,8 +27,8 @@ Adds, renames, and deletes are handled identically, except that the IDE's list o
 
 ## MSVC Internal Repo
 
-* When editing any installer-related files, notify the **vctowner** alias; they're responsible for editing the mechanism by which Visual Studio is built with new bits.
-  + Note: We need to notify them with a **new email** so it can be properly noticed and acted upon. Don't CC them on an existing email thread, and don't ping them in a code review - those can easily be missed.
+* Notify the **vctowner** alias when editing any installer-related files.
+  + Note: We need to notify them with a **new email** so it can be properly noticed and acted upon. (They're responsible for editing the mechanism by which Visual Studio is built with new bits.) Don't CC them on an existing email thread, and don't ping them in a code review - those can easily be missed.
 * **src/vctools/crt/lkgsync/updatelkgmanifest.cmd**
   + When adding *headers* or *sources*, run this to update scripts used for synchronizing libraries team code into the Windows tree.
 * **src/SetupPackages/swix/crt.headers/files.base.swr**
