@@ -34,7 +34,7 @@ Adds, renames, and deletes are handled identically, except that the IDE's list o
 * **src/SetupPackages/swix/crt.headers/files.base.swr**
   + Update this list to get new *headers* picked up by the Visual Studio installers.
 * **src/SetupPackages/swix/crt.source/files.base.swr**
-  + Update this list to get new *sources* picked up by the Visual Studio installers (for example, `C:\Program Files (x86)\Microsoft Visual Studio\2019\Enterprise\VC\Tools\MSVC\14.24.28314\crt\src`).
+  + Update this list to get new *sources* picked up by the Visual Studio installers.
 * **src/vctools/crt/copy_crt/copy_crt_early.vcxproj**
   + When adding *headers*, this is used by parts of the build that consume the "live" headers.
 * **src/qa/VC/FE/compiler/tests/cxx/modules/dependency-scanning/header-units/deps.cpp**
