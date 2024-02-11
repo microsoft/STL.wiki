@@ -6,7 +6,7 @@ The following are lists of files that need to be updated whenever we add a heade
 
 Adds, renames, and deletes are handled identically, except that the IDE's list of extensionless headers should generally never stop mentioning names.
 
-## Edits in this GitHub repository
+## This GitHub Repo
 
 * **stl/CMakeLists.txt**
   + When adding *headers* or *sources*, so that the build system picks them up.
@@ -25,9 +25,7 @@ Adds, renames, and deletes are handled identically, except that the IDE's list o
 * **tests/std/include/test_header_units_and_modules.hpp**
   + When adding **Standard** *public headers*, add test coverage for Standard Library Header Units and Modules.
 
-## Edits in the MSVC team's internal repository
-
-Ask an STL maintainer to do this for you if you change the set of files in a pull request.
+## MSVC Internal Repo
 
 * When editing any installer-related files, notify the **vctowner** alias; they're responsible for editing the mechanism by which Visual Studio is built with new bits.
   + Note: We need to notify them with a **new email** so it can be properly noticed and acted upon. Don't CC them on an existing email thread, and don't ping them in a code review - those can easily be missed.
@@ -47,9 +45,7 @@ Ask an STL maintainer to do this for you if you change the set of files in a pul
 * **src/vctools/crt/msdl_publishing/msdl_publishing.xml**
   + When adding *binaries* for which we want to publish private symbols and binaries to the public symbol server, we need to add each architecture and flavor of the DLL and its PDB to this file under the corresponding architecture. We need to run `msdl_publishing/checkmsdlxml.cmd` to ensure edits are reflected in the local build.
 
-## Edits in the Visual Studio repository
-
-Ask an STL maintainer to do this for you if you change the set of files in a pull request.
+## VS Internal Repo
 
 * **src/vc/designtime/pkg/src/VC_Pkg_Core_Registration.pkgdef**
   + When adding **extensionless** *headers*, this makes the Visual Studio IDE recognize them as C++. Technically we must mark private headers here if they are extensionless, but going forward we've been giving private headers a `.h` extension so that this list need not be modified. [Microsoft-internal link.](https://devdiv.visualstudio.com/DevDiv/_git/VS?version=GBmain&path=%2Fsrc%2Fvc%2Fdesigntime%2Fpkg%2Fsrc%2FVC_Pkg_Core_Registration.pkgdef)
