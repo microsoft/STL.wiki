@@ -48,6 +48,6 @@ Adds, renames, and deletes are handled identically, except that the IDE's list o
 ## VS Internal Repo
 
 * **src/vc/designtime/pkg/src/VC_Pkg_Core_Registration.pkgdef**
-  + When adding **extensionless** *headers*, this makes the Visual Studio IDE recognize them as C++. Technically we must mark private headers here if they are extensionless, but going forward we've been giving private headers a `.h` extension so that this list need not be modified. [Microsoft-internal link.](https://devdiv.visualstudio.com/DevDiv/_git/VS?version=GBmain&path=%2Fsrc%2Fvc%2Fdesigntime%2Fpkg%2Fsrc%2FVC_Pkg_Core_Registration.pkgdef)
+  + When adding **extensionless** *headers*, this makes the Visual Studio IDE recognize them as C++. [Microsoft-internal link.](https://devdiv.visualstudio.com/DevDiv/_git/VS?version=GBmain&path=%2Fsrc%2Fvc%2Fdesigntime%2Fpkg%2Fsrc%2FVC_Pkg_Core_Registration.pkgdef)
 * **src/vc/designtime/TextMate/cpp.tmLanguage.json**
   + Ditto. [Microsoft-internal link.](https://devdiv.visualstudio.com/DevDiv/_git/VS?version=GBmain&path=%2Fsrc%2Fvc%2Fdesigntime%2FTextMate%2Fcpp.tmLanguage.json)
