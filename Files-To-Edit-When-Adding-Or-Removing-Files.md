@@ -1,7 +1,7 @@
 The following are lists of files that need to be updated whenever we add a header file, source file, or binary to the STL.
 
 * "Headers" are consumed directly or indirectly by users. Headers can be **public**, which means we intend for customers to include them directly and we consider their names and contents contractual, like `<vector>`. We also have private headers which are internal implementation details, like `<xutility>`.
-* "Sources" are compiled into msvcp140.dll/libcpmt.lib/etc. For example, filesystem.cpp and xmath.h. 
+* "Sources" are compiled into msvcp140.dll/libcpmt.lib/etc. For example, filesystem.cpp and xmath.hpp. 
 * "Binaries" are arch/flavor-specific DLLs (and their PDBs). For example, bin\i386\onecore\msvcp140_codecvt_ids.dll and bin\i386\msvcp140_codecvt_ids.i386.onecore.pdb.
 
 Adds, renames, and deletes are handled identically, except that the IDE's list of extensionless headers should generally never stop mentioning names.
