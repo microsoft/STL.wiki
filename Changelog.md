@@ -29,6 +29,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Fixed bugs:
   * Fixed compiler errors involving incomplete types in:
     + Sorting and related algorithms. [#4367](https://github.com/microsoft/STL/pull/4367)
+    + `vector`'s destructor and other member functions. [#4373](https://github.com/microsoft/STL/pull/4373)
   * Fixed `std.ixx` to export VCRuntime machinery with Standard-conforming techniques. [#4375](https://github.com/microsoft/STL/pull/4375)
     + This affects things like `std::exception`, `std::type_info`, and `::operator new`. The MSVC compiler currently doesn't enforce the rule in question here, but stricter tools might notice this.
   * Fixed `basic_ostream::operator<<(basic_streambuf*)` to rethrow caught exceptions only when `failbit` is set in `exceptions()`. [#4372](https://github.com/microsoft/STL/pull/4372)
