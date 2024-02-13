@@ -2,10 +2,9 @@
 - [VC Redist Lockdown](#vc-redist-lockdown)
 - [Expected in VS 2022 17.10 Preview 3](#expected-in-vs-2022-1710-preview-3)
 - [Expected in VS 2022 17.10 Preview 2](#expected-in-vs-2022-1710-preview-2)
-- [Expected in VS 2022 17.10 Preview 1](#expected-in-vs-2022-1710-preview-1)
-- [VS 2022 17.9 Preview 2](#vs-2022-179-preview-2) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
-- [VS 2022 17.9 Preview 1](#vs-2022-179-preview-1)
-- [VS 2022 17.8](#vs-2022-178) - latest production version, see the [VS 2022 Release Notes][]
+- [VS 2022 17.10 Preview 1](#vs-2022-1710-preview-1) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.9](#vs-2022-179) - latest production version, see the [VS 2022 Release Notes][]
+- [VS 2022 17.8](#vs-2022-178)
 - [VS 2022 17.7](#vs-2022-177)
 - [VS 2022 17.6](#vs-2022-176)
 - [VS 2022 Changelog][]
@@ -94,7 +93,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Removed compiler bug workarounds. [#4340](https://github.com/microsoft/STL/pull/4340)
 - Updated `_MSVC_STL_UPDATE`. [#4361](https://github.com/microsoft/STL/pull/4361)
 
-## Expected in VS 2022 17.10 Preview 1
+## VS 2022 17.10 Preview 1
 - Merged C++26 features:
   * [P2510R3](https://wg21.link/P2510R3) [#4198](https://github.com/microsoft/STL/pull/4198) Formatting Pointers
   * [P2937R0](https://wg21.link/P2937R0) [#4203](https://github.com/microsoft/STL/pull/4203) Freestanding Library: Remove `strtok`
@@ -181,42 +180,6 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Updated `_MSVC_STL_UPDATE`. [#4213](https://github.com/microsoft/STL/pull/4213) [#4226](https://github.com/microsoft/STL/pull/4226) [#4293](https://github.com/microsoft/STL/pull/4293)
 
 # VS 2022 17.9
-
-<!-- Remember to fuse GH-4069 and GH-4075 when coalescing the 17.9 changes -->
-## VS 2022 17.9 Preview 2
-- Merged *partial* C++23 features:
-  * [P2286R8](https://wg21.link/P2286R8) Formatting Ranges:
-    + Implemented `formattable`, `range_format`, and `format_kind`. [#4116](https://github.com/microsoft/STL/pull/4116)
-- Fixed bugs:
-  * Fixed `allocate_shared()` for unbounded arrays to handle fancy pointers. [#4074](https://github.com/microsoft/STL/pull/4074)
-  * Fixed the implementation of [P0408R7](https://wg21.link/P0408R7) Efficient Access To `basic_stringbuf`'s Buffer to properly destroy fancy pointers. [#4047](https://github.com/microsoft/STL/pull/4047)
-  * Fixed `this_thread::sleep_until()` to consistently use the given `time_point`'s clock type, instead of also depending on the system clock. This also fixed `this_thread::sleep_for()` to consistently use `steady_clock`. [#3914](https://github.com/microsoft/STL/pull/3914)
-  * Fixed minor conformance issues in `<random>`: [#4120](https://github.com/microsoft/STL/pull/4120)
-    + Removed non-Standard `base_type` typedefs from `discard_block_engine`, `independent_bits_engine`, and `shuffle_order_engine`.
-    + Fixed `discard_block_engine(Engine&&)` to move-construct the base engine instead of copying it.
-- Improved performance:
-  * Optimized `basic_string`'s range constructors to use `memmove()` for contiguous ranges when possible. [#4073](https://github.com/microsoft/STL/pull/4073)
-  * Added a vectorized implementation of `ranges::find_last`. [#3925](https://github.com/microsoft/STL/pull/3925)
-- Enhanced behavior:
-  * Changed the `ranges` algorithms to be ordinary function objects. [#4098](https://github.com/microsoft/STL/pull/4098)
-    + For example, this allows code like `views::transform(ranges::distance)` to compile.
-  * Marked internal `extern "C"` functions as `noexcept`. [#4106](https://github.com/microsoft/STL/pull/4106) [#4150](https://github.com/microsoft/STL/pull/4150)
-    + This improves codegen for [`/EHs`](https://learn.microsoft.com/en-us/cpp/build/reference/eh-exception-handling-model?view=msvc-170) (versus `/EHsc`, where `extern "C"` already implies `noexcept`).
-- Improved test coverage:
-  * Fixed the STL-ASan-CI pipeline. [#4075](https://github.com/microsoft/STL/pull/4075)
-  * The test harness now cleans up emitted files as it runs. [#4086](https://github.com/microsoft/STL/pull/4086)
-  * Simplified the feature-test macro test. [#4103](https://github.com/microsoft/STL/pull/4103)
-  * Enabled test coverage for `basic_string`'s ASan annotations when exception handling interacts with the Small String Optimization. [#4118](https://github.com/microsoft/STL/pull/4118)
-- Code cleanups:
-  * Removed compiler bug workarounds. [#4083](https://github.com/microsoft/STL/pull/4083)
-  * Improved how `<format>` uses the compiler macro `_MSVC_EXECUTION_CHARACTER_SET`. [#4076](https://github.com/microsoft/STL/pull/4076)
-  * Various cleanups (described in detail in the PRs, not repeated here). [#4087](https://github.com/microsoft/STL/pull/4087) [#4111](https://github.com/microsoft/STL/pull/4111) [#4113](https://github.com/microsoft/STL/pull/4113) [#4117](https://github.com/microsoft/STL/pull/4117) [#4119](https://github.com/microsoft/STL/pull/4119) [#4121](https://github.com/microsoft/STL/pull/4121) [#4122](https://github.com/microsoft/STL/pull/4122) [#4123](https://github.com/microsoft/STL/pull/4123) [#4124](https://github.com/microsoft/STL/pull/4124) [#4125](https://github.com/microsoft/STL/pull/4125)
-- Infrastructure improvements:
-  * Updated dependencies. [#4083](https://github.com/microsoft/STL/pull/4083)
-    + Updated build compiler to VS 2022 17.8 Preview 3.
-    + Updated Python to 3.12.0 (now required).
-
-## VS 2022 17.9 Preview 1
 - Merged C++23 features:
   * [P0009R18](https://wg21.link/P0009R18) [#3972](https://github.com/microsoft/STL/pull/3972) [#4037](https://github.com/microsoft/STL/pull/4037) `<mdspan>`
     + [P2599R2](https://wg21.link/P2599R2) `mdspan`: `index_type`, `size_type`
@@ -228,6 +191,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Merged *partial* C++23 features:
   * [P2286R8](https://wg21.link/P2286R8) Formatting Ranges:
     + Implemented `formatter::set_debug_format()`. [#3913](https://github.com/microsoft/STL/pull/3913)
+    + Implemented `formattable`, `range_format`, and `format_kind`. [#4116](https://github.com/microsoft/STL/pull/4116)
 - Merged LWG issue resolutions:
   * [LWG-3561](https://wg21.link/lwg3561) [#4066](https://github.com/microsoft/STL/pull/4066) Issue with internal counter in `discard_block_engine`
 - Fixed bugs:
@@ -236,19 +200,27 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + We backported this fix to VS 2022 17.8.
   * Fixed compiler errors when using `expected` together with `any`. [#4013](https://github.com/microsoft/STL/pull/4013)
   * Fixed incorrect behavior when self-move-assigning `any`, and fixed compiler errors in `any` involving incomplete types. [#3965](https://github.com/microsoft/STL/pull/3965)
-  * Fixed `deque` to preserve its internal invariants when taking advantage of allocators that provide `allocate_at_least()`. [#4017](https://github.com/microsoft/STL/pull/4017)
   * Fixed bugs in `basic_string`'s copy assignment operator, specific to non-equal `propagate_on_container_copy_assignment` allocators, involving ASan annotations or fancy pointers. [#4031](https://github.com/microsoft/STL/pull/4031)
-  * Fixed `deque` `emplace()` and `insert()` to not require elements to be swappable; this change also improved performance. [#4022](https://github.com/microsoft/STL/pull/4022)
   * Fixed `get()` and comparison operators to handle program-defined specializations of `array`. [#4041](https://github.com/microsoft/STL/pull/4041)
   * Fixed compiler errors in `to_array()` involving incomplete types. [#4042](https://github.com/microsoft/STL/pull/4042)
   * Fixed linker errors involving `stl_asan.lib` by disabling ASan annotations in the STL for unsupported platforms (e.g. ARM, ARM64, ARM64EC). [#4058](https://github.com/microsoft/STL/pull/4058)
-  * Fixed `deque` to handle highly unusual fancy pointers. [#4049](https://github.com/microsoft/STL/pull/4049)
   * Fixed `not_fn()` to return a perfect forwarding call wrapper in C++20 mode as required by [P0356R5](https://wg21.link/P0356R5). [#4057](https://github.com/microsoft/STL/pull/4057)
+  * Fixed `deque` to preserve its internal invariants when taking advantage of allocators that provide `allocate_at_least()`. [#4017](https://github.com/microsoft/STL/pull/4017)
+  * Fixed `deque` `emplace()` and `insert()` to not require elements to be swappable; this change also improved performance. [#4022](https://github.com/microsoft/STL/pull/4022)
+  * Fixed `deque` to handle highly unusual fancy pointers. [#4049](https://github.com/microsoft/STL/pull/4049)
   * Fixed `deque::shrink_to_fit()` to avoid requiring the allocator to be default constructible. [#4071](https://github.com/microsoft/STL/pull/4071)
+  * Fixed `allocate_shared()` for unbounded arrays to handle fancy pointers. [#4074](https://github.com/microsoft/STL/pull/4074)
+  * Fixed the implementation of [P0408R7](https://wg21.link/P0408R7) Efficient Access To `basic_stringbuf`'s Buffer to properly destroy fancy pointers. [#4047](https://github.com/microsoft/STL/pull/4047)
+  * Fixed `this_thread::sleep_until()` to consistently use the given `time_point`'s clock type, instead of also depending on the system clock. This also fixed `this_thread::sleep_for()` to consistently use `steady_clock`. [#3914](https://github.com/microsoft/STL/pull/3914)
+  * Fixed minor conformance issues in `<random>`: [#4120](https://github.com/microsoft/STL/pull/4120)
+    + Removed non-Standard `base_type` typedefs from `discard_block_engine`, `independent_bits_engine`, and `shuffle_order_engine`.
+    + Fixed `discard_block_engine(Engine&&)` to move-construct the base engine instead of copying it.
 - Improved performance:
   * Optimized the `copy()`, `copy_n()`, and `move()` algorithms for `vector<bool>` iterators, with speedups varying from 1.8x (times, not percent) to an incredible 3200x, depending on the size and alignment of the bits being copied. [#3353](https://github.com/microsoft/STL/pull/3353) [#4045](https://github.com/microsoft/STL/pull/4045)
   * Optimized `priority_queue::push_range()` for small ranges. [#4025](https://github.com/microsoft/STL/pull/4025)
   * Improved debug codegen for `deque` by using unchecked iterators internally. [#4071](https://github.com/microsoft/STL/pull/4071)
+  * Optimized `basic_string`'s range constructors to use `memmove()` for contiguous ranges when possible. [#4073](https://github.com/microsoft/STL/pull/4073)
+  * Added a vectorized implementation of `ranges::find_last`. [#3925](https://github.com/microsoft/STL/pull/3925)
 - Enhanced behavior:
   * Added debug checks to `<valarray>` binary operations, verifying that the operands have the same size. [#3911](https://github.com/microsoft/STL/pull/3911)
   * Deprecated `basic_istream`'s `ipfx()`/`isfx()` and `basic_ostream`'s `opfx()`/`osfx()` member functions as they're non-Standard extensions. [#4006](https://github.com/microsoft/STL/pull/4006)
@@ -258,26 +230,34 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + When building the Standard Library Modules. [#4026](https://github.com/microsoft/STL/pull/4026)
     + Warning C4868 "compiler may not enforce left-to-right evaluation order in braced initializer list" throughout the STL. [#4067](https://github.com/microsoft/STL/pull/4067)
     + *Note:* `/Wall` is not intended for regular production use, as it contains a large number of extremely noisy and low-value warnings. In general, the STL does not attempt to be `/Wall` clean.
-  * Changed `num_get::do_get()` to tolerate 80-bit `long double` by removing a `static_assert` that was added in 2018.
+  * Changed `num_get::do_get()` to tolerate 80-bit `long double` by removing a `static_assert` that was added in 2018. [#4032](https://github.com/microsoft/STL/pull/4032)
     + *Note:* 80-bit `long double` remains unsupported by MSVC.
   * Improved `source_location::function_name()`: [#4055](https://github.com/microsoft/STL/pull/4055)
     + It will return detailed information for Clang 17.
     + Added an "escape hatch" for all compilers: define `_USE_DETAILED_FUNCTION_NAME_IN_SOURCE_LOCATION` to `0`.
     + For example, given `template <typename T> void cats()` called with `cats<vector<int>>()`, MSVC's detailed info (implemented in VS 2022 17.6) is `"void __cdecl cats<class std::vector<int,class std::allocator<int> >>(void)"`. Clang 17's detailed info is `"void __cdecl cats(void) [T = std::vector<int>]"`. The escape hatch will return the basic info `"cats"`.
+  * Changed the `ranges` algorithms to be ordinary function objects. [#4098](https://github.com/microsoft/STL/pull/4098)
+    + For example, this allows code like `views::transform(ranges::distance)` to compile.
+  * Marked internal `extern "C"` functions as `noexcept`. [#4106](https://github.com/microsoft/STL/pull/4106) [#4150](https://github.com/microsoft/STL/pull/4150)
+    + This improves codegen for [`/EHs`](https://learn.microsoft.com/en-us/cpp/build/reference/eh-exception-handling-model?view=msvc-170) (versus `/EHsc`, where `extern "C"` already implies `noexcept`).
 - Improved test coverage:
-  * Added an STL-ASan-CI pipeline. [#3987](https://github.com/microsoft/STL/pull/3987) [#3989](https://github.com/microsoft/STL/pull/3989) [#4029](https://github.com/microsoft/STL/pull/4029) [#4052](https://github.com/microsoft/STL/pull/4052) [#4068](https://github.com/microsoft/STL/pull/4068) [#4069](https://github.com/microsoft/STL/pull/4069)
+  * Added an STL-ASan-CI pipeline. [#3987](https://github.com/microsoft/STL/pull/3987) [#3989](https://github.com/microsoft/STL/pull/3989) [#4029](https://github.com/microsoft/STL/pull/4029) [#4052](https://github.com/microsoft/STL/pull/4052) [#4068](https://github.com/microsoft/STL/pull/4068) [#4069](https://github.com/microsoft/STL/pull/4069) [#4075](https://github.com/microsoft/STL/pull/4075)
+  * The test harness now cleans up emitted files as it runs. [#4086](https://github.com/microsoft/STL/pull/4086)
+  * Simplified the feature-test macro test. [#4103](https://github.com/microsoft/STL/pull/4103)
+  * Enabled test coverage for `basic_string`'s ASan annotations when exception handling interacts with the Small String Optimization. [#4118](https://github.com/microsoft/STL/pull/4118)
 - Code cleanups:
   * Removed unused code. [#3964](https://github.com/microsoft/STL/pull/3964) [#4005](https://github.com/microsoft/STL/pull/4005)
-  * Removed compiler bug workarounds. [#4012](https://github.com/microsoft/STL/pull/4012) [#4028](https://github.com/microsoft/STL/pull/4028) [#4039](https://github.com/microsoft/STL/pull/4039)
-  * Various cleanups (described in detail in the PRs, not repeated here). [#3973](https://github.com/microsoft/STL/pull/3973) [#4015](https://github.com/microsoft/STL/pull/4015) [#3974](https://github.com/microsoft/STL/pull/3974) [#4036](https://github.com/microsoft/STL/pull/4036) [#3940](https://github.com/microsoft/STL/pull/3940) [#3984](https://github.com/microsoft/STL/pull/3984) [#4016](https://github.com/microsoft/STL/pull/4016)
+  * Removed compiler bug workarounds. [#4012](https://github.com/microsoft/STL/pull/4012) [#4028](https://github.com/microsoft/STL/pull/4028) [#4039](https://github.com/microsoft/STL/pull/4039) [#4083](https://github.com/microsoft/STL/pull/4083)
+  * Various cleanups (described in detail in the PRs, not repeated here). [#3940](https://github.com/microsoft/STL/pull/3940) [#3973](https://github.com/microsoft/STL/pull/3973) [#3974](https://github.com/microsoft/STL/pull/3974) [#3984](https://github.com/microsoft/STL/pull/3984) [#4015](https://github.com/microsoft/STL/pull/4015) [#4016](https://github.com/microsoft/STL/pull/4016) [#4036](https://github.com/microsoft/STL/pull/4036) [#4087](https://github.com/microsoft/STL/pull/4087) [#4111](https://github.com/microsoft/STL/pull/4111) [#4113](https://github.com/microsoft/STL/pull/4113) [#4117](https://github.com/microsoft/STL/pull/4117) [#4119](https://github.com/microsoft/STL/pull/4119) [#4121](https://github.com/microsoft/STL/pull/4121) [#4122](https://github.com/microsoft/STL/pull/4122) [#4123](https://github.com/microsoft/STL/pull/4123) [#4124](https://github.com/microsoft/STL/pull/4124) [#4125](https://github.com/microsoft/STL/pull/4125)
   * Ported a `<format>` table generator script from C++ to Python. [#3994](https://github.com/microsoft/STL/pull/3994)
+  * Improved how `<format>` uses the compiler macro `_MSVC_EXECUTION_CHARACTER_SET`. [#4076](https://github.com/microsoft/STL/pull/4076)
 - Improved documentation:
   * Improved the consistency of preprocessor comments. [#3950](https://github.com/microsoft/STL/pull/3950)
 - Infrastructure improvements:
-  * Updated dependencies. [#4028](https://github.com/microsoft/STL/pull/4028)
-    + Updated build compiler to VS 2022 17.8 Preview 2 (now required). [#4039](https://github.com/microsoft/STL/pull/4039)
+  * Updated dependencies. [#4028](https://github.com/microsoft/STL/pull/4028) [#4039](https://github.com/microsoft/STL/pull/4039) [#4083](https://github.com/microsoft/STL/pull/4083)
+    + Updated build compiler to VS 2022 17.8 Preview 3 (now required).
     + Updated CMake to 3.27 (now required).
-    + Updated Python to 3.11.5.
+    + Updated Python to 3.12.0 (now required).
     + Updated Google Benchmark to 1.8.3. [#4021](https://github.com/microsoft/STL/pull/4021)
 - Updated `_MSVC_STL_UPDATE`. [#4003](https://github.com/microsoft/STL/pull/4003) [#4062](https://github.com/microsoft/STL/pull/4062)
 
