@@ -43,6 +43,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Slightly improved performance by taking advantage of [P1169R4](https://wg21.link/P1169R4) `static operator()` in the STL's stateless function objects and lambdas. [#4358](https://github.com/microsoft/STL/pull/4358)
     + This is conditional on compiler feature availability (currently implemented by Clang), but not on Standard mode. Like C++17 `if constexpr` and C++20 `explicit(bool)`, compilers will support C++23 `static operator()` in earlier Standard modes (emitting warnings that Future Technology is being used, which the STL internally suppresses).
   * Extended the vectorized implementations of `min_element()`, `max_element()`, `minmax_element()`, and related algorithms to handle floating-point types. [#3928](https://github.com/microsoft/STL/pull/3928)
+  * Improved the vectorized implementations of `ranges::min`, `ranges::max`, `ranges::minmax`, and the `min()`, `max()`, and `minmax()` overloads for `initializer_list`. [#4384](https://github.com/microsoft/STL/pull/4384)
+    + These algorithms only need to track values, not locations.
   * Improved the vectorized implementation of `bitset::to_string()`. [#4382](https://github.com/microsoft/STL/pull/4382)
   * Changed the destructors of `mutex` and `recursive_mutex` to be trivial. [#4390](https://github.com/microsoft/STL/pull/4390)
     + This especially benefits variables with static storage duration, as they no longer need "dynamic `atexit` destructors".
