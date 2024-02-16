@@ -26,9 +26,8 @@ Adds, renames, and deletes are handled identically, except that the IDE's list o
   + When adding **Standard** *public headers*, add test coverage for Standard Library Header Units and Modules.
 
 ## MSVC Internal Repo
-
-* Notify the **vctowner** alias when editing any installer-related files.
-  + Note: We need to notify them with a **new email** so it can be properly noticed and acted upon. (They're responsible for editing the mechanism by which Visual Studio is built with new bits.) Don't CC them on an existing email thread, and don't ping them in a code review - those can easily be missed.
+* Notify the **vctowner** and **msvc-qb** aliases when editing any installer-related files.
+  + Note: We need to notify them with a **new email** so it can be properly noticed and acted upon. Don't CC them on an existing email thread, and don't ping them in a code review - those can easily be missed.
 * **src/vctools/crt/lkgsync/updatelkgmanifest.cmd**
   + When adding *headers* or *sources*, run this to update scripts used for synchronizing libraries team code into the Windows tree.
 * **src/SetupPackages/swix/crt.headers/files.base.swr**
