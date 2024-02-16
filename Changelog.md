@@ -42,6 +42,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + This is conditional on compiler feature availability (currently implemented by Clang), but not on Standard mode. Like C++17 `if constexpr` and C++20 `explicit(bool)`, compilers will support C++23 `static operator()` in earlier Standard modes (emitting warnings that Future Technology is being used, which the STL internally suppresses).
   * Extended the vectorized implementations of `min_element()`, `max_element()`, `minmax_element()`, and related algorithms to handle floating-point types. [#3928](https://github.com/microsoft/STL/pull/3928)
   * Improved the vectorized implementation of `bitset::to_string()`. [#4382](https://github.com/microsoft/STL/pull/4382)
+  * Changed the destructors of `mutex` and `recursive_mutex` to be trivial. [#4390](https://github.com/microsoft/STL/pull/4390)
+    + This especially benefits variables with static storage duration, as they no longer need "dynamic `atexit` destructors".
 - Improved test coverage:
   * Fixed sporadic "unresolved" test failures. [#4366](https://github.com/microsoft/STL/pull/4366)
   * Simplified our command-line test coverage of the EDG compiler front-end. [#4297](https://github.com/microsoft/STL/pull/4297)
