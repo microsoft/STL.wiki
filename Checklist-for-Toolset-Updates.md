@@ -56,7 +56,7 @@ Toolset Update
      5. Click **Permit** again.
    * If there are substantial code review changes, cleanup the abandoned pool and resource group (see below), make the code review requested changes, and restart from step 3.
 7. After merging your PR, wait for a successful CI run, then cleanup the old pool and resource group (see below).
-8. You'll also need to grant permission to the next STL-ASan-CI run!
+8. :warning: The next STL-ASan-CI run will also need to be granted permission!
 
 Cleanup
 ===
