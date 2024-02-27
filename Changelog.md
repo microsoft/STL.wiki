@@ -69,6 +69,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Various cleanups (described in detail in the PRs, not repeated here). [#4362](https://github.com/microsoft/STL/pull/4362)
   * Removed compiler bug workarounds. [#4392](https://github.com/microsoft/STL/pull/4392)
   * Unified our internal stringizing macros. [#4405](https://github.com/microsoft/STL/pull/4405)
+  * Added top-level `const` to function parameters in the vectorized implementations of algorithms. [#4410](https://github.com/microsoft/STL/pull/4410)
 - Infrastructure improvements:
   * Updated dependencies. [#4392](https://github.com/microsoft/STL/pull/4392)
     + Updated build compiler to VS 2022 17.10 Preview 1 (now required).
