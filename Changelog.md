@@ -57,7 +57,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Further improved performance by restructuring control flow. [#4401](https://github.com/microsoft/STL/pull/4401)
   * Improved the vectorized implementations of `ranges::min`, `ranges::max`, `ranges::minmax`, and the `min()`, `max()`, and `minmax()` overloads for `initializer_list`. [#4384](https://github.com/microsoft/STL/pull/4384)
     + These algorithms only need to track values, not locations.
-  * Improved the vectorized implementation of `bitset::to_string()`. [#4382](https://github.com/microsoft/STL/pull/4382)
+  * Improved the vectorized implementation of `bitset::to_string()`. [#4382](https://github.com/microsoft/STL/pull/4382) [#4422](https://github.com/microsoft/STL/pull/4422)
   * Changed the destructors of `mutex` and `recursive_mutex` to be trivial. [#4390](https://github.com/microsoft/STL/pull/4390)
     + This especially benefits variables with static storage duration, as they no longer need "dynamic `atexit` destructors".
   * Slightly improved performance by replacing `CRITICAL_SECTION` with `SRWLOCK` in:
