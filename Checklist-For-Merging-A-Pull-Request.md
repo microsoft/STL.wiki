@@ -96,14 +96,14 @@ PRs with submodule changes require special handling, not described here.
    * You don't have any branches named `ghNNNN` or `MSVC_PR`.
 9. In the following commands, replace `000` and `gh000` with the space-separated lists that you prepared earlier:
    ```bat
-   for %I in (000) do (gh pr checkout %I --branch gh%I && git merge main && git reset --soft main && git commit -m "GH-%I")
+   for %I in (000) do (gh pr checkout %I --branch gh%I && git merge --no-edit main && git reset --soft main && git commit -m "GH-%I")
    git switch --create MSVC_PR main
    git cherry-pick gh000
    git log --reverse --oneline --no-decorate main..MSVC_PR
    ```
    * For example:
      ```bat
-     :: EXAMPLE: for %I in (2189 2261 2282 2293 2297 2304 2313) do (gh pr checkout %I --branch gh%I && git merge main && git reset --soft main && git commit -m "GH-%I")
+     :: EXAMPLE: for %I in (2189 2261 2282 2293 2297 2304 2313) do (gh pr checkout %I --branch gh%I && git merge --no-edit main && git reset --soft main && git commit -m "GH-%I")
      :: EXAMPLE: git switch --create MSVC_PR main
      :: EXAMPLE: git cherry-pick gh2189 gh2261 gh2282 gh2293 gh2297 gh2304 gh2313
      :: EXAMPLE: git log --reverse --oneline --no-decorate main..MSVC_PR
