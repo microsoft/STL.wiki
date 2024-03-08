@@ -68,6 +68,9 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Slightly improved performance by replacing `CRITICAL_SECTION` with `SRWLOCK` in:
     + `get_new_handler()` and `set_new_handler()`. [#4407](https://github.com/microsoft/STL/pull/4407)
     + At-thread-exit machinery. [#4408](https://github.com/microsoft/STL/pull/4408)
+- Enhanced behavior:
+  * Changed `basic_regex`'s constructor to throw an exception instead of stack overflowing when the pattern contains an excessive number of capture groups. [#4451](https://github.com/microsoft/STL/pull/4451)
+    + Currently, this arbitrarily limits the number of capture groups to 1000.
 - Improved test coverage:
   * Fixed sporadic "unresolved" test failures. [#4366](https://github.com/microsoft/STL/pull/4366)
   * Simplified our command-line test coverage of the EDG compiler front-end. [#4297](https://github.com/microsoft/STL/pull/4297) [#4440](https://github.com/microsoft/STL/pull/4440)
