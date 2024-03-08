@@ -72,6 +72,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Added benchmarks for vectorized `ranges::find` and `ranges::count`. [#4387](https://github.com/microsoft/STL/pull/4387)
     + This also covers classic `find()` and `count()`, which share the same vectorized implementation.
   * Fixed the test harness to handle paths case-insensitively. [#4395](https://github.com/microsoft/STL/pull/4395)
+  * Updated tests to work with Clang 18. [#4452](https://github.com/microsoft/STL/pull/4452)
 - Code cleanups:
   * Removed an enormous amount of code that was dealing with `__cpp_lib_concepts` missing in C++20 mode. [#4298](https://github.com/microsoft/STL/pull/4298) [#4364](https://github.com/microsoft/STL/pull/4364)
     + Now, the STL's product and test code assumes that concepts are always available in C++20 mode, with targeted workarounds for reported compiler bugs.
