@@ -68,7 +68,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + At-thread-exit machinery. [#4408](https://github.com/microsoft/STL/pull/4408)
 - Improved test coverage:
   * Fixed sporadic "unresolved" test failures. [#4366](https://github.com/microsoft/STL/pull/4366)
-  * Simplified our command-line test coverage of the EDG compiler front-end. [#4297](https://github.com/microsoft/STL/pull/4297)
+  * Simplified our command-line test coverage of the EDG compiler front-end. [#4297](https://github.com/microsoft/STL/pull/4297) [#4440](https://github.com/microsoft/STL/pull/4440)
   * Added benchmarks for vectorized `ranges::find` and `ranges::count`. [#4387](https://github.com/microsoft/STL/pull/4387)
     + This also covers classic `find()` and `count()`, which share the same vectorized implementation.
   * Fixed the test harness to handle paths case-insensitively. [#4395](https://github.com/microsoft/STL/pull/4395)
