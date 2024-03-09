@@ -13,8 +13,8 @@ For newer releases, see the current [Changelog][].
 C++20 features generally require the [`/std:c++latest` compiler option][].
 
 [Changelog]: https://github.com/microsoft/STL/wiki/Changelog
-[VS 2019 Release Notes]: https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes
-[`/std:c++latest` compiler option]: https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=msvc-170
+[VS 2019 Release Notes]: https://learn.microsoft.com/en-us/visualstudio/releases/2019/release-notes
+[`/std:c++latest` compiler option]: https://learn.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=msvc-170
 
 # VS 2019 16.11.14
 - Backported all C++20 Defect Reports from the VS 2022 release series where they were originally implemented, and enabled all remaining C++20 features under `/std:c++20`. For more info, read [MSVC's STL Completes `/std:c++20`](https://devblogs.microsoft.com/cppblog/msvcs-stl-completes-stdc20/).
@@ -82,7 +82,7 @@ C++20 features generally require the [`/std:c++latest` compiler option][].
   * Fixed compiler errors in `ranges::uninitialized_copy`, `ranges::uninitialized_copy_n`, `ranges::uninitialized_move`, and `ranges::uninitialized_move_n` when attempting to use `memcpy` for efficiency. [#1548](https://github.com/microsoft/STL/pull/1548)
   * Fixed incorrect behavior in `ranges::uninitialized_value_construct` and `ranges::uninitialized_value_construct_n` when attempting to use `memset` for efficiency. [#1700](https://github.com/microsoft/STL/pull/1700)
   * Fixed `year_month_day_last::day()` to return a valid-but-unspecified value for `!ok()` dates, as required by the Standard. [#1663](https://github.com/microsoft/STL/pull/1663)
-  * Fixed a regression in VS 2019 16.7 caused by [#309](https://github.com/microsoft/STL/pull/309), where `<memory>` would fail to compile with `/std:c++latest` [`/Zc:alignedNew-`](https://docs.microsoft.com/en-us/cpp/build/reference/zc-alignednew?view=msvc-160). [#1689](https://github.com/microsoft/STL/pull/1689)
+  * Fixed a regression in VS 2019 16.7 caused by [#309](https://github.com/microsoft/STL/pull/309), where `<memory>` would fail to compile with `/std:c++latest` [`/Zc:alignedNew-`](https://learn.microsoft.com/en-us/cpp/build/reference/zc-alignednew?view=msvc-160). [#1689](https://github.com/microsoft/STL/pull/1689)
   * Fixed incorrect behavior in `get_time()`. [#1620](https://github.com/microsoft/STL/pull/1620)
     + Format specifications without delimiters are now correctly handled, even when a field is all-zero. For example, `"19700405T000006"` can now be parsed with `"%Y%m%dT%H%M%S"`.
     + Literal matching (outside of `'%'` conversion specifications) is now case-insensitive.
@@ -246,7 +246,7 @@ C++20 features generally require the [`/std:c++latest` compiler option][].
   * Updated the `libcxx` test suite. [#1090](https://github.com/microsoft/STL/pull/1090)
   * Fixed the range adaptor tests to properly test `const` rvalues. [#1393](https://github.com/microsoft/STL/pull/1393)
   * Overhauled the test harness, improving its performance for both manual and CI runs. (For example, on one machine, testing time decreased from 75 minutes to 60 minutes.) [#1394](https://github.com/microsoft/STL/pull/1394)
-  * Added `/analyze:autolog-` to `/analyze:only` test configurations; together, [these compiler options](https://docs.microsoft.com/en-us/cpp/build/reference/analyze-code-analysis?view=msvc-160) run code analysis without producing an object file (`/analyze:only`) and without writing detailed analyzer results to an XML file (`/analyze:autolog-`), as we're simply looking for any warnings from code analysis. [#1434](https://github.com/microsoft/STL/pull/1434)
+  * Added `/analyze:autolog-` to `/analyze:only` test configurations; together, [these compiler options](https://learn.microsoft.com/en-us/cpp/build/reference/analyze-code-analysis?view=msvc-160) run code analysis without producing an object file (`/analyze:only`) and without writing detailed analyzer results to an XML file (`/analyze:autolog-`), as we're simply looking for any warnings from code analysis. [#1434](https://github.com/microsoft/STL/pull/1434)
   * Skipped parts of `tests/std/tests/VSO_0226079_mutex` that could intermittently fail due to `system_clock` time adjustments on virtual machines. [#1473](https://github.com/microsoft/STL/pull/1473)
 - Code cleanups:
   * Removed compiler bug workarounds. [#1291](https://github.com/microsoft/STL/pull/1291) [#1327](https://github.com/microsoft/STL/pull/1327) [#1451](https://github.com/microsoft/STL/pull/1451)
@@ -351,7 +351,7 @@ C++20 features generally require the [`/std:c++latest` compiler option][].
   * Fixed `coroutine_handle<>::resume` and `coroutine_handle<>::operator()` to allow exceptions to be thrown from coroutines. [#1182](https://github.com/microsoft/STL/pull/1182)
   * Fixed `piecewise_constant_distribution` and `piecewise_linear_distribution` to return correctly distributed values. [#1032](https://github.com/microsoft/STL/pull/1032)
   * Fixed `deque` (and therefore `queue` and `stack`) compiler errors in unusual scenarios where `iter + int` and `iter - int` would invoke an unexpected operator overload. [#1161](https://github.com/microsoft/STL/pull/1161)
-  * Fixed `any` and `atomic` compiler errors when building with [`/Zc:noexceptTypes-`](https://docs.microsoft.com/en-us/cpp/build/reference/zc-noexcepttypes?view=msvc-160). [#1150](https://github.com/microsoft/STL/pull/1150)
+  * Fixed `any` and `atomic` compiler errors when building with [`/Zc:noexceptTypes-`](https://learn.microsoft.com/en-us/cpp/build/reference/zc-noexcepttypes?view=msvc-160). [#1150](https://github.com/microsoft/STL/pull/1150)
   * Fixed `<charconv>` hexfloat `from_chars()` to correctly handle numbers like `"0.fffffffffffff8p-1022"` which are just below `numeric_limits<Floating>::min()`. [#934](https://github.com/microsoft/STL/pull/934)
   * Changed `shared_ptr`'s atomic functions to use `SRWLOCK` instead of a naive spinlock, fixing priority inversion and improving performance. [#1200](https://github.com/microsoft/STL/pull/1200)
   * Fixed incorrect constants that were producing incorrect results for `cosh()` and `sinh()`. [#1156](https://github.com/microsoft/STL/pull/1156)
@@ -392,7 +392,7 @@ C++20 features generally require the [`/std:c++latest` compiler option][].
   * Enabled more libcxx test coverage for `span`. [#839](https://github.com/microsoft/STL/pull/839)
   * Added test coverage for the new `/Zc:preprocessor` compiler option. [#677](https://github.com/microsoft/STL/pull/677)
   * Added tests for [LWG-3018](https://wg21.link/lwg3018) "`shared_ptr` of function type". [#833](https://github.com/microsoft/STL/pull/833)
-  * Fixed "unresolved" tests by linking with [`/MANIFEST:EMBED`](https://docs.microsoft.com/en-us/cpp/build/reference/manifest-create-side-by-side-assembly-manifest?view=msvc-160). [#862](https://github.com/microsoft/STL/pull/862)
+  * Fixed "unresolved" tests by linking with [`/MANIFEST:EMBED`](https://learn.microsoft.com/en-us/cpp/build/reference/manifest-create-side-by-side-assembly-manifest?view=msvc-160). [#862](https://github.com/microsoft/STL/pull/862)
   * The test harness now emits a "note" for unsupported locales instead of a warning. [#866](https://github.com/microsoft/STL/pull/866)
   * Prevented failing tests from displaying assertion/crash dialog boxes. Also, the standard output streams of failing tests are no longer lost due to buffering. [#906](https://github.com/microsoft/STL/pull/906)
   * Increased test coverage in the ranges spaceship test by removing compiler bug workarounds. [#852](https://github.com/microsoft/STL/pull/852)
