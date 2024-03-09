@@ -12,7 +12,7 @@ C++20 and C++23 features generally require the [`/std:c++20` and `/std:c++latest
 
 [Changelog]: https://github.com/microsoft/STL/wiki/Changelog
 [VS 2022 Release History]: https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-history
-[std_options]: https://docs.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=msvc-170
+[std_options]: https://learn.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=msvc-170
 
 # VS 2022 17.5
 - Merged C++23 features:
@@ -207,7 +207,7 @@ C++20 and C++23 features generally require the [`/std:c++20` and `/std:c++latest
     + Escape hatch: define `_LEGACY_CODE_ASSUMES_FUNCTIONAL_INCLUDES_MEMORY`. [#3027](https://github.com/microsoft/STL/pull/3027)
 - Enhanced behavior:
   * `<tuple>` is now a [core header](https://github.com/microsoft/STL/wiki/The-Difference-Between-Core-And-Non-Core-Headers). [#2730](https://github.com/microsoft/STL/pull/2730)
-  * The STL now supports enabling C++20 `char8_t` in C++14 and C++17 modes via [`/Zc:char8_t`](https://docs.microsoft.com/en-us/cpp/build/reference/zc-char8-t?view=msvc-170). [#2748](https://github.com/microsoft/STL/pull/2748)
+  * The STL now supports enabling C++20 `char8_t` in C++14 and C++17 modes via [`/Zc:char8_t`](https://learn.microsoft.com/en-us/cpp/build/reference/zc-char8-t?view=msvc-170). [#2748](https://github.com/microsoft/STL/pull/2748)
   * `complex<NonFloating>` now emits a deprecation warning explaining that it has unspecified behavior according to the Standard. [#2759](https://github.com/microsoft/STL/pull/2759)
   * When `wchar_t` is a real type, the STL now avoids emitting many specializations for `unsigned short` that are intended for fake `wchar_t` only (i.e. the non-Standard `/Zc:wchar_t-` option). [#2164](https://github.com/microsoft/STL/pull/2164)
   * The STL now marks all of its namespace-scope `constexpr` variables as `inline` in C++17-and-later mode. [#2792](https://github.com/microsoft/STL/pull/2792)
@@ -221,7 +221,7 @@ C++20 and C++23 features generally require the [`/std:c++20` and `/std:c++latest
   * Added visualizers for `unique_ptr`s and `vector`s storing character sequences. [#2843](https://github.com/microsoft/STL/pull/2843)
   * Added more visualizers for `<any>`, `<format>`, `<functional>`, `<mutex>`, and `<ranges>`. [#2191](https://github.com/microsoft/STL/pull/2191)
   * `<cstdlib>` now makes its `using`-declarations for `std::getenv()` and `std::system()` available to UWP apps. [#2850](https://github.com/microsoft/STL/pull/2850)
-  * `<filesystem>` and `<experimental/filesystem>` now use [`GetTempPath2W()`](https://docs.microsoft.com/en-us/windows/win32/api/fileapi/nf-fileapi-gettemppath2w) when it's available on Windows 11. [#2302](https://github.com/microsoft/STL/pull/2302)
+  * `<filesystem>` and `<experimental/filesystem>` now use [`GetTempPath2W()`](https://learn.microsoft.com/en-us/windows/win32/api/fileapi/nf-fileapi-gettemppath2w) when it's available on Windows 11. [#2302](https://github.com/microsoft/STL/pull/2302)
     + This is a security improvement for processes running as SYSTEM; there's no behavioral change for ordinary processes.
     + Follow-up: Fixed linker errors involving `_Init_locks::operator=` in unusual situations. [#3011](https://github.com/microsoft/STL/pull/3011)
   * Added a couple of warning numbers for easier lookup: [#2061](https://github.com/microsoft/STL/pull/2061)
@@ -366,7 +366,7 @@ C++20 and C++23 features generally require the [`/std:c++20` and `/std:c++latest
 - Improved test coverage:
   * Dramatically improved the compiler memory consumption and compile time of two `ranges` algorithm tests. [#2657](https://github.com/microsoft/STL/pull/2657)
   * Removed `/Za` test coverage. [#2714](https://github.com/microsoft/STL/pull/2714)
-    + `/Za` is ["not recommended"](https://docs.microsoft.com/en-us/cpp/build/reference/za-ze-disable-language-extensions?view=msvc-170) and has been superseded by `/permissive-`.
+    + `/Za` is ["not recommended"](https://learn.microsoft.com/en-us/cpp/build/reference/za-ze-disable-language-extensions?view=msvc-170) and has been superseded by `/permissive-`.
 - Code cleanups:
   * Removed compiler bug workarounds. [#2611](https://github.com/microsoft/STL/pull/2611)
   * Various cleanups (described in detail in the PRs, not repeated here). [#2595](https://github.com/microsoft/STL/pull/2595) [#2621](https://github.com/microsoft/STL/pull/2621) [#2656](https://github.com/microsoft/STL/pull/2656) [#2673](https://github.com/microsoft/STL/pull/2673) [#2674](https://github.com/microsoft/STL/pull/2674) [#2675](https://github.com/microsoft/STL/pull/2675) [#2676](https://github.com/microsoft/STL/pull/2676) [#2678](https://github.com/microsoft/STL/pull/2678) [#2679](https://github.com/microsoft/STL/pull/2679) [#2686](https://github.com/microsoft/STL/pull/2686)
@@ -702,5 +702,5 @@ C++20 and C++23 features generally require the [`/std:c++20` and `/std:c++latest
     + Updated Python to 3.9.6.
     + Updated vcpkg for Boost 1.76.0 (now required).
 - Build system improvements:
-  * The STL is now built with [MSVC's `/ZH:SHA_256` switch](https://docs.microsoft.com/en-us/cpp/build/reference/zh?view=msvc-160) to improve supply chain integrity. [#1829](https://github.com/microsoft/STL/pull/1829)
+  * The STL is now built with [MSVC's `/ZH:SHA_256` switch](https://learn.microsoft.com/en-us/cpp/build/reference/zh?view=msvc-160) to improve supply chain integrity. [#1829](https://github.com/microsoft/STL/pull/1829)
 - Updated `_MSVC_STL_UPDATE`. Also updated `_MSVC_STL_VERSION` to `143` for the VS 2022 release series. [#1897](https://github.com/microsoft/STL/pull/1897) [#1955](https://github.com/microsoft/STL/pull/1955) [#2035](https://github.com/microsoft/STL/pull/2035) [#2091](https://github.com/microsoft/STL/pull/2091)
