@@ -38,7 +38,7 @@ C++20 features generally require the [`/std:c++latest` compiler option][].
     + While the STL generally provides all features on all supported versions of Windows, leap seconds and time zones (which change over time) require OS support that was added to Windows 10. Specifically, updating the leap second database requires Windows 10 version 1809 or later, and time zones require `icu.dll` which is provided by Windows 10 version 1903/19H1 or later. This applies to both client and server OSes; note that Windows Server 2019 is based on Windows 10 version 1809.
   * [P0408R7](https://wg21.link/P0408R7) [#919](https://github.com/microsoft/STL/pull/919) Efficient Access To `basic_stringbuf`'s Buffer
   * [P0466R5](https://wg21.link/P0466R5) [#1575](https://github.com/microsoft/STL/pull/1575) Layout-Compatibility And Pointer-Interconvertibility Traits
-    + Initially supported for MSVC only; will be supported for Clang after [LLVM-48860](https://bugs.llvm.org/show_bug.cgi?id=48860) is resolved.
+    + Initially supported for MSVC only; will be supported for Clang after [LLVM-48860](https://github.com/llvm/llvm-project/issues/48204) is resolved.
   * [P0475R1](https://wg21.link/P0475R1) [#1668](https://github.com/microsoft/STL/pull/1668) Guaranteed Copy Elision For Piecewise Construction
   * [P0591R4](https://wg21.link/P0591R4) [#1668](https://github.com/microsoft/STL/pull/1668) Utility Functions For Uses-Allocator Construction
     + [LWG-3185](https://wg21.link/lwg3185) Uses-allocator construction functions missing `constexpr` and `noexcept`
@@ -55,7 +55,7 @@ C++20 features generally require the [`/std:c++latest` compiler option][].
     + [#1748](https://github.com/microsoft/STL/pull/1748) Define `__cpp_lib_ranges` and declare victory!
     + Completes support for the 23 proposals and 35 LWG issues listed in [this GH issue comment](https://github.com/microsoft/STL/issues/39#issue-490091723).
   * [P0980R1](https://wg21.link/P0980R1) [#1502](https://github.com/microsoft/STL/pull/1502) `constexpr` `std::string`
-    + Initially supported for MSVC only; will be supported for Clang after [LLVM-48606](https://bugs.llvm.org/show_bug.cgi?id=48606) is resolved.
+    + Initially supported for MSVC only; will be supported for Clang after [LLVM-48606](https://github.com/llvm/llvm-project/issues/47950) is resolved.
   * [P1004R2](https://wg21.link/P1004R2) [#1407](https://github.com/microsoft/STL/pull/1407) [#1690](https://github.com/microsoft/STL/pull/1690) [#1698](https://github.com/microsoft/STL/pull/1698) `constexpr` `std::vector`
     + Initially supported for MSVC only; see note for `constexpr` `std::string`.
   * [P1208R6](https://wg21.link/P1208R6) [#664](https://github.com/microsoft/STL/pull/664) `<source_location>`
@@ -273,7 +273,7 @@ C++20 features generally require the [`/std:c++latest` compiler option][].
 # VS 2019 16.8
 - Merged C++20 features:
   * [P0019R8](https://wg21.link/P0019R8) [#843](https://github.com/microsoft/STL/pull/843) `atomic_ref`
-  * [P0528R3](https://wg21.link/P0528R3) [#1029](https://github.com/microsoft/STL/pull/1029) Atomic Compare-And-Exchange With Padding Bits (for MSVC; Clang support is pending compiler intrinsics, see [LLVM-46685](https://bugs.llvm.org/show_bug.cgi?id=46685))
+  * [P0528R3](https://wg21.link/P0528R3) [#1029](https://github.com/microsoft/STL/pull/1029) Atomic Compare-And-Exchange With Padding Bits (for MSVC; Clang support is pending compiler intrinsics, see [LLVM-46685](https://github.com/llvm/llvm-project/issues/46030))
   * Completed [P0553R4](https://wg21.link/P0553R4) and [P0556R3](https://wg21.link/P0556R3) [#795](https://github.com/microsoft/STL/pull/795) by adding MSVC support for the functions in `<bit>` that were previously only supported when compiling with Clang (`bit_ceil`, `bit_floor`, `bit_width`, `countl_one`, `countl_zero`, `countr_one`, `countr_zero`, `has_single_bit`, `popcount`, `rotl`, and `rotr`).
   * Completed [P0811R3](https://wg21.link/P0811R3) [#1048](https://github.com/microsoft/STL/pull/1048) `midpoint()`, `lerp()` by adding `constexpr` support and improving handling of infinite arguments.
   * [P0912R5](https://wg21.link/P0912R5) [#894](https://github.com/microsoft/STL/pull/894) [#961](https://github.com/microsoft/STL/pull/961) [#1204](https://github.com/microsoft/STL/pull/1204) Library Support For Coroutines
