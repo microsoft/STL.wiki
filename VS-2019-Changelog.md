@@ -357,7 +357,7 @@ C++20 features generally require the [`/std:c++latest` compiler option][].
   * Fixed incorrect constants that were producing incorrect results for `cosh()` and `sinh()`. [#1156](https://github.com/microsoft/STL/pull/1156)
   * Fixed 3 bugs in how `ostream << floating_point` handles precision: [#1173](https://github.com/microsoft/STL/pull/1173)
     + Hexfloat output now ignores precision, as required by the Standard.
-    + Implemented [LWG-231](https://cplusplus.github.io/LWG/issue231) (resolved in C++11, but overlooked); now, `0` precision for scientific or general notation is directly passed to `sprintf`, instead of being replaced with `6` precision.
+    + Implemented [LWG-231](https://wg21.link/lwg231) (resolved in C++11, but overlooked); now, `0` precision for scientific or general notation is directly passed to `sprintf`, instead of being replaced with `6` precision.
     + Negative precision no longer crashes.
   * `get_time()` now ignores case when parsing day and month names, as required by the Standard. [#1168](https://github.com/microsoft/STL/pull/1168) [#1240](https://github.com/microsoft/STL/pull/1240)
   * `<experimental/generator>` now defines an `unhandled_exception()` member function, required for C++20 coroutine promise types, even when `/EHs` isn't being used. [#1219](https://github.com/microsoft/STL/pull/1219)
@@ -530,8 +530,8 @@ C++20 features generally require the [`/std:c++latest` compiler option][].
   * Removed comment now that `to_address()` is now totally `constexpr`. [#568](https://github.com/microsoft/STL/pull/568)
   * Consistently use `__cpp_lib_byte` to detect whether `std::byte` is available. [#577](https://github.com/microsoft/STL/pull/577)
   * Replaced `_STATIC_UNLESS_PURE` with `static`. (This was a macro workaround for a compiler bug that was fixed.) [#584](https://github.com/microsoft/STL/pull/584)
-  * Removed `#if 1` `#endif` pair after [LWG-3150](https://cplusplus.github.io/LWG/issue3150) was accepted. [#638](https://github.com/microsoft/STL/pull/638)
-  * Removed comments after [LWG-3201](https://cplusplus.github.io/LWG/issue3201) was accepted. [#640](https://github.com/microsoft/STL/pull/640)
+  * Removed `#if 1` `#endif` pair after [LWG-3150](https://wg21.link/lwg3150) was accepted. [#638](https://github.com/microsoft/STL/pull/638)
+  * Removed comments after [LWG-3201](https://wg21.link/lwg3201) was accepted. [#640](https://github.com/microsoft/STL/pull/640)
   * Updated the STL's required compilers to Clang 10 and MSVC 19.26. [#708](https://github.com/microsoft/STL/pull/708)
   * Replaced some implicit conversions with explicit conversions to silence the new MSVC warning C5219 `implicit conversion from '%s' to '%s', possible loss of data`. [#730](https://github.com/microsoft/STL/pull/730)
   * Refactored some `for`-loops to follow the normal pattern. [#709](https://github.com/microsoft/STL/pull/709)
