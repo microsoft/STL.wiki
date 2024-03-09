@@ -649,9 +649,9 @@ C++20 features generally require the [`/std:c++latest` compiler option][].
 - Hello, world!
   * Announced this repo at [CppCon 2019](https://cppcon.org/).
   * Added initial documentation: readme, license, and roadmap.
-  * Added initial CMake build scripts for Desktop-only msvcp.
+  * Added initial CMake build scripts for Desktop-only msvcp. [#5](https://github.com/microsoft/STL/pull/5) [#80](https://github.com/microsoft/STL/pull/80) [#98](https://github.com/microsoft/STL/pull/98) [#101](https://github.com/microsoft/STL/pull/101)
   * Investigated continuous integration options, like GitHub Actions or Azure Pipelines. (Chose Azure Pipelines.)
-  * Automated builds running in PRs.
+  * Automated builds running in PRs. [#114](https://github.com/microsoft/STL/pull/114)
   * Investigated test harness solutions, either building our own to more closely match the internal system in a reasonable way, or using libcxx's `lit`. (Chose to use `lit`.)
   * Began auditing test case source files from the `std` and `tr1` test suites.
   * Implemented [Custom Autolinks](https://github.com/microsoft/STL/wiki/Custom-Autolinks) in this repo.
@@ -676,8 +676,11 @@ C++20 features generally require the [`/std:c++latest` compiler option][].
   * [P1357R1](https://wg21.link/P1357R1) [#127](https://github.com/microsoft/STL/pull/127) `is_bounded_array`, `is_unbounded_array`
   * [P1612R1](https://wg21.link/P1612R1) [#305](https://github.com/microsoft/STL/pull/305) Relocating `endian` To `<bit>`
   * [P1690R1](https://wg21.link/P1690R1) [#341](https://github.com/microsoft/STL/pull/341) Refining Heterogeneous Lookup For Unordered Containers
-  * [P1902R1](https://wg21.link/P1902R1) [#353](https://github.com/microsoft/STL/pull/353) Missing Feature-Test Macros 2017-2019
+  * [P1902R1](https://wg21.link/P1902R1) [#287](https://github.com/microsoft/STL/pull/287) [#353](https://github.com/microsoft/STL/pull/353) Missing Feature-Test Macros 2017-2019
   * [P1959R0](https://wg21.link/P1959R0) [#381](https://github.com/microsoft/STL/pull/381) Removing `weak_equality` And `strong_equality`
+- Merged *partial* C++20 features:
+  * [P0896R4](https://wg21.link/P0896R4) [#82](https://github.com/microsoft/STL/pull/82) [#84](https://github.com/microsoft/STL/pull/84) [#91](https://github.com/microsoft/STL/pull/91) [#93](https://github.com/microsoft/STL/pull/93) [#95](https://github.com/microsoft/STL/pull/95) [#329](https://github.com/microsoft/STL/pull/329) [#352](https://github.com/microsoft/STL/pull/352) Ranges
+  * [P1614R2](https://wg21.link/P1614R2) [#242](https://github.com/microsoft/STL/pull/242) Adding Spaceship `<=>` To The Library
 - Merged LWG issue resolutions:
   * [LWG-2899](https://wg21.link/lwg2899) [#193](https://github.com/microsoft/STL/pull/193) `is_(nothrow_)move_constructible` and `tuple`, `optional`, and `unique_ptr`
   * [LWG-3158](https://wg21.link/lwg3158) [#195](https://github.com/microsoft/STL/pull/195) `tuple(allocator_arg_t, const Alloc&)` should be conditionally explicit
@@ -695,10 +698,12 @@ C++20 features generally require the [`/std:c++latest` compiler option][].
   * Changed the return type of `locale`'s assignment operator to `const locale&` as (perhaps surprisingly) required by the Standard. [#324](https://github.com/microsoft/STL/pull/324)
   * Fixed `regex_token_iterator` to return correct results. [#131](https://github.com/microsoft/STL/pull/131)
   * Non-member `begin()` and `end()` now take `basic_string_view` by value as required by the Standard. [#119](https://github.com/microsoft/STL/pull/119)
+  * Fixed `list::splice()` to work correctly when splicing exactly half of one `list` into another. [#129](https://github.com/microsoft/STL/pull/129)
 - Improved performance:
   * Fixed a codegen size regression in `atomic<integral>` and `atomic<pointer>`. [#227](https://github.com/microsoft/STL/pull/227)
   * Activated x64 FrameHandler4 exception handling, reducing the size of `msvcp140.dll` from 588 KB to 528 KB. [#154](https://github.com/microsoft/STL/pull/154)
   * Reduced the stack space consumption of `list` and `forward_list` insertion. [#366](https://github.com/microsoft/STL/pull/366)
+  * Improved the performance of 64-bit `atomic` loads on x86. [#87](https://github.com/microsoft/STL/pull/87)
 - Improved throughput:
   * Used `if constexpr` instead of tag dispatch in `<any>`. [#173](https://github.com/microsoft/STL/pull/173)
 - Enhanced behavior:
@@ -706,9 +711,23 @@ C++20 features generally require the [`/std:c++latest` compiler option][].
   * `any` now supports over-aligned types. [#173](https://github.com/microsoft/STL/pull/173)
   * Improved the messages that are emitted when including newer headers in older Standard modes. [#252](https://github.com/microsoft/STL/pull/252)
   * Strengthened `noexcept` for `exchange()`. [#364](https://github.com/microsoft/STL/pull/364)
+  * `std::function` now avoids using `typeid(void)` in our `_HAS_STATIC_RTTI=0` mode, for compatibility with Clang's `-fno-rtti` mode. [#375](https://github.com/microsoft/STL/pull/375)
+  * Added an error message explaining that the `<experimental/coroutine>`, `<experimental/generator>`, and `<experimental/resumable>` headers aren't supported with Clang. [#136](https://github.com/microsoft/STL/pull/136)
 - Code cleanups:
   * Removed unnecessary `public` keywords in `struct` inheritance. [#219](https://github.com/microsoft/STL/pull/219)
   * Used `iter[idx]` for clarity in `<algorithm>`. [#289](https://github.com/microsoft/STL/pull/289) (Note that this was reverted in VS 2019 16.6 by [#464](https://github.com/microsoft/STL/pull/464).)
   * Fixed typos in comments and error messages. [#96](https://github.com/microsoft/STL/pull/96)
   * Marked more `virtual` member functions as `override`. [#302](https://github.com/microsoft/STL/pull/302)
+  * Fused files together. [#220](https://github.com/microsoft/STL/pull/220) [#374](https://github.com/microsoft/STL/pull/374)
+  * Consistently used the modern `int = 0` SFINAE technique. [#226](https://github.com/microsoft/STL/pull/226) [#244](https://github.com/microsoft/STL/pull/244) [#328](https://github.com/microsoft/STL/pull/328)
+  * Removed compiler bug workarounds. [#175](https://github.com/microsoft/STL/pull/175) [#301](https://github.com/microsoft/STL/pull/301) [#372](https://github.com/microsoft/STL/pull/372)
+  * Various cleanups (described in detail in the PRs, not repeated here). [#221](https://github.com/microsoft/STL/pull/221) [#320](https://github.com/microsoft/STL/pull/320) [#373](https://github.com/microsoft/STL/pull/373)
+- Improved documentation:
+  * Added a comment explaining part of `invoke()`'s implementation. [#368](https://github.com/microsoft/STL/pull/368)
+- Infrastructure improvements:
+  * Added clang-format validation. [#132](https://github.com/microsoft/STL/pull/132) [#163](https://github.com/microsoft/STL/pull/163) [#255](https://github.com/microsoft/STL/pull/255)
+  * Added more code format validation. [#229](https://github.com/microsoft/STL/pull/229)
+  * Updated dependencies. [#167](https://github.com/microsoft/STL/pull/167) [#231](https://github.com/microsoft/STL/pull/231)
+    + Updated build compiler to VS 2019 16.4 Preview 2 (now required).
+    + Updated Clang to 9.0.0 (now required).
 - Updated `_MSVC_STL_UPDATE`. [#253](https://github.com/microsoft/STL/pull/253) [#358](https://github.com/microsoft/STL/pull/358)
