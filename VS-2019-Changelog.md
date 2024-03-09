@@ -721,13 +721,13 @@ C++20 features generally require the [`/std:c++latest` compiler option][].
   * Fused files together. [#220](https://github.com/microsoft/STL/pull/220) [#374](https://github.com/microsoft/STL/pull/374)
   * Consistently used the modern `int = 0` SFINAE technique. [#226](https://github.com/microsoft/STL/pull/226) [#244](https://github.com/microsoft/STL/pull/244) [#328](https://github.com/microsoft/STL/pull/328)
   * Removed compiler bug workarounds. [#175](https://github.com/microsoft/STL/pull/175) [#301](https://github.com/microsoft/STL/pull/301) [#372](https://github.com/microsoft/STL/pull/372)
-  * Various cleanups (described in detail in the PRs, not repeated here). [#221](https://github.com/microsoft/STL/pull/221) [#320](https://github.com/microsoft/STL/pull/320) [#373](https://github.com/microsoft/STL/pull/373)
+  * Various cleanups (described in detail in the PRs, not repeated here). [#168](https://github.com/microsoft/STL/pull/168) [#221](https://github.com/microsoft/STL/pull/221) [#269](https://github.com/microsoft/STL/pull/269) [#320](https://github.com/microsoft/STL/pull/320) [#373](https://github.com/microsoft/STL/pull/373)
 - Improved documentation:
   * Added a comment explaining part of `invoke()`'s implementation. [#368](https://github.com/microsoft/STL/pull/368)
 - Infrastructure improvements:
   * Added clang-format validation. [#132](https://github.com/microsoft/STL/pull/132) [#163](https://github.com/microsoft/STL/pull/163) [#255](https://github.com/microsoft/STL/pull/255)
   * Added more code format validation. [#229](https://github.com/microsoft/STL/pull/229)
-  * Updated dependencies. [#167](https://github.com/microsoft/STL/pull/167) [#231](https://github.com/microsoft/STL/pull/231)
+  * Updated dependencies. [#167](https://github.com/microsoft/STL/pull/167) [#205](https://github.com/microsoft/STL/pull/205) [#231](https://github.com/microsoft/STL/pull/231)
     + Updated build compiler to VS 2019 16.4 Preview 2 (now required).
     + Updated Clang to 9.0.0 (now required).
 - Updated `_MSVC_STL_UPDATE`. [#253](https://github.com/microsoft/STL/pull/253) [#358](https://github.com/microsoft/STL/pull/358)
