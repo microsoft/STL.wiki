@@ -2,8 +2,8 @@
 - [VC Redist Lockdown](#vc-redist-lockdown)
 - [Expected in VS 2022 17.11 Preview 1](#expected-in-vs-2022-1711-preview-1)
 - [Expected in VS 2022 17.10 Preview 3](#expected-in-vs-2022-1710-preview-3)
-- [Expected in VS 2022 17.10 Preview 2](#expected-in-vs-2022-1710-preview-2)
-- [VS 2022 17.10 Preview 1](#vs-2022-1710-preview-1) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.10 Preview 2](#vs-2022-1710-preview-2) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.10 Preview 1](#vs-2022-1710-preview-1)
 - [VS 2022 17.9](#vs-2022-179) - latest production version, see the [VS 2022 Release Notes][]
 - [VS 2022 17.8](#vs-2022-178)
 - [VS 2022 17.7](#vs-2022-177)
@@ -105,7 +105,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 
 <!-- Remember to fuse "incomplete types" when coalescing the 17.10 changes -->
 <!-- Remember to fuse "Updated our LLVM submodule" when coalescing the 17.10 changes -->
-## Expected in VS 2022 17.10 Preview 2
+## VS 2022 17.10 Preview 2
 - Fixed bugs:
   * Fixed `mutex`'s constructor to be `constexpr`. [#3824](https://github.com/microsoft/STL/pull/3824) [#4000](https://github.com/microsoft/STL/pull/4000) [#4339](https://github.com/microsoft/STL/pull/4339)
     + *Note:* Programs that aren't following the documented [restrictions on binary compatibility](https://learn.microsoft.com/en-us/cpp/porting/binary-compat-2015-2017?view=msvc-170) may encounter null dereferences in `mutex` machinery. You **must** follow this rule:
