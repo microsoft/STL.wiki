@@ -26,7 +26,13 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 # VS 2022 17.11
 
 ## Expected in VS 2022 17.11 Preview 1
-- No changes yet.
+- Code cleanups:
+  * Removed compiler bug workarounds. [#4475](https://github.com/microsoft/STL/pull/4475)
+- Infrastructure improvements:
+  * Updated dependencies. [#4475](https://github.com/microsoft/STL/pull/4475)
+    + Updated build compiler to VS 2022 17.10 Preview 2.
+    + Updated to Windows 11 SDK 22621. This is now required for building and testing the STL, but not for using it.
+    + Updated CUDA to 12.4.0 (now required).
 
 <!-- For when we create a GitHub release: VS 2022 17.10 is d6efe9416e4ad7d6e245ae9e96023d413794d1eb. -->
 # VS 2022 17.10
