@@ -38,6 +38,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Code cleanups:
   * Removed compiler bug workarounds. [#4475](https://github.com/microsoft/STL/pull/4475)
   * Various cleanups (described in detail in the PRs, not repeated here). [#4465](https://github.com/microsoft/STL/pull/4465)
+  * Improved the script for downloading Unicode data files when updating `<format>`. [#4469](https://github.com/microsoft/STL/pull/4469)
 - Infrastructure improvements:
   * Updated dependencies. [#4475](https://github.com/microsoft/STL/pull/4475)
     + Updated build compiler to VS 2022 17.10 Preview 2.
