@@ -37,6 +37,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Deleted the `<cvt/meow>` subdirectory of headers, shrinking VS installations by 4.8 MB across 78 files. [#4458](https://github.com/microsoft/STL/pull/4458)
 - Code cleanups:
   * Removed compiler bug workarounds. [#4475](https://github.com/microsoft/STL/pull/4475)
+  * Various cleanups (described in detail in the PRs, not repeated here). [#4465](https://github.com/microsoft/STL/pull/4465)
 - Infrastructure improvements:
   * Updated dependencies. [#4475](https://github.com/microsoft/STL/pull/4475)
     + Updated build compiler to VS 2022 17.10 Preview 2.
