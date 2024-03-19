@@ -38,6 +38,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + This was introduced by [#2434](https://github.com/microsoft/STL/pull/2434) in VS 2022 17.3.
   * Fixed the STL to avoid emitting the off-by-default warning C4365 (signed/unsigned mismatch) when the [`/ZI` compiler option](https://learn.microsoft.com/en-us/cpp/build/reference/z7-zi-zi-debug-information-format?view=msvc-170) (debug info for Edit and Continue) is used. [#4487](https://github.com/microsoft/STL/pull/4487)
     + These warnings were most noticeable when building the Standard Library Modules, but they were also emitted by classic includes.
+  * Fixed compiler errors involving incomplete types in:
+    + `pair` and `tuple` machinery. [#4488](https://github.com/microsoft/STL/pull/4488)
 - Enhanced behavior:
   * Improved compiler error messages when `formatter<UDT>::format()` isn't `const`. [#4461](https://github.com/microsoft/STL/pull/4461)
   * Deleted the `<cvt/meow>` subdirectory of headers, shrinking VS installations by 4.8 MB across 78 files. [#4458](https://github.com/microsoft/STL/pull/4458)
