@@ -42,6 +42,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + `pair` and `tuple` machinery. [#4488](https://github.com/microsoft/STL/pull/4488)
 - Enhanced behavior:
   * Improved compiler error messages when `formatter<UDT>::format()` isn't `const`. [#4461](https://github.com/microsoft/STL/pull/4461)
+  * Changed the internal constructors of `basic_format_arg::handle` and `basic_format_context` to be `private`. [#4489](https://github.com/microsoft/STL/pull/4489)
   * Deleted the `<cvt/meow>` subdirectory of headers, shrinking VS installations by 4.8 MB across 78 files. [#4458](https://github.com/microsoft/STL/pull/4458)
   * Deleted the `<experimental/meow>` headers that provided `std::experimental::erase()/erase_if()`. [#4470](https://github.com/microsoft/STL/pull/4470)
 - Code cleanups:
