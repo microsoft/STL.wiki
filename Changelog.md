@@ -40,6 +40,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + These warnings were most noticeable when building the Standard Library Modules, but they were also emitted by classic includes.
   * Fixed compiler errors involving incomplete types in:
     + `pair` and `tuple` machinery. [#4488](https://github.com/microsoft/STL/pull/4488)
+- Improved performance:
+  * Helped the compiler auto-vectorize `replace_copy()`, `replace_copy_if()`, `ranges::replace_copy`, and `ranges::replace_copy_if`. [#4431](https://github.com/microsoft/STL/pull/4431)
 - Enhanced behavior:
   * Improved compiler error messages when `formatter<UDT>::format()` isn't `const`. [#4461](https://github.com/microsoft/STL/pull/4461)
   * Changed the internal constructors of `basic_format_arg::handle` and `basic_format_context` to be `private`. [#4489](https://github.com/microsoft/STL/pull/4489)
