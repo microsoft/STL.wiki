@@ -50,7 +50,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Deleted the `<experimental/meow>` headers that provided `std::experimental::erase()/erase_if()`. [#4470](https://github.com/microsoft/STL/pull/4470)
 - Code cleanups:
   * Removed compiler bug workarounds. [#4475](https://github.com/microsoft/STL/pull/4475)
-  * Various cleanups (described in detail in the PRs, not repeated here). [#4465](https://github.com/microsoft/STL/pull/4465)
+  * Various cleanups (described in detail in the PRs, not repeated here). [#4465](https://github.com/microsoft/STL/pull/4465) [#4490](https://github.com/microsoft/STL/pull/4490)
   * Improved the script for downloading Unicode data files when updating `<format>`. [#4469](https://github.com/microsoft/STL/pull/4469)
 - Infrastructure improvements:
   * Updated dependencies. [#4475](https://github.com/microsoft/STL/pull/4475)
