@@ -53,7 +53,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Various cleanups (described in detail in the PRs, not repeated here). [#4465](https://github.com/microsoft/STL/pull/4465) [#4490](https://github.com/microsoft/STL/pull/4490)
   * Improved the script for downloading Unicode data files when updating `<format>`. [#4469](https://github.com/microsoft/STL/pull/4469)
 - Infrastructure improvements:
-  * Updated dependencies. [#4475](https://github.com/microsoft/STL/pull/4475)
+  * Updated dependencies. [#4475](https://github.com/microsoft/STL/pull/4475) [#4492](https://github.com/microsoft/STL/pull/4492)
     + Updated build compiler to VS 2022 17.10 Preview 2.
     + Updated to Windows 11 SDK 22621. This is now required for building and testing the STL, but not for using it.
     + Updated CUDA to 12.4.0 (now required).
