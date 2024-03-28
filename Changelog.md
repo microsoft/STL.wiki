@@ -30,6 +30,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [P2286R8](https://wg21.link/P2286R8) Formatting Ranges:
     + Implemented `formatter` for `pair` and `tuple`. [#4438](https://github.com/microsoft/STL/pull/4438)
 - Merged LWG issue resolutions:
+  * [LWG-3919](https://wg21.link/lwg3919) [#4526](https://github.com/microsoft/STL/pull/4526) `enumerate_view` may invoke UB for sized common non-forward underlying ranges
   * [LWG-3950](https://wg21.link/lwg3950) [#4510](https://github.com/microsoft/STL/pull/4510) `std::basic_string_view` comparison operators are overspecified
   * [LWG-4035](https://wg21.link/lwg4035) [#4525](https://github.com/microsoft/STL/pull/4525) `single_view` should provide `empty`
 - Fixed bugs:
