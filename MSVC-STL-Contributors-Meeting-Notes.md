@@ -155,7 +155,7 @@ _The meeting notes here were subject to interpretation by the notetaker (they ar
    * We want to continue to improve our workflow and make other changes as a result of these meetings. 
    * Thank you for making this a productive, successful open-source environment!  
 * _Introductions of each attendee_
-* <u>Steve Wishnousky</u>: Spends time on the VCRuntime and VCStartup parts of the library, both of which will be open sourced as well in the near(ish) future!  
+* <u>Amy Wishnousky</u>: Spends time on the VCRuntime and VCStartup parts of the library, both of which will be open sourced as well in the near(ish) future!  
    * <u>Mahmoud</u>: VCRuntime, UCRT have been desirable to open source for a while, but it’s been difficult to do so up until now.    
    * <u>Mahmoud</u>: The UCRT provides functionality for printf, etc. ; VCRuntime provides the glue for the compiler and Libs code
 * <u>Mahmoud</u>: Starting transcription now 😊 
