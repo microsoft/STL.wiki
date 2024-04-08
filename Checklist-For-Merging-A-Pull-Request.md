@@ -14,7 +14,6 @@
   + When [linking issues using keywords](https://docs.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword), remember that the Words Of Power are important and they must be repeated when closing multiple issues.
   + Additionally, tag closed issues as `fixed`. Leave the other tags unchanged. We use `fixed` to mark issues that were solved via commits, as opposed to being `resolved` without a commit.
   + If any DevCom/VSO bugs were linked, resolve them appropriately. Reply to customers on DevCom, and set the Release/Milestone/Target fields in VSO.
-
 * Proofread the commit message.
   + The title should be clear, i.e. suitable for scanning in `git log`, `gitk`, etc.
     - Note that if the PR contains a single commit, GitHub will initially use that commit's title instead of the PR's title.
