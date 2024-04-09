@@ -34,6 +34,9 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [LWG-4054](https://wg21.link/lwg4054) [#4540](https://github.com/microsoft/STL/pull/4540) Repeating a `repeat_view` should repeat the view
 - Fixed bugs:
   * Added integral overloads for `<cmath>`'s classification functions `fpclassify()`, `isfinite()`, `isinf()`, `isnan()`, `isnormal()`, and `signbit()`. [#4537](https://github.com/microsoft/STL/pull/4537)
+- Improved performance:
+  * Added vectorized implementations of:
+    + `replace()` and `ranges::replace` for 32-bit and 64-bit elements. [#4554](https://github.com/microsoft/STL/pull/4554)
 - Enhanced behavior:
   * To reduce risk, the STL no longer attempts to activate vectorized implementations of algorithms for ancient processors that support SSE2 but not SSE4.2. [#4550](https://github.com/microsoft/STL/pull/4550)
     + This consolidated the STL's levels of vectorization to none, SSE4.2, and AVX2.
