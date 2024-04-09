@@ -27,7 +27,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 # VS 2022 17.11
 
 ## Expected in VS 2022 17.11 Preview 2
-- No changes yet.
+- Fixed bugs:
+  * Added integral overloads for `<cmath>`'s classification functions `fpclassify()`, `isfinite()`, `isinf()`, `isnan()`, `isnormal()`, and `signbit()`. [#4537](https://github.com/microsoft/STL/pull/4537)
 
 ## Expected in VS 2022 17.11 Preview 1
 - Merged C++26 features:
