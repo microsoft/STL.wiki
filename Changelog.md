@@ -39,6 +39,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Added vectorized implementations of:
     + `replace()` and `ranges::replace` for 32-bit and 64-bit elements. [#4554](https://github.com/microsoft/STL/pull/4554)
   * Further improved the vectorized implementation of `find_first_of()` and `ranges::find_first_of`. [#4557](https://github.com/microsoft/STL/pull/4557)
+- Improved throughput:
+  * Slightly improved `<mdspan>` throughput by using short-circuiting `conjunction_v` instead of fold expressions. [#4559](https://github.com/microsoft/STL/pull/4559)
 - Enhanced behavior:
   * To reduce risk, the STL no longer attempts to activate vectorized implementations of algorithms for ancient processors that support SSE2 but not SSE4.2. [#4550](https://github.com/microsoft/STL/pull/4550)
     + This consolidated the STL's levels of vectorization to none, SSE4.2, and AVX2.
