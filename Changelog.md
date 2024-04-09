@@ -26,6 +26,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 <!-- For when we create a GitHub release: VS 2022 17.11 is <COMMIT>. -->
 # VS 2022 17.11
 
+<!-- Remember to fuse GH-4466 and GH-4557 (find_first_of) when coalescing the 17.11 changes -->
 ## Expected in VS 2022 17.11 Preview 2
 - Merged LWG issue resolutions:
   * [LWG-3767](https://wg21.link/lwg3767) [#4542](https://github.com/microsoft/STL/pull/4542) `codecvt<charN_t, char8_t, mbstate_t>` incorrectly added to locale
@@ -37,6 +38,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Improved performance:
   * Added vectorized implementations of:
     + `replace()` and `ranges::replace` for 32-bit and 64-bit elements. [#4554](https://github.com/microsoft/STL/pull/4554)
+  * Further improved the vectorized implementation of `find_first_of()` and `ranges::find_first_of`. [#4557](https://github.com/microsoft/STL/pull/4557)
 - Enhanced behavior:
   * To reduce risk, the STL no longer attempts to activate vectorized implementations of algorithms for ancient processors that support SSE2 but not SSE4.2. [#4550](https://github.com/microsoft/STL/pull/4550)
     + This consolidated the STL's levels of vectorization to none, SSE4.2, and AVX2.
