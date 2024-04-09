@@ -27,6 +27,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 # VS 2022 17.11
 
 ## Expected in VS 2022 17.11 Preview 2
+- Merged LWG issue resolutions:
+  * [LWG-4016](https://wg21.link/lwg4016) [#4539](https://github.com/microsoft/STL/pull/4539) *`container-insertable`* checks do not match what *`container-inserter`* does
 - Fixed bugs:
   * Added integral overloads for `<cmath>`'s classification functions `fpclassify()`, `isfinite()`, `isinf()`, `isnan()`, `isnormal()`, and `signbit()`. [#4537](https://github.com/microsoft/STL/pull/4537)
 
