@@ -29,6 +29,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 ## Expected in VS 2022 17.11 Preview 2
 - Merged LWG issue resolutions:
   * [LWG-3767](https://wg21.link/lwg3767) [#4542](https://github.com/microsoft/STL/pull/4542) `codecvt<charN_t, char8_t, mbstate_t>` incorrectly added to locale
+  * [LWG-3984](https://wg21.link/lwg3984) [#4543](https://github.com/microsoft/STL/pull/4543) `ranges::to`'s recursion branch may be ill-formed
   * [LWG-4016](https://wg21.link/lwg4016) [#4539](https://github.com/microsoft/STL/pull/4539) *`container-insertable`* checks do not match what *`container-inserter`* does
   * [LWG-4054](https://wg21.link/lwg4054) [#4540](https://github.com/microsoft/STL/pull/4540) Repeating a `repeat_view` should repeat the view
 - Fixed bugs:
