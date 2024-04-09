@@ -2,8 +2,8 @@
 - [VC Redist Lockdown](#vc-redist-lockdown)
 - [Expected in VS 2022 17.11 Preview 2](#expected-in-vs-2022-1711-preview-2)
 - [Expected in VS 2022 17.11 Preview 1](#expected-in-vs-2022-1711-preview-1)
-- [Expected in VS 2022 17.10 Preview 3](#expected-in-vs-2022-1710-preview-3)
-- [VS 2022 17.10 Preview 2](#vs-2022-1710-preview-2) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.10 Preview 3](#vs-2022-1710-preview-3) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.10 Preview 2](#vs-2022-1710-preview-2)
 - [VS 2022 17.10 Preview 1](#vs-2022-1710-preview-1)
 - [VS 2022 17.9](#vs-2022-179) - latest production version, see the [VS 2022 Release Notes][]
 - [VS 2022 17.8](#vs-2022-178)
@@ -81,7 +81,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 <!-- Remember to fuse "incomplete types" when coalescing the 17.10 changes -->
 <!-- Remember to fuse "test coverage of the EDG compiler" when coalescing the 17.10 changes -->
 <!-- Remember to fuse GH-3960 and GH-4382 (bitset::to_string) when coalescing the 17.10 changes -->
-## Expected in VS 2022 17.10 Preview 3
+## VS 2022 17.10 Preview 3
 - Fixed bugs:
   * Fixed compiler errors involving incomplete types in:
     + Sorting and related algorithms. [#4367](https://github.com/microsoft/STL/pull/4367)
