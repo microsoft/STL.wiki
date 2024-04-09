@@ -34,6 +34,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [LWG-4054](https://wg21.link/lwg4054) [#4540](https://github.com/microsoft/STL/pull/4540) Repeating a `repeat_view` should repeat the view
 - Fixed bugs:
   * Added integral overloads for `<cmath>`'s classification functions `fpclassify()`, `isfinite()`, `isinf()`, `isnan()`, `isnormal()`, and `signbit()`. [#4537](https://github.com/microsoft/STL/pull/4537)
+- Code cleanups:
+  * Consistently centralized how algorithms invoke their vectorized implementations. [#4544](https://github.com/microsoft/STL/pull/4544)
 
 ## Expected in VS 2022 17.11 Preview 1
 - Merged C++26 features:
