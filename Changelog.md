@@ -36,6 +36,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Added integral overloads for `<cmath>`'s classification functions `fpclassify()`, `isfinite()`, `isinf()`, `isnan()`, `isnormal()`, and `signbit()`. [#4537](https://github.com/microsoft/STL/pull/4537)
 - Code cleanups:
   * Consistently centralized how algorithms invoke their vectorized implementations. [#4544](https://github.com/microsoft/STL/pull/4544)
+  * Simplified how `condition_variable` is implemented as a wrapper around the Windows API `CONDITION_VARIABLE`. [#4545](https://github.com/microsoft/STL/pull/4545)
 
 ## Expected in VS 2022 17.11 Preview 1
 - Merged C++26 features:
