@@ -47,6 +47,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Simplified how `condition_variable` is implemented as a wrapper around the Windows API `CONDITION_VARIABLE`. [#4545](https://github.com/microsoft/STL/pull/4545)
   * Removed `inline` from `constexpr` variable templates. [#4546](https://github.com/microsoft/STL/pull/4546)
     + This became possible after all of our supported compilers implemented [CWG-2387](https://wg21.link/cwg2387). Note that for `constexpr` variables, only primary templates and partial specializations no longer need to be marked as `inline`; explicit specializations and ordinary non-templates still need to be marked as `inline`.
+- Updated `_MSVC_STL_UPDATE`. [#4556](https://github.com/microsoft/STL/pull/4556)
 
 ## Expected in VS 2022 17.11 Preview 1
 - Merged C++26 features:
