@@ -56,7 +56,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + This became possible after all of our supported compilers implemented [CWG-2387](https://wg21.link/cwg2387). Note that for `constexpr` variables, only primary templates and partial specializations no longer need to be marked as `inline`; explicit specializations and ordinary non-templates still need to be marked as `inline`.
   * Removed compiler bug workarounds. [#4576](https://github.com/microsoft/STL/pull/4576)
 - Infrastructure improvements:
-  * Updated dependencies. [#4576](https://github.com/microsoft/STL/pull/4576)
+  * Updated dependencies. [#4576](https://github.com/microsoft/STL/pull/4576) [#4568](https://github.com/microsoft/STL/pull/4568)
     + Updated build compiler to VS 2022 17.10 Preview 3.
     + Updated Python to 3.12.3.
 - Updated `_MSVC_STL_UPDATE`. [#4556](https://github.com/microsoft/STL/pull/4556)
