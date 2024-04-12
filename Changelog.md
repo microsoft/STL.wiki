@@ -37,6 +37,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Added integral overloads for `<cmath>`'s classification functions `fpclassify()`, `isfinite()`, `isinf()`, `isnan()`, `isnormal()`, and `signbit()`. [#4537](https://github.com/microsoft/STL/pull/4537)
   * Fixed incorrect results from the vectorized implementation of `ranges::find_last` for certain combinations of value and element types. [#4561](https://github.com/microsoft/STL/pull/4561)
     + This fixed a regression that was introduced by [#3925](https://github.com/microsoft/STL/pull/3925) in VS 2022 17.9.
+  * Fixed `is_trivial` to correctly handle unusual types. [#4576](https://github.com/microsoft/STL/pull/4576)
 - Improved performance:
   * Added vectorized implementations of:
     + `replace()` and `ranges::replace` for 32-bit and 64-bit elements. [#4554](https://github.com/microsoft/STL/pull/4554)
@@ -53,6 +54,11 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Simplified how `condition_variable` is implemented as a wrapper around the Windows API `CONDITION_VARIABLE`. [#4545](https://github.com/microsoft/STL/pull/4545)
   * Removed `inline` from `constexpr` variable templates. [#4546](https://github.com/microsoft/STL/pull/4546)
     + This became possible after all of our supported compilers implemented [CWG-2387](https://wg21.link/cwg2387). Note that for `constexpr` variables, only primary templates and partial specializations no longer need to be marked as `inline`; explicit specializations and ordinary non-templates still need to be marked as `inline`.
+  * Removed compiler bug workarounds. [#4576](https://github.com/microsoft/STL/pull/4576)
+- Infrastructure improvements:
+  * Updated dependencies. [#4576](https://github.com/microsoft/STL/pull/4576)
+    + Updated build compiler to VS 2022 17.10 Preview 3.
+    + Updated Python to 3.12.3.
 - Updated `_MSVC_STL_UPDATE`. [#4556](https://github.com/microsoft/STL/pull/4556)
 
 ## Expected in VS 2022 17.11 Preview 1
