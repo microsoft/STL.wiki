@@ -58,6 +58,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Removed `inline` from `constexpr` variable templates. [#4546](https://github.com/microsoft/STL/pull/4546)
     + This became possible after all of our supported compilers implemented [CWG-2387](https://wg21.link/cwg2387). Note that for `constexpr` variables, only primary templates and partial specializations no longer need to be marked as `inline`; explicit specializations and ordinary non-templates still need to be marked as `inline`.
   * Removed compiler bug workarounds. [#4576](https://github.com/microsoft/STL/pull/4576)
+  * Changed machinery for updating `chrono::tzdb::version` to activate the Named Return Value Optimization. [#4577](https://github.com/microsoft/STL/pull/4577)
 - Infrastructure improvements:
   * Updated dependencies. [#4576](https://github.com/microsoft/STL/pull/4576) [#4568](https://github.com/microsoft/STL/pull/4568)
     + Updated build compiler to VS 2022 17.10 Preview 3.
