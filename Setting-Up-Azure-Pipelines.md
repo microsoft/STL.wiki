@@ -1,5 +1,11 @@
 # Pipeline
 
+## Fix Pipelines Not Running
+- [vclibs / STL / Pipelines][]
+    * Hover over each pipeline, click vertical ellipsis, Edit.
+    * Click vertical ellipsis (in the upper-right corner), Settings.
+    * If "Processing of new run requests" isn't already Enabled, select that and click Save.
+
 ## Teardown
 1. [vclibs / STL / Pipelines][]
     * Hover over each pipeline, click vertical ellipsis, Delete.
