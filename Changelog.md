@@ -74,6 +74,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Updated dependencies. [#4576](https://github.com/microsoft/STL/pull/4576) [#4568](https://github.com/microsoft/STL/pull/4568) [#4594](https://github.com/microsoft/STL/pull/4594)
     + Updated build compiler to VS 2022 17.10 Preview 4.
     + Updated Python to 3.12.3.
+    + Updated Boost.Math to 1.85.0. [#4599](https://github.com/microsoft/STL/pull/4599)
 - Updated `_MSVC_STL_UPDATE`. [#4556](https://github.com/microsoft/STL/pull/4556)
 
 ## Expected in VS 2022 17.11 Preview 1
