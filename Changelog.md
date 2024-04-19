@@ -26,7 +26,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 <!-- For when we create a GitHub release: VS 2022 17.11 is <COMMIT>. -->
 # VS 2022 17.11
 
-<!-- Remember to fuse GH-4466, GH-4557, and GH-4563 (find_first_of) when coalescing the 17.11 changes -->
+<!-- Remember to fuse GH-4466, GH-4557, GH-4563, and GH-4587 (find_first_of) when coalescing the 17.11 changes, and DROP "for 8-bit and 16-bit elements" -->
 <!-- Remember to fuse GH-4495, GH-4538, and GH-4584 (mismatch) when coalescing the 17.11 changes -->
 ## Expected in VS 2022 17.11 Preview 2
 - Merged LWG issue resolutions:
@@ -44,7 +44,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + `replace()` and `ranges::replace` for 32-bit and 64-bit elements. [#4554](https://github.com/microsoft/STL/pull/4554) [#4584](https://github.com/microsoft/STL/pull/4584)
     + `lexicographical_compare()`, `ranges::lexicographical_compare`, and `lexicographical_compare_three_way()`. [#4552](https://github.com/microsoft/STL/pull/4552)
   * Further improved the vectorized implementations of:
-    + `find_first_of()` and `ranges::find_first_of`. [#4557](https://github.com/microsoft/STL/pull/4557) [#4563](https://github.com/microsoft/STL/pull/4563)
+    + `find_first_of()` and `ranges::find_first_of`. [#4557](https://github.com/microsoft/STL/pull/4557) [#4563](https://github.com/microsoft/STL/pull/4563) [#4587](https://github.com/microsoft/STL/pull/4587)
     + `mismatch()` and `ranges::mismatch`. [#4584](https://github.com/microsoft/STL/pull/4584)
     + `count()`, `find()`, `ranges::count`, `ranges::find`, and `ranges::find_last`. [#4570](https://github.com/microsoft/STL/pull/4570)
 - Improved throughput:
