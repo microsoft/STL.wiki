@@ -37,7 +37,7 @@ Toolset Update
    * Check [Azure VM spot pricing](https://azure.microsoft.com/en-us/pricing/details/virtual-machines/windows/) and the [internal price list](https://microsoft.sharepoint.com/teams/azureinternal/Pricing/SitePages/Home.aspx).
    * To find available VM sizes:
      ```pwsh
-     Get-AzVMSize -Location eastus
+     (Get-AzVMSize -Location eastus).Name | Sort-Object
      ```
    * To find available OS SKUs:
      ```pwsh
