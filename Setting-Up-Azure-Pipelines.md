@@ -1,10 +1,20 @@
 # Pipeline
 
 ## Fix Pipelines Not Running
-- [vclibs / STL / Pipelines][]
+- Temporary fix:
+    * [vclibs / STL / Pipelines][]
     * Hover over each pipeline, click vertical ellipsis, Edit.
     * Click vertical ellipsis (in the upper-right corner), Settings.
     * If "Processing of new run requests" isn't already Enabled, select that and click Save.
+- Permanent fix:
+    * If pipelines are being mysteriously Disabled, they probably need to be added to the C++ MSVC Validation service in Product Catalog.
+    * You'll need a service admin to fix this - ask in the MSVC Engineering System And Operations channel in Teams.
+- To verify what's happening:
+    * [vclibs / STL / Pipelines][]
+    * Hover over a pipeline, click vertical ellipsis, Edit.
+    * Click vertical ellipsis (in the upper-right corner), Triggers.
+    * Click the History tab. Look for MerlinBot changing the pipeline with a comment "Disabled due to missing inventory."
+    * This comment also links to [aka.ms/prodcatpipelinedisablement][] where you can learn more.
 
 ## Teardown
 1. [vclibs / STL / Pipelines][]
@@ -37,3 +47,4 @@
 
 [vclibs / STL / Pipelines]: https://dev.azure.com/vclibs/STL/_build?view=folders
 [vclibs / STL / Settings / Service connections]: https://dev.azure.com/vclibs/STL/_settings/adminservices
+[aka.ms/prodcatpipelinedisablement]: https://aka.ms/prodcatpipelinedisablement
