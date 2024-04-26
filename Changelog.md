@@ -83,6 +83,7 @@ functions: [#4612](https://github.com/microsoft/STL/pull/4612)
   * Updated tests to use C++17 terse `static_assert`. [#4588](https://github.com/microsoft/STL/pull/4588)
   * Simplified function templates to use `static_assert(false)` as permitted by [CWG-2518](https://wg21.link/cwg2518). [#4591](https://github.com/microsoft/STL/pull/4591)
   * Simplified debug checks for comparison function objects by using `if constexpr`. [#4610](https://github.com/microsoft/STL/pull/4610)
+  * Simplified `char_traits::assign()` by removing unnecessary codepaths for constant evaluation. [#4613](https://github.com/microsoft/STL/pull/4613)
 - Infrastructure improvements:
   * Overhauled our Azure Pipelines machinery, introducing "Early Build" stages to quickly find compiler errors when building the STL. [#4594](https://github.com/microsoft/STL/pull/4594)
   * Updated dependencies. [#4576](https://github.com/microsoft/STL/pull/4576) [#4568](https://github.com/microsoft/STL/pull/4568) [#4594](https://github.com/microsoft/STL/pull/4594)
