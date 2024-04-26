@@ -50,6 +50,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + `find_first_of()` and `ranges::find_first_of`. [#4557](https://github.com/microsoft/STL/pull/4557) [#4563](https://github.com/microsoft/STL/pull/4563) [#4587](https://github.com/microsoft/STL/pull/4587)
     + `mismatch()` and `ranges::mismatch`. [#4584](https://github.com/microsoft/STL/pull/4584)
     + `count()`, `find()`, `ranges::count`, `ranges::find`, and `ranges::find_last`. [#4570](https://github.com/microsoft/STL/pull/4570)
+    + `count()` and `ranges::count`. [#4614](https://github.com/microsoft/STL/pull/4614)
   * Used Clang builtins to improve the performance of `<cmath>`'s floating-point classification and comparison 
 functions: [#4612](https://github.com/microsoft/STL/pull/4612)
     + Classification: `isfinite()`, `isinf()`, `isnan()`, `isnormal()`
