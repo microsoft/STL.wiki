@@ -55,6 +55,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 functions: [#4612](https://github.com/microsoft/STL/pull/4612)
     + Classification: `isfinite()`, `isinf()`, `isnan()`, `isnormal()`
     + Comparison: `isgreater()`, `isgreaterequal()`, `isless()`, `islessequal()`, `islessgreater()`, `isunordered()`
+  * Improved `normal_distribution::operator()(engine, param)` by avoiding unnecessarily recomputing coefficients. [#4618](https://github.com/microsoft/STL/pull/4618)
 - Improved throughput:
   * Slightly improved `<mdspan>` throughput by using short-circuiting `conjunction_v` instead of fold expressions. [#4559](https://github.com/microsoft/STL/pull/4559)
   * Refactored floating-point machinery, improving throughput by reducing inclusion of various headers. [#4615](https://github.com/microsoft/STL/pull/4615)
