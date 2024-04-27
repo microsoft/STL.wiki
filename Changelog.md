@@ -28,6 +28,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 
 <!-- Remember to fuse GH-4466, GH-4557, GH-4563, GH-4587, and GH-4623 (find_first_of) when coalescing the 17.11 changes, and DROP "for 8-bit and 16-bit elements" -->
 <!-- Remember to fuse GH-4495, GH-4538, and GH-4584 (mismatch) when coalescing the 17.11 changes -->
+<!-- Remember to create sub-bullets for GH-4431 and GH-4627 (auto-vectorization) when coalescing the 17.11 changes -->
 ## Expected in VS 2022 17.11 Preview 2
 - Merged C++26 features:
   * [P3142R0](https://wg21.link/P3142R0) [#4611](https://github.com/microsoft/STL/pull/4611) Printing Blank Lines With `println()`
@@ -61,6 +62,7 @@ functions: [#4612](https://github.com/microsoft/STL/pull/4612)
     + Classification: `isfinite()`, `isinf()`, `isnan()`, `isnormal()`
     + Comparison: `isgreater()`, `isgreaterequal()`, `isless()`, `islessequal()`, `islessgreater()`, `isunordered()`
   * Improved `normal_distribution::operator()(engine, param)` by avoiding unnecessarily recomputing coefficients. [#4618](https://github.com/microsoft/STL/pull/4618)
+  * Helped the compiler auto-vectorize `iota()`. [#4627](https://github.com/microsoft/STL/pull/4627)
 - Improved throughput:
   * Slightly improved `<mdspan>` throughput by using short-circuiting `conjunction_v` instead of fold expressions. [#4559](https://github.com/microsoft/STL/pull/4559)
   * Refactored floating-point machinery, improving throughput by reducing inclusion of various headers. [#4615](https://github.com/microsoft/STL/pull/4615)
