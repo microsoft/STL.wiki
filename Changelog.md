@@ -97,6 +97,7 @@ functions: [#4612](https://github.com/microsoft/STL/pull/4612)
   * Simplified debug checks for comparison function objects by using `if constexpr`. [#4610](https://github.com/microsoft/STL/pull/4610)
   * Simplified `char_traits::assign()` by removing unnecessary codepaths for constant evaluation. [#4613](https://github.com/microsoft/STL/pull/4613)
   * Changed checks for damaged logic in the STL itself to use internal `static_assert` macros, which expand to nothing outside of the STL's test suites. [#4624](https://github.com/microsoft/STL/pull/4624)
+  * Simplified `ranges::stable_sort` to use `iter_value_t` instead of an internal helper. [#4628](https://github.com/microsoft/STL/pull/4628)
 - Infrastructure improvements:
   * Overhauled our Azure Pipelines machinery, introducing "Early Build" stages to quickly find compiler errors when building the STL. [#4594](https://github.com/microsoft/STL/pull/4594)
   * Updated dependencies. [#4576](https://github.com/microsoft/STL/pull/4576) [#4568](https://github.com/microsoft/STL/pull/4568) [#4594](https://github.com/microsoft/STL/pull/4594)
