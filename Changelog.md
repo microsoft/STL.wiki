@@ -66,7 +66,6 @@ functions: [#4612](https://github.com/microsoft/STL/pull/4612)
 - Improved throughput:
   * Slightly improved `<mdspan>` throughput by using short-circuiting `conjunction_v` instead of fold expressions. [#4559](https://github.com/microsoft/STL/pull/4559)
   * Refactored floating-point machinery, improving throughput by reducing inclusion of various headers. [#4615](https://github.com/microsoft/STL/pull/4615)
-  * Changed `<exception>` to avoid including `<malloc.h>`, which was entirely unnecessary. [#4626](https://github.com/microsoft/STL/pull/4626)
 - Enhanced behavior:
   * To reduce risk, the STL no longer attempts to activate vectorized implementations of algorithms for ancient processors that support SSE2 but not SSE4.2. [#4550](https://github.com/microsoft/STL/pull/4550)
     + This consolidated the STL's levels of vectorization to none, SSE4.2, and AVX2.
