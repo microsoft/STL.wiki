@@ -1,5 +1,6 @@
 # Table of Contents
 - [VC Redist Lockdown](#vc-redist-lockdown)
+- [Expected in VS 2022 17.11 Preview 3](#expected-in-vs-2022-1711-preview-3)
 - [Expected in VS 2022 17.11 Preview 2](#expected-in-vs-2022-1711-preview-2)
 - [Expected in VS 2022 17.11 Preview 1](#expected-in-vs-2022-1711-preview-1)
 - [VS 2022 17.10 Preview 3](#vs-2022-1710-preview-3) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
@@ -25,6 +26,9 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 
 <!-- For when we create a GitHub release: VS 2022 17.11 is <COMMIT>. -->
 # VS 2022 17.11
+
+## Expected in VS 2022 17.11 Preview 3
+- No changes yet. <!-- Changes will begin flowing into Preview 3 on 2024-05-06 -->
 
 <!-- Remember to fuse GH-4466, GH-4557, GH-4563, GH-4587, and GH-4623 (find_first_of) when coalescing the 17.11 changes, and DROP "for 8-bit and 16-bit elements" -->
 <!-- Remember to fuse GH-4495, GH-4538, and GH-4584 (mismatch) when coalescing the 17.11 changes -->
