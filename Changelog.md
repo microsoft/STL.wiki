@@ -33,6 +33,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed compiler errors when a user-defined `formatter` calls `basic_format_parse_context::next_arg_id()` with an empty format-spec. [#4640](https://github.com/microsoft/STL/pull/4640)
 - Improved performance:
   * Helped the compiler auto-vectorize `ranges::iota`. [#4647](https://github.com/microsoft/STL/pull/4647)
+- Improved test coverage:
+  * Added a workaround for an ASan failure in an ancient STL test. [#4652](https://github.com/microsoft/STL/pull/4652)
 - Code cleanups:
   * Changed the STL to use `in_range<T>()` more and `numeric_limits<T>::min()`/`max()` less. [#4634](https://github.com/microsoft/STL/pull/4634)
   * Replaced SFINAE with concepts in C++20-and-later code. [#4637](https://github.com/microsoft/STL/pull/4637)
