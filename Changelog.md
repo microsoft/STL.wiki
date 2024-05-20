@@ -31,6 +31,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Fixed bugs:
   * Fixed the `formatter` for `pair` and `tuple` to correctly compute field widths when determining the number of fill characters to insert. [#4631](https://github.com/microsoft/STL/pull/4631)
   * Fixed compiler errors when a user-defined `formatter` calls `basic_format_parse_context::next_arg_id()` with an empty format-spec. [#4640](https://github.com/microsoft/STL/pull/4640)
+  * Fixed compiler errors when using `<expected>` in `/permissive` mode. [#4658](https://github.com/microsoft/STL/pull/4658)
+    + *Note:* While `/permissive` mode is discouraged, it's currently supported for most STL components.
 - Improved performance:
   * Helped the compiler auto-vectorize `ranges::iota`. [#4647](https://github.com/microsoft/STL/pull/4647)
 - Improved test coverage:
