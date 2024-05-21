@@ -2,11 +2,9 @@
 - [VC Redist Lockdown](#vc-redist-lockdown)
 - [Expected in VS 2022 17.11 Preview 3](#expected-in-vs-2022-1711-preview-3)
 - [Expected in VS 2022 17.11 Preview 2](#expected-in-vs-2022-1711-preview-2)
-- [Expected in VS 2022 17.11 Preview 1](#expected-in-vs-2022-1711-preview-1)
-- [VS 2022 17.10 Preview 3](#vs-2022-1710-preview-3) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
-- [VS 2022 17.10 Preview 2](#vs-2022-1710-preview-2)
-- [VS 2022 17.10 Preview 1](#vs-2022-1710-preview-1)
-- [VS 2022 17.9](#vs-2022-179) - latest production version, see the [VS 2022 Release Notes][]
+- [VS 2022 17.11 Preview 1](#vs-2022-1711-preview-1) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.10](#vs-2022-1710) - latest production version, see the [VS 2022 Release Notes][]
+- [VS 2022 17.9](#vs-2022-179)
 - [VS 2022 17.8](#vs-2022-178)
 - [VS 2022 17.7](#vs-2022-177)
 - [VS 2022 17.6](#vs-2022-176)
@@ -127,7 +125,7 @@ functions: [#4612](https://github.com/microsoft/STL/pull/4612)
     + Updated Boost.Math to 1.85.0. [#4599](https://github.com/microsoft/STL/pull/4599)
 - Updated `_MSVC_STL_UPDATE`. [#4556](https://github.com/microsoft/STL/pull/4556)
 
-## Expected in VS 2022 17.11 Preview 1
+## VS 2022 17.11 Preview 1
 - Merged C++26 features:
   * [P2875R4](https://wg21.link/P2875R4) [#4532](https://github.com/microsoft/STL/pull/4532) Undeprecate `polymorphic_allocator::destroy`
 - Merged *partial* C++23 features:
