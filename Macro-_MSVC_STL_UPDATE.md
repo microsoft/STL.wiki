@@ -4,6 +4,7 @@ Here are the historical values of this macro, verified from actual installations
 
 [`_MSC_VER`][predefined_macros] | Visual Studio | `_MSVC_STL_UPDATE` | Notes
 ------:|:-----------------|:----------|:-----
+`1940` | VS 2022 17.10    | `202402L`
 `1939` | VS 2022 17.9     | `202310L`
 `1938` | VS 2022 17.8     | `202308L`
 `1937` | VS 2022 17.7     | `202305L`
