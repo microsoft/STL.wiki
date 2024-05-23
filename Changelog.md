@@ -42,6 +42,12 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Replaced SFINAE with concepts in C++20-and-later code. [#4637](https://github.com/microsoft/STL/pull/4637)
   * Simplified the vectorized implementation of the `minmax()` family for 64-bit elements. [#4661](https://github.com/microsoft/STL/pull/4661)
   * Modernized our usage of Google Benchmark. [#4662](https://github.com/microsoft/STL/pull/4662)
+- Infrastructure improvements:
+  * Overhauled our Azure Pipelines machinery: [#4687](https://github.com/microsoft/STL/pull/4687)
+    + Improved the reliability of the submodule checkout task.
+    + Improved how clang-format diffs are uploaded and logged.
+  * Updated dependencies. [#4687](https://github.com/microsoft/STL/pull/4687)
+    + Updated build compiler to VS 2022 17.11 Preview 1.
 - Updated `_MSVC_STL_UPDATE`. [#4655](https://github.com/microsoft/STL/pull/4655)
 
 <!-- Remember to fuse GH-4466, GH-4557, GH-4563, GH-4587, and GH-4623 (find_first_of) when coalescing the 17.11 changes, and DROP "for 8-bit and 16-bit elements" -->
@@ -116,7 +122,8 @@ functions: [#4612](https://github.com/microsoft/STL/pull/4612)
   * Changed checks for damaged logic in the STL itself to use internal `static_assert` macros, which expand to nothing outside of the STL's test suites. [#4624](https://github.com/microsoft/STL/pull/4624)
   * Simplified `ranges::stable_sort` to use `iter_value_t` instead of an internal helper. [#4628](https://github.com/microsoft/STL/pull/4628)
 - Infrastructure improvements:
-  * Overhauled our Azure Pipelines machinery, introducing "Early Build" stages to quickly find compiler errors when building the STL. [#4594](https://github.com/microsoft/STL/pull/4594)
+  * Overhauled our Azure Pipelines machinery: [#4594](https://github.com/microsoft/STL/pull/4594)
+    + Introduced "Early Build" stages to quickly find compiler errors when building the STL.
   * Updated dependencies. [#4576](https://github.com/microsoft/STL/pull/4576) [#4568](https://github.com/microsoft/STL/pull/4568) [#4594](https://github.com/microsoft/STL/pull/4594)
     + Updated build compiler to VS 2022 17.10 Preview 4.
     + Updated Python to 3.12.3.
