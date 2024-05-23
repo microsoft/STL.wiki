@@ -24,6 +24,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 # VS 2022 17.11
 
 ## Expected in VS 2022 17.11 Preview 3
+- Merged LWG issue resolutions:
+  * [LWG-4053](https://cplusplus.github.io/LWG/issue4053) [#4685](https://github.com/microsoft/STL/pull/4685) Unary call to `std::views::repeat` does not decay the argument
 - Fixed bugs:
   * Fixed the `formatter` for `pair` and `tuple` to correctly compute field widths when determining the number of fill characters to insert. [#4631](https://github.com/microsoft/STL/pull/4631)
   * Fixed compiler errors when a user-defined `formatter` calls `basic_format_parse_context::next_arg_id()` with an empty format-spec. [#4640](https://github.com/microsoft/STL/pull/4640)
