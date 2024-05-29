@@ -50,6 +50,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Improved how clang-format diffs are uploaded and logged.
   * Updated dependencies. [#4687](https://github.com/microsoft/STL/pull/4687)
     + Updated build compiler to VS 2022 17.11 Preview 1.
+    + Updated Google Benchmark to 1.8.4. [#4694](https://github.com/microsoft/STL/pull/4694)
 - Updated `_MSVC_STL_UPDATE`. [#4655](https://github.com/microsoft/STL/pull/4655)
 
 <!-- Remember to fuse GH-4466, GH-4557, GH-4563, GH-4587, and GH-4623 (find_first_of) when coalescing the 17.11 changes, and DROP "for 8-bit and 16-bit elements" -->
