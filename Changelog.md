@@ -30,7 +30,9 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Merged LWG issue resolutions:
   * [LWG-4053](https://cplusplus.github.io/LWG/issue4053) [#4685](https://github.com/microsoft/STL/pull/4685) Unary call to `std::views::repeat` does not decay the argument
 - Fixed bugs:
-  * Fixed the `formatter` for `pair` and `tuple` to correctly compute field widths when determining the number of fill characters to insert. [#4631](https://github.com/microsoft/STL/pull/4631)
+  * Fixed the `formatter` for `pair` and `tuple` to:
+    + Correctly compute field widths when determining the number of fill characters to insert. [#4631](https://github.com/microsoft/STL/pull/4631)
+    + Allow underlying formatters for elements to call `basic_format_context::arg(id)`. [#4681](https://github.com/microsoft/STL/pull/4681)
   * Fixed compiler errors when a user-defined `formatter` calls `basic_format_parse_context::next_arg_id()` with an empty format-spec. [#4640](https://github.com/microsoft/STL/pull/4640)
   * Fixed compiler errors when using `<expected>` in `/permissive` mode. [#4658](https://github.com/microsoft/STL/pull/4658)
     + *Note:* While `/permissive` mode is discouraged, it's currently supported for most STL components.
