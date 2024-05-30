@@ -35,6 +35,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed `pair`'s self-`swap()` behavior to follow the Standard by self-swapping its elements. [#4674](https://github.com/microsoft/STL/pull/4674)
 - Improved performance:
   * Helped the compiler auto-vectorize `ranges::iota`. [#4647](https://github.com/microsoft/STL/pull/4647)
+- Improved throughput:
+  * Improved `<string_view>` throughput by no longer dragging in most of `<string>`'s contents. [#4633](https://github.com/microsoft/STL/pull/4633)
 - Improved test coverage:
   * Added a workaround for an ASan failure in an ancient STL test. [#4652](https://github.com/microsoft/STL/pull/4652)
   * Reduced the execution time of the vectorized algorithms test by using the result of `mismatch()` when testing `lexicographical_compare()` and `lexicographical_compare_three_way()`. [#4656](https://github.com/microsoft/STL/pull/4656)
