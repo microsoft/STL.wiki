@@ -27,7 +27,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 ## Expected in VS 2022 17.12 Preview 1
 - No changes yet.
 
-<!-- For when we create a GitHub release: VS 2022 17.11 is 872f4768724bf77d95d6eb2f4c637dd66e2099a1. -->
+<!-- For when we create a GitHub release: VS 2022 17.11 is e36ee6c2b9bc6f5b1f70776c18cf5d3a93a69798. -->
 # VS 2022 17.11
 
 ## Expected in VS 2022 17.11 Preview 3
@@ -55,6 +55,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Reduced the execution time of the vectorized algorithms test by using the result of `mismatch()` when testing `lexicographical_compare()` and `lexicographical_compare_three_way()`. [#4656](https://github.com/microsoft/STL/pull/4656)
   * Improved the `<filesystem>` test, including its coverage of `rename()` and how it generates names for temporary files and directories. [#4665](https://github.com/microsoft/STL/pull/4665)
   * Re-enabled tests that were previously skipped in the `libcxx` test suite. [#4698](https://github.com/microsoft/STL/pull/4698)
+  * Updated our LLVM submodule, including new tests. [#4702](https://github.com/microsoft/STL/pull/4702)
 - Code cleanups:
   * Changed the STL to use `in_range<T>()` more and `numeric_limits<T>::min()`/`max()` less. [#4634](https://github.com/microsoft/STL/pull/4634)
   * Replaced SFINAE with concepts in C++20-and-later code. [#4637](https://github.com/microsoft/STL/pull/4637)
