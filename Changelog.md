@@ -2,8 +2,8 @@
 - [VC Redist Lockdown](#vc-redist-lockdown)
 - [Expected in VS 2022 17.12 Preview 1](#expected-in-vs-2022-1712-preview-1)
 - [Expected in VS 2022 17.11 Preview 3](#expected-in-vs-2022-1711-preview-3)
-- [Expected in VS 2022 17.11 Preview 2](#expected-in-vs-2022-1711-preview-2)
-- [VS 2022 17.11 Preview 1](#vs-2022-1711-preview-1) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.11 Preview 2](#vs-2022-1711-preview-2) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.11 Preview 1](#vs-2022-1711-preview-1)
 - [VS 2022 17.10](#vs-2022-1710) - latest production version, see the [VS 2022 Release Notes][]
 - [VS 2022 17.9](#vs-2022-179)
 - [VS 2022 17.8](#vs-2022-178)
@@ -73,7 +73,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 <!-- Remember to fuse GH-4466, GH-4557, GH-4563, GH-4587, and GH-4623 (find_first_of) when coalescing the 17.11 changes, and DROP "for 8-bit and 16-bit elements" -->
 <!-- Remember to fuse GH-4495, GH-4538, and GH-4584 (mismatch) when coalescing the 17.11 changes -->
 <!-- Remember to create sub-bullets for GH-4431 and GH-4627 (auto-vectorization) when coalescing the 17.11 changes -->
-## Expected in VS 2022 17.11 Preview 2
+## VS 2022 17.11 Preview 2
 - Merged C++26 features:
   * [P3142R0](https://wg21.link/P3142R0) [#4611](https://github.com/microsoft/STL/pull/4611) Printing Blank Lines With `println()`
 - Merged LWG issue resolutions:
