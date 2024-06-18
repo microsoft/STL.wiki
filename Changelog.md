@@ -41,6 +41,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Re-enabled tests that were previously skipped in the `libcxx` test suite. [#4721](https://github.com/microsoft/STL/pull/4721)
 - Code cleanups:
   * Removed compiler bug workarounds. [#4725](https://github.com/microsoft/STL/pull/4725)
+  * Various cleanups (described in detail in the PRs, not repeated here). [#4724](https://github.com/microsoft/STL/pull/4724)
 - Infrastructure improvements:
   * The STL now clearly rejects attempts to:
     - Build a preset whose architecture doesn't match the compiler command prompt. [#4709](https://github.com/microsoft/STL/pull/4709)
