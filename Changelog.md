@@ -37,6 +37,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + The `minmax_element()` and `minmax()` algorithm families. [#4659](https://github.com/microsoft/STL/pull/4659)
 - Improved throughput:
   * Improved `<queue>` and `<stack>` throughput by dragging in fewer headers. [#4707](https://github.com/microsoft/STL/pull/4707)
+- Improved test coverage:
+  * Re-enabled tests that were previously skipped in the `libcxx` test suite. [#4721](https://github.com/microsoft/STL/pull/4721)
 - Code cleanups:
   * Removed compiler bug workarounds. [#4725](https://github.com/microsoft/STL/pull/4725)
 - Infrastructure improvements:
