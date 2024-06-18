@@ -25,6 +25,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 # VS 2022 17.12
 
 ## Expected in VS 2022 17.12 Preview 1
+- Improved performance:
+  * Improved the performance of `search()`, `find_end()`, and their `ranges` forms by removing calls to `memcmp()` that were surprisingly harmful. [#4654](https://github.com/microsoft/STL/pull/4654)
 - Code cleanups:
   * Removed compiler bug workarounds. [#4725](https://github.com/microsoft/STL/pull/4725)
 - Infrastructure improvements:
