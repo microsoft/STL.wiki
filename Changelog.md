@@ -38,7 +38,9 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Code cleanups:
   * Removed compiler bug workarounds. [#4725](https://github.com/microsoft/STL/pull/4725)
 - Infrastructure improvements:
-  * The STL now clearly rejects attempts to build a preset whose architecture doesn't match the compiler command prompt. [#4709](https://github.com/microsoft/STL/pull/4709)
+  * The STL now clearly rejects attempts to:
+    - Build a preset whose architecture doesn't match the compiler command prompt. [#4709](https://github.com/microsoft/STL/pull/4709)
+    - Test a build whose architecture doesn't match the compiler command prompt. [#4717](https://github.com/microsoft/STL/pull/4717)
   * Updated dependencies. [#4725](https://github.com/microsoft/STL/pull/4725)
     + Updated build compiler to VS 2022 17.11 Preview 2.
     + Updated Python to 3.12.4.
