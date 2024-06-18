@@ -27,6 +27,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 ## Expected in VS 2022 17.12 Preview 1
 - Improved performance:
   * Improved the performance of `search()`, `find_end()`, and their `ranges` forms by removing calls to `memcmp()` that were surprisingly harmful. [#4654](https://github.com/microsoft/STL/pull/4654)
+  * Further improved the vectorized implementations of:
+    + The `minmax_element()` and `minmax()` algorithm families. [#4659](https://github.com/microsoft/STL/pull/4659)
 - Code cleanups:
   * Removed compiler bug workarounds. [#4725](https://github.com/microsoft/STL/pull/4725)
 - Infrastructure improvements:
