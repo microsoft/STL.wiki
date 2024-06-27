@@ -55,6 +55,7 @@ functions for mixed types. [#4648](https://github.com/microsoft/STL/pull/4648)
 - Code cleanups:
   * Removed compiler bug workarounds. [#4725](https://github.com/microsoft/STL/pull/4725)
   * Various cleanups (described in detail in the PRs, not repeated here). [#4724](https://github.com/microsoft/STL/pull/4724)
+  * Replaced SFINAE with concepts in C++20-and-later code. [#4718](https://github.com/microsoft/STL/pull/4718)
 - Infrastructure improvements:
   * The STL now clearly rejects attempts to:
     - Build a preset whose architecture doesn't match the compiler command prompt. [#4709](https://github.com/microsoft/STL/pull/4709)
