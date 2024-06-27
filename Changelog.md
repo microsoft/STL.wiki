@@ -25,6 +25,9 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 # VS 2022 17.12
 
 ## Expected in VS 2022 17.12 Preview 1
+- Merged *partial* C++23 features:
+  * [P2286R8](https://wg21.link/P2286R8) Formatting Ranges:
+    + Implemented *`range-default-formatter`*. [#4716](https://github.com/microsoft/STL/pull/4716)
 - Fixed bugs:
   * Fixed static analysis warning [C26818](https://learn.microsoft.com/en-us/cpp/code-quality/c26818?view=msvc-170) "Switch statement does not cover all cases. Consider adding a 'default' label (es.79)." [#4715](https://github.com/microsoft/STL/pull/4715)
     + *Note:* The STL has always attempted to be `/W4 /analyze` clean, but does not yet attempt to be clean with respect to all additional static analysis rulesets.
