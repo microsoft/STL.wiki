@@ -34,6 +34,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [P2286R8](https://wg21.link/P2286R8) Formatting Ranges:
     + Implemented *`range-default-formatter`*. [#4716](https://github.com/microsoft/STL/pull/4716)
 - Merged LWG issue resolutions:
+  * [LWG-3944](https://cplusplus.github.io/LWG/issue3944) [#4784](https://github.com/microsoft/STL/pull/4784) Formatters converting sequences of `char` to sequences of `wchar_t`
   * [LWG-4061](https://cplusplus.github.io/LWG/issue4061) [#4758](https://github.com/microsoft/STL/pull/4758) Should `std::basic_format_context` be default-constructible/copyable/movable?
 - Fixed bugs:
   * Fixed static analysis warning [C26818](https://learn.microsoft.com/en-us/cpp/code-quality/c26818?view=msvc-170) "Switch statement does not cover all cases. Consider adding a 'default' label (es.79)." [#4715](https://github.com/microsoft/STL/pull/4715)
