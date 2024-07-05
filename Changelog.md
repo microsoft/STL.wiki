@@ -57,6 +57,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + See [`/arch` (x86)](https://learn.microsoft.com/en-us/cpp/build/reference/arch-x86?view=msvc-170) on Microsoft Learn.
   * Used Clang builtins to improve the performance of `<cmath>`'s floating-point comparison 
 functions for mixed types. [#4648](https://github.com/microsoft/STL/pull/4648)
+  * On x64, `atomic_ref<16 bytes>` now always uses the cmpxchg16b instruction. [#4751](https://github.com/microsoft/STL/pull/4751)
 - Improved throughput:
   * Improved `<queue>` and `<stack>` throughput by dragging in fewer headers. [#4707](https://github.com/microsoft/STL/pull/4707)
 - Enhanced behavior:
