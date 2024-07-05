@@ -73,7 +73,7 @@ functions for mixed types. [#4648](https://github.com/microsoft/STL/pull/4648)
   * Updated dependencies. [#4725](https://github.com/microsoft/STL/pull/4725)
     + Updated build compiler to VS 2022 17.11 Preview 2.
     + Updated Python to 3.12.4.
-- Updated `_MSVC_STL_UPDATE`. [#4706](https://github.com/microsoft/STL/pull/4706) [#4708](https://github.com/microsoft/STL/pull/4708)
+- Updated `_MSVC_STL_UPDATE`. [#4706](https://github.com/microsoft/STL/pull/4706) [#4708](https://github.com/microsoft/STL/pull/4708) [#4754](https://github.com/microsoft/STL/pull/4754)
 
 <!-- For when we create a GitHub release: VS 2022 17.11 is e36ee6c2b9bc6f5b1f70776c18cf5d3a93a69798. -->
 # VS 2022 17.11
