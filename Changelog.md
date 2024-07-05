@@ -60,6 +60,7 @@ functions for mixed types. [#4648](https://github.com/microsoft/STL/pull/4648)
 - Improved test coverage:
   * Updated LLVM-derived test coverage for `<any>`, `<optional>`, and `<variant>`. [#4713](https://github.com/microsoft/STL/pull/4713)
   * Re-enabled tests that were previously skipped in the `libcxx` test suite. [#4721](https://github.com/microsoft/STL/pull/4721) [#4732](https://github.com/microsoft/STL/pull/4732)
+  * Properly tested the resolution of [LWG-4053](https://cplusplus.github.io/LWG/issue4053) "Unary call to `std::views::repeat` does not decay the argument". [#4748](https://github.com/microsoft/STL/pull/4748)
 - Code cleanups:
   * Removed compiler bug workarounds. [#4725](https://github.com/microsoft/STL/pull/4725)
   * Various cleanups (described in detail in the PRs, not repeated here). [#4724](https://github.com/microsoft/STL/pull/4724)
