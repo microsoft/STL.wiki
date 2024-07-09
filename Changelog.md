@@ -2,8 +2,8 @@
 - [VC Redist Lockdown](#vc-redist-lockdown)
 - [Expected in VS 2022 17.12 Preview 2](#expected-in-vs-2022-1712-preview-2)
 - [Expected in VS 2022 17.12 Preview 1](#expected-in-vs-2022-1712-preview-1)
-- [Expected in VS 2022 17.11 Preview 3](#expected-in-vs-2022-1711-preview-3)
-- [VS 2022 17.11 Preview 2](#vs-2022-1711-preview-2) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.11 Preview 3](#vs-2022-1711-preview-3) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.11 Preview 2](#vs-2022-1711-preview-2)
 - [VS 2022 17.11 Preview 1](#vs-2022-1711-preview-1)
 - [VS 2022 17.10](#vs-2022-1710) - latest production version, see the [VS 2022 Release Notes][]
 - [VS 2022 17.9](#vs-2022-179)
@@ -88,7 +88,7 @@ functions for mixed types. [#4648](https://github.com/microsoft/STL/pull/4648)
 <!-- For when we create a GitHub release: VS 2022 17.11 is e36ee6c2b9bc6f5b1f70776c18cf5d3a93a69798. -->
 # VS 2022 17.11
 
-## Expected in VS 2022 17.11 Preview 3
+## VS 2022 17.11 Preview 3
 - Merged *partial* C++23 features:
   * [P2286R8](https://wg21.link/P2286R8) Formatting Ranges:
     + Implemented `range_formatter`. [#4642](https://github.com/microsoft/STL/pull/4642)
