@@ -127,16 +127,16 @@ PRs with submodule changes require special handling, not described here.
       1200abbd GH-2304
       5a33f7c6 GH-2313
       ```
-11. Using multi-cursor editing or similar techniques, transform `HASH GH-NNNN` to `git diff --binary HASH~1 HASH > C:\Temp\GH-NNNN.patch`:
+11. Using multi-cursor editing or similar techniques, transform `HASH GH-NNNN` to `git diff HASH~1 HASH > C:\Temp\GH-NNNN.patch`:
     * The directory `C:\Temp` is unimportant - use anything you want.
     ```bat
-    git diff --binary 8aa1c637~1 8aa1c637 > C:\Temp\GH-2189.patch
-    git diff --binary c558fa4c~1 c558fa4c > C:\Temp\GH-2261.patch
-    git diff --binary 02913316~1 02913316 > C:\Temp\GH-2282.patch
-    git diff --binary 25812d66~1 25812d66 > C:\Temp\GH-2293.patch
-    git diff --binary 210fd78b~1 210fd78b > C:\Temp\GH-2297.patch
-    git diff --binary 1200abbd~1 1200abbd > C:\Temp\GH-2304.patch
-    git diff --binary 5a33f7c6~1 5a33f7c6 > C:\Temp\GH-2313.patch
+    git diff 8aa1c637~1 8aa1c637 > C:\Temp\GH-2189.patch
+    git diff c558fa4c~1 c558fa4c > C:\Temp\GH-2261.patch
+    git diff 02913316~1 02913316 > C:\Temp\GH-2282.patch
+    git diff 25812d66~1 25812d66 > C:\Temp\GH-2293.patch
+    git diff 210fd78b~1 210fd78b > C:\Temp\GH-2297.patch
+    git diff 1200abbd~1 1200abbd > C:\Temp\GH-2304.patch
+    git diff 5a33f7c6~1 5a33f7c6 > C:\Temp\GH-2313.patch
     ```
 12. Now we're going to work in your MSVC repo. Ensure that it's clean:
     ```bat
