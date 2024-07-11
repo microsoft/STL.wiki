@@ -34,6 +34,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [LWG-4098](https://cplusplus.github.io/LWG/issue4098) [#4815](https://github.com/microsoft/STL/pull/4815) `views::adjacent<0>` should reject non-forward ranges
 - Enhanced behavior:
   * Added debug checks to `gcd()` and `lcm()` for precondition violations. [#4776](https://github.com/microsoft/STL/pull/4776)
+- Improved test coverage:
+  * Improved the benchmarks for `bitset::to_string()`. [#4817](https://github.com/microsoft/STL/pull/4817)
 - Infrastructure improvements:
   * Updated dependencies. [#4824](https://github.com/microsoft/STL/pull/4824)
     + Updated build compiler to VS 2022 17.11 Preview 3 (now required).
