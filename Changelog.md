@@ -23,6 +23,7 @@ C++20 and C++23 features generally require the [`/std:c++20` and `/std:c++latest
 To reduce the frequency of required reboots when updating VS (and VS Previews), we "lock down" the Visual C++ Redistributable containing the STL's `msvcp140.dll`. (Most of the STL is header-only, so most changes are unaffected.) Approximately twice a year, specific VS Previews will be "unlocked", so the VC Redist will contain updated DLLs. VS 2022 17.12 Preview 1 and Preview 3 will be unlocked.
 
 <!-- For when we create a GitHub release: VS 2022 17.12 is <COMMIT>. -->
+<!-- Remember to fuse GH-4718 and GH-4819 (SFINAE => concepts) when consolidating 17.12 -->
 # VS 2022 17.12
 
 ## Expected in VS 2022 17.12 Preview 2
@@ -38,6 +39,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Added debug checks to `gcd()` and `lcm()` for precondition violations. [#4776](https://github.com/microsoft/STL/pull/4776)
 - Improved test coverage:
   * Improved the benchmarks for `bitset::to_string()`. [#4817](https://github.com/microsoft/STL/pull/4817)
+- Code cleanups:
+  * Replaced SFINAE with concepts in C++20-and-later code. [#4819](https://github.com/microsoft/STL/pull/4819)
 - Infrastructure improvements:
   * Updated dependencies. [#4824](https://github.com/microsoft/STL/pull/4824)
     + Updated build compiler to VS 2022 17.11 Preview 3 (now required).
