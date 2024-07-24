@@ -24,7 +24,6 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 
 <!-- For when we create a GitHub release: VS 2022 17.12 is <COMMIT>. -->
 <!-- Remember to fuse GH-4718 and GH-4819 (SFINAE => concepts) when consolidating 17.12 -->
-<!-- Remember to update GH-4742 and GH-4857 (Win7) when consolidating 17.12 -->
 # VS 2022 17.12
 
 ## Expected in VS 2022 17.12 Preview 2
@@ -97,7 +96,7 @@ functions for mixed types. [#4648](https://github.com/microsoft/STL/pull/4648)
   * Replaced SFINAE with concepts in C++20-and-later code. [#4718](https://github.com/microsoft/STL/pull/4718)
   * Removed a significant amount of unused code calling `GetCurrentPackageId`. [#4742](https://github.com/microsoft/STL/pull/4742)
 - Reverted change:
-  * Removed (17.12 Preview 1) then temporarily restored (17.12 Preview 3) support for targeting Windows 7 and Server 2008 R2. This will be permanently removed in 18.0 Preview 1. [#4742](https://github.com/microsoft/STL/pull/4742) [#4857](https://github.com/microsoft/STL/pull/4857)
+  * Removed then temporarily restored support for targeting Windows 7 and Server 2008 R2. This will be permanently removed in 18.0 Preview 1. [#4742](https://github.com/microsoft/STL/pull/4742) [#4857](https://github.com/microsoft/STL/pull/4857)
 - Infrastructure improvements:
   * The STL now clearly rejects attempts to:
     - Build a preset whose architecture doesn't match the compiler command prompt. [#4709](https://github.com/microsoft/STL/pull/4709)
