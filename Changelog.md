@@ -24,6 +24,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 
 <!-- For when we create a GitHub release: VS 2022 17.12 is <COMMIT>. -->
 <!-- Remember to fuse GH-4718 and GH-4819 (SFINAE => concepts) when consolidating 17.12 -->
+<!-- Remember to update GH-4742 and GH-4857 (Win7) when consolidating 17.12 -->
 # VS 2022 17.12
 
 ## Expected in VS 2022 17.12 Preview 2
@@ -68,8 +69,6 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed `atomic_ref::is_lock_free()` on x64 to return `true` for 1, 2, 4, 8, and 16 bytes only. [#4729](https://github.com/microsoft/STL/pull/4729)
   * Fixed `uniform_real_distribution<RealType>{min, max}` to stay within the inclusive-exclusive range `[min, max)` and never generate the `max` value exactly. [#4740](https://github.com/microsoft/STL/pull/4740)
 - Improved performance:
-  * Improved the performance of `system_clock::now()` and `atomic::wait()` by directly calling APIs that were added in Windows 8. [#4742](https://github.com/microsoft/STL/pull/4742)
-    + The STL no longer supports targeting Windows 7 and Server 2008 R2.
   * Overhauled `condition_variable` and `condition_variable_any`, improving their performance and simplifying their implementation. [#4720](https://github.com/microsoft/STL/pull/4720)
     + As a result, `condition_variable`, `timed_mutex`, and `recursive_timed_mutex` are now trivially destructible.
   * Improved the performance of `search()`, `find_end()`, and their `ranges` forms by removing calls to `memcmp()` that were surprisingly harmful. [#4654](https://github.com/microsoft/STL/pull/4654) [#4753](https://github.com/microsoft/STL/pull/4753)
@@ -96,6 +95,9 @@ functions for mixed types. [#4648](https://github.com/microsoft/STL/pull/4648)
   * Removed compiler bug workarounds. [#4725](https://github.com/microsoft/STL/pull/4725) [#4782](https://github.com/microsoft/STL/pull/4782)
   * Various cleanups (described in detail in the PRs, not repeated here). [#4724](https://github.com/microsoft/STL/pull/4724)
   * Replaced SFINAE with concepts in C++20-and-later code. [#4718](https://github.com/microsoft/STL/pull/4718)
+  * Removed a significant amount of unused code calling `GetCurrentPackageId`. [#4742](https://github.com/microsoft/STL/pull/4742)
+- Reverted change:
+  * Removed (17.12 Preview 1) then temporarily restored (17.12 Preview 3) support for targeting Windows 7 and Server 2008 R2. This will be permanently removed in 18.0 Preview 1. [#4742](https://github.com/microsoft/STL/pull/4742) [#4857](https://github.com/microsoft/STL/pull/4857)
 - Infrastructure improvements:
   * The STL now clearly rejects attempts to:
     - Build a preset whose architecture doesn't match the compiler command prompt. [#4709](https://github.com/microsoft/STL/pull/4709)
