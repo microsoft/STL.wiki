@@ -41,6 +41,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Added debug checks to `gcd()` and `lcm()` for precondition violations. [#4776](https://github.com/microsoft/STL/pull/4776)
 - Improved test coverage:
   * Improved the benchmarks for `bitset::to_string()`. [#4817](https://github.com/microsoft/STL/pull/4817)
+  * Updated our LLVM submodule, including new tests. [#4862](https://github.com/microsoft/STL/pull/4862)
 - Code cleanups:
   * Replaced SFINAE with concepts in C++20-and-later code. [#4819](https://github.com/microsoft/STL/pull/4819)
 - Infrastructure improvements:
