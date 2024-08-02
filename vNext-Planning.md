@@ -34,6 +34,7 @@ More Work
 * Unnecessary padding in `_Ctypevec` (was [#426](https://github.com/microsoft/STL/issues/426))
 * Likely unnecessary padding in `basic_istream`
 * Ensure that `future<const T>` and `promise<const T>` work with the overhauled representation (was [#2599](https://github.com/microsoft/STL/issues/2599))
+* We should regularly *add* exports to prevent people from assuming they can use old DLLs
 
 Compiler Work
 ===
