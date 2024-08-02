@@ -8,7 +8,7 @@ Salvage The Old vNext Branch
 * Flat C exports
 * Remove `<hash_map>`, `<hash_set>`
 * Remove `tr1`
-* Other changes? (vcplatform?)
+* Other changes?
 
 Major Overhauls
 ===
