@@ -25,7 +25,6 @@ More Work
 * Consolidate satellite DLL and import LIB code back into the main DLL (and API loading code like for ICU); make sure to keep `vector`/`string` etc. out of the DLL/import LIB.
 * Eradicate the last traces of XP/Vista support
 * Remove `_app` DLLs
-* Increase x86 to `/arch:SSE2`?
 * `<variant>` changes:
   - Store `index() + 1` instead of `index()` to so the range of possible stored values is contiguous for minor codegen improvements.
   - The hash value of a variant should depend on its `index()` as well as the stored value so `variant<int, int>{in_place_index<0>, 42}` and `variant<int, int>{in_place_index<1>, 42}` don't collide.
