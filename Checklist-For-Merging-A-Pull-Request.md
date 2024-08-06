@@ -158,7 +158,7 @@ PRs with submodule changes require special handling, not described here.
     * Advanced topic: Reverse mirroring, from MSVC to GitHub, is also possible. The inverse of `--directory=src/vctools/crt/github` is `-p5`.
 15. Use `gitk` to inspect the result.
 16. If any MSVC-internal changes are necessary, organize them in one or more separate commits, with subjects saying "NON-GitHub: TITLE".
-17. You can now perform local builds, run Contest, and create an MSVC-PR.
+17. You can now perform local builds, run the `stlimport` test suites, and create an MSVC-PR.
 18. Use the `GH-NNNN TITLE` list to prepare Markdown-formatted PR notes. As previously mentioned, you should highlight any merge conflict resolutions.
 19. When changes affect ASAN (e.g. in `<string>` and `<vector>`), add `asandev` to the reviewers for the MSVC PR.
 20. Select "semi-linear merge" when merging to the MSVC repo (unless you're mirroring only one GitHub PR). This preserves the fine-grained commit structure, and makes it possible/easy to cherry-pick later.
