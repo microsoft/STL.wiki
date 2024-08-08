@@ -25,6 +25,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 
 <!-- For when we create a GitHub release: VS 2022 17.12 is <COMMIT>. -->
 <!-- Remember to fuse GH-4718 and GH-4819 (SFINAE => concepts) when consolidating 17.12 -->
+<!-- Remember to fuse GH-4740 and GH-4850 (generate_canonical) when consolidating 17.12 -->
 # VS 2022 17.12
 
 ## Expected in VS 2022 17.12 Preview 3
@@ -37,6 +38,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed `time_put`/`put_time()` to copy unknown conversion specifiers instead of crashing. [#4840](https://github.com/microsoft/STL/pull/4840)
   * Fixed compiler errors in `ranges::inplace_merge` and `ranges::minmax` in unusual scenarios. [#4841](https://github.com/microsoft/STL/pull/4841)
   * Fixed truncation warnings when using `conjunction` and `disjunction` with non-`bool_constant` arguments. [#4846](https://github.com/microsoft/STL/pull/4846)
+- Improved performance:
+  * Optimized `generate_canonical()` for power-of-two input ranges. [#4850](https://github.com/microsoft/STL/pull/4850)
 - Enhanced behavior:
   * Added "lifetimebound" attributes to `min`, `max`, `clamp`, `ranges::min`, `ranges::max`, and `ranges::clamp`, allowing MSVC code analysis and Clang `-Wdangling` to detect dangling references in improper usage. [#4838](https://github.com/microsoft/STL/pull/4838)
   * Updated the precondition check in `vector::pop_back()` to be guarded by `_CONTAINER_DEBUG_LEVEL`. [#4849](https://github.com/microsoft/STL/pull/4849)
