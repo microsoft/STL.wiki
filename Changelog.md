@@ -38,6 +38,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed `time_put`/`put_time()` to copy unknown conversion specifiers instead of crashing. [#4840](https://github.com/microsoft/STL/pull/4840)
   * Fixed compiler errors in `ranges::inplace_merge` and `ranges::minmax` in unusual scenarios. [#4841](https://github.com/microsoft/STL/pull/4841)
   * Fixed truncation warnings when using `conjunction` and `disjunction` with non-`bool_constant` arguments. [#4846](https://github.com/microsoft/STL/pull/4846)
+  * Improved `array::size()` and `<mdspan>` static analysis annotations, fixing warnings in some scenarios. [#4856](https://github.com/microsoft/STL/pull/4856)
 - Improved performance:
   * Optimized `generate_canonical()` for power-of-two input ranges. [#4850](https://github.com/microsoft/STL/pull/4850)
 - Enhanced behavior:
