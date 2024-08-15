@@ -22,11 +22,15 @@ C++20 and C++23 features generally require the [`/std:c++20` and `/std:c++latest
 To reduce the frequency of required reboots when updating VS (and VS Previews), we "lock down" the Visual C++ Redistributable containing the STL's `msvcp140.dll`. (Most of the STL is header-only, so most changes are unaffected.) Approximately twice a year, specific VS Previews will be "unlocked", so the VC Redist will contain updated DLLs. VS 2022 17.12 Preview 1 and Preview 3 will be unlocked.
 
 <!-- For when we create a GitHub release: VS 2022 17.12 is <COMMIT>. -->
-<!-- Remember to fuse GH-4718 and GH-4819 (SFINAE => concepts) when consolidating 17.12 -->
-<!-- Remember to fuse GH-4740 and GH-4850 (generate_canonical) when consolidating 17.12 -->
+<!-- Remember to fuse #4718 and #4819 (SFINAE => concepts) when consolidating 17.12 -->
+<!-- Remember to fuse #4740 and #4850 (generate_canonical) when consolidating 17.12 -->
+<!-- Remember to fuse #4716 and #4825 (Formatting Ranges) when consolidating 17.12 -->
 # VS 2022 17.12
 
 ## Expected in VS 2022 17.12 Preview 3
+- Merged C++23 features:
+  * [P2286R8](https://wg21.link/P2286R8) Formatting Ranges, completed by:
+    + Implemented `formatter` for the container adaptors `stack`, `queue`, and `priority_queue`. [#4825](https://github.com/microsoft/STL/pull/4825)
 - Fixed bugs:
   * Fixed `condition_variable_any::wait_for()` to consistently use `steady_clock`. [#4755](https://github.com/microsoft/STL/pull/4755)
   * Removed a broken and useless visualizer for `ranges::view_interface`. [#4835](https://github.com/microsoft/STL/pull/4835)
