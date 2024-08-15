@@ -48,8 +48,12 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Skipped tests that were sporadically failing due to incorrect timing assumptions. [#4885](https://github.com/microsoft/STL/pull/4885)
 - Code cleanups:
   * Simplified how `ranges::equal` compares sizes. [#4864](https://github.com/microsoft/STL/pull/4864)
+  * Removed compiler bug workarounds. [#4889](https://github.com/microsoft/STL/pull/4889)
 - Infrastructure improvements:
-  * Updated dependencies.
+  * Updated dependencies. [#4889](https://github.com/microsoft/STL/pull/4889)
+    + Updated build compiler to VS 2022 17.12 Preview 1.
+    + Updated Ninja to 1.12.1.
+    + Updated Python to 3.12.5.
     + Updated Google Benchmark to 1.8.5. [#4851](https://github.com/microsoft/STL/pull/4851)
 - Build system improvements:
   * Added [`/Zc:preprocessor`](https://learn.microsoft.com/en-us/cpp/build/reference/zc-preprocessor?view=msvc-170) to build the STL with the conformant preprocessor. [#4886](https://github.com/microsoft/STL/pull/4886)
