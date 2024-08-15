@@ -62,6 +62,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Updated Google Benchmark to 1.8.5. [#4851](https://github.com/microsoft/STL/pull/4851)
 - Build system improvements:
   * Added [`/Zc:preprocessor`](https://learn.microsoft.com/en-us/cpp/build/reference/zc-preprocessor?view=msvc-170) to build the STL with the conformant preprocessor. [#4886](https://github.com/microsoft/STL/pull/4886)
+  * Improved how CMake searches for the clang-format executable. [#4888](https://github.com/microsoft/STL/pull/4888)
 - Updated `_MSVC_STL_UPDATE`. [#4872](https://github.com/microsoft/STL/pull/4872)
 
 ## Expected in VS 2022 17.12 Preview 2
