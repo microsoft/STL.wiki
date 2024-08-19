@@ -51,6 +51,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Updated the precondition check in `vector::pop_back()` to be guarded by `_CONTAINER_DEBUG_LEVEL`. [#4849](https://github.com/microsoft/STL/pull/4849)
 - Improved test coverage:
   * Skipped tests that were sporadically failing due to incorrect timing assumptions. [#4885](https://github.com/microsoft/STL/pull/4885)
+  * Added compiler bug workarounds. [#4895](https://github.com/microsoft/STL/pull/4895)
 - Code cleanups:
   * Simplified how `ranges::equal` compares sizes. [#4864](https://github.com/microsoft/STL/pull/4864)
   * Removed compiler bug workarounds. [#4889](https://github.com/microsoft/STL/pull/4889)
