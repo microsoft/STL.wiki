@@ -62,6 +62,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Code cleanups:
   * Simplified how `ranges::equal` compares sizes. [#4864](https://github.com/microsoft/STL/pull/4864)
   * Removed compiler bug workarounds. [#4889](https://github.com/microsoft/STL/pull/4889)
+  * Various cleanups (described in detail in the PRs, not repeated here). [#4900](https://github.com/microsoft/STL/pull/4900)
 - Infrastructure improvements:
   * Updated dependencies. [#4889](https://github.com/microsoft/STL/pull/4889)
     + Updated build compiler to VS 2022 17.12 Preview 1.
