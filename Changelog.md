@@ -67,6 +67,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Added compiler bug workarounds. [#4895](https://github.com/microsoft/STL/pull/4895)
   * Updated our LLVM submodule, including new tests. [#4910](https://github.com/microsoft/STL/pull/4910)
   * Tested the resolution of [LWG-4105](https://cplusplus.github.io/LWG/issue4105) "`ranges::ends_with`'s *Returns* misses difference casting". [#4897](https://github.com/microsoft/STL/pull/4897)
+  * Updated tests to work with Clang 19. [#4912](https://github.com/microsoft/STL/pull/4912)
 - Code cleanups:
   * Simplified how `ranges::equal` compares sizes. [#4864](https://github.com/microsoft/STL/pull/4864)
   * Removed compiler bug workarounds. [#4889](https://github.com/microsoft/STL/pull/4889)
