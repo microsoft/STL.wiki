@@ -63,6 +63,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Renamed the parameters of `views::iota` and `views::repeat` to provide better IDE guidance. [#4908](https://github.com/microsoft/STL/pull/4908)
 - Improved test coverage:
   * Skipped tests that were sporadically failing due to incorrect timing assumptions. [#4885](https://github.com/microsoft/STL/pull/4885)
+  * Re-enabled tests that were previously skipped in the `libcxx` test suite. [#4911](https://github.com/microsoft/STL/pull/4911)
   * Added compiler bug workarounds. [#4895](https://github.com/microsoft/STL/pull/4895)
   * Updated our LLVM submodule, including new tests. [#4910](https://github.com/microsoft/STL/pull/4910)
   * Tested the resolution of [LWG-4105](https://cplusplus.github.io/LWG/issue4105) "`ranges::ends_with`'s *Returns* misses difference casting". [#4897](https://github.com/microsoft/STL/pull/4897)
