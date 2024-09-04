@@ -35,6 +35,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Improved performance:
   * Added vectorized implementations of:
     + `basic_string::find_first_of()`. [#4744](https://github.com/microsoft/STL/pull/4744)
+- Build system improvements:
+  * Removed a workaround in the benchmark build. [#4928](https://github.com/microsoft/STL/pull/4928)
 - Updated `_MSVC_STL_UPDATE`. [#4926](https://github.com/microsoft/STL/pull/4926)
 
 <!-- For when we create a GitHub release: VS 2022 17.12 is 91e425587a0b9b5ac0d1005844c661fee2e2813b. -->
