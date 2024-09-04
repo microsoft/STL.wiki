@@ -26,6 +26,9 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 # VS Meow
 
 ## Expected in VS Meow Preview 1
+- Merged C++23 features:
+  * [P3107R5](https://wg21.link/P3107R5) [#4821](https://github.com/microsoft/STL/pull/4821) Permit An Efficient Implementation Of `<print>`
+    + [P3235R3](https://wg21.link/P3235R3) `std::print` More Types Faster With Less Memory
 - Improved performance:
   * Added vectorized implementations of:
     + `basic_string::find_first_of()`. [#4744](https://github.com/microsoft/STL/pull/4744)
