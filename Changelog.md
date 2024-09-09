@@ -37,6 +37,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + `basic_string::find_first_of()`. [#4744](https://github.com/microsoft/STL/pull/4744)
     + `search()`, `ranges::search`, and `default_searcher`, for 1-byte and 2-byte elements. [#4745](https://github.com/microsoft/STL/pull/4745)
   * Activated the vectorized implementation of `ranges::minmax` for 1-byte and 2-byte elements. [#4913](https://github.com/microsoft/STL/pull/4913)
+- Improved throughput:
+  * Improved C++23 throughput by not including all of `<ostream>` (which drags in `<format>`) unless the Standard requires it. [#4936](https://github.com/microsoft/STL/pull/4936)
 - Enhanced behavior:
   * Fixed a CodeQL warning by replacing a squirrelly `memcpy()` call in the `filesystem` implementation (that was intentionally performing a read overrun) with two cromulent `memcpy()` calls. [#4933](https://github.com/microsoft/STL/pull/4933)
 - Improved test coverage:
