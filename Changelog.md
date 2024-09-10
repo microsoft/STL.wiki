@@ -2,8 +2,8 @@
 - [VC Redist Lockdown](#vc-redist-lockdown)
 - [Expected in VS Meow Preview 1](#expected-in-vs-meow-preview-1)
 - [Expected in VS 2022 17.12 Preview 3](#expected-in-vs-2022-1712-preview-3)
-- [Expected in VS 2022 17.12 Preview 2](#expected-in-vs-2022-1712-preview-2)
-- [VS 2022 17.12 Preview 1](#vs-2022-1712-preview-1) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.12 Preview 2](#vs-2022-1712-preview-2) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.12 Preview 1](#vs-2022-1712-preview-1)
 - [VS 2022 17.11](#vs-2022-1711) - latest production version, see the [VS 2022 Release Notes][]
 - [VS 2022 17.10](#vs-2022-1710)
 - [VS 2022 17.9](#vs-2022-179)
@@ -117,7 +117,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Improved how CMake searches for the clang-format executable. [#4888](https://github.com/microsoft/STL/pull/4888)
 - Updated `_MSVC_STL_UPDATE`. [#4872](https://github.com/microsoft/STL/pull/4872)
 
-## Expected in VS 2022 17.12 Preview 2
+## VS 2022 17.12 Preview 2
 - Merged C++26 features:
   * [P2997R1](https://wg21.link/P2997R1) [#4816](https://github.com/microsoft/STL/pull/4816) Removing The Common Reference Requirement From The Indirectly Invocable Concepts
 - Merged LWG issue resolutions:
