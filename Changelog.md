@@ -1,6 +1,6 @@
 # Table of Contents
 - [VC Redist Lockdown](#vc-redist-lockdown)
-- [Expected in VS Meow Preview 1](#expected-in-vs-meow-preview-1)
+- [Expected in VS 2022 17.13 Preview 1](#expected-in-vs-2022-1713-preview-1)
 - [Expected in VS 2022 17.12 Preview 3](#expected-in-vs-2022-1712-preview-3)
 - [VS 2022 17.12 Preview 2](#vs-2022-1712-preview-2) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
 - [VS 2022 17.12 Preview 1](#vs-2022-1712-preview-1)
@@ -22,10 +22,10 @@ C++20 and C++23 features generally require the [`/std:c++20` and `/std:c++latest
 ## VC Redist Lockdown
 To reduce the frequency of required reboots when updating VS (and VS Previews), we "lock down" the Visual C++ Redistributable containing the STL's `msvcp140.dll`. (Most of the STL is header-only, so most changes are unaffected.) Approximately twice a year, specific VS Previews will be "unlocked", so the VC Redist will contain updated DLLs. VS 2022 17.12 Preview 3 will be unlocked.
 
-<!-- For when we create a GitHub release: VS Meow is <COMMIT>. -->
-# VS Meow
+<!-- For when we create a GitHub release: VS 2022 17.13 is <COMMIT>. -->
+# VS 2022 17.13
 
-## Expected in VS Meow Preview 1
+## Expected in VS 2022 17.13 Preview 1
 - Merged C++23 Defect Reports:
   * [P3107R5](https://wg21.link/P3107R5) [#4821](https://github.com/microsoft/STL/pull/4821) Permit An Efficient Implementation Of `<print>`
     + [P3235R3](https://wg21.link/P3235R3) `std::print` More Types Faster With Less Memory
