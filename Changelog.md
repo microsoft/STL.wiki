@@ -46,8 +46,13 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Improved test coverage:
   * Updated tests to work with Clang 18. [#4932](https://github.com/microsoft/STL/pull/4932) [#4937](https://github.com/microsoft/STL/pull/4937)
 - Code cleanups:
-  * Removed compiler bug workarounds. [#4939](https://github.com/microsoft/STL/pull/4939) [#4944](https://github.com/microsoft/STL/pull/4944)
+  * Removed compiler bug workarounds. [#4939](https://github.com/microsoft/STL/pull/4939) [#4944](https://github.com/microsoft/STL/pull/4944) [#4947](https://github.com/microsoft/STL/pull/4947)
   * Explicitly marked `packaged_task`'s defaulted move constructor and move assignment operator as `noexcept`. [#4940](https://github.com/microsoft/STL/pull/4940)
+- Infrastructure improvements:
+  * Updated dependencies. [#4947](https://github.com/microsoft/STL/pull/4947)
+    + Updated build compiler to VS 2022 17.12 Preview 2.
+    + Updated Clang to 18.1.8 (now required).
+    + Updated Python to 3.12.6.
 - Build system improvements:
   * Removed a workaround in the benchmark build. [#4928](https://github.com/microsoft/STL/pull/4928)
 - Updated `_MSVC_STL_UPDATE`. [#4926](https://github.com/microsoft/STL/pull/4926)
