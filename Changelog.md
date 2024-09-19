@@ -26,6 +26,9 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 # VS 2022 17.13
 
 ## Expected in VS 2022 17.13 Preview 1
+- Merged C++23 features:
+  * [P2502R2](https://wg21.link/P2502R2) [#4953](https://github.com/microsoft/STL/pull/4953) `<generator>`: Synchronous Coroutine Generator For Ranges
+    + [P2787R1](https://wg21.link/P2787R1) `pmr::generator`
 - Merged C++23 Defect Reports:
   * [P3107R5](https://wg21.link/P3107R5) [#4821](https://github.com/microsoft/STL/pull/4821) Permit An Efficient Implementation Of `<print>`
     + [P3235R3](https://wg21.link/P3235R3) `std::print` More Types Faster With Less Memory
