@@ -40,6 +40,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed compiler errors in `basic_ispanstream`'s constructor and `span` member function taking `ReadOnlyRange&&` with highly unusual types. [#4938](https://github.com/microsoft/STL/pull/4938)
   * Fixed compiler errors in the highly unusual scenario of calling `basic_string` and `basic_string_view`'s `find_first_of()` family of member functions for program-defined "unicorn" character types. [#4951](https://github.com/microsoft/STL/pull/4951)
   * Fixed compiler errors when constructing `optional` from highly unusual types. [#4961](https://github.com/microsoft/STL/pull/4961)
+  * Fixed sequence container emplacement functions (e.g. `vector::emplace_back()`) to avoid emitting "warning C5046: Symbol involving type with internal linkage not defined" for highly unusual types. [#4963](https://github.com/microsoft/STL/pull/4963)
+    + This also fixed ODR violations when mixing C++14 with C++17-and-later translation units calling sequence container emplacement functions for any types.
 - Improved performance:
   * Added vectorized implementations of:
     + `basic_string::find_first_of()`. [#4744](https://github.com/microsoft/STL/pull/4744)
