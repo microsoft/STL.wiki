@@ -56,6 +56,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Silenced CodeQL warnings. [#4942](https://github.com/microsoft/STL/pull/4942)
 - Improved test coverage:
   * Updated tests to work with Clang 18. [#4932](https://github.com/microsoft/STL/pull/4932) [#4937](https://github.com/microsoft/STL/pull/4937)
+  * Fixed sporadic failures in a `timed_mutex` test. [#4973](https://github.com/microsoft/STL/pull/4973)
 - Code cleanups:
   * Removed compiler bug workarounds. [#4939](https://github.com/microsoft/STL/pull/4939) [#4944](https://github.com/microsoft/STL/pull/4944) [#4947](https://github.com/microsoft/STL/pull/4947)
   * Explicitly marked `packaged_task`'s defaulted move constructor and move assignment operator as `noexcept`. [#4940](https://github.com/microsoft/STL/pull/4940)
