@@ -45,6 +45,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed ODR violations when mixing C++14 with C++17-and-later translation units calling `list/forward_list::remove/remove_if/unique()`. [#4975](https://github.com/microsoft/STL/pull/4975)
   * Fixed compiler errors in `variant`'s converting constructor and converting assignment operator for certain types. [#4966](https://github.com/microsoft/STL/pull/4966)
   * Fixed `bitset`'s streaming operator `operator>>(basic_istream<CharT, Traits>&, bitset<N>&)` to use the stream's `Traits` to compare characters. [#4970](https://github.com/microsoft/STL/pull/4970)
+  * Fixed `basic_string` and `list`'s internal constructors to avoid disrupting highly unusual scenarios. [#4976](https://github.com/microsoft/STL/pull/4976)
 - Improved performance:
   * Added vectorized implementations of:
     + `basic_string::find_first_of()`. [#4744](https://github.com/microsoft/STL/pull/4744)
