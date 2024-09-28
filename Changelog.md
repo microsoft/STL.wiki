@@ -54,6 +54,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Improved throughput:
   * Improved C++23 throughput by not including all of `<ostream>` (which drags in `<format>`) unless the Standard requires it. [#4936](https://github.com/microsoft/STL/pull/4936)
 - Enhanced behavior:
+  * Changed an internal `pair` constructor to be `private`. [#4979](https://github.com/microsoft/STL/pull/4979)
   * Fixed a CodeQL warning by replacing a squirrelly `memcpy()` call in the `filesystem` implementation (that was intentionally performing a read overrun) with two cromulent `memcpy()` calls. [#4933](https://github.com/microsoft/STL/pull/4933)
   * Silenced CodeQL warnings. [#4942](https://github.com/microsoft/STL/pull/4942)
 - Improved test coverage:
