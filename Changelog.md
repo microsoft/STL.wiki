@@ -35,6 +35,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + `basic_string::find_last_of()`. [#4934](https://github.com/microsoft/STL/pull/4934)
   * Improved the vectorized implementations of:
     + The `minmax_element()` and `minmax()` algorithm families. [#4917](https://github.com/microsoft/STL/pull/4917)
+- Enhanced behavior:
+  * Changed some `vector` machinery to use scope guards instead of `throw;`, making debugging easier when exceptions are thrown. [#4977](https://github.com/microsoft/STL/pull/4977)
 
 ## Expected in VS 2022 17.13 Preview 1
 - Merged C++23 features:
