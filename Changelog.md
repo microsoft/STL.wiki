@@ -30,6 +30,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Improved performance:
   * Added vectorized implementations of:
     + `bitset`'s constructors from strings. [#4839](https://github.com/microsoft/STL/pull/4839)
+    + `basic_string::find_last_of()`. [#4934](https://github.com/microsoft/STL/pull/4934)
   * Improved the vectorized implementations of:
     + The `minmax_element()` and `minmax()` algorithm families. [#4917](https://github.com/microsoft/STL/pull/4917)
 
