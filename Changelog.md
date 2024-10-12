@@ -30,6 +30,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Improved performance:
   * Added vectorized implementations of:
     + `bitset`'s constructors from strings. [#4839](https://github.com/microsoft/STL/pull/4839)
+  * Improved the vectorized implementations of:
+    + The `minmax_element()` and `minmax()` algorithm families. [#4917](https://github.com/microsoft/STL/pull/4917)
 
 ## Expected in VS 2022 17.13 Preview 1
 - Merged C++23 features:
