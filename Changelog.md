@@ -40,6 +40,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Changed some `vector` machinery to use scope guards instead of `throw;`, making debugging easier when exceptions are thrown. [#4977](https://github.com/microsoft/STL/pull/4977)
 - Code cleanups:
   * Refactored internal usage of the *`tuple-like`* and *`pair-like`* concepts. [#4983](https://github.com/microsoft/STL/pull/4983)
+- Updated `_MSVC_STL_UPDATE`. [#4994](https://github.com/microsoft/STL/pull/4994)
 
 ## Expected in VS 2022 17.13 Preview 1
 - Merged C++23 features:
