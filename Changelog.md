@@ -29,6 +29,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 ## Expected in VS 2022 17.13 Preview 2
 - Fixed bugs:
   * Fixed compiler errors when constructing a `packaged_task` from a move-only function object. [#4946](https://github.com/microsoft/STL/pull/4946)
+  * For Clang `/fp:fast`, fixed `<cmath>` and `<limits>` to avoid emitting `-Wnan-infinity-disabled` warnings, except when `numeric_limits::infinity()`/`quiet_NaN()`/`signaling_NaN()` are specifically called. [#4990](https://github.com/microsoft/STL/pull/4990)
 - Improved performance:
   * Added vectorized implementations of:
     + `bitset`'s constructors from strings. [#4839](https://github.com/microsoft/STL/pull/4839)
