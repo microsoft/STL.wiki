@@ -2,8 +2,8 @@
 - [VC Redist Lockdown](#vc-redist-lockdown)
 - [Expected in VS 2022 17.13 Preview 2](#expected-in-vs-2022-1713-preview-2)
 - [Expected in VS 2022 17.13 Preview 1](#expected-in-vs-2022-1713-preview-1)
-- [Expected in VS 2022 17.12 Preview 3](#expected-in-vs-2022-1712-preview-3)
-- [VS 2022 17.12 Preview 2](#vs-2022-1712-preview-2) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.12 Preview 3](#vs-2022-1712-preview-3) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.12 Preview 2](#vs-2022-1712-preview-2)
 - [VS 2022 17.12 Preview 1](#vs-2022-1712-preview-1)
 - [VS 2022 17.11](#vs-2022-1711) - latest production version, see the [VS 2022 Release Notes][]
 - [VS 2022 17.10](#vs-2022-1710)
@@ -101,7 +101,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 <!-- Remember to fuse #4716 and #4825 (Formatting Ranges) when consolidating 17.12 -->
 # VS 2022 17.12
 
-## Expected in VS 2022 17.12 Preview 3
+## VS 2022 17.12 Preview 3
 - Merged C++23 features:
   * [P2286R8](https://wg21.link/P2286R8) Formatting Ranges, completed by:
     + Implemented `formatter` for the container adaptors `stack`, `queue`, and `priority_queue`. [#4825](https://github.com/microsoft/STL/pull/4825)
