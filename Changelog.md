@@ -44,6 +44,11 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Refactored internal usage of the *`tuple-like`* and *`pair-like`* concepts. [#4983](https://github.com/microsoft/STL/pull/4983)
   * Used `if constexpr` to simplify ~~eldritch horrors from beyond spacetime~~ locale facets. [#5001](https://github.com/microsoft/STL/pull/5001)
   * Simplified control flow in `basic_string::find_first_not_of()`/`find_last_not_of()`. [#5006](https://github.com/microsoft/STL/pull/5006)
+  * Removed compiler bug workarounds. [#5017](https://github.com/microsoft/STL/pull/5017)
+- Infrastructure improvements:
+  * Updated dependencies. [#5017](https://github.com/microsoft/STL/pull/5017)
+    + Updated build compiler to VS 2022 17.12 Preview 3 (now required).
+    + Updated Python to 3.13.0 (now required).
 - Updated `_MSVC_STL_UPDATE`. [#4994](https://github.com/microsoft/STL/pull/4994)
 
 ## Expected in VS 2022 17.13 Preview 1
