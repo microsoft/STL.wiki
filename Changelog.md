@@ -36,6 +36,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + `basic_string::find_last_of()`. [#4934](https://github.com/microsoft/STL/pull/4934)
   * Improved the vectorized implementations of:
     + The `minmax_element()` and `minmax()` algorithm families. [#4917](https://github.com/microsoft/STL/pull/4917)
+  * `ranges` algorithms now unwrap output iterators, avoiding unnecessary checking. [#5015](https://github.com/microsoft/STL/pull/5015)
 - Improved throughput:
   * Improved C++23 throughput of `<queue>`, `<stack>`, `<stacktrace>`, and `<thread>` by not including all of `<format>`. [#5003](https://github.com/microsoft/STL/pull/5003)
 - Enhanced behavior:
