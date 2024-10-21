@@ -2,6 +2,7 @@ The STL's debug visualizers live in a single file `STL.natvis`. `STL.natvis` has
 1. GitHub: [`stl/debugger/STL.natvis`](https://github.com/microsoft/STL/blob/main/stl/debugger/STL.natvis)
 2. MSVC: [`src/vctools/crt/github/stl/debugger/STL.natvis`](https://devdiv.visualstudio.com/DevDiv/_git/msvc?path=/src/vctools/crt/github/stl/debugger/STL.natvis)
 3. VS: [`src/vc/debugger/CppEE/src/Visualizers/STL.natvis`](https://devdiv.visualstudio.com/DevDiv/_git/VS?path=/src/vc/debugger/CppEE/src/Visualizers/STL.natvis)
+
 The copy in the VS repo is the one that actually ships with VS. The existence of multiple copies is the result of our desire to keep the visualizers "close" to the STL types they visualize and to facilitate visualizer contributions. Changes in GitHub propagate into the MSVC repo as part of our normal mirroring process. Propagation to VS is manual. We try to propagate an updated `STL.natvis` when the toolset produced from MSVC which includes that updated natvis file is inserted into the VS repo, but don't always manage to do so in a timely manner.
 
 The VS update process is more complicated than the simple mirror we do between GitHub and MSVC. With enlistments available for VS and MSVC or STL:
