@@ -50,6 +50,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Various cleanups (described in detail in the PRs, not repeated here). [#5014](https://github.com/microsoft/STL/pull/5014)
   * Refactored the vectorized implementation of `bitset::to_string()`. [#5013](https://github.com/microsoft/STL/pull/5013)
   * Removed compiler bug workarounds. [#5017](https://github.com/microsoft/STL/pull/5017)
+- Improved documentation:
+  * Removed an inaccurate comment in `list`'s move assignment operator. [#5024](https://github.com/microsoft/STL/pull/5024)
 - Infrastructure improvements:
   * Updated dependencies. [#5017](https://github.com/microsoft/STL/pull/5017)
     + Updated build compiler to VS 2022 17.12 Preview 3 (now required).
