@@ -48,6 +48,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Used `if constexpr` to simplify ~~eldritch horrors from beyond spacetime~~ locale facets. [#5001](https://github.com/microsoft/STL/pull/5001)
   * Simplified control flow in `basic_string::find_first_not_of()`/`find_last_not_of()`. [#5006](https://github.com/microsoft/STL/pull/5006)
   * Various cleanups (described in detail in the PRs, not repeated here). [#5014](https://github.com/microsoft/STL/pull/5014)
+  * Refactored the vectorized implementation of `bitset::to_string()`. [#5013](https://github.com/microsoft/STL/pull/5013)
   * Removed compiler bug workarounds. [#5017](https://github.com/microsoft/STL/pull/5017)
 - Infrastructure improvements:
   * Updated dependencies. [#5017](https://github.com/microsoft/STL/pull/5017)
