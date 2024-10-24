@@ -38,6 +38,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + `remove()` and `ranges::remove`. [#4987](https://github.com/microsoft/STL/pull/4987)
   * Improved the vectorized implementations of:
     + The `minmax_element()` and `minmax()` algorithm families. [#4917](https://github.com/microsoft/STL/pull/4917) [#5016](https://github.com/microsoft/STL/pull/5016)
+  * Helped the compiler auto-vectorize:
+    + `swap()` and `ranges::swap` for arrays. [#4991](https://github.com/microsoft/STL/pull/4991)
   * `ranges` algorithms now unwrap output iterators, avoiding unnecessary checking. [#5015](https://github.com/microsoft/STL/pull/5015) [#5027](https://github.com/microsoft/STL/pull/5027)
   * Optimized `bitset`'s streaming operators. [#5008](https://github.com/microsoft/STL/pull/5008)
   * Optimized the newline-printing overloads `println(FILE*)`, `println(ostream&)`, and nullary `println()`. [#4672](https://github.com/microsoft/STL/pull/4672)
