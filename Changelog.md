@@ -38,7 +38,6 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Added vectorized implementations of:
     + `bitset`'s constructors from strings. [#4839](https://github.com/microsoft/STL/pull/4839)
     + `basic_string::find_last_of()`. [#4934](https://github.com/microsoft/STL/pull/4934)
-    + `find_end()` and `ranges::find_end`, for 1-byte and 2-byte elements. [#4943](https://github.com/microsoft/STL/pull/4943)
     + `remove()` and `ranges::remove`. [#4987](https://github.com/microsoft/STL/pull/4987)
   * Improved the vectorized implementations of:
     + The `minmax_element()` and `minmax()` algorithm families. [#4917](https://github.com/microsoft/STL/pull/4917) [#5016](https://github.com/microsoft/STL/pull/5016)
