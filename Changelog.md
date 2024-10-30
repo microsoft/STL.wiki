@@ -29,7 +29,9 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 # VS 2022 17.13
 
 ## Expected in VS 2022 17.13 Preview 3
-- No changes yet.
+- Improved performance:
+  * Helped the compiler auto-vectorize:
+    + `adjacent_difference()`. [#4958](https://github.com/microsoft/STL/pull/4958)
 
 ## Expected in VS 2022 17.13 Preview 2
 - Fixed bugs:
