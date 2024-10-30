@@ -34,6 +34,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + `find_end()` and `ranges::find_end`, for 1-byte and 2-byte elements. [#4943](https://github.com/microsoft/STL/pull/4943) [#5041](https://github.com/microsoft/STL/pull/5041) [#5042](https://github.com/microsoft/STL/pull/5042)
   * Helped the compiler auto-vectorize:
     + `adjacent_difference()`. [#4958](https://github.com/microsoft/STL/pull/4958)
+- Improved test coverage:
+  * Increased the consistency of the `swap_ranges()` benchmark by adding allocators to control alignment. [#5043](https://github.com/microsoft/STL/pull/5043)
 
 ## Expected in VS 2022 17.13 Preview 2
 - Fixed bugs:
