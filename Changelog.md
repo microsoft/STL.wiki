@@ -36,6 +36,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + `adjacent_difference()`. [#4958](https://github.com/microsoft/STL/pull/4958)
 - Improved test coverage:
   * Increased the consistency of the `swap_ranges()` benchmark by adding allocators to control alignment. [#5043](https://github.com/microsoft/STL/pull/5043)
+- Code cleanups:
+  * Replaced SFINAE with concepts in C++20-and-later code. [#5044](https://github.com/microsoft/STL/pull/5044)
 
 ## Expected in VS 2022 17.13 Preview 2
 - Fixed bugs:
