@@ -32,6 +32,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Improved performance:
   * Added vectorized implementations of:
     + `find_end()` and `ranges::find_end`, for 1-byte and 2-byte elements. [#4943](https://github.com/microsoft/STL/pull/4943) [#5041](https://github.com/microsoft/STL/pull/5041) [#5042](https://github.com/microsoft/STL/pull/5042)
+    + `basic_string::find()`. [#5048](https://github.com/microsoft/STL/pull/5048)
   * Helped the compiler auto-vectorize:
     + `adjacent_difference()`. [#4958](https://github.com/microsoft/STL/pull/4958)
 - Improved test coverage:
