@@ -30,6 +30,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 
 ## Expected in VS 2022 17.13 Preview 3
 - Improved performance:
+  * Added vectorized implementations of:
+    + `find_end()` and `ranges::find_end`, for 1-byte and 2-byte elements. [#4943](https://github.com/microsoft/STL/pull/4943) [#5041](https://github.com/microsoft/STL/pull/5041) [#5042](https://github.com/microsoft/STL/pull/5042)
   * Helped the compiler auto-vectorize:
     + `adjacent_difference()`. [#4958](https://github.com/microsoft/STL/pull/4958)
 
