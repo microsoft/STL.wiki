@@ -37,7 +37,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + `find_end()` and `ranges::find_end`, for 1-byte and 2-byte elements. [#4943](https://github.com/microsoft/STL/pull/4943) [#5041](https://github.com/microsoft/STL/pull/5041) [#5042](https://github.com/microsoft/STL/pull/5042)
     + `basic_string::find()`. [#5048](https://github.com/microsoft/STL/pull/5048)
   * Helped the compiler auto-vectorize:
-    + `adjacent_difference()`. [#4958](https://github.com/microsoft/STL/pull/4958)
+    + `adjacent_difference()`. [#4958](https://github.com/microsoft/STL/pull/4958) [#5061](https://github.com/microsoft/STL/pull/5061)
   * Extended the "key extraction" optimization in the unique associative containers (both ordered and unordered) to handle more types. [#5050](https://github.com/microsoft/STL/pull/5050)
 - Improved test coverage:
   * Increased the consistency of the `swap_ranges()` benchmark by adding allocators to control alignment. [#5043](https://github.com/microsoft/STL/pull/5043)
