@@ -44,6 +44,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Updated our LLVM submodule, including new tests. [#5038](https://github.com/microsoft/STL/pull/5038)
 - Code cleanups:
   * Replaced SFINAE with concepts in C++20-and-later code. [#5044](https://github.com/microsoft/STL/pull/5044)
+  * Various cleanups (described in detail in the PRs, not repeated here). [#5058](https://github.com/microsoft/STL/pull/5058)
 
 ## Expected in VS 2022 17.13 Preview 2
 - Fixed bugs:
