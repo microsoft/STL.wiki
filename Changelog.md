@@ -39,6 +39,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Helped the compiler auto-vectorize:
     + `adjacent_difference()`. [#4958](https://github.com/microsoft/STL/pull/4958) [#5061](https://github.com/microsoft/STL/pull/5061)
   * Extended the "key extraction" optimization in the unique associative containers (both ordered and unordered) to handle more types. [#5050](https://github.com/microsoft/STL/pull/5050)
+- Enhanced behavior:
+  * Improved `optional<T>::swap()`'s `static_assert` messages when `T` isn't both move constructible and swappable. [#5065](https://github.com/microsoft/STL/pull/5065)
 - Improved test coverage:
   * Increased the consistency of the `swap_ranges()` benchmark by adding allocators to control alignment. [#5043](https://github.com/microsoft/STL/pull/5043)
   * Updated our LLVM submodule, including new tests. [#5038](https://github.com/microsoft/STL/pull/5038)
