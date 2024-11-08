@@ -29,6 +29,9 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 # VS 2022 17.13
 
 ## Expected in VS 2022 17.13 Preview 3
+- Fixed bugs:
+  * Fixed `ranges::copy_n` to properly handle negative values of n (as a no-op) when activating our `memmove()` optimization. [#5046](https://github.com/microsoft/STL/pull/5046)
+    + Also fixed our `memmove()` optimization (used by `copy_n()`, `ranges::copy_n`, and more) to avoid emitting compiler warnings with certain iterators.
 - Improved performance:
   * Added vectorized implementations of:
     + `find_end()` and `ranges::find_end`, for 1-byte and 2-byte elements. [#4943](https://github.com/microsoft/STL/pull/4943) [#5041](https://github.com/microsoft/STL/pull/5041) [#5042](https://github.com/microsoft/STL/pull/5042)
