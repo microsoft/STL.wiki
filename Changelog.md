@@ -41,6 +41,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Extended the "key extraction" optimization in the unique associative containers (both ordered and unordered) to handle more types. [#5050](https://github.com/microsoft/STL/pull/5050)
 - Enhanced behavior:
   * Improved `optional<T>::swap()`'s `static_assert` messages when `T` isn't both move constructible and swappable. [#5065](https://github.com/microsoft/STL/pull/5065)
+  * Removed `locale::id`'s non-Standard constructor from `size_t` and implicit conversion operator to `size_t`. [#5067](https://github.com/microsoft/STL/pull/5067)
+    + For user-visible headers, at least. They remain dllexported for binary compatibility.
 - Improved test coverage:
   * Increased the consistency of the `swap_ranges()` benchmark by adding allocators to control alignment. [#5043](https://github.com/microsoft/STL/pull/5043)
   * Updated our LLVM submodule, including new tests. [#5038](https://github.com/microsoft/STL/pull/5038)
