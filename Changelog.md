@@ -2,11 +2,9 @@
 - [VC Redist Lockdown](#vc-redist-lockdown)
 - [Expected in VS 2022 17.13 Preview 3](#expected-in-vs-2022-1713-preview-3)
 - [Expected in VS 2022 17.13 Preview 2](#expected-in-vs-2022-1713-preview-2)
-- [Expected in VS 2022 17.13 Preview 1](#expected-in-vs-2022-1713-preview-1)
-- [VS 2022 17.12 Preview 3](#vs-2022-1712-preview-3) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
-- [VS 2022 17.12 Preview 2](#vs-2022-1712-preview-2)
-- [VS 2022 17.12 Preview 1](#vs-2022-1712-preview-1)
-- [VS 2022 17.11](#vs-2022-1711) - latest production version, see the [VS 2022 Release Notes][]
+- [VS 2022 17.13 Preview 1](#vs-2022-1713-preview-1) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.12](#vs-2022-1712) - latest production version, see the [VS 2022 Release Notes][]
+- [VS 2022 17.11](#vs-2022-1711)
 - [VS 2022 17.10](#vs-2022-1710)
 - [VS 2022 17.9](#vs-2022-179)
 - [VS 2022 17.8](#vs-2022-178)
@@ -22,7 +20,7 @@ C++20 and C++23 features generally require the [`/std:c++20` and `/std:c++latest
 [std_options]: https://learn.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=msvc-170
 
 ## VC Redist Lockdown
-To reduce the frequency of required reboots when updating VS (and VS Previews), we "lock down" the Visual C++ Redistributable containing the STL's `msvcp140.dll`. (Most of the STL is header-only, so most changes are unaffected.) Approximately twice a year, specific VS Previews will be "unlocked", so the VC Redist will contain updated DLLs. VS 2022 17.12 Preview 3 will be unlocked.
+To reduce the frequency of required reboots when updating VS (and VS Previews), we "lock down" the Visual C++ Redistributable containing the STL's `msvcp140.dll`. (Most of the STL is header-only, so most changes are unaffected.) Approximately twice a year, specific VS Previews will be "unlocked", so the VC Redist will contain updated DLLs. VS 2022 17.12 was unlocked.
 
 <!-- For when we create a GitHub release: VS 2022 17.13 is <COMMIT>. -->
 <!-- VS 2022 17.13 Preview 2 is ca1553d38480b1224cb5b36ebd755af17aec275b -->
@@ -90,7 +88,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Updated Python to 3.13.0 (now required).
 - Updated `_MSVC_STL_UPDATE`. [#4994](https://github.com/microsoft/STL/pull/4994)
 
-## Expected in VS 2022 17.13 Preview 1
+## VS 2022 17.13 Preview 1
 - Merged C++23 features:
   * [P2502R2](https://wg21.link/P2502R2) [#4953](https://github.com/microsoft/STL/pull/4953) `<generator>`: Synchronous Coroutine Generator For Ranges
     + [P2787R1](https://wg21.link/P2787R1) `pmr::generator`
