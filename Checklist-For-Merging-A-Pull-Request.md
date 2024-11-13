@@ -149,7 +149,7 @@ PRs with submodule changes require special handling, not described here.
 * If the new feature is unsupported in `/permissive` mode, i.e., it uses one of the `strict_concepts_meow.lst` test matrices, add an entry to the pertinent "Library" table in the Microsoft-internal [C++23 (and later) issues under permissive](https://dev.azure.com/DevDiv/DevDiv/_wiki/wikis/DevDiv.wiki/29938/C-23-(and-later)-issues-under-permissive) wiki.
 * Archive the PR's card which should now be in the "Done" column of the [STL Code Reviews](https://github.com/orgs/microsoft/projects/1069) project.
 
-# When Adding Features
+## When Adding Features
 
 * Microsoft-internal: Update [stl.xlsx](https://microsoft.sharepoint.com/:x:/t/DD_VC/EVoxm5Q8dsNKiQrmJx79VEcBn8TQMH2k5Lf9uSVj-kRWig?e=stjtv6). (Note to contributors: this spreadsheet contains the same information as our `cxx20` tagged issues; Excel simply provides an easy-to-scan dashboard.)
   + Change the `Status` filter to display `patch` papers; restore this when you're done.
@@ -158,7 +158,3 @@ PRs with submodule changes require special handling, not described here.
   + Record the `Dev`. This is a GitHub or Microsoft username. It should be hyperlinked to the GitHub PR that was merged.
   + Cut and paste the updated rows to sort them by their updated `Status` (followed by `Paper`, except that we try to group patches by their primary paper, so this is a manual sort).
   + Note: Certain copy-paste operations seem to clutter up the extensive Conditional Formatting, but cutting-and-pasting rows never seems to be harmful.
-
-
-
-
