@@ -1,33 +1,3 @@
-# When Merging
-
-* Merge GitHub and MSVC PRs at the same time, after both of their tests have passed.
-  + When mirroring multiple GitHub PRs, the MSVC PR should be a semi-linear merge. Any NON-GitHub changes should be separate commits in the MSVC PR.
-  + When updating `stl/debugger/STL.natvis`, simultaneously update [VS's `src/vc/CppEE/src/Visualizers/STL.natvis`](https://devdiv.visualstudio.com/DevDiv/_git/VS?version=GBmain&path=%2Fsrc%2Fvc%2FCppEE%2Fsrc%2FVisualizers%2FSTL.natvis).
-* Verify that the PR is [linked](https://docs.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue) to the issues that it resolves.
-  + When [linking issues using keywords](https://docs.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword), remember that the Words Of Power are important and they must be repeated when closing multiple issues.
-  + Additionally, tag closed issues as `fixed`. Leave the other tags unchanged. We use `fixed` to mark issues that were solved via commits, as opposed to being `resolved` without a commit.
-  + If any DevCom/VSO bugs were linked, resolve them appropriately. Reply to customers on DevCom, and set the Release/Milestone/Target fields in VSO.
-* Proofread the commit message.
-  + The title should be clear, i.e. suitable for scanning in `git log`, `gitk`, etc.
-    - Note that if the PR contains a single commit, GitHub will initially use that commit's title instead of the PR's title.
-  + The body can be empty (i.e. the PR number records what happened and why), or it can contain a small or large amount of additional information. However, it shouldn't be a messy concatenation of commit messages during development (e.g. "fixed typo", "code review feedback", etc.).
-  + Double-check all numbers (e.g. paper numbers and issue numbers) to catch common mistakes like reversing digits.
-* Thank the contributor, especially if they're a first-time contributor! 😸
-* Update the wiki's [Changelog](https://github.com/microsoft/STL/wiki/Changelog).
-  + If a primary feature was implemented simultaneously with patch papers and/or LWG issue resolutions, list them as sub-bullets. The patch papers and LWG issues should have been mentioned in the GitHub issue for the primary feature; you can copy and modify the Markdown there.
-* If the new feature is unsupported in `/permissive` mode, i.e., it uses one of the `strict_concepts_meow.lst` test matrices, add an entry to the pertinent "Library" table in the Microsoft-internal [C++23 (and later) issues under permissive](https://dev.azure.com/DevDiv/DevDiv/_wiki/wikis/DevDiv.wiki/29938/C-23-(and-later)-issues-under-permissive) wiki.
-* Archive the PR's card which should now be in the "Done" column of the [STL Code Reviews](https://github.com/orgs/microsoft/projects/1069) project.
-
-# When Adding Features
-
-* Microsoft-internal: Update [stl.xlsx](https://microsoft.sharepoint.com/:x:/t/DD_VC/EVoxm5Q8dsNKiQrmJx79VEcBn8TQMH2k5Lf9uSVj-kRWig?e=stjtv6). (Note to contributors: this spreadsheet contains the same information as our `cxx20` tagged issues; Excel simply provides an easy-to-scan dashboard.)
-  + Change the `Status` filter to display `patch` papers; restore this when you're done.
-  + Change the `Status` from `missing` to the release that this will ship in. (Note that we update the `Status` for `patch` papers, but leave their `Notes`, `Dev`, and `GitHub` columns as saying `patch`.)
-  + Update the `Notes`. We use `[GH]` for GitHub contributors and `[14]` (sometimes `[17]`) for unconditional features.
-  + Record the `Dev`. This is a GitHub or Microsoft username. It should be hyperlinked to the GitHub PR that was merged.
-  + Cut and paste the updated rows to sort them by their updated `Status` (followed by `Paper`, except that we try to group patches by their primary paper, so this is a manual sort).
-  + Note: Certain copy-paste operations seem to clutter up the extensive Conditional Formatting, but cutting-and-pasting rows never seems to be harmful.
-
 # How To Mirror PRs
 
 PRs with submodule changes require special handling, not described here.
@@ -158,3 +128,37 @@ PRs with submodule changes require special handling, not described here.
 19. When changes affect ASAN (e.g. in `<string>` and `<vector>`), add `asandev` to the reviewers for the MSVC PR.
 20. Select "semi-linear merge" when merging to the MSVC repo (unless you're mirroring only one GitHub PR). This preserves the fine-grained commit structure, and makes it possible/easy to cherry-pick later.
 21. After merging all PRs to the GitHub repo, it's a good idea to verify that GitHub and MSVC are binary-identical. The easy way to do this is to copy each repo, excluding their submodules, to separate working directories. Then `git diff --no-index GITHUB_DIR MSVC_DIR` will detect any differences. (`git` feature request: the ability to exclude specified subdirectories would allow this comparison to be performed in-place.)
+
+# When Merging
+
+* Merge GitHub and MSVC PRs at the same time, after both of their tests have passed.
+  + When mirroring multiple GitHub PRs, the MSVC PR should be a semi-linear merge. Any NON-GitHub changes should be separate commits in the MSVC PR.
+  + When updating `stl/debugger/STL.natvis`, simultaneously update [VS's `src/vc/CppEE/src/Visualizers/STL.natvis`](https://devdiv.visualstudio.com/DevDiv/_git/VS?version=GBmain&path=%2Fsrc%2Fvc%2FCppEE%2Fsrc%2FVisualizers%2FSTL.natvis).
+* Verify that the PR is [linked](https://docs.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue) to the issues that it resolves.
+  + When [linking issues using keywords](https://docs.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword), remember that the Words Of Power are important and they must be repeated when closing multiple issues.
+  + Additionally, tag closed issues as `fixed`. Leave the other tags unchanged. We use `fixed` to mark issues that were solved via commits, as opposed to being `resolved` without a commit.
+  + If any DevCom/VSO bugs were linked, resolve them appropriately. Reply to customers on DevCom, and set the Release/Milestone/Target fields in VSO.
+* Proofread the commit message.
+  + The title should be clear, i.e. suitable for scanning in `git log`, `gitk`, etc.
+    - Note that if the PR contains a single commit, GitHub will initially use that commit's title instead of the PR's title.
+  + The body can be empty (i.e. the PR number records what happened and why), or it can contain a small or large amount of additional information. However, it shouldn't be a messy concatenation of commit messages during development (e.g. "fixed typo", "code review feedback", etc.).
+  + Double-check all numbers (e.g. paper numbers and issue numbers) to catch common mistakes like reversing digits.
+* Thank the contributor, especially if they're a first-time contributor! 😸
+* Update the wiki's [Changelog](https://github.com/microsoft/STL/wiki/Changelog).
+  + If a primary feature was implemented simultaneously with patch papers and/or LWG issue resolutions, list them as sub-bullets. The patch papers and LWG issues should have been mentioned in the GitHub issue for the primary feature; you can copy and modify the Markdown there.
+* If the new feature is unsupported in `/permissive` mode, i.e., it uses one of the `strict_concepts_meow.lst` test matrices, add an entry to the pertinent "Library" table in the Microsoft-internal [C++23 (and later) issues under permissive](https://dev.azure.com/DevDiv/DevDiv/_wiki/wikis/DevDiv.wiki/29938/C-23-(and-later)-issues-under-permissive) wiki.
+* Archive the PR's card which should now be in the "Done" column of the [STL Code Reviews](https://github.com/orgs/microsoft/projects/1069) project.
+
+# When Adding Features
+
+* Microsoft-internal: Update [stl.xlsx](https://microsoft.sharepoint.com/:x:/t/DD_VC/EVoxm5Q8dsNKiQrmJx79VEcBn8TQMH2k5Lf9uSVj-kRWig?e=stjtv6). (Note to contributors: this spreadsheet contains the same information as our `cxx20` tagged issues; Excel simply provides an easy-to-scan dashboard.)
+  + Change the `Status` filter to display `patch` papers; restore this when you're done.
+  + Change the `Status` from `missing` to the release that this will ship in. (Note that we update the `Status` for `patch` papers, but leave their `Notes`, `Dev`, and `GitHub` columns as saying `patch`.)
+  + Update the `Notes`. We use `[GH]` for GitHub contributors and `[14]` (sometimes `[17]`) for unconditional features.
+  + Record the `Dev`. This is a GitHub or Microsoft username. It should be hyperlinked to the GitHub PR that was merged.
+  + Cut and paste the updated rows to sort them by their updated `Status` (followed by `Paper`, except that we try to group patches by their primary paper, so this is a manual sort).
+  + Note: Certain copy-paste operations seem to clutter up the extensive Conditional Formatting, but cutting-and-pasting rows never seems to be harmful.
+
+
+
+
