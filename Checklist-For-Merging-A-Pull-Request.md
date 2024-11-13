@@ -1,10 +1,3 @@
-# Before Moving To "Ready To Merge"
-* If the PR is an update of a feature, and the feature in question has benchmarks, make sure to run those benchmarks against the existing implementation.
-  + If the feature is performance critical, you may ask the contributor to also add benchmarks; alternatively, add benchmarks yourself.
-  + See [Benchmarks][] for how to run benchmarks.
-
-[Benchmarks]: https://github.com/microsoft/STL/wiki/Benchmarking-the-STL
-
 # When Merging
 
 * Merge GitHub and MSVC PRs at the same time, after both of their tests have passed.
