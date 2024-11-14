@@ -149,7 +149,6 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Removed a workaround in the benchmark build. [#4928](https://github.com/microsoft/STL/pull/4928)
 - Updated `_MSVC_STL_UPDATE`. [#4926](https://github.com/microsoft/STL/pull/4926)
 
-<!-- For when we create a GitHub release: VS 2022 17.12 is 91e425587a0b9b5ac0d1005844c661fee2e2813b. -->
 # VS 2022 17.12
 - Merged C++26 features:
   * [P0952R2](https://wg21.link/P0952R2) [#4740](https://github.com/microsoft/STL/pull/4740) [#4850](https://github.com/microsoft/STL/pull/4850) A New Specification For `generate_canonical()`
