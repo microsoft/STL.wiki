@@ -31,6 +31,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed `ranges::copy_n` to properly handle negative values of n (as a no-op) when activating our `memmove()` optimization. [#5046](https://github.com/microsoft/STL/pull/5046)
     + Also fixed our `memmove()` optimization (used by `copy_n()`, `ranges::copy_n`, and more) to avoid emitting compiler warnings with certain iterators.
   * Fixed `filesystem::directory_entry::refresh` for nonexistent network paths to avoid sporadically failing on Windows 11 24H2. [#5077](https://github.com/microsoft/STL/pull/5077)
+  * Fixed `basic_istream::get()` and `basic_istream::getline()` to never write a null terminator into zero-sized buffers, and to always write a null terminator otherwise. [#5073](https://github.com/microsoft/STL/pull/5073)
 - Improved performance:
   * Added vectorized implementations of:
     + `find_end()` and `ranges::find_end`, for 1-byte and 2-byte elements. [#4943](https://github.com/microsoft/STL/pull/4943) [#5041](https://github.com/microsoft/STL/pull/5041) [#5042](https://github.com/microsoft/STL/pull/5042)
