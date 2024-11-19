@@ -36,8 +36,9 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Improved performance:
   * Added vectorized implementations of:
     + `find_end()` and `ranges::find_end`, for 1-byte and 2-byte elements. [#4943](https://github.com/microsoft/STL/pull/4943) [#5041](https://github.com/microsoft/STL/pull/5041) [#5042](https://github.com/microsoft/STL/pull/5042)
-    + `basic_string::find()`. [#5048](https://github.com/microsoft/STL/pull/5048)
-    + `basic_string::rfind()`. [#5057](https://github.com/microsoft/STL/pull/5057)
+    + `basic_string::find()` for a substring. [#5048](https://github.com/microsoft/STL/pull/5048)
+    + `basic_string::rfind()` for a substring. [#5057](https://github.com/microsoft/STL/pull/5057)
+    + `basic_string::rfind()` for a single character. [#5087](https://github.com/microsoft/STL/pull/5087)
   * Helped the compiler auto-vectorize:
     + `adjacent_difference()`. [#4958](https://github.com/microsoft/STL/pull/4958) [#5061](https://github.com/microsoft/STL/pull/5061) [#5079](https://github.com/microsoft/STL/pull/5079) [#5097](https://github.com/microsoft/STL/pull/5097)
   * Updated `array` and `vector`'s spaceship comparison operators to take advantage of the vectorized implementation of `lexicographical_compare_three_way()`. [#5078](https://github.com/microsoft/STL/pull/5078)
