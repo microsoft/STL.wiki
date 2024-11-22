@@ -58,6 +58,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Code cleanups:
   * Replaced SFINAE with concepts in C++20-and-later code. [#5044](https://github.com/microsoft/STL/pull/5044)
   * Various cleanups (described in detail in the PRs, not repeated here). [#5058](https://github.com/microsoft/STL/pull/5058)
+  * Removed compiler bug workarounds. [#5103](https://github.com/microsoft/STL/pull/5103)
 - Infrastructure improvements:
   * Updated dependencies. [#5082](https://github.com/microsoft/STL/pull/5082)
     + Updated build compiler to VS 2022 17.13 Preview 1.
