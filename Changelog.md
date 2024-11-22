@@ -50,6 +50,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Removed `locale::id`'s non-Standard constructor from `size_t` and implicit conversion operator to `size_t`. [#5067](https://github.com/microsoft/STL/pull/5067)
     + For user-visible headers, at least. They remain dllexported for binary compatibility.
   * Silenced CodeQL warnings. [#5072](https://github.com/microsoft/STL/pull/5072)
+  * Improved `mutex` assertions to distinguish "unlock of unowned mutex" from "unlock of mutex not owned by the current thread". [#5099](https://github.com/microsoft/STL/pull/5099)
 - Improved test coverage:
   * Increased the consistency of the `swap_ranges()` benchmark by adding allocators to control alignment. [#5043](https://github.com/microsoft/STL/pull/5043)
   * Updated our LLVM submodule, including new tests. [#5038](https://github.com/microsoft/STL/pull/5038)
