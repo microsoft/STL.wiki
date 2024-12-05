@@ -44,6 +44,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed `filesystem::equivalent()` to return correct results when shared folders are involved. [#5130](https://github.com/microsoft/STL/pull/5130)
   * Fixed `chrono::weekday`'s constructor to avoid integer overflow for extreme inputs. [#5156](https://github.com/microsoft/STL/pull/5156)
   * Fixed `regex` to reject bogus character class ranges like `R"([\d-e])"`. [#5158](https://github.com/microsoft/STL/pull/5158)
+  * Fixed `wregex` to correctly handle negated character class escapes (`\D` for non-digits, `\S` for non-whitespace, `\W` for non-words) when matching against Unicode characters. [#5160](https://github.com/microsoft/STL/pull/5160)
+    + This fix is limited to negated character class escapes outside of square-bracket character classes.
 - Improved performance:
   * Added vectorized implementations of:
     + `basic_string::find()` for a character. [#5101](https://github.com/microsoft/STL/pull/5101)
