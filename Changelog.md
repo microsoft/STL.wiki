@@ -27,6 +27,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 # VS 2022 17.14
 
 ## Expected in VS 2022 17.14 Preview 1
+- Merged LWG issue resolutions:
+  * [LWG-4169](https://cplusplus.github.io/LWG/issue4169) [#5128](https://github.com/microsoft/STL/pull/5128) `std::atomic<T>`'s default constructor should be constrained
 - Fixed bugs:
   * Fixed `system_category().message()` to prefer US English, followed by the system locale, with an ultimate fallback of [`FormatMessageA`](https://learn.microsoft.com/en-us/windows/win32/api/winbase/nf-winbase-formatmessagea#parameters)'s behavior for `dwLanguageId == 0`. [#5104](https://github.com/microsoft/STL/pull/5104)
     + This is consistent with `generic_category().message()` (which always returns US English in our implementation) and has the best chance of returning something intelligible instead of `"unknown error"` or `"???"`.
