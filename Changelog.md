@@ -27,6 +27,9 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 # VS 2022 17.14
 
 ## Expected in VS 2022 17.14 Preview 1
+- Improved performance:
+  * Added vectorized implementations of:
+    + `basic_string::find()` for a character. [#5101](https://github.com/microsoft/STL/pull/5101)
 - Enhanced behavior:
   * Enabled `/ALTERNATENAME` machinery for Clang, slightly improving performance and simplifying test coverage. [#5098](https://github.com/microsoft/STL/pull/5098)
 
