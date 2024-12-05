@@ -41,6 +41,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + This is consistent with `generic_category().message()` (which always returns US English in our implementation) and has the best chance of returning something intelligible instead of `"unknown error"` or `"???"`.
     + This fixed a regression that was introduced by [#2669](https://github.com/microsoft/STL/pull/2669) in VS 2022 17.3.
   * Fixed `filesystem::equivalent()` to return correct results when shared folders are involved. [#5130](https://github.com/microsoft/STL/pull/5130)
+  * Fixed `chrono::weekday`'s constructor to avoid integer overflow for extreme inputs. [#5156](https://github.com/microsoft/STL/pull/5156)
 - Improved performance:
   * Added vectorized implementations of:
     + `basic_string::find()` for a character. [#5101](https://github.com/microsoft/STL/pull/5101)
