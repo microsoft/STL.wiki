@@ -27,7 +27,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 # VS 2022 17.14
 
 ## Expected in VS 2022 17.14 Preview 1
-- No changes yet.
+- Enhanced behavior:
+  * Enabled `/ALTERNATENAME` machinery for Clang, slightly improving performance and simplifying test coverage. [#5098](https://github.com/microsoft/STL/pull/5098)
 
 <!-- VS 2022 17.13 is 5e0ddadefd38b9ab50f2b8772ad4cb001133fd9d -->
 # VS 2022 17.13
