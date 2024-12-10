@@ -2,8 +2,8 @@
 - [VC Redist Lockdown](#vc-redist-lockdown)
 - [Expected in VS 2022 17.14 Preview 1](#expected-in-vs-2022-1714-preview-1)
 - [Expected in VS 2022 17.13 Preview 3](#expected-in-vs-2022-1713-preview-3)
-- [Expected in VS 2022 17.13 Preview 2](#expected-in-vs-2022-1713-preview-2)
-- [VS 2022 17.13 Preview 1](#vs-2022-1713-preview-1) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.13 Preview 2](#vs-2022-1713-preview-2) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.13 Preview 1](#vs-2022-1713-preview-1)
 - [VS 2022 17.12](#vs-2022-1712) - latest production version, see the [VS 2022 Release Notes][]
 - [VS 2022 17.11](#vs-2022-1711)
 - [VS 2022 17.10](#vs-2022-1710)
@@ -98,7 +98,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Updated the PR/CI system to Windows Server 2025.
 - Updated `_MSVC_STL_UPDATE`. [#5064](https://github.com/microsoft/STL/pull/5064)
 
-## Expected in VS 2022 17.13 Preview 2
+## VS 2022 17.13 Preview 2
 - Fixed bugs:
   * Fixed compiler errors when constructing a `packaged_task` from a move-only function object. [#4946](https://github.com/microsoft/STL/pull/4946)
   * For Clang `/fp:fast`, fixed `<cmath>` and `<limits>` to avoid emitting `-Wnan-infinity-disabled` warnings, except when `numeric_limits::infinity()`/`quiet_NaN()`/`signaling_NaN()` are specifically called. [#4990](https://github.com/microsoft/STL/pull/4990)
