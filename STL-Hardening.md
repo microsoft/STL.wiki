@@ -18,6 +18,8 @@
 
 # Audit of CDL checks (as of 2024-12-09)
 
+<details><summary>Click to expand:</summary>
+
 * `vector`
   + `pop_back`
   + `operator[]`
@@ -179,6 +181,14 @@
   + `mdspan(const mdspan<OtherElementType, OtherExtents, OtherLayoutPolicy, OtherAccessor>&)`
   + `operator[]`
   + `size`
+
+</details>
+
+# Optimization issues
+
+* [VSO-1556181](https://devdiv.visualstudio.com/DevDiv/_workitems/edit/1556181) `gsl::span` CQ deficiency: predicate inference weakness #1
+* [VSO-1556194](https://devdiv.visualstudio.com/DevDiv/_workitems/edit/1556194) `gsl::span` CQ deficiency: useless multibyte copy
+* [VSO-1556195](https://devdiv.visualstudio.com/DevDiv/_workitems/edit/1556195) `gsl::span` CQ deficiency: predicate inference weakness #2
 
 # Reference
 
