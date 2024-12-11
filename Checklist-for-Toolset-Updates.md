@@ -29,7 +29,7 @@ Toolset Update
 ===
 1. Create a new branch in your own fork.
 2. Edit `$/azure-devops/create-1es-hosted-pool.ps1` and `$/azure-devops/provision-image.ps1` to make the changes/updates you want to make. Most changes will be merely updating version numbers which happens in `provision-image.ps1`.
-   * Check [Azure VM spot pricing](https://azure.microsoft.com/en-us/pricing/details/virtual-machines/windows/) and the [internal price list](https://microsoft.sharepoint.com/teams/azureinternal/Pricing/SitePages/Home.aspx).
+   * Check the [internal price list](https://microsoft.sharepoint.com/teams/azureinternal/Pricing/SitePages/Home.aspx).
    * To find available VM sizes:
      ```pwsh
      (Get-AzVMSize -Location eastus2).Name | Sort-Object
