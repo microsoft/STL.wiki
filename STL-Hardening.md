@@ -5,8 +5,10 @@
   + [ ] [libc++'s hardening modes](https://libcxx.llvm.org/Hardening.html)
   + [ ] Existing CDL checks (below)
 * [ ] Design a consistent policy for what should be hardened
-* [ ] Design an opt-out mechanism
-  + It will need to be on-by-default to make any difference whatsoever
+* [ ] Design how this will be controlled, and its defaults
+  + Opt-in means virtually no users will benefit, but has the least performance requirements
+  + Implied-by-`/sdl` means some users will benefit automatically
+  + Opt-out means all users will benefit automatically, but has the most stringent performance requirements
 * [ ] Design a termination mechanism:
   + Is CDL's termination mechanism ideal?
   + Should violations terminate the program differently?
