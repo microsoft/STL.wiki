@@ -51,6 +51,13 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + `basic_string::find()` for a character. [#5101](https://github.com/microsoft/STL/pull/5101)
 - Enhanced behavior:
   * Enabled `/ALTERNATENAME` machinery for Clang, slightly improving performance and simplifying test coverage. [#5098](https://github.com/microsoft/STL/pull/5098)
+- Code cleanups:
+  * Removed compiler bug workarounds. [#5186](https://github.com/microsoft/STL/pull/5186)
+- Infrastructure improvements:
+  * Updated dependencies. [#5186](https://github.com/microsoft/STL/pull/5186)
+    + Updated build compiler to VS 2022 17.13 Preview 2.
+    + Updated Python to 3.13.1.
+    + Updated VMs to compute-optimized [F32as_v6](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/compute-optimized/fasv6-series).
 
 <!-- VS 2022 17.13 is 5e0ddadefd38b9ab50f2b8772ad4cb001133fd9d -->
 # VS 2022 17.13
