@@ -47,7 +47,9 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed `wregex` to correctly handle negated character class escapes (`\D` for non-digits, `\S` for non-whitespace, `\W` for non-words) when matching against Unicode characters. [#5160](https://github.com/microsoft/STL/pull/5160)
     + This fix is limited to negated character class escapes outside of square-bracket character classes.
   * Fixed `push_range()` for `stack`, `queue`, and `priority_queue` to forward the range to `c.append_range()` when possible, exactly as depicted in the Standard. [#5168](https://github.com/microsoft/STL/pull/5168)
-  * Fixed `ranges::to` to call `ranges::begin` and `ranges::end` exactly as depicted in the Standard. [#5173](https://github.com/microsoft/STL/pull/5173)
+  * Fixed code to call `ranges::begin` and `ranges::end` exactly as depicted in the Standard:
+    + `ranges::to`. [#5173](https://github.com/microsoft/STL/pull/5173)
+    + `range_formatter`. [#5178](https://github.com/microsoft/STL/pull/5178)
 - Improved performance:
   * Added vectorized implementations of:
     + `basic_string::find()` for a character. [#5101](https://github.com/microsoft/STL/pull/5101)
