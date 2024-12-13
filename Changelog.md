@@ -62,6 +62,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Updated build compiler to VS 2022 17.13 Preview 2.
     + Updated Python to 3.13.1.
     + Updated VMs to compute-optimized [F32as_v6](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/compute-optimized/fasv6-series).
+- Updated `_MSVC_STL_UPDATE`. [#5162](https://github.com/microsoft/STL/pull/5162)
 
 <!-- VS 2022 17.13 is 5e0ddadefd38b9ab50f2b8772ad4cb001133fd9d -->
 # VS 2022 17.13
