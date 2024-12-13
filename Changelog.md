@@ -51,6 +51,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + `basic_string::find()` for a character. [#5101](https://github.com/microsoft/STL/pull/5101)
 - Enhanced behavior:
   * Enabled `/ALTERNATENAME` machinery for Clang, slightly improving performance and simplifying test coverage. [#5098](https://github.com/microsoft/STL/pull/5098)
+- Improved test coverage:
+  * Simplified the test harness by dropping `ctest`. Now we always directly invoke `stl-lit.py`. [#5169](https://github.com/microsoft/STL/pull/5169)
 - Code cleanups:
   * Removed compiler bug workarounds. [#5186](https://github.com/microsoft/STL/pull/5186)
 - Infrastructure improvements:
