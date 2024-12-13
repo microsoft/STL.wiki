@@ -49,6 +49,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Improved performance:
   * Added vectorized implementations of:
     + `basic_string::find()` for a character. [#5101](https://github.com/microsoft/STL/pull/5101)
+  * Improved the vectorized implementations of:
+    + `basic_string::find_first_of()` and `basic_string::find_last_of()`. [#5029](https://github.com/microsoft/STL/pull/5029)
 - Enhanced behavior:
   * Enabled `/ALTERNATENAME` machinery for Clang, slightly improving performance and simplifying test coverage. [#5098](https://github.com/microsoft/STL/pull/5098)
 - Improved test coverage:
