@@ -56,6 +56,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Improved the vectorized implementations of:
     + `basic_string::find_first_of()` and `basic_string::find_last_of()`. [#5029](https://github.com/microsoft/STL/pull/5029)
 - Enhanced behavior:
+  * `std::expected`, `std::unexpected`, and all STL exception types are now marked `[[nodiscard]]`. [#5174](https://github.com/microsoft/STL/pull/5174)
+    + This affects all user-defined functions returning these types by value. It also affects any directly constructed temporaries that are immediately discarded.
   * Enabled `/ALTERNATENAME` machinery for Clang, slightly improving performance and simplifying test coverage. [#5098](https://github.com/microsoft/STL/pull/5098)
 - Improved debugger visualization:
   * Improved the visualizers for `basic_string_view` and its iterators by suppressing irrelevant pointer values. [#5176](https://github.com/microsoft/STL/pull/5176)
