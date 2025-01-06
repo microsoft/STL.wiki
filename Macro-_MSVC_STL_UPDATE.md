@@ -4,6 +4,7 @@ Here are the historical values of this macro, verified from actual installations
 
 [`_MSC_VER`][predefined_macros] | Visual Studio | `_MSVC_STL_UPDATE` | Required Clang | Required CUDA | Notes
 ------:|:-----------------|:----------|:---------|:------------|:--------------------------------------------
+`1942` | VS 2022 17.12    | `202408L` |          |             |
 `1941` | VS 2022 17.11    | `202405L` |          | CUDA 12.4.0 |
 `1940` | VS 2022 17.10    | `202402L` | Clang 17 |             | CUDA 12.4.0 began allowing `_MSC_VER=1940`
 `1939` | VS 2022 17.9     | `202310L` |          |             |
