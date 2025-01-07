@@ -64,6 +64,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Dramatically simplified how the visualizers for `basic_string` and its iterators are implemented. [#5177](https://github.com/microsoft/STL/pull/5177)
 - Improved test coverage:
   * Simplified the test harness by dropping `ctest`. Now we always directly invoke `stl-lit.py`. [#5169](https://github.com/microsoft/STL/pull/5169)
+  * Improved the test harness to warn only once when a compiler is missing. [#5199](https://github.com/microsoft/STL/pull/5199)
 - Code cleanups:
   * Removed compiler bug workarounds. [#5186](https://github.com/microsoft/STL/pull/5186)
 - Infrastructure improvements:
@@ -108,7 +109,6 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Increased the consistency of the `swap_ranges()` benchmark by adding allocators to control alignment. [#5043](https://github.com/microsoft/STL/pull/5043)
   * Updated our LLVM submodule, including new tests. [#5038](https://github.com/microsoft/STL/pull/5038)
   * Divided the increasingly large test for vectorized algorithms into smaller parts, extracting `mismatch()`, `lexicographical_compare()`, and `lexicographical_compare_three_way()` into a separate test. [#5063](https://github.com/microsoft/STL/pull/5063)
-  * Improved the test harness to warn only once when a compiler is missing. [#5199](https://github.com/microsoft/STL/pull/5199)
 - Code cleanups:
   * Replaced SFINAE with concepts in C++20-and-later code. [#5044](https://github.com/microsoft/STL/pull/5044)
   * Various cleanups (described in detail in the PRs, not repeated here). [#5058](https://github.com/microsoft/STL/pull/5058)
