@@ -57,6 +57,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed code to call `ranges::begin` and `ranges::end` exactly as depicted in the Standard:
     + `ranges::to`. [#5173](https://github.com/microsoft/STL/pull/5173)
     + `range_formatter`. [#5178](https://github.com/microsoft/STL/pull/5178)
+  * Fixed compiler errors in `range_formatter` involving highly unusual contiguous ranges. [#5187](https://github.com/microsoft/STL/pull/5187)
 - Improved performance:
   * Added vectorized implementations of:
     + `basic_string::find()` for a character. [#5101](https://github.com/microsoft/STL/pull/5101)
