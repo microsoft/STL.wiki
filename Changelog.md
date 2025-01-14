@@ -51,6 +51,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed `regex`'s `basic` grammar to parse a single digit for backreferences. [#5167](https://github.com/microsoft/STL/pull/5167)
   * Fixed `regex`'s internal buffers to grow geometrically. [#5175](https://github.com/microsoft/STL/pull/5175)
   * Fixed `regex`'s behavior for the special character `.` (dot). [#5192](https://github.com/microsoft/STL/pull/5192)
+  * Fixed `regex`'s constructor to accept (null, zero) arguments. [#5211](https://github.com/microsoft/STL/pull/5211)
   * Fixed `push_range()` for `stack`, `queue`, and `priority_queue` to forward the range to `c.append_range()` when possible, exactly as depicted in the Standard. [#5168](https://github.com/microsoft/STL/pull/5168)
   * Fixed code to call `ranges::begin` and `ranges::end` exactly as depicted in the Standard:
     + `ranges::to`. [#5173](https://github.com/microsoft/STL/pull/5173)
