@@ -60,6 +60,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + `basic_string::find()` for a character. [#5101](https://github.com/microsoft/STL/pull/5101)
   * Improved the vectorized implementations of:
     + `basic_string::find_first_of()` and `basic_string::find_last_of()`. [#5029](https://github.com/microsoft/STL/pull/5029)
+  * `regex_traits::translate()` is now an identity function, as required by the Standard, instead of an expensive locale operation. [#5209](https://github.com/microsoft/STL/pull/5209)
 - Enhanced behavior:
   * `std::expected`, `std::unexpected`, and all STL exception types are now marked `[[nodiscard]]`. [#5174](https://github.com/microsoft/STL/pull/5174)
     + This affects all user-defined functions returning these types by value. It also affects any directly constructed temporaries that are immediately discarded.
