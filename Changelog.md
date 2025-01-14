@@ -47,6 +47,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed `regex` to reject bogus character class ranges like `R"([\d-e])"`. [#5158](https://github.com/microsoft/STL/pull/5158)
   * Fixed `wregex` to correctly handle negated character class escapes (`\D` for non-digits, `\S` for non-whitespace, `\W` for non-words) when matching against Unicode characters. [#5160](https://github.com/microsoft/STL/pull/5160)
     + This fix is limited to negated character class escapes outside of square-bracket character classes.
+  * Partially fixed `wregex`'s behavior for negated character class escapes inside square-bracket character classes. [#5214](https://github.com/microsoft/STL/pull/5214)
   * Fixed multiple `regex` bugs involving character ranges in case-insensitive mode. [#5164](https://github.com/microsoft/STL/pull/5164)
   * Fixed `regex`'s `basic` grammar to parse a single digit for backreferences. [#5167](https://github.com/microsoft/STL/pull/5167)
   * Fixed `regex`'s internal buffers to grow geometrically. [#5175](https://github.com/microsoft/STL/pull/5175)
