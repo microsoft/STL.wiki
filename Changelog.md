@@ -59,6 +59,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + `ranges::to`. [#5173](https://github.com/microsoft/STL/pull/5173)
     + `range_formatter`. [#5178](https://github.com/microsoft/STL/pull/5178)
   * Fixed compiler errors in `range_formatter` involving highly unusual contiguous ranges. [#5187](https://github.com/microsoft/STL/pull/5187)
+  * Fixed heterogeneous lookup for unordered containers to follow the Standard, allowing braced initializer lists to be used as arguments. [#5208](https://github.com/microsoft/STL/pull/5208)
 - Improved performance:
   * Added vectorized implementations of:
     + `basic_string::find()` for a character. [#5101](https://github.com/microsoft/STL/pull/5101)
