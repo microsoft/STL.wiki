@@ -72,6 +72,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Improved test coverage:
   * Simplified the test harness by dropping `ctest`. Now we always directly invoke `stl-lit.py`. [#5169](https://github.com/microsoft/STL/pull/5169)
   * Improved the test harness to warn only once when a compiler is missing. [#5199](https://github.com/microsoft/STL/pull/5199)
+  * Categorized libcxx test failures. [#5231](https://github.com/microsoft/STL/pull/5231)
 - Code cleanups:
   * Removed compiler bug workarounds. [#5186](https://github.com/microsoft/STL/pull/5186)
 - Infrastructure improvements:
