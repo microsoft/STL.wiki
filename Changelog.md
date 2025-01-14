@@ -27,6 +27,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 # VS 2022 17.14
 
 ## Expected in VS 2022 17.14 Preview 1
+- Merged C++26 features:
+  * [P3323R1](https://wg21.link/P3323R1) [#5213](https://github.com/microsoft/STL/pull/5213) Forbid `atomic<cv T>`, Specify `atomic_ref<cv T>`
 - Merged LWG issue resolutions:
   * [LWG-3133](https://cplusplus.github.io/LWG/issue3133) [#5157](https://github.com/microsoft/STL/pull/5157) Modernizing numeric type requirements
   * [LWG-3900](https://cplusplus.github.io/LWG/issue3900) [#5150](https://github.com/microsoft/STL/pull/5150) The `allocator_arg_t` overloads of `generator::promise_type::operator new` should not be constrained
