@@ -1,7 +1,7 @@
 # Plan
 
 * Review:
-  + [ ] [P3471R1](https://isocpp.org/files/papers/P3471R1.html) Standard Library Hardening
+  + [x] [P3471R1](https://isocpp.org/files/papers/P3471R1.html) Standard Library Hardening
   + [ ] [libc++'s hardening modes](https://libcxx.llvm.org/Hardening.html)
   + [ ] Existing CDL checks (below)
 * [ ] Design a consistent policy for what should be hardened
@@ -25,14 +25,17 @@
 * `vector`
   + `pop_back`
   + `operator[]`
+    - :white_check_mark: P3471R1's proposed wording
   + `front`
   + `back`
 * `vector<bool>`
   + `operator[]`
+    - :white_check_mark: P3471R1's proposed wording
   + `front`
   + `back`
 * `deque`
   + `operator[]`
+    - :white_check_mark: P3471R1's proposed wording
   + `front`
   + `back`
 * `list`
@@ -44,20 +47,24 @@
   + `front`
 * `basic_string`
   + `operator[]`
+    - :white_check_mark: P3471R1's proposed wording
   + `front`
   + `back`
   + `resize_and_overwrite`
 * `basic_string_view`
   + `basic_string_view(const_pointer, size_type)`
   + `operator[]`
+    - :white_check_mark: P3471R1's proposed wording
   + `front`
   + `back`
   + `remove_prefix`
   + `remove_suffix`
 * `array`
   + `operator[]`
+    - :white_check_mark: P3471R1's proposed wording
 * `array<T, 0>`
   + `operator[]`
+    - :white_check_mark: P3471R1's proposed wording
   + `front`
   + `back`
 * `ranges::view_interface`
@@ -103,10 +110,14 @@
   + `operator>=`
 * `optional`
   + `operator*`
+    - :white_check_mark: P3471R1's proposed wording
   + `operator->`
+    - :white_check_mark: P3471R1's proposed wording
 * `expected<T, E>`
   + `operator->`
+    - :white_check_mark: P3471R1's proposed wording
   + `operator*`
+    - :white_check_mark: P3471R1's proposed wording
   + `error`
 * `expected<void, E>`
   + `operator*`
@@ -121,6 +132,7 @@
   + `subspan`
   + `size_bytes`
   + `operator[]`
+    - :white_check_mark: P3471R1's proposed wording
   + `front`
   + `back`
 * `iota_view`
@@ -195,3 +207,21 @@
 # Reference
 
 * [#5090](https://github.com/microsoft/STL/issues/5090) "Implement a hardened mode"
+
+-----
+
+# [P3471R1](https://isocpp.org/files/papers/P3471R1.html) Standard Library Hardening
+
+Stephan's highlights:
+
+> Hardening needs to be lightweight enough to be used in production environments. In our experience, a debug-only approach is not sufficient to really move the needle security-wise. Thus, the goal is to identify the minimal set of checks that would deliver the most value to users while requiring minimal overhead, with a particular focus on memory safety as a major source of security vulnerabilities. Checking *all* preconditions in the library is an explicit non-goal, and would be impossible for many semantic requirements anyway.
+
+> To reiterate the last point, an important design principle is that hardening needs to be lightweight enough for production use by a wide variety of real-world programs. In our experience in libc++, a small set of checks that is widely used delivers far more value than a more extensive set of checks that is only enabled by select few users. Thankfully, many of the most valuable checks, such as checking for out-of-bounds access in standard containers, also happen to be relatively cheap.
+
+> In the initial proposal, we decide to focus on hardened preconditions that prevent out-of-bounds memory access, i.e., compromise the memory safety of the program. These are some of the most valuable for the user since they help prevent potential security vulnerabilities; many of them are also relatively cheap to implement. More hardened preconditions can potentially be added in the future, but the intent is for their number to be limited to keep hardening viable for production use. Specifically, the proposal is to add hardened preconditions to:
+
+> * Accessors of sequence containers, `std::span`, `std::mdspan`, `std::string`, `std::string_view` and other similar classes that might attempt to access non-existent elements (e.g. `back()` on an empty container or `operator[]` with an invalid index).
+> * Modifiers of sequence containers and string classes that assume the container to be non-empty (e.g. `pop_back()`).
+> * Accessors of `optional` and `expected` that expect the object to be non-empty.
+
+> In our experience, hardening all of these operations is trivial to implement and provides significant security value.
