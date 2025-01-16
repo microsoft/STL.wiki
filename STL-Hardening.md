@@ -2,7 +2,7 @@
 
 * Review:
   + [x] [P3471R1](https://isocpp.org/files/papers/P3471R1.html) Standard Library Hardening
-  + [ ] Existing CDL checks (below)
+  + [x] Existing CDL checks (below)
   + [ ] [libc++'s hardening modes](https://libcxx.llvm.org/Hardening.html)
 * [ ] Design a consistent policy for what should be hardened
 * [ ] Design how this will be controlled, and its defaults
