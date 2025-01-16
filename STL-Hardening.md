@@ -161,48 +161,76 @@
     - :white_check_mark: P3471R1's design
 * `generator::iterator`
   + `operator*`
+    - :x: Should be excluded - not checking all library preconditions
   + `operator++`
+    - :x: Should be excluded - not checking all library preconditions
 * `generator`
   + `begin`
+    - :x: Should be excluded - not checking all library preconditions
 * `iota_view`
   + `iota_view(W)`
+    - :x: Should be excluded - not checking all library preconditions
   + `iota_view(type_identity_t<W>, type_identity_t<Bound>)`
+    - :x: Should be excluded - not checking all library preconditions
   + `iota_view(Iter, Sent)`
+    - :x: Should be excluded - not checking all library preconditions
 * `repeat_view::iterator`
   + `operator++`
+    - :x: Should be excluded - not checking all library preconditions
   + `operator--`
+    - :x: Should be excluded - not checking all library preconditions
   + `operator+=`
+    - :x: Should be excluded - not checking all library preconditions
   + `operator-=`
+    - :x: Should be excluded - not checking all library preconditions
 * `repeat_view`
   + `repeat_view(const T&, Bound)`
+    - :x: Should be excluded - not checking all library preconditions
   + `repeat_view(T&&, Bound)`
+    - :x: Should be excluded - not checking all library preconditions
   + `repeat_view(piecewise_construct_t, tuple<TArgs...>, tuple<BoundArgs...>)`
+    - :x: Should be excluded - not checking all library preconditions
 * `filter_view`
   + `pred`
+    - :x: Should be excluded - not checking all library preconditions
   + `begin`
+    - :x: Should be excluded - not checking all library preconditions
 * `take_view`
   + `take_view(V, range_difference_t<V>)`
+    - :x: Should be excluded - not checking all library preconditions
 * `take_while_view`
   + `pred`
+    - :x: Should be excluded - not checking all library preconditions
   + `end`
+    - :x: Should be excluded - not checking all library preconditions
 * `drop_view`
   + `drop_view(V, range_difference_t<V>)`
+    - :x: Should be excluded - not checking all library preconditions
 * `drop_while_view`
   + `pred`
+    - :x: Should be excluded - not checking all library preconditions
   + `begin`
+    - :x: Should be excluded - not checking all library preconditions
 * `views::counted`
   + `operator()`
+    - :x: Should be excluded - not checking all library preconditions
 * `chunk_view`
   + `chunk_view(V, range_difference_t<V>)`
+    - :x: Should be excluded - not checking all library preconditions
 * `slide_view`
   + `slide_view(V, range_difference_t<V>)`
+    - :x: Should be excluded - not checking all library preconditions
 * `chunk_by_view`
   + `pred`
+    - :x: Should be excluded - not checking all library preconditions
   + `begin`
+    - :x: Should be excluded - not checking all library preconditions
 * `stride_view`
   + `stride_view(V, range_difference_t<V>)`
+    - :x: Should be excluded - not checking all library preconditions
 * `cartesian_product_view`
   + `size`
+    - :x: Should be excluded - not checking all library preconditions
 
 ## `valarray`
 
