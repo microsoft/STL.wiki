@@ -248,20 +248,32 @@
 
 * `extents`
   + `extents(VARIOUS ARGS)`
+    - :x: Should be excluded - not checking all library preconditions
   + `static_extent`
+    - :x: Should be excluded - not checking all library preconditions
   + `extent`
+    - :x: Should be excluded - not checking all library preconditions
 * `layout_left::mapping`
   + `mapping(VARIOUS ARGS)`
+    - :x: Should be excluded - not checking all library preconditions
   + `stride`
+    - :x: Should be excluded - not checking all library preconditions
   + `operator()`
+    - :x: Should be excluded - not checking all library preconditions
 * `layout_right::mapping`
   + `mapping(VARIOUS ARGS)`
+    - :x: Should be excluded - not checking all library preconditions
   + `stride`
+    - :x: Should be excluded - not checking all library preconditions
   + `operator()`
+    - :x: Should be excluded - not checking all library preconditions
 * `layout_stride::mapping`
   + `mapping(VARIOUS ARGS)`
+    - :x: Should be excluded - not checking all library preconditions
   + `stride`
+    - :x: Should be excluded - not checking all library preconditions
   + `operator()`
+    - :x: Should be excluded - not checking all library preconditions
 
 ## Other types
 
