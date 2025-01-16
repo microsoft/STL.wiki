@@ -205,35 +205,11 @@
 ## `valarray`
 
 * `valarray`
-  + `operator*=`
-  + `operator/=`
-  + `operator%=`
-  + `operator+=`
-  + `operator-=`
-  + `operator^=`
-  + `operator|=`
-  + `operator&=`
-  + `operator<<=`
-  + `operator>>=`
   + `operator[]`
-  + `operator*`
-  + `operator/`
-  + `operator%`
-  + `operator+`
-  + `operator-`
-  + `operator^`
-  + `operator&`
-  + `operator|`
-  + `operator<<`
-  + `operator>>`
-  + `operator&&`
-  + `operator||`
-  + `operator==`
-  + `operator!=`
-  + `operator<`
-  + `operator>`
-  + `operator<=`
-  + `operator>=`
+    - :white_check_mark: P3471R1's design
+    - :grey_question: `valarray` is an unusual, rarely-used, high-performance data structure. It's unclear whether it should be hardened.
+  + 28 binary operators, e.g. `operator*=` and `operator+`
+    - :x: Should be excluded - checking that the `valarray`s are the same size is not relevant for memory safety, as long as `operator[]` is hardened
 
 ## `mdspan` support types
 
@@ -258,6 +234,7 @@
 
 * `condition_variable`
   + `wait_until(unique_lock&, const time_point&)`
+    - :x: Should be excluded - not relevant for memory safety
 
 # Optimization issues
 
