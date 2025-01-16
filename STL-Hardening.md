@@ -112,13 +112,21 @@
 
 * `span`
   + `span(It, size_type)`
+    - :white_check_mark: Limited to spans with static extents, verifying valid construction is important to verify that elements actually exist
   + `span(It, End)`
+    - :white_check_mark: Limited to spans with static extents, verifying valid construction is important to verify that elements actually exist
   + `span(R&&)`
+    - :white_check_mark: Limited to spans with static extents, verifying valid construction is important to verify that elements actually exist
   + `span(const span<OtherElementType, OtherExtent>&)`
+    - :white_check_mark: Limited to spans with static extents, verifying valid construction is important to verify that elements actually exist
   + `first`
+    - :white_check_mark: Similar to `pop_back`
   + `last`
+    - :white_check_mark: Similar to `pop_front`
   + `subspan`
+    - :white_check_mark: Similar to `pop_front` and `pop_back`
   + `size_bytes`
+    - :x: Should be excluded - `size` would have to be extremely bogus for `size_bytes` to overflow, i.e. the `span` is already doomed
   + `operator[]`
     - :white_check_mark: P3471R1's proposed wording
   + `front`
@@ -127,10 +135,13 @@
     - :white_check_mark: P3471R1's design
 * `mdspan`
   + `static_extent`
+    - :x: Should be excluded - not checking all library preconditions
   + `mdspan(const mdspan<OtherElementType, OtherExtents, OtherLayoutPolicy, OtherAccessor>&)`
+    - :x: Should be excluded - not checking all library preconditions
   + `operator[]`
     - :white_check_mark: P3471R1's design
   + `size`
+    - :x: Should be excluded - checking for a pathological overflow case
 
 ## `optional` and `expected`
 
