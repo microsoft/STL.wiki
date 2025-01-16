@@ -2,8 +2,8 @@
 
 * Review:
   + [x] [P3471R1](https://isocpp.org/files/papers/P3471R1.html) Standard Library Hardening
-  + [ ] [libc++'s hardening modes](https://libcxx.llvm.org/Hardening.html)
   + [ ] Existing CDL checks (below)
+  + [ ] [libc++'s hardening modes](https://libcxx.llvm.org/Hardening.html)
 * [ ] Design a consistent policy for what should be hardened
 * [ ] Design how this will be controlled, and its defaults
   + Opt-in means virtually no users will benefit, but has the least performance requirements
@@ -102,7 +102,9 @@
   + `back`
     - :white_check_mark: P3471R1's design
   + `remove_prefix`
+    - :white_check_mark: Morally equivalent to `pop_front`
   + `remove_suffix`
+    - :white_check_mark: Morally equivalent to `pop_back`
 
 ## Spans
 
@@ -141,12 +143,12 @@
   + `operator*`
     - :white_check_mark: P3471R1's proposed wording
   + `error`
-    - :white_check_mark: P3471R1's design
+    - :white_check_mark: Logically follows from P3471R1's design
 * `expected<void, E>`
   + `operator*`
-    - :white_check_mark: P3471R1's design
+    - :white_check_mark: An interesting case, as this is a precondition with no behavior, but hardening seems justified, as when `has_value()` is `false`, then an operation has failed
   + `error`
-    - :white_check_mark: P3471R1's design
+    - :white_check_mark: Logically follows from P3471R1's design
 
 # Ranges
 
