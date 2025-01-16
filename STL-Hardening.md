@@ -27,24 +27,33 @@
   + `operator[]`
     - :white_check_mark: P3471R1's proposed wording
   + `front`
+    - :white_check_mark: P3471R1's design
   + `back`
+    - :white_check_mark: P3471R1's design
 * `vector<bool>`
   + `operator[]`
     - :white_check_mark: P3471R1's proposed wording
   + `front`
+    - :white_check_mark: P3471R1's design
   + `back`
+    - :white_check_mark: P3471R1's design
 * `deque`
   + `operator[]`
     - :white_check_mark: P3471R1's proposed wording
   + `front`
+    - :white_check_mark: P3471R1's design
   + `back`
+    - :white_check_mark: P3471R1's design
 * `list`
   + `front`
+    - :white_check_mark: P3471R1's design
   + `back`
+    - :white_check_mark: P3471R1's design
   + `pop_front`
   + `pop_back`
 * `forward_list`
   + `front`
+    - :white_check_mark: P3471R1's design
 * `array`
   + `operator[]`
     - :white_check_mark: P3471R1's proposed wording
@@ -52,7 +61,9 @@
   + `operator[]`
     - :white_check_mark: P3471R1's proposed wording
   + `front`
+    - :white_check_mark: P3471R1's design
   + `back`
+    - :white_check_mark: P3471R1's design
 
 ## Strings
 
@@ -60,14 +71,18 @@
   + `operator[]`
     - :white_check_mark: P3471R1's proposed wording
   + `front`
+    - :white_check_mark: P3471R1's design
   + `back`
+    - :white_check_mark: P3471R1's design
   + `resize_and_overwrite`
 * `basic_string_view`
   + `basic_string_view(const_pointer, size_type)`
   + `operator[]`
     - :white_check_mark: P3471R1's proposed wording
   + `front`
+    - :white_check_mark: P3471R1's design
   + `back`
+    - :white_check_mark: P3471R1's design
   + `remove_prefix`
   + `remove_suffix`
 
@@ -85,11 +100,14 @@
   + `operator[]`
     - :white_check_mark: P3471R1's proposed wording
   + `front`
+    - :white_check_mark: P3471R1's design
   + `back`
+    - :white_check_mark: P3471R1's design
 * `mdspan`
   + `static_extent`
   + `mdspan(const mdspan<OtherElementType, OtherExtents, OtherLayoutPolicy, OtherAccessor>&)`
   + `operator[]`
+    - :white_check_mark: P3471R1's design
   + `size`
 
 ## `optional` and `expected`
