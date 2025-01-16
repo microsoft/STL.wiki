@@ -90,11 +90,13 @@
   + `back`
     - :white_check_mark: P3471R1's design
   + `resize_and_overwrite`
+    - :x: Should be excluded - not hardened by libc++, difficult to mess up the operation's returned size
   + `pop_back`
     - :white_check_mark: P3471R1's design
     - :warning: Missing from CDL!
 * `basic_string_view`
   + `basic_string_view(const_pointer, size_type)`
+    - :x: Should be excluded - checking for (null, non-zero) is not critical
   + `operator[]`
     - :white_check_mark: P3471R1's proposed wording
   + `front`
