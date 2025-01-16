@@ -150,7 +150,7 @@
   + `error`
     - :white_check_mark: Logically follows from P3471R1's design
 
-# Ranges
+## Ranges
 
 * `ranges::view_interface`
   + `operator[]`
@@ -159,14 +159,6 @@
     - :white_check_mark: P3471R1's design
   + `back`
     - :white_check_mark: P3471R1's design
-* `generator::iterator`
-  + `operator*`
-    - :x: Should be excluded - not checking all library preconditions
-  + `operator++`
-    - :x: Should be excluded - not checking all library preconditions
-* `generator`
-  + `begin`
-    - :x: Should be excluded - not checking all library preconditions
 * `iota_view`
   + `iota_view(W)`
     - :x: Should be excluded - not checking all library preconditions
@@ -232,6 +224,17 @@
   + `size`
     - :x: Should be excluded - not checking all library preconditions
 
+## `generator`
+
+* `generator::iterator`
+  + `operator*`
+    - :x: Should be excluded - not checking all library preconditions
+  + `operator++`
+    - :x: Should be excluded - not checking all library preconditions
+* `generator`
+  + `begin`
+    - :x: Should be excluded - not checking all library preconditions
+
 ## `valarray`
 
 * `valarray`
@@ -260,7 +263,7 @@
   + `stride`
   + `operator()`
 
-# Other types
+## Other types
 
 * `condition_variable`
   + `wait_until(unique_lock&, const time_point&)`
