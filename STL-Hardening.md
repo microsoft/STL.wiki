@@ -23,12 +23,13 @@
 ## Sequence containers
 
 * `vector`
-  + `pop_back`
   + `operator[]`
     - :white_check_mark: P3471R1's proposed wording
   + `front`
     - :white_check_mark: P3471R1's design
   + `back`
+    - :white_check_mark: P3471R1's design
+  + `pop_back`
     - :white_check_mark: P3471R1's design
 * `vector<bool>`
   + `operator[]`
@@ -37,6 +38,9 @@
     - :white_check_mark: P3471R1's design
   + `back`
     - :white_check_mark: P3471R1's design
+  + `pop_back`
+    - :white_check_mark: P3471R1's design
+    - :warning: Missing from CDL!
 * `deque`
   + `operator[]`
     - :white_check_mark: P3471R1's proposed wording
@@ -44,16 +48,27 @@
     - :white_check_mark: P3471R1's design
   + `back`
     - :white_check_mark: P3471R1's design
+  + `pop_front`
+    - :white_check_mark: P3471R1's design
+    - :warning: Missing from CDL!
+  + `pop_back`
+    - :white_check_mark: P3471R1's design
+    - :warning: Missing from CDL!
 * `list`
   + `front`
     - :white_check_mark: P3471R1's design
   + `back`
     - :white_check_mark: P3471R1's design
   + `pop_front`
+    - :white_check_mark: P3471R1's design
   + `pop_back`
+    - :white_check_mark: P3471R1's design
 * `forward_list`
   + `front`
     - :white_check_mark: P3471R1's design
+  + `pop_front`
+    - :white_check_mark: P3471R1's design
+    - :warning: Missing from CDL!
 * `array`
   + `operator[]`
     - :white_check_mark: P3471R1's proposed wording
@@ -75,6 +90,9 @@
   + `back`
     - :white_check_mark: P3471R1's design
   + `resize_and_overwrite`
+  + `pop_back`
+    - :white_check_mark: P3471R1's design
+    - :warning: Missing from CDL!
 * `basic_string_view`
   + `basic_string_view(const_pointer, size_type)`
   + `operator[]`
@@ -123,16 +141,22 @@
   + `operator*`
     - :white_check_mark: P3471R1's proposed wording
   + `error`
+    - :white_check_mark: P3471R1's design
 * `expected<void, E>`
   + `operator*`
+    - :white_check_mark: P3471R1's design
   + `error`
+    - :white_check_mark: P3471R1's design
 
 # Ranges
 
 * `ranges::view_interface`
-  + `front`
-  + `back`
   + `operator[]`
+    - :white_check_mark: P3471R1's design
+  + `front`
+    - :white_check_mark: P3471R1's design
+  + `back`
+    - :white_check_mark: P3471R1's design
 * `generator::iterator`
   + `operator*`
   + `operator++`
