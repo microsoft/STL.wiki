@@ -20,7 +20,7 @@
 
 # Audit of CDL checks (as of 2024-12-09)
 
-<details><summary>Click to expand:</summary>
+## Sequence containers
 
 * `vector`
   + `pop_back`
@@ -45,6 +45,17 @@
   + `pop_back`
 * `forward_list`
   + `front`
+* `array`
+  + `operator[]`
+    - :white_check_mark: P3471R1's proposed wording
+* `array<T, 0>`
+  + `operator[]`
+    - :white_check_mark: P3471R1's proposed wording
+  + `front`
+  + `back`
+
+## Strings
+
 * `basic_string`
   + `operator[]`
     - :white_check_mark: P3471R1's proposed wording
@@ -59,55 +70,30 @@
   + `back`
   + `remove_prefix`
   + `remove_suffix`
-* `array`
-  + `operator[]`
-    - :white_check_mark: P3471R1's proposed wording
-* `array<T, 0>`
+
+## Spans
+
+* `span`
+  + `span(It, size_type)`
+  + `span(It, End)`
+  + `span(R&&)`
+  + `span(const span<OtherElementType, OtherExtent>&)`
+  + `first`
+  + `last`
+  + `subspan`
+  + `size_bytes`
   + `operator[]`
     - :white_check_mark: P3471R1's proposed wording
   + `front`
   + `back`
-* `ranges::view_interface`
-  + `front`
-  + `back`
+* `mdspan`
+  + `static_extent`
+  + `mdspan(const mdspan<OtherElementType, OtherExtents, OtherLayoutPolicy, OtherAccessor>&)`
   + `operator[]`
-* `condition_variable`
-  + `wait_until(unique_lock&, const time_point&)`
-* `generator::iterator`
-  + `operator*`
-  + `operator++`
-* `generator`
-  + `begin`
-* `valarray`
-  + `operator*=`
-  + `operator/=`
-  + `operator%=`
-  + `operator+=`
-  + `operator-=`
-  + `operator^=`
-  + `operator|=`
-  + `operator&=`
-  + `operator<<=`
-  + `operator>>=`
-  + `operator[]`
-  + `operator*`
-  + `operator/`
-  + `operator%`
-  + `operator+`
-  + `operator-`
-  + `operator^`
-  + `operator&`
-  + `operator|`
-  + `operator<<`
-  + `operator>>`
-  + `operator&&`
-  + `operator||`
-  + `operator==`
-  + `operator!=`
-  + `operator<`
-  + `operator>`
-  + `operator<=`
-  + `operator>=`
+  + `size`
+
+## `optional` and `expected`
+
 * `optional`
   + `operator*`
     - :white_check_mark: P3471R1's proposed wording
@@ -122,19 +108,18 @@
 * `expected<void, E>`
   + `operator*`
   + `error`
-* `span`
-  + `span(It, size_type)`
-  + `span(It, End)`
-  + `span(R&&)`
-  + `span(const span<OtherElementType, OtherExtent>&)`
-  + `first`
-  + `last`
-  + `subspan`
-  + `size_bytes`
-  + `operator[]`
-    - :white_check_mark: P3471R1's proposed wording
+
+# Ranges
+
+* `ranges::view_interface`
   + `front`
   + `back`
+  + `operator[]`
+* `generator::iterator`
+  + `operator*`
+  + `operator++`
+* `generator`
+  + `begin`
 * `iota_view`
   + `iota_view(W)`
   + `iota_view(type_identity_t<W>, type_identity_t<Bound>)`
@@ -174,6 +159,42 @@
   + `stride_view(V, range_difference_t<V>)`
 * `cartesian_product_view`
   + `size`
+
+## `valarray`
+
+* `valarray`
+  + `operator*=`
+  + `operator/=`
+  + `operator%=`
+  + `operator+=`
+  + `operator-=`
+  + `operator^=`
+  + `operator|=`
+  + `operator&=`
+  + `operator<<=`
+  + `operator>>=`
+  + `operator[]`
+  + `operator*`
+  + `operator/`
+  + `operator%`
+  + `operator+`
+  + `operator-`
+  + `operator^`
+  + `operator&`
+  + `operator|`
+  + `operator<<`
+  + `operator>>`
+  + `operator&&`
+  + `operator||`
+  + `operator==`
+  + `operator!=`
+  + `operator<`
+  + `operator>`
+  + `operator<=`
+  + `operator>=`
+
+## `mdspan` support types
+
 * `extents`
   + `extents(VARIOUS ARGS)`
   + `static_extent`
@@ -190,13 +211,11 @@
   + `mapping(VARIOUS ARGS)`
   + `stride`
   + `operator()`
-* `mdspan`
-  + `static_extent`
-  + `mdspan(const mdspan<OtherElementType, OtherExtents, OtherLayoutPolicy, OtherAccessor>&)`
-  + `operator[]`
-  + `size`
 
-</details>
+# Other types
+
+* `condition_variable`
+  + `wait_until(unique_lock&, const time_point&)`
 
 # Optimization issues
 
