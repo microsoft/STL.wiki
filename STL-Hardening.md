@@ -23,277 +23,143 @@
 
 ## Sequence containers
 
-* `vector`
-  + `operator[]`
-    - :white_check_mark: P3471R1's proposed wording
-  + `front`
-    - :white_check_mark: P3471R1's design
-  + `back`
-    - :white_check_mark: P3471R1's design
-  + `pop_back`
-    - :white_check_mark: P3471R1's design
-* `vector<bool>`
-  + `operator[]`
-    - :white_check_mark: P3471R1's proposed wording
-  + `front`
-    - :white_check_mark: P3471R1's design
-  + `back`
-    - :white_check_mark: P3471R1's design
-  + `pop_back`
-    - :white_check_mark: P3471R1's design
-    - :warning: Missing from CDL!
-* `deque`
-  + `operator[]`
-    - :white_check_mark: P3471R1's proposed wording
-  + `front`
-    - :white_check_mark: P3471R1's design
-  + `back`
-    - :white_check_mark: P3471R1's design
-  + `pop_front`
-    - :white_check_mark: P3471R1's design
-    - :warning: Missing from CDL!
-  + `pop_back`
-    - :white_check_mark: P3471R1's design
-    - :warning: Missing from CDL!
-* `list`
-  + `front`
-    - :white_check_mark: P3471R1's design
-  + `back`
-    - :white_check_mark: P3471R1's design
-  + `pop_front`
-    - :white_check_mark: P3471R1's design
-  + `pop_back`
-    - :white_check_mark: P3471R1's design
-* `forward_list`
-  + `front`
-    - :white_check_mark: P3471R1's design
-  + `pop_front`
-    - :white_check_mark: P3471R1's design
-    - :warning: Missing from CDL!
-* `array`
-  + `operator[]`
-    - :white_check_mark: P3471R1's proposed wording
-* `array<T, 0>`
-  + `operator[]`
-    - :white_check_mark: P3471R1's proposed wording
-  + `front`
-    - :white_check_mark: P3471R1's design
-  + `back`
-    - :white_check_mark: P3471R1's design
+Class          | Member       | Notes
+---------------|--------------|------
+`vector`       | `operator[]` | :white_check_mark: P3471R1's proposed wording
+`vector`       | `front`      | :white_check_mark: P3471R1's design
+`vector`       | `back`       | :white_check_mark: P3471R1's design
+`vector`       | `pop_back`   | :white_check_mark: P3471R1's design
+`vector<bool>` | `operator[]` | :white_check_mark: P3471R1's proposed wording
+`vector<bool>` | `front`      | :white_check_mark: P3471R1's design
+`vector<bool>` | `back`       | :white_check_mark: P3471R1's design
+`vector<bool>` | `pop_back`   | :white_check_mark: P3471R1's design<br>:warning: Missing from CDL!
+`deque`        | `operator[]` | :white_check_mark: P3471R1's proposed wording
+`deque`        | `front`      | :white_check_mark: P3471R1's design
+`deque`        | `back`       | :white_check_mark: P3471R1's design
+`deque`        | `pop_front`  | :white_check_mark: P3471R1's design<br>:warning: Missing from CDL!
+`deque`        | `pop_back`   | :white_check_mark: P3471R1's design<br>:warning: Missing from CDL!
+`list`         | `front`      | :white_check_mark: P3471R1's design
+`list`         | `back`       | :white_check_mark: P3471R1's design
+`list`         | `pop_front`  | :white_check_mark: P3471R1's design
+`list`         | `pop_back`   | :white_check_mark: P3471R1's design
+`forward_list` | `front`      | :white_check_mark: P3471R1's design
+`forward_list` | `pop_front`  | :white_check_mark: P3471R1's design<br>:warning: Missing from CDL!
+`array`        | `operator[]` | :white_check_mark: P3471R1's proposed wording
+`array<T, 0>`  | `operator[]` | :white_check_mark: P3471R1's proposed wording
+`array<T, 0>`  | `front`      | :white_check_mark: P3471R1's design
+`array<T, 0>`  | `back`       | :white_check_mark: P3471R1's design
 
 ## Strings
 
-* `basic_string`
-  + `operator[]`
-    - :white_check_mark: P3471R1's proposed wording
-  + `front`
-    - :white_check_mark: P3471R1's design
-  + `back`
-    - :white_check_mark: P3471R1's design
-  + `resize_and_overwrite`
-    - :x: Should be excluded - not hardened by libc++, difficult to mess up the operation's returned size
-  + `pop_back`
-    - :white_check_mark: P3471R1's design
-    - :warning: Missing from CDL!
-* `basic_string_view`
-  + `basic_string_view(const_pointer, size_type)`
-    - :x: Should be excluded - checking for (null, non-zero) is not critical
-  + `operator[]`
-    - :white_check_mark: P3471R1's proposed wording
-  + `front`
-    - :white_check_mark: P3471R1's design
-  + `back`
-    - :white_check_mark: P3471R1's design
-  + `remove_prefix`
-    - :white_check_mark: Morally equivalent to `pop_front`
-  + `remove_suffix`
-    - :white_check_mark: Morally equivalent to `pop_back`
+Class               | Member                    | Notes
+--------------------|---------------------------|------
+`basic_string`      | `operator[]`              | :white_check_mark: P3471R1's proposed wording
+`basic_string`      | `front`                   | :white_check_mark: P3471R1's design
+`basic_string`      | `back`                    | :white_check_mark: P3471R1's design
+`basic_string`      | `resize_and_overwrite`    | :x: Should be excluded - not hardened by libc++, difficult to mess up the operation's returned size
+`basic_string`      | `pop_back`                | :white_check_mark: P3471R1's design<br>:warning: Missing from CDL!
+`basic_string_view` | `basic_string_view(P, N)` | :x: Should be excluded - checking for (null, non-zero) is not critical
+`basic_string_view` | `operator[]`              | :white_check_mark: P3471R1's proposed wording
+`basic_string_view` | `front`                   | :white_check_mark: P3471R1's design
+`basic_string_view` | `back`                    | :white_check_mark: P3471R1's design
+`basic_string_view` | `remove_prefix`           | :white_check_mark: Morally equivalent to `pop_front`
+`basic_string_view` | `remove_suffix`           | :white_check_mark: Morally equivalent to `pop_back`
 
 ## Spans
 
-* `span`
-  + `span(It, size_type)`
-    - :white_check_mark: Limited to spans with static extents, verifying valid construction is important to verify that elements actually exist
-  + `span(It, End)`
-    - :white_check_mark: Limited to spans with static extents, verifying valid construction is important to verify that elements actually exist
-  + `span(R&&)`
-    - :white_check_mark: Limited to spans with static extents, verifying valid construction is important to verify that elements actually exist
-  + `span(const span<OtherElementType, OtherExtent>&)`
-    - :white_check_mark: Limited to spans with static extents, verifying valid construction is important to verify that elements actually exist
-  + `first`
-    - :white_check_mark: Similar to `pop_back`
-  + `last`
-    - :white_check_mark: Similar to `pop_front`
-  + `subspan`
-    - :white_check_mark: Similar to `pop_front` and `pop_back`
-  + `size_bytes`
-    - :x: Should be excluded - `size` would have to be extremely bogus for `size_bytes` to overflow, i.e. the `span` is already doomed
-  + `operator[]`
-    - :white_check_mark: P3471R1's proposed wording
-  + `front`
-    - :white_check_mark: P3471R1's design
-  + `back`
-    - :white_check_mark: P3471R1's design
-* `mdspan`
-  + `static_extent`
-    - :x: Should be excluded - not checking all library preconditions
-  + `mdspan(const mdspan<OtherElementType, OtherExtents, OtherLayoutPolicy, OtherAccessor>&)`
-    - :x: Should be excluded - not checking all library preconditions
-  + `operator[]`
-    - :white_check_mark: P3471R1's design
-  + `size`
-    - :x: Should be excluded - checking for a pathological overflow case
+Class    | Member          | Notes
+---------|-----------------|------
+`span`   | `span(ARGS)`    | :white_check_mark: Limited to spans with static extents, verifying valid construction is important to verify that elements actually exist
+`span`   | `first`         | :white_check_mark: Similar to `pop_back`
+`span`   | `last`          | :white_check_mark: Similar to `pop_front`
+`span`   | `subspan`       | :white_check_mark: Similar to `pop_front` and `pop_back`
+`span`   | `size_bytes`    | :x: Should be excluded - `size` would have to be extremely bogus for `size_bytes` to overflow, i.e. the `span` is already doomed
+`span`   | `operator[]`    | :white_check_mark: P3471R1's proposed wording
+`span`   | `front`         | :white_check_mark: P3471R1's design
+`span`   | `back`          | :white_check_mark: P3471R1's design
+`mdspan` | `static_extent` | :x: Should be excluded - not checking all library preconditions
+`mdspan` | `mdspan(OTHER)` | :x: Should be excluded - not checking all library preconditions
+`mdspan` | `operator[]`    | :white_check_mark: P3471R1's design
+`mdspan` | `size`          | :x: Should be excluded - checking for a pathological overflow case
 
 ## `optional` and `expected`
 
-* `optional`
-  + `operator*`
-    - :white_check_mark: P3471R1's proposed wording
-  + `operator->`
-    - :white_check_mark: P3471R1's proposed wording
-* `expected<T, E>`
-  + `operator->`
-    - :white_check_mark: P3471R1's proposed wording
-  + `operator*`
-    - :white_check_mark: P3471R1's proposed wording
-  + `error`
-    - :white_check_mark: Logically follows from P3471R1's design
-* `expected<void, E>`
-  + `operator*`
-    - :white_check_mark: An interesting case, as this is a precondition with no behavior, but hardening seems justified, as when `has_value()` is `false`, then an operation has failed
-  + `error`
-    - :white_check_mark: Logically follows from P3471R1's design
+Class               | Member       | Notes
+--------------------|--------------|------
+`optional`          | `operator*`  | :white_check_mark: P3471R1's proposed wording
+`optional`          | `operator->` | :white_check_mark: P3471R1's proposed wording
+`expected<T, E>`    | `operator->` | :white_check_mark: P3471R1's proposed wording
+`expected<T, E>`    | `operator*`  | :white_check_mark: P3471R1's proposed wording
+`expected<T, E>`    | `error`      | :white_check_mark: Logically follows from P3471R1's design
+`expected<void, E>` | `operator*`  | :white_check_mark: Precondition with no behavior; when `has_value()` is `false`, then an operation has failed
+`expected<void, E>` | `error`      | :white_check_mark: Logically follows from P3471R1's design
 
 ## Ranges
 
-* `ranges::view_interface`
-  + `operator[]`
-    - :white_check_mark: P3471R1's design
-  + `front`
-    - :white_check_mark: P3471R1's design
-  + `back`
-    - :white_check_mark: P3471R1's design
-* `iota_view`
-  + `iota_view(W)`
-    - :x: Should be excluded - not checking all library preconditions
-  + `iota_view(type_identity_t<W>, type_identity_t<Bound>)`
-    - :x: Should be excluded - not checking all library preconditions
-  + `iota_view(Iter, Sent)`
-    - :x: Should be excluded - not checking all library preconditions
-* `repeat_view::iterator`
-  + `operator++`
-    - :x: Should be excluded - not checking all library preconditions
-  + `operator--`
-    - :x: Should be excluded - not checking all library preconditions
-  + `operator+=`
-    - :x: Should be excluded - not checking all library preconditions
-  + `operator-=`
-    - :x: Should be excluded - not checking all library preconditions
-* `repeat_view`
-  + `repeat_view(const T&, Bound)`
-    - :x: Should be excluded - not checking all library preconditions
-  + `repeat_view(T&&, Bound)`
-    - :x: Should be excluded - not checking all library preconditions
-  + `repeat_view(piecewise_construct_t, tuple<TArgs...>, tuple<BoundArgs...>)`
-    - :x: Should be excluded - not checking all library preconditions
-* `filter_view`
-  + `pred`
-    - :x: Should be excluded - not checking all library preconditions
-  + `begin`
-    - :x: Should be excluded - not checking all library preconditions
-* `take_view`
-  + `take_view(V, range_difference_t<V>)`
-    - :x: Should be excluded - not checking all library preconditions
-* `take_while_view`
-  + `pred`
-    - :x: Should be excluded - not checking all library preconditions
-  + `end`
-    - :x: Should be excluded - not checking all library preconditions
-* `drop_view`
-  + `drop_view(V, range_difference_t<V>)`
-    - :x: Should be excluded - not checking all library preconditions
-* `drop_while_view`
-  + `pred`
-    - :x: Should be excluded - not checking all library preconditions
-  + `begin`
-    - :x: Should be excluded - not checking all library preconditions
-* `views::counted`
-  + `operator()`
-    - :x: Should be excluded - not checking all library preconditions
-* `chunk_view`
-  + `chunk_view(V, range_difference_t<V>)`
-    - :x: Should be excluded - not checking all library preconditions
-* `slide_view`
-  + `slide_view(V, range_difference_t<V>)`
-    - :x: Should be excluded - not checking all library preconditions
-* `chunk_by_view`
-  + `pred`
-    - :x: Should be excluded - not checking all library preconditions
-  + `begin`
-    - :x: Should be excluded - not checking all library preconditions
-* `stride_view`
-  + `stride_view(V, range_difference_t<V>)`
-    - :x: Should be excluded - not checking all library preconditions
-* `cartesian_product_view`
-  + `size`
-    - :x: Should be excluded - not checking all library preconditions
+Class                    | Member              | Notes
+-------------------------|---------------------|------
+`ranges::view_interface` | `operator[]`        | :white_check_mark: P3471R1's design
+`ranges::view_interface` | `front`             | :white_check_mark: P3471R1's design
+`ranges::view_interface` | `back`              | :white_check_mark: P3471R1's design
+`iota_view`              | `iota_view(ARGS)`   | :x: Should be excluded - not checking all library preconditions
+`repeat_view::iterator`  | `operator++`        | :x: Should be excluded - not checking all library preconditions
+`repeat_view::iterator`  | `operator--`        | :x: Should be excluded - not checking all library preconditions
+`repeat_view::iterator`  | `operator+=`        | :x: Should be excluded - not checking all library preconditions
+`repeat_view::iterator`  | `operator-=`        | :x: Should be excluded - not checking all library preconditions
+`repeat_view`            | `repeat_view(ARGS)` | :x: Should be excluded - not checking all library preconditions
+`filter_view`            | `pred`              | :x: Should be excluded - not checking all library preconditions
+`filter_view`            | `begin`             | :x: Should be excluded - not checking all library preconditions
+`take_view`              | `take_view(ARGS)`   | :x: Should be excluded - not checking all library preconditions
+`take_while_view`        | `pred`              | :x: Should be excluded - not checking all library preconditions
+`take_while_view`        | `end`               | :x: Should be excluded - not checking all library preconditions
+`drop_view`              | `drop_view(ARGS)`   | :x: Should be excluded - not checking all library preconditions
+`drop_while_view`        | `pred`              | :x: Should be excluded - not checking all library preconditions
+`drop_while_view`        | `begin`             | :x: Should be excluded - not checking all library preconditions
+`views::counted`         | `operator()`        | :x: Should be excluded - not checking all library preconditions
+`chunk_view`             | `chunk_view(ARGS)`  | :x: Should be excluded - not checking all library preconditions
+`slide_view`             | `slide_view(ARGS)`  | :x: Should be excluded - not checking all library preconditions
+`chunk_by_view`          | `pred`              | :x: Should be excluded - not checking all library preconditions
+`chunk_by_view`          | `begin`             | :x: Should be excluded - not checking all library preconditions
+`stride_view`            | `stride_view(ARGS)` | :x: Should be excluded - not checking all library preconditions
+`cartesian_product_view` | `size`              | :x: Should be excluded - not checking all library preconditions
 
 ## `generator`
 
-* `generator::iterator`
-  + `operator*`
-    - :x: Should be excluded - not checking all library preconditions
-  + `operator++`
-    - :x: Should be excluded - not checking all library preconditions
-* `generator`
-  + `begin`
-    - :x: Should be excluded - not checking all library preconditions
+Class                 | Member       | Notes
+----------------------|--------------|------
+`generator::iterator` | `operator*`  | :x: Should be excluded - not checking all library preconditions
+`generator::iterator` | `operator++` | :x: Should be excluded - not checking all library preconditions
+`generator`           | `begin`      | :x: Should be excluded - not checking all library preconditions
 
 ## `valarray`
 
-* `valarray`
-  + `operator[]`
-    - :white_check_mark: P3471R1's design
-    - :grey_question: `valarray` is an unusual, rarely-used, high-performance data structure. It's unclear whether it should be hardened.
-  + 28 binary operators, e.g. `operator*=` and `operator+`
-    - :x: Should be excluded - checking that the `valarray`s are the same size is not relevant for memory safety, as long as `operator[]` is hardened
+Class      | Member        | Notes
+-----------|---------------|------
+`valarray` | `operator[]`  | :white_check_mark: P3471R1's design<br>:grey_question: `valarray` is an unusual, rarely-used, high-performance data structure. It's unclear whether it should be hardened.
+`valarray` | 28 binary ops | :x: Should be excluded - checking that the `valarray`s are the same size is not relevant for memory safety, as long as `operator[]` is hardened
 
 ## `mdspan` support types
 
-* `extents`
-  + `extents(VARIOUS ARGS)`
-    - :x: Should be excluded - not checking all library preconditions
-  + `static_extent`
-    - :x: Should be excluded - not checking all library preconditions
-  + `extent`
-    - :x: Should be excluded - not checking all library preconditions
-* `layout_left::mapping`
-  + `mapping(VARIOUS ARGS)`
-    - :x: Should be excluded - not checking all library preconditions
-  + `stride`
-    - :x: Should be excluded - not checking all library preconditions
-  + `operator()`
-    - :x: Should be excluded - not checking all library preconditions
-* `layout_right::mapping`
-  + `mapping(VARIOUS ARGS)`
-    - :x: Should be excluded - not checking all library preconditions
-  + `stride`
-    - :x: Should be excluded - not checking all library preconditions
-  + `operator()`
-    - :x: Should be excluded - not checking all library preconditions
-* `layout_stride::mapping`
-  + `mapping(VARIOUS ARGS)`
-    - :x: Should be excluded - not checking all library preconditions
-  + `stride`
-    - :x: Should be excluded - not checking all library preconditions
-  + `operator()`
-    - :x: Should be excluded - not checking all library preconditions
+Class                    | Member          | Notes
+-------------------------|-----------------|------
+`extents`                | `extents(ARGS)` | :x: Should be excluded - not checking all library preconditions
+`extents`                | `static_extent` | :x: Should be excluded - not checking all library preconditions
+`extents`                | `extent`        | :x: Should be excluded - not checking all library preconditions
+`layout_left::mapping`   | `mapping(ARGS)` | :x: Should be excluded - not checking all library preconditions
+`layout_left::mapping`   | `stride`        | :x: Should be excluded - not checking all library preconditions
+`layout_left::mapping`   | `operator()`    | :x: Should be excluded - not checking all library preconditions
+`layout_right::mapping`  | `mapping(ARGS)` | :x: Should be excluded - not checking all library preconditions
+`layout_right::mapping`  | `stride`        | :x: Should be excluded - not checking all library preconditions
+`layout_right::mapping`  | `operator()`    | :x: Should be excluded - not checking all library preconditions
+`layout_stride::mapping` | `mapping(ARGS)` | :x: Should be excluded - not checking all library preconditions
+`layout_stride::mapping` | `stride`        | :x: Should be excluded - not checking all library preconditions
+`layout_stride::mapping` | `operator()`    | :x: Should be excluded - not checking all library preconditions
 
 ## Other types
 
-* `condition_variable`
-  + `wait_until(unique_lock&, const time_point&)`
-    - :x: Should be excluded - not relevant for memory safety
+Class                | Member             | Notes
+---------------------|--------------------|------
+`condition_variable` | `wait_until(ARGS)` | :x: Should be excluded - not relevant for memory safety
 
 # Optimization issues
 
