@@ -25,6 +25,7 @@
   + Opt-in means virtually no users will benefit, but has the least performance requirements
   + Implied-by-`/sdl` means some users will benefit automatically
   + Opt-out means all users will benefit automatically, but has the most stringent performance requirements
+  + Have a coarse-grained macro plus fine-grained macros per class?
 * [ ] Design a termination mechanism:
   + Is CDL's termination mechanism ideal?
   + Should violations terminate the program differently?
