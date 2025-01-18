@@ -17,6 +17,7 @@
 * [ ] Design a consistent policy for what should be hardened
 * [ ] Bonus: Should `unique_ptr`, `shared_ptr`, and `function` destructors set their state to null, to defend against use-after-frees?
   + Should we instead use a bogus sentinel value, like pointer values forbidden by the x64 ISA, instead of trying to make dtors idempotent?
+    - Could be a selectable mode.
   + Comment product code clearly.
   + Update `VSO_0000000_wcfb01_idempotent_container_destructors` accordingly.
   + Does the optimizer skip such assignments?
