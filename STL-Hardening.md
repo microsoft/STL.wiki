@@ -5,6 +5,11 @@
   + [x] Existing CDL checks (below)
   + [ ] [libc++'s hardening modes](https://libcxx.llvm.org/Hardening.html)
 * [ ] Design a consistent policy for what should be hardened
+* [ ] Bonus: Should `unique_ptr`, `shared_ptr`, and `function` destructors set their state to null, to defend against use-after-frees?
+  + Comment product code clearly.
+  + Update `VSO_0000000_wcfb01_idempotent_container_destructors` accordingly.
+  + Does the optimizer skip such assignments?
+  + Consider adding an optimized configuration to the test.
 * [ ] Design how this will be controlled, and its defaults
   + Opt-in means virtually no users will benefit, but has the least performance requirements
   + Implied-by-`/sdl` means some users will benefit automatically
