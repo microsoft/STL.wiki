@@ -12,7 +12,7 @@
 
 * Review:
   + [x] [P3471R1](https://isocpp.org/files/papers/P3471R1.html) Standard Library Hardening
-  + [x] Existing CDL checks (below)
+  + [x] Existing CDL checks
   + [ ] [libc++'s hardening modes](https://libcxx.llvm.org/Hardening.html)
 * [ ] Design a consistent policy for what should be hardened
 * [ ] Bonus: In addition to `vector` and `string`, should `unique_ptr`, `shared_ptr`, and `function` destructors set their state to null, to defend against use-after-frees? What about `optional` - it should be set to empty, and possibly scribble over the storage?
@@ -22,11 +22,7 @@
   + Update `VSO_0000000_wcfb01_idempotent_container_destructors` accordingly.
   + Does the optimizer skip such assignments?
   + Consider adding an optimized configuration to the test.
-* [ ] Design how this will be controlled, and its defaults
-  + Opt-in means virtually no users will benefit, but has the least performance requirements
-  + Implied-by-`/sdl` means some users will benefit automatically
-  + Opt-out means all users will benefit automatically, but has the most stringent performance requirements
-  + Have a coarse-grained macro plus fine-grained macros per class?
+* [x] Design how this will be controlled, and its defaults
 * [ ] Design a termination mechanism:
   + Is CDL's termination mechanism ideal?
   + Should violations terminate the program differently?
@@ -207,3 +203,45 @@ Stephan's highlights:
 > * Accessors of `optional` and `expected` that expect the object to be non-empty.
 
 > In our experience, hardening all of these operations is trivial to implement and provides significant security value.
+
+# Control Macros
+
+## Coarse-Grained
+
+The coarse-grained macro defaults to `1` (enabled). Users can opt-out by defining it to `0` (disabled):
+
+* `_MSVC_STL_HARDENING`
+
+## Fine-Grained
+
+The fine-grained macros provide per-class control, and default to the value of the coarse-grained macro. Coarse-grained `1` + fine-grained `0` allows targeted opt-out for specific classes causing performance issues. Coarse-grained `0` + fine-grained `1` allows targeted opt-in for gradual adoption.
+
+* `_MSVC_STL_HARDENING_VECTOR`
+* `_MSVC_STL_HARDENING_DEQUE`
+* `_MSVC_STL_HARDENING_LIST`
+* `_MSVC_STL_HARDENING_FORWARD_LIST`
+* `_MSVC_STL_HARDENING_ARRAY`
+* `_MSVC_STL_HARDENING_BASIC_STRING`
+* `_MSVC_STL_HARDENING_BASIC_STRING_VIEW`
+* `_MSVC_STL_HARDENING_SPAN`
+* `_MSVC_STL_HARDENING_MDSPAN`
+* `_MSVC_STL_HARDENING_OPTIONAL`
+* `_MSVC_STL_HARDENING_EXPECTED`
+* `_MSVC_STL_HARDENING_RANGES_VIEW_INTERFACE`
+* `_MSVC_STL_HARDENING_VALARRAY`
+
+## Rationale
+
+We've successfully used coarse-grained + fine-grained macros for deprecation warnings. They're simple to explain to users (only the coarse-grained macro needs to be initially mentioned), provide as much control to users as they desire, and have very little maintenance burden. Importantly, they don't lead to a combinatoric explosion of mode complexity - all hardening checks are independent, so the ability to enable arbitrary subsets of checks doesn't increase testing burden.
+
+There are three possibilities for the default setting:
+
+* Disabled-by-default (i.e. opt-in) would lead to the least security improvement. *Nobody discovers optional modes.* This would be adopted internally, but by <1% of external users. It would lead to the least performance complaints but would not reduce the amount of optimizer work needed. It could actually make optimizer issues harder to discover, with less usage.
+* Controlled by some other setting, e.g. implied by [`/sdl`](https://learn.microsoft.com/en-us/cpp/build/reference/sdl-enable-additional-security-checks?view=msvc-170).
+* Enabled-by-default (i.e. opt-out) would lead to the most security improvement. Some users will encounter performance issues, but a quick search will lead them to the opt-out macro, and the optimizer team will receive valuable reports to investigate.
+
+Stephan believes that if we're serious about doing this, if security is the company's top priority, then STL Hardening needs to be enabled by default. There is the risk of a counterproductive backlash, but:
+
+* We've learned from `_SECURE_SCL`'s mistakes and the perf impact will be far less, even before the optimizer team can address issues.
+* Range-based for-loops (which did not exist in the 2005-2008 timeframe) and range-based algorithms sidestep the cost of `operator[]` checking.
+* Being ABI-independent means that code can easily opt-out.
