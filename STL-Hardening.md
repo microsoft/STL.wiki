@@ -31,7 +31,7 @@
   + Is CDL's termination mechanism ideal?
   + Should violations terminate the program differently?
   + Should it be customizable?
-  + Some users may slightly prefer `abort` so `SIGABRT` can be intercepted, but this is not absolutely necessary
+  + Some users may slightly prefer `abort` so `SIGABRT` can be intercepted, but this is not absolutely necessary; others prefer fastfail
 * [ ] With a design, make the code changes (should be the easy part as 90% of the work is already present)
 * [ ] Optimizations to mitigate perf impact, once we have examples of where the perf impact will be
   + Loop in the compiler back-end
