@@ -150,7 +150,7 @@ Class                 | Member       | Notes
 
 Class      | Member        | Notes
 -----------|---------------|------
-`valarray` | `operator[]`  | :white_check_mark: P3471R1's design<br>:grey_question: `valarray` is an unusual, rarely-used, high-performance data structure. It's unclear whether it should be hardened.
+`valarray` | `operator[]`  | :white_check_mark: P3471R1's design
 `valarray` | 28 binary ops | :x: Should be excluded - checking that the `valarray`s are the same size is not relevant for memory safety, as long as `operator[]` is hardened
 
 ## `mdspan` support types
