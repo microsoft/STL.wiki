@@ -34,6 +34,57 @@
   + Should we use `[[unlikely]]`?
   + Additional library changes may also be necessary
 
+# How does `_STL_VERIFY` work?
+
+```cpp
+_STL_VERIFY(cond, mesg);
+```
+
+When `cond` is `false`, calls:
+
+```cpp
+_STL_REPORT_ERROR(mesg);
+```
+
+That calls, in sequence:
+
+```cpp
+_RPTF0(_CRT_ASSERT, mesg);
+_STL_CRT_SECURE_INVALID_PARAMETER(mesg);
+```
+
+In release mode, `_RPTF0` has no effect. In debug mode (`defined(_DEBUG)`), `_RPTF0` calls `_CrtDbgReport` (to emit a CRT assertion). If the user selects Retry, this calls `_CrtDbgBreak`. If the user selects Abort, this immediately aborts. This is hookable via `_CrtSetReportHook2` and `_CrtSetReportHook`.
+
+Then, for `_STL_CRT_SECURE_INVALID_PARAMETER`:
+
+* This is entirely replaceable if the user has already defined `_STL_CRT_SECURE_INVALID_PARAMETER`. Otherwise,
+* If `_STL_CALL_ABORT_INSTEAD_OF_INVALID_PARAMETER` is defined, we call `::abort()`. (This was added for the STL's test harness.)
+* Otherwise in debug mode (`defined(_DEBUG)`), we directly call the CRT `_invalid_parameter` (as a codegen optimization to avoid emitting unused long strings for function names).
+* Otherwise in release mode, we call `_CRT_SECURE_INVALID_PARAMETER`.
+
+For `_CRT_SECURE_INVALID_PARAMETER`:
+
+* This is entirely replaceable if the user has already defined `_CRT_SECURE_INVALID_PARAMETER`.
+* For release mode, this calls `_invalid_parameter_noinfo_noreturn`, which cannot return. It has a comment saying:
+
+```cpp
+// By default, _CRT_SECURE_INVALID_PARAMETER in retail invokes
+// _invalid_parameter_noinfo_noreturn(), which is marked
+// __declspec(noreturn) and does not return control to the application.
+// Even if _set_invalid_parameter_handler() is used to set a new invalid
+// parameter handler which does return control to the application,
+// _invalid_parameter_noinfo_noreturn() will terminate the application
+// and invoke Watson. You can overwrite the definition of
+// _CRT_SECURE_INVALID_PARAMETER if you need.
+//
+// _CRT_SECURE_INVALID_PARAMETER is used in the Standard C++ Libraries
+// and the SafeInt library.
+```
+
+Indeed, `_invalid_parameter_noinfo_noreturn` calls `_invalid_parameter` followed by `_invoke_watson`.
+
+`_invoke_watson` prefers to `__fastfail(FAST_FAIL_INVALID_ARG)` when available (Win8+), otherwise it calls `TerminateProcess`.
+
 # Optimization issues
 
 * [VSO-1556181](https://devdiv.visualstudio.com/DevDiv/_workitems/edit/1556181) `gsl::span` CQ deficiency: predicate inference weakness #1
