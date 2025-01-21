@@ -17,6 +17,8 @@
   + [x] Existing CDL checks
   + [x] [libc++'s Hardening Modes](https://libcxx.llvm.org/Hardening.html)
 * [x] Choose a consistent policy for what should be hardened
+* [x] Design how this will be controlled, and its defaults
+* [x] Design a termination mechanism
 * [ ] Bonus: In addition to `vector` and `string`, should `unique_ptr`, `shared_ptr`, and `function` destructors set their state to null, to defend against use-after-frees? What about `optional` - it should be set to empty, and possibly scribble over the storage?
   + Instead of using null to make dtors idempotent, consider an option to use a sentinel value.
     - Default to decimal `19937`, provide an option to use an arbitrary value (potentially a function call, so "load" it once).
@@ -24,8 +26,6 @@
   + Update `VSO_0000000_wcfb01_idempotent_container_destructors` accordingly.
   + Does the optimizer skip such assignments?
   + Consider adding an optimized configuration to the test.
-* [x] Design how this will be controlled, and its defaults
-* [x] Design a termination mechanism
 * [ ] With a design, make the code changes (should be the easy part as 90% of the work is already present)
 * [ ] Optimizations to mitigate perf impact, once we have examples of where the perf impact will be
   + Loop in the compiler back-end
