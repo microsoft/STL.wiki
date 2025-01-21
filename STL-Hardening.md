@@ -10,10 +10,12 @@
 
 # Plan
 
+[P3471R1]: https://isocpp.org/files/papers/P3471R1.html
+
 * Review:
-  + [x] [P3471R1](https://isocpp.org/files/papers/P3471R1.html) Standard Library Hardening
+  + [x] [P3471R1][] Standard Library Hardening
   + [x] Existing CDL checks
-  + [ ] [libc++'s hardening modes](https://libcxx.llvm.org/Hardening.html)
+  + [x] [libc++'s Hardening Modes](https://libcxx.llvm.org/Hardening.html)
 * [ ] Design a consistent policy for what should be hardened
 * [ ] Bonus: In addition to `vector` and `string`, should `unique_ptr`, `shared_ptr`, and `function` destructors set their state to null, to defend against use-after-frees? What about `optional` - it should be set to empty, and possibly scribble over the storage?
   + Instead of using null to make dtors idempotent, consider an option to use a sentinel value.
@@ -43,7 +45,7 @@
 
 -----
 
-# [P3471R1](https://isocpp.org/files/papers/P3471R1.html) Standard Library Hardening
+# [P3471R1][] Standard Library Hardening
 
 Stephan's highlights:
 
@@ -252,3 +254,38 @@ Class                    | Member          | Notes
 Class                | Member             | Notes
 ---------------------|--------------------|------
 `condition_variable` | `wait_until(ARGS)` | :x: Should be excluded - not relevant for memory safety
+
+# [libc++'s Hardening Modes](https://libcxx.llvm.org/Hardening.html)
+
+Stephan's notes:
+
+## Hardening modes
+
+* They default to `none`, resulting in virtually no security improvement. *Nobody discovers optional modes.*
+  + Vendors can set different defaults, though.
+* Their `fast` mode is similar to what we're doing: "a set of security-critical checks that can be done with relatively little overhead in constant time and are intended to be used in production".
+* Their `extensive` mode is vaguely similar to what CDL was doing. Few users would be motivated to seek out additional, non-security-critical, more-performance-impacting checks for production.
+* Their `debug` mode is similar to IDL=2, which we enable by default in debug mode.
+
+## Assertion categories for `fast` mode
+
+* `valid-element-access` is similar to [P3471R1][]'s design. (Excluding their discussion of ABI-breaking iterator checks.)
+* `valid-input-range` is not part of [P3471R1][]'s design. These checks don't appear to be especially valuable:
+  + Reversed iterator pairs can be detected when they're random-access (we do this in IDL=2), but this is pretty hard to mess up. Most algorithms are called on entire containers, with `v.begin(), v.end()` directly in the source code. (Unlike `vec[idx]` where `idx` is some runtime value.) C++20 range-based algorithms make this even more difficult to mess up.
+  + Detecting different-parent iterator pairs requires breaking ABI. (We do this in IDL=2.) It's also pretty hard to mess up.
+
+## Termination mechanism
+
+They use LLVM's [`__builtin_trap()`](https://clang.llvm.org/docs/LanguageExtensions.html#builtin-trap) which emits a single instruction, or `abort()` if unavailable on the target. They say this minimizes the code size penalty.
+
+For us, that would be analogous to directly using `__fastfail`. Calling `::_invalid_parameter_noinfo_noreturn()`, which is separately compiled in the CRT, should have a reasonably small code size penalty (one function call, no arguments).
+
+Vendors, but not users, can override their termination mechanism.
+
+## ABI
+
+Their document discusses ABI-breaking bounded iterator modes. This is out of scope for us (ABI-breaking modes are effectively impossible to adopt).
+
+## Types
+
+We should harden `bitset`, not currently covered by CDL.
