@@ -86,6 +86,7 @@ The fine-grained macros provide per-class control, and default to the value of t
 * `_MSVC_STL_HARDENING_EXPECTED`
 * `_MSVC_STL_HARDENING_RANGES_VIEW_INTERFACE`
 * `_MSVC_STL_HARDENING_VALARRAY`
+* `_MSVC_STL_HARDENING_BITSET`
 
 ## Rationale
 
@@ -225,12 +226,13 @@ Class                 | Member       | Notes
 `generator::iterator` | `operator++` | :x: Should be excluded - not checking all library preconditions
 `generator`           | `begin`      | :x: Should be excluded - not checking all library preconditions
 
-## `valarray`
+## `valarray` and `bitset`
 
 Class      | Member        | Notes
 -----------|---------------|------
 `valarray` | `operator[]`  | :white_check_mark: P3471R1's design
 `valarray` | 28 binary ops | :x: Should be excluded - checking that the `valarray`s are the same size is not relevant for memory safety, as long as `operator[]` is hardened
+`bitset`   | `operator[]`  | :white_check_mark: P3471R1's design<br>:warning: Missing from CDL! (Thanks, libc++!)
 
 ## `mdspan` support types
 
