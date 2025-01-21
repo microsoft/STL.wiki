@@ -16,7 +16,7 @@
   + [x] [P3471R1][] Standard Library Hardening
   + [x] Existing CDL checks
   + [x] [libc++'s Hardening Modes](https://libcxx.llvm.org/Hardening.html)
-* [ ] Design a consistent policy for what should be hardened
+* [x] Choose a consistent policy for what should be hardened
 * [ ] Bonus: In addition to `vector` and `string`, should `unique_ptr`, `shared_ptr`, and `function` destructors set their state to null, to defend against use-after-frees? What about `optional` - it should be set to empty, and possibly scribble over the storage?
   + Instead of using null to make dtors idempotent, consider an option to use a sentinel value.
     - Default to decimal `19937`, provide an option to use an arbitrary value (potentially a function call, so "load" it once).
@@ -60,6 +60,8 @@ Stephan's highlights:
 > * Accessors of `optional` and `expected` that expect the object to be non-empty.
 
 > In our experience, hardening all of these operations is trivial to implement and provides significant security value.
+
+This provides a consistent policy for what should be hardened.
 
 # Control Macros
 
