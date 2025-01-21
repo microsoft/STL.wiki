@@ -32,9 +32,11 @@
 
 # Optimization issues
 
-* [VSO-1556181](https://devdiv.visualstudio.com/DevDiv/_workitems/edit/1556181) `gsl::span` CQ deficiency: predicate inference weakness #1
-* [VSO-1556194](https://devdiv.visualstudio.com/DevDiv/_workitems/edit/1556194) `gsl::span` CQ deficiency: useless multibyte copy
-* [VSO-1556195](https://devdiv.visualstudio.com/DevDiv/_workitems/edit/1556195) `gsl::span` CQ deficiency: predicate inference weakness #2
+* [ ] [VSO-1556181](https://devdiv.visualstudio.com/DevDiv/_workitems/edit/1556181) `gsl::span` CQ deficiency: predicate inference weakness #1
+* [ ] [VSO-1556194](https://devdiv.visualstudio.com/DevDiv/_workitems/edit/1556194) `gsl::span` CQ deficiency: useless multibyte copy
+* [ ] [VSO-1556195](https://devdiv.visualstudio.com/DevDiv/_workitems/edit/1556195) `gsl::span` CQ deficiency: predicate inference weakness #2
+
+Stephan pinged Troy Johnson about these on 2025-01-21.
 
 # Reference
 
