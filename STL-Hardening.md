@@ -17,8 +17,7 @@
 * [ ] Design a consistent policy for what should be hardened
 * [ ] Bonus: In addition to `vector` and `string`, should `unique_ptr`, `shared_ptr`, and `function` destructors set their state to null, to defend against use-after-frees? What about `optional` - it should be set to empty, and possibly scribble over the storage?
   + Instead of using null to make dtors idempotent, consider an option to use a sentinel value.
-    - Default to something like `0xED` bytes, similar to (but distinct from) [CRT debug heap fill patterns](https://learn.microsoft.com/en-us/cpp/c-runtime-library/crt-debug-heap-details?view=msvc-170).
-    - Provide an option to use an arbitrary constant value.
+    - Default to decimal `19937`, provide an option to use an arbitrary constant value.
   + Comment product code clearly.
   + Update `VSO_0000000_wcfb01_idempotent_container_destructors` accordingly.
   + Does the optimizer skip such assignments?
