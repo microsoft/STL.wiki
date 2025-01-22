@@ -19,13 +19,7 @@
 * [x] Choose a consistent policy for what should be hardened
 * [x] Design how this will be controlled, and its defaults
 * [x] Design a termination mechanism
-* [ ] Bonus: In addition to `vector` and `string`, should `unique_ptr`, `shared_ptr`, and `function` destructors set their state to null, to defend against use-after-frees? What about `optional` - it should be set to empty, and possibly scribble over the storage?
-  + Instead of using null to make dtors idempotent, consider an option to use a sentinel value.
-    - Default to decimal `19937`, provide an option to use an arbitrary value (potentially a function call, so "load" it once).
-  + Comment product code clearly.
-  + Update `VSO_0000000_wcfb01_idempotent_container_destructors` accordingly.
-  + Does the optimizer skip such assignments?
-  + Consider adding an optimized configuration to the test.
+* [x] Bonus: Design destructor pointer tombstones
 * [ ] With a design, make the code changes (should be the easy part as 90% of the work is already present)
 * [ ] Optimizations to mitigate perf impact, once we have examples of where the perf impact will be
   + Loop in the compiler back-end
@@ -293,3 +287,59 @@ Their document discusses ABI-breaking bounded iterator modes. This is out of sco
 ## Types
 
 We should harden `bitset`, not currently covered by CDL.
+
+# Bonus: Destructor pointer tombstones
+
+This is complementary to precondition hardening, which prevents access to non-existent elements. When containers and smart pointers are destroyed, their owned elements/objects no longer exist. To resist use-after-free mistakes, the destructors of containers and smart pointers should set their pointers to some invalid value, instead of continuing to point to deallocated memory.
+
+## Choosing a tombstone value
+
+Null is an obvious possibility, and it's certainly safer than nothing, but it could tempt users into making non-Standard assumptions. (We previously encountered cases where users assumed that `basic_string` could be repeatedly destroyed without harm.)
+
+Windows guarantees that the first 64K of address space is permanently bogus. Stephan believes that decimal `19937` is a good sentinel value, for the following reasons:
+
+* It's associated with the STL (`mt19937`), potentially making it easier to figure out "where did this value come from?" during debugging
+* It's in the middle-ish of 64K, ensuring that moderate-size additions and subtractions remain bogus
+* It's somewhat less than the 32K midpoint, leaving more room for addition offsets (which are much more likely when indexing)
+* It's odd (prime!), ensuring that it isn't usefully aligned for anything
+
+Users may want to customize this, potentially to a value that's chosen at runtime.
+
+## Classes
+
+* The most important containers:
+  + `vector`
+  + `basic_string`
+* The smart pointers:
+  + `unique_ptr`
+  + `shared_ptr`
+* Vaguely like a smart pointer (can own a dynamically allocated function object):
+  + `function`
+* Vaguely like a zero-or-one container:
+  + `optional`
+    - Setting it to empty will work with precondition hardening to prevent access to the object.
+    - Even though a `T&` or `T*` could have been previously obtained, we should not attempt to scribble over `T`'s bytes. That would be much more expensive, we don't know what bytes are valid for `T` (indeed, they may all be valid), and we should focus on cheap and significant interventions.
+
+## Control Macro
+
+`_MSVC_STL_DESTRUCTOR_TOMBSTONES`
+
+This defaults to `1` (enabled). Users can opt-out by defining it to `0` (disabled).
+
+## Value Macro
+
+`_MSVC_STL_UINTPTR_TOMBSTONE_VALUE`
+
+This defaults to `static_cast<uintptr_t>(19937)`, but can be entirely replaced. If replaced with a function call, it should be `::fully::qualified()`.
+
+If users replace this with `static_cast<uintptr_t>(0)`, they should get destructor idempotency for `vector` and `basic_string` (which we don't recommend, but previously had to support).
+
+## Special considerations
+
+This is applicable to raw pointers only. We'll use `if constexpr` to avoid messing with (extremely unusual) fancy pointers.
+
+This is applicable to runtime only. We'll use `_Is_constant_evaluated()` to avoid interfering with `constexpr` evaluation (where we can't use `reinterpret_cast`).
+
+We'll need to overhaul the `VSO_0000000_wcfb01_idempotent_container_destructors` test.
+
+We should check whether the optimizer skips such assignments.
