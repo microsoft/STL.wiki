@@ -343,3 +343,5 @@ This is applicable to runtime only. We'll use `_Is_constant_evaluated()` to avoi
 We'll need to overhaul the `VSO_0000000_wcfb01_idempotent_container_destructors` test.
 
 We should check whether the optimizer skips such assignments.
+
+For `basic_string` and `function`, we should think about whether the class should be set to "small mode", or "large mode" with tombstone pointer.
