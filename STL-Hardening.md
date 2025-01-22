@@ -21,9 +21,9 @@
 * [x] Design a termination mechanism
 * [x] Bonus: Design destructor pointer tombstones
 * [ ] Make the code changes (should be the easy part as 90% of the work is already present)
+  + We should use `[[likely]]` in `_STL_VERIFY`
 * [ ] Optimizations to mitigate perf impact, once we have examples of where the perf impact will be
   + Loop in the compiler back-end
-  + Should we use `[[unlikely]]`?
   + Additional library changes may also be necessary
 
 # Optimization issues
