@@ -330,9 +330,9 @@ This defaults to `1` (enabled). Users can opt-out by defining it to `0` (disable
 
 `_MSVC_STL_UINTPTR_TOMBSTONE_VALUE`
 
-This defaults to `static_cast<uintptr_t>(19937)`, but can be entirely replaced. If replaced with a function call, it should be `::fully::qualified()`.
+This defaults to `uintptr_t{19937}`, but can be entirely replaced. If replaced with a function call, it should be `::fully::qualified()`.
 
-If users replace this with `static_cast<uintptr_t>(0)`, they should get destructor idempotency for `vector` and `basic_string` (which we don't recommend, but previously had to support).
+If users replace this with `uintptr_t{0}`, they should get destructor idempotency for `vector` and `basic_string` (which we don't recommend, but previously had to support).
 
 ## Special considerations
 
