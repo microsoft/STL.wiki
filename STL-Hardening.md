@@ -20,7 +20,7 @@
 * [x] Design how this will be controlled, and its defaults
 * [x] Design a termination mechanism
 * [x] Bonus: Design destructor pointer tombstones
-* [ ] With a design, make the code changes (should be the easy part as 90% of the work is already present)
+* [ ] Make the code changes (should be the easy part as 90% of the work is already present)
 * [ ] Optimizations to mitigate perf impact, once we have examples of where the perf impact will be
   + Loop in the compiler back-end
   + Should we use `[[unlikely]]`?
