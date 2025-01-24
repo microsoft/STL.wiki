@@ -328,7 +328,9 @@ Users may want to customize this, potentially to a value that's chosen at runtim
 
 `_MSVC_STL_DESTRUCTOR_TOMBSTONES`
 
-This defaults to `1` (enabled). Users can opt-out by defining it to `0` (disabled).
+Defining this to `1` enables the feature; defining it to `0` disables the feature.
+
+We plan to initially ship this as disabled-by-default, but plan to change it to enabled-by-default in a future release.
 
 ## Value Macro
 
