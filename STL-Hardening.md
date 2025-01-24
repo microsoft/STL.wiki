@@ -62,7 +62,9 @@ This provides a consistent policy for what should be hardened.
 
 ## Coarse-Grained
 
-The coarse-grained macro defaults to `1` (enabled). Users can opt-out by defining it to `0` (disabled):
+Setting the coarse-grained macro to `1` enables hardening; `0` disables hardening.
+
+We plan to initially release this as disabled-by-default, as optimizer work will be ongoing. We intend to change it to enabled-by-default in a future release. (Potentially 18.0?)
 
 * `_MSVC_STL_HARDENING`
 
