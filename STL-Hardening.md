@@ -21,8 +21,9 @@
 * [x] Design a termination mechanism
 * [x] Bonus: Design destructor pointer tombstones
 * [ ] Make the code changes (should be the easy part as 90% of the work is already present)
-  + We should *not* use `[[likely]]`, and should remove our existing usage
   + Gaby suggested adding an `#error` if anyone attempts to define CDL after it has been removed
+* [x] We should *not* use `[[likely]]`
+  + [#5255](https://github.com/microsoft/STL/pull/5255) will remove existing usage
 * [ ] Optimizations to mitigate perf impact, once we have examples of where the perf impact will be
   + Loop in the compiler back-end
   + Additional library changes may also be necessary
