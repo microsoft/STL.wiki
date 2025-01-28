@@ -2,8 +2,8 @@
 - [VC Redist Lockdown](#vc-redist-lockdown)
 - [Expected in VS 2022 17.14 Preview 2](#expected-in-vs-2022-1714-preview-2)
 - [Expected in VS 2022 17.14 Preview 1](#expected-in-vs-2022-1714-preview-1)
-- [Expected in VS 2022 17.13 Preview 4](#expected-in-vs-2022-1713-preview-4)
-- [VS 2022 17.13 Preview 2](#vs-2022-1713-preview-2) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.13 Preview 4](#vs-2022-1713-preview-4) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.13 Preview 2](#vs-2022-1713-preview-2)
 - [VS 2022 17.13 Preview 1](#vs-2022-1713-preview-1)
 - [VS 2022 17.12](#vs-2022-1712) - latest production version, see the [VS 2022 Release Notes][]
 - [VS 2022 17.11](#vs-2022-1711)
@@ -108,10 +108,9 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Updated `_MSVC_STL_UPDATE`. [#5162](https://github.com/microsoft/STL/pull/5162) [#5217](https://github.com/microsoft/STL/pull/5217)
 
 <!-- VS 2022 17.13 is 5e0ddadefd38b9ab50f2b8772ad4cb001133fd9d -->
-<!-- Double-check that Preview 4 contains this commit. -->
 # VS 2022 17.13
 
-## Expected in VS 2022 17.13 Preview 4
+## VS 2022 17.13 Preview 4
 - Fixed bugs:
   * Fixed `ranges::copy_n` to properly handle negative values of n (as a no-op) when activating our `memmove()` optimization. [#5046](https://github.com/microsoft/STL/pull/5046)
     + Also fixed our `memmove()` optimization (used by `copy_n()`, `ranges::copy_n`, and more) to avoid emitting compiler warnings with certain iterators.
