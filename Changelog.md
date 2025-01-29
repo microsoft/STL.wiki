@@ -31,10 +31,10 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Fixed bugs:
   * Fixed integer overflow in `this_thread::sleep_for()` with extremely small units (e.g. picoseconds). [#5237](https://github.com/microsoft/STL/pull/5237)
 - Code cleanups:
-  * Removed compiler bug workarounds. [#5247](https://github.com/microsoft/STL/pull/5247)
+  * Removed compiler bug workarounds. [#5247](https://github.com/microsoft/STL/pull/5247) [#5257](https://github.com/microsoft/STL/pull/5257)
 - Infrastructure improvements:
-  * Updated dependencies. [#5247](https://github.com/microsoft/STL/pull/5247)
-    + Updated build compiler to VS 2022 17.13 Preview 3.
+  * Updated dependencies. [#5247](https://github.com/microsoft/STL/pull/5247) [#5257](https://github.com/microsoft/STL/pull/5257)
+    + Updated build compiler to VS 2022 17.13 Preview 4.
     + Updated Clang to 19.1.1 (now required).
 
 ## Expected in VS 2022 17.14 Preview 1
