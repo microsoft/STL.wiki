@@ -352,3 +352,15 @@ We'll need to overhaul the `VSO_0000000_wcfb01_idempotent_container_destructors`
 We should check whether the optimizer skips such assignments.
 
 For `basic_string` and `function`, we should think about whether the class should be set to "small mode", or "large mode" with tombstone pointer.
+
+# STL Hardening compared to Address Sanitizer 
+
+These are complementary features: 
+
+* STL Hardening is a release-mode feature, intended for production usage.
+* ASan is currently recommended for testing only, not production.
+* STL Hardening detects out-of-bounds `Container::operator[]` subscripting, but cannot detect invalid usage of iterators (due to ABI) and pointers (due to no library calls).
+* ASan can detect invalid usage of iterators and pointers accessing uninitialized memory (including `std::vector` and `std::string`'s unused capacity, as these contiguous STL containers have been annotated to inform ASan of their true bounds; as `std::deque` is non-contiguous, it has not been similarly annotated).
+* STL Hardening can detect out-of-bounds accesses through views (e.g. `std::span`) as these views record their bounds, distinct from any bounds of the underlying storage.
+  + For example, a `std::span` viewing only the first half of a `std::vector`.
+* ASan cannot detect out-of-bounds accesses through views, as it is concerned only with underlying storage.
