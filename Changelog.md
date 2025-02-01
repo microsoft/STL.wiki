@@ -29,7 +29,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 # VS 2022 17.14
 
 ## Expected in VS 2022 17.14 Preview 3
-- No changes yet.
+- Improved test coverage:
+  * Added test coverage for the ASan annotations in `basic_string::reserve()` and `vector::reserve()`. [#5241](https://github.com/microsoft/STL/pull/5241)
 
 ## Expected in VS 2022 17.14 Preview 2
 - Fixed bugs:
