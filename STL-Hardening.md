@@ -20,10 +20,12 @@
 * [x] Design how this will be controlled, and its defaults
 * [x] Design a termination mechanism
 * [x] Bonus: Design destructor pointer tombstones
-* [ ] Make the code changes (should be the easy part as 90% of the work is already present)
-  + Gaby suggested adding an `#error` if anyone attempts to define CDL after it has been removed
 * [x] We should *not* use `[[likely]]`
-  + [#5255](https://github.com/microsoft/STL/pull/5255) will remove existing usage
+  + [#5255](https://github.com/microsoft/STL/pull/5255) removed existing usage
+* [x] Make the product code changes
+  + [x] Add an `#error` if anyone attempts to define CDL after it has been removed
+  + [ ] Add test coverage
+  + [ ] Investigate "continue on error" compatibility
 * [ ] Optimizations to mitigate perf impact, once we have examples of where the perf impact will be
   + Loop in the compiler back-end
   + Additional library changes may also be necessary
@@ -293,6 +295,18 @@ Their document discusses ABI-breaking bounded iterator modes. This is out of sco
 
 We should harden `bitset`, not currently covered by CDL.
 
+# STL Hardening compared to Address Sanitizer 
+
+These are complementary features: 
+
+* STL Hardening is a release-mode feature, intended for production usage.
+* ASan is currently recommended for testing only, not production.
+* STL Hardening detects out-of-bounds `Container::operator[]` subscripting, but cannot detect invalid usage of iterators (due to ABI) and pointers (due to no library calls).
+* ASan can detect invalid usage of iterators and pointers accessing uninitialized memory (including `std::vector` and `std::string`'s unused capacity, as these contiguous STL containers have been annotated to inform ASan of their true bounds; as `std::deque` is non-contiguous, it has not been similarly annotated).
+* STL Hardening can detect out-of-bounds accesses through views (e.g. `std::span`) as these views record their bounds, distinct from any bounds of the underlying storage.
+  + For example, a `std::span` viewing only the first half of a `std::vector`.
+* ASan cannot detect out-of-bounds accesses through views, as it is concerned only with underlying storage.
+
 # Bonus: Destructor pointer tombstones
 
 This is complementary to precondition hardening, which prevents access to non-existent elements. When containers and smart pointers are destroyed, their owned elements/objects no longer exist. To resist use-after-free mistakes, the destructors of containers and smart pointers should set their pointers to some invalid value, instead of continuing to point to deallocated memory.
@@ -352,15 +366,3 @@ We'll need to overhaul the `VSO_0000000_wcfb01_idempotent_container_destructors`
 We should check whether the optimizer skips such assignments.
 
 For `basic_string` and `function`, we should think about whether the class should be set to "small mode", or "large mode" with tombstone pointer.
-
-# STL Hardening compared to Address Sanitizer 
-
-These are complementary features: 
-
-* STL Hardening is a release-mode feature, intended for production usage.
-* ASan is currently recommended for testing only, not production.
-* STL Hardening detects out-of-bounds `Container::operator[]` subscripting, but cannot detect invalid usage of iterators (due to ABI) and pointers (due to no library calls).
-* ASan can detect invalid usage of iterators and pointers accessing uninitialized memory (including `std::vector` and `std::string`'s unused capacity, as these contiguous STL containers have been annotated to inform ASan of their true bounds; as `std::deque` is non-contiguous, it has not been similarly annotated).
-* STL Hardening can detect out-of-bounds accesses through views (e.g. `std::span`) as these views record their bounds, distinct from any bounds of the underlying storage.
-  + For example, a `std::span` viewing only the first half of a `std::vector`.
-* ASan cannot detect out-of-bounds accesses through views, as it is concerned only with underlying storage.
