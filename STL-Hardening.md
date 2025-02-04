@@ -11,6 +11,7 @@
 # Plan
 
 [P3471R1]: https://isocpp.org/files/papers/P3471R1.html
+[P3471R2]: https://isocpp.org/files/papers/P3471R2.html
 
 * Review:
   + [x] [P3471R1][] Standard Library Hardening
@@ -26,6 +27,7 @@
   + [x] Add an `#error` if anyone attempts to define CDL after it has been removed
   + [x] Add test coverage
   + [x] Rework code for "continue on error" compatibility
+* [ ] Review :new: [P3471R2][] wording
 * [ ] Optimizations to mitigate perf impact, once we have examples of where the perf impact will be
   + Loop in the compiler back-end
   + Additional library changes may also be necessary
