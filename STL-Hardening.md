@@ -24,8 +24,8 @@
   + [#5255](https://github.com/microsoft/STL/pull/5255) removed existing usage
 * [x] Make the product code changes
   + [x] Add an `#error` if anyone attempts to define CDL after it has been removed
-  + [ ] Add test coverage
-  + [ ] Investigate "continue on error" compatibility
+  + [x] Add test coverage
+  + [x] Rework code for "continue on error" compatibility
 * [ ] Optimizations to mitigate perf impact, once we have examples of where the perf impact will be
   + Loop in the compiler back-end
   + Additional library changes may also be necessary
