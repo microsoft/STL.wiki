@@ -27,7 +27,10 @@
   + [x] Add an `#error` if anyone attempts to define CDL after it has been removed
   + [x] Add test coverage
   + [x] Rework code for "continue on error" compatibility
-  + [ ] Review :new: [P3471R2][] wording
+  + [x] Review :new: [P3471R2][] wording
+    - We haven't yet implemented C++26 `span(initializer_list)`; recorded in [#4173](https://github.com/microsoft/STL/issues/4173)
+    - We should consider `mdspan(const mdspan<OTHER>&)` for consistency with `span`
+    - R2 is missing `ranges::view_interface` and `expected<void, E>` which we're hardening; notified paper authors
   + [ ] Split PR into prelude and feature parts
 * [ ] Explore automated testing of "continue on error" for non-catastrophic UB (like `string::operator[]`, but not `list::pop_back`)
 * [ ] Optimizations to mitigate perf impact, once we have examples of where the perf impact will be
@@ -180,7 +183,7 @@ Class    | Member          | Notes
 `span`   | `front`         | :white_check_mark: P3471R1's design
 `span`   | `back`          | :white_check_mark: P3471R1's design
 `mdspan` | `static_extent` | :x: Should be excluded - not checking all library preconditions
-`mdspan` | `mdspan(OTHER)` | :x: Should be excluded - not checking all library preconditions
+`mdspan` | `mdspan(OTHER)` | :new: P3471R2's proposed wording - makes sense for consistency with `span` ctors
 `mdspan` | `operator[]`    | :white_check_mark: P3471R1's design
 `mdspan` | `size`          | :x: Should be excluded - checking for a pathological overflow case
 
