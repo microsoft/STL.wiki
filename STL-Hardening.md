@@ -27,7 +27,9 @@
   + [x] Add an `#error` if anyone attempts to define CDL after it has been removed
   + [x] Add test coverage
   + [x] Rework code for "continue on error" compatibility
-* [ ] Review :new: [P3471R2][] wording
+  + [ ] Review :new: [P3471R2][] wording
+  + [ ] Split PR into prelude and feature parts
+* [ ] Explore automated testing of "continue on error" for non-catastrophic UB (like `string::operator[]`, but not `list::pop_back`)
 * [ ] Optimizations to mitigate perf impact, once we have examples of where the perf impact will be
   + Loop in the compiler back-end
   + Additional library changes may also be necessary
