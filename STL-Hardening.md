@@ -30,7 +30,7 @@
   + [x] Review :new: [P3471R2][] wording
     - We haven't yet implemented C++26 `span(initializer_list)`; recorded in [#4173](https://github.com/microsoft/STL/issues/4173)
     - We should harden `mdspan(const mdspan<OTHER>&)`, same rationale as ctors for `span`s with static extents
-    - R2 is missing `ranges::view_interface` and `expected<void, E>` which we're hardening; notified paper authors
+    - R2 is missing `ranges::view_interface` and `expected<void, E>` which we're hardening; notified paper authors, they agree and will update
   + [x] Split PR into prelude and feature parts
     - Prelude: [#5270](https://github.com/microsoft/STL/pull/5270)
 * [ ] Explore automated testing of "continue on error" for non-catastrophic UB (like `string::operator[]`, but not `list::pop_back`)
