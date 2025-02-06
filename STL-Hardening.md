@@ -117,12 +117,14 @@ Stephan believes that if we're serious about doing this, if security is the comp
 
 # Termination Mechanism
 
-`_STL_VERIFY`, currently used by CDL and IDL, is reasonable.
+`_STL_VERIFY`, currently used by CDL and IDL, is mostly reasonable.
 
-* Defining `_STL_CRT_SECURE_INVALID_PARAMETER` to call a termination function will entirely replace the default behavior. Otherwise,
-  + The termination function must not throw, and must not return. (Attempting to throw would often slam into `noexcept`.) It should be marked `[[noreturn]]`. Beyond that, it can do whatever the user wants in order to terminate.
-* Defining `_STL_CALL_ABORT_INSTEAD_OF_INVALID_PARAMETER` will call `::abort()`. Otherwise,
-* This calls the CRT's `::_invalid_parameter_noinfo_noreturn()`, which eventually calls `__fastfail(FAST_FAIL_INVALID_ARG)`.
+* Defining `_STL_CRT_SECURE_INVALID_PARAMETER` to call a termination function will entirely replace the default behavior.
+  + The termination function must not throw. (Attempting to throw would often slam into `noexcept`.)
+  + If the termination function doesn't return (common case), it should accordingly be marked `[[noreturn]]`.
+  + If the termination function returns (uncommon case), we will "continue on error", i.e. do what we would have done in the absence of checking.
+* Otherwise, defining `_STL_CALL_ABORT_INSTEAD_OF_INVALID_PARAMETER` will call `::abort()`.
+* Otherwise, this calls the CRT's `::_invalid_parameter_noinfo_noreturn()`, which eventually calls `__fastfail(FAST_FAIL_INVALID_ARG)`.
 
 # Audit of CDL checks
 
