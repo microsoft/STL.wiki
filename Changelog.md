@@ -14,7 +14,7 @@
 - [VS 2022 Changelog][]
 - [VS 2019 Changelog][]
 
-C++20 and C++23 features generally require the [`/std:c++20` and `/std:c++latest`][std_options] compiler options, respectively.
+C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][std_options] compiler options.
 
 [VS 2022 Preview Release Notes]: https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview
 [VS 2022 Release Notes]: https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes
