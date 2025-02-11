@@ -117,9 +117,6 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Updated VMs to compute-optimized [F32as_v6](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/compute-optimized/fasv6-series).
 - Updated `_MSVC_STL_UPDATE`. [#5162](https://github.com/microsoft/STL/pull/5162) [#5217](https://github.com/microsoft/STL/pull/5217)
 
-
-
-
 <!-- VS 2022 17.13 is 5e0ddadefd38b9ab50f2b8772ad4cb001133fd9d -->
 # VS 2022 17.13
 - Merged C++23 features:
@@ -218,9 +215,6 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Build system improvements:
   * Removed a workaround in the benchmark build. [#4928](https://github.com/microsoft/STL/pull/4928)
 - Updated `_MSVC_STL_UPDATE`. [#4926](https://github.com/microsoft/STL/pull/4926) [#4994](https://github.com/microsoft/STL/pull/4994) [#5064](https://github.com/microsoft/STL/pull/5064)
-
-
-
 
 # VS 2022 17.12
 - Merged C++26 features:
