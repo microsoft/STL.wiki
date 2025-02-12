@@ -3,8 +3,11 @@
 * CDL is `_CONTAINER_DEBUG_LEVEL`.
   + This was an earlier attempt at something resembling hardening which was never formally designed, and which was never adopted in practice. It is not enabled by default.
 * IDL is [`_ITERATOR_DEBUG_LEVEL`](https://learn.microsoft.com/en-us/cpp/standard-library/iterator-debug-level?view=msvc-170).
+  + This is an ABI-breaking mode, where each setting (IDL=0, IDL=1, IDL=2) is incompatible with the others.
   + Release mode defaults to IDL=0 (no checking).
+    - It stores no additional bookkeeping information.
   + Debug mode defaults to IDL=2 (exhaustive correctness checking, extremely expensive).
+    - It stores significant additional bookkeeping information, as extra data members in all containers and iterators. This allows containers to perform "fine-grained iterator invalidation".
   + Attempting to enable IDL=2 in release mode is flatly forbidden with a hard `#error`.
   + Release mode IDL=1 (formerly known as `_SECURE_SCL` in VS 2005/2008) was the first attempt at something resembling a security-hardened mode. This is an ABI-breaking option, changing the representations of containers and iterators, and introduces dynamic memory allocations. It is quite expensive (2x perf penalty in the worst case), which users rejected. IDL=1 remains technically supported, but it is never enabled by default, virtually no users are aware of it, and we strongly discourage its use. It will be eliminated when we can break ABI in vNext.
 
