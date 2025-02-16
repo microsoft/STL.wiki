@@ -115,7 +115,6 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Updated VMs to compute-optimized [F32as_v6](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/compute-optimized/fasv6-series).
 - Updated `_MSVC_STL_UPDATE`. [#5162](https://github.com/microsoft/STL/pull/5162) [#5217](https://github.com/microsoft/STL/pull/5217)
 
-<!-- VS 2022 17.13 is 5e0ddadefd38b9ab50f2b8772ad4cb001133fd9d -->
 # VS 2022 17.13
 - Merged C++23 features:
   * [P2502R2](https://wg21.link/P2502R2) [#4953](https://github.com/microsoft/STL/pull/4953) `<generator>`: Synchronous Coroutine Generator For Ranges
