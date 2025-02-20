@@ -45,6 +45,35 @@
       * Click "Save and queue" from the menu across the top pane, or drop it down and select "Save".
 - In `README.md`, update the `[Meow-link]` links, as the `definitionId`s will have changed.
 
+## Email Notifications
+
+In Azure DevOps, click:
+
+* Your profile avatar in the upper-right corner
+* The "..." with the tooltip "More options"
+* User settings
+* Notifications
+* New subscription
+* Category: Build
+* Template: A build fails
+* Next
+
+You should have:
+
+* Description: A build fails
+* Subscriber: {Your name}
+* Deliver to: Preferred email
+* Address: {Your address}
+* Filter: A specific team project: STL
+* Filter criteria: Status = Failed
+
+Now "Add new clause":
+
+* And Build reason = Scheduled
+* And Definition name = STL-ASan-CI
+
+Click Finish.
+
 [vclibs / STL / Pipelines]: https://dev.azure.com/vclibs/STL/_build?view=folders
 [vclibs / STL / Settings / Service connections]: https://dev.azure.com/vclibs/STL/_settings/adminservices
 [aka.ms/prodcatpipelinedisablement]: https://aka.ms/prodcatpipelinedisablement
