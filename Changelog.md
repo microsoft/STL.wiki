@@ -32,6 +32,13 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Improved test coverage:
   * Added test coverage for the ASan annotations in `basic_string::reserve()` and `vector::reserve()`. [#5241](https://github.com/microsoft/STL/pull/5241)
   * Skipped `libcxx` tests in response to a new compiler warning C5321, which warns when the resolution to [CWG-1656](https://cplusplus.github.io/CWG/issues/1656.html) affects a `u8` string literal. [#5283](https://github.com/microsoft/STL/pull/5283)
+- Code cleanups:
+  * Removed compiler bug workarounds. [#5284](https://github.com/microsoft/STL/pull/5284)
+- Infrastructure improvements:
+  * Updated dependencies. [#5284](https://github.com/microsoft/STL/pull/5284)
+    + Updated build compiler to VS 2022 17.14 Preview 1.
+    + Updated Google Benchmark to 1.9.1.
+    + Updated Python to 3.13.2.
 - Updated `_MSVC_STL_UPDATE`. [#5264](https://github.com/microsoft/STL/pull/5264)
 
 ## Expected in VS 2022 17.14 Preview 2
