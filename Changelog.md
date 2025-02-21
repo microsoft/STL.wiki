@@ -25,6 +25,11 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 # VS 2022 17.14
 
 ## Expected in VS 2022 17.14 Preview 3
+- Merged *partial* C++26 features:
+  * [P3471R4](https://wg21.link/P3471R4) [#5274](https://github.com/microsoft/STL/pull/5274) Standard Library Hardening
+    + Currently disabled by default.
+    + This can be enabled (for any Standard mode) by defining `_MSVC_STL_HARDENING` to `1` project-wide.
+    + As [C++26 Contracts](https://github.com/microsoft/STL/issues/5286) are not yet implemented, this defaults to calling [`__fastfail()`](https://learn.microsoft.com/en-us/cpp/intrinsics/fastfail?view=msvc-170) for hardened precondition violations.
 - Merged LWG issue resolutions:
   * [LWG-3899](https://cplusplus.github.io/LWG/issue3899) [#5303](https://github.com/microsoft/STL/pull/5303) `co_yield`ing elements of an lvalue `generator` is unnecessarily inefficient
 - Fixed bugs:
