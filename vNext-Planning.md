@@ -6,9 +6,14 @@ Salvage The Old vNext Branch
   + Also simplifies checked/unchecked and modifiable/const, avoiding inheritance (which is non-standard)
 * Remove `/clr:pure`
 * Flat C exports
+* Remove `<experimental/filesystem>`
+  + Has a large separately compiled component.
 * Remove `<hash_map>`, `<hash_set>`
+  + This could be done without breaking ABI.
 * Remove `tr1`
+  + This could be done without breaking ABI.
 * Other changes?
+* *Don't* salvage "vcplatform" - 
 
 Major Overhauls
 ===
@@ -16,15 +21,19 @@ Major Overhauls
 * `<deque>`
 * `<unordered_map>`, `<unordered_set>`
 * iostreams floating-point
+* `<tuple>`
+  + Specifically, implementing compression and eliminating the recursive inheritance
 
 More Work
 ===
 * [vNext Issues](https://github.com/microsoft/STL/issues?q=is%3Aopen+is%3Aissue+label%3AvNext)
+  - Especially [this #169 comment](https://github.com/microsoft/STL/issues/169#issuecomment-694594005).
   - [#938](https://github.com/microsoft/STL/issues/938) P0408R7 Efficient Access To basic_stringbuf's Buffer can be significantly simplified
 * `TRANSITION, ABI` comments
 * Consolidate satellite DLL and import LIB code back into the main DLL (and API loading code like for ICU); make sure to keep `vector`/`string` etc. out of the DLL/import LIB.
-* Eradicate the last traces of XP/Vista support
+* Eradicate the last traces of XP/Vista/etc. support
 * Remove `_app` DLLs
+* Drop IDL=1
 * `<variant>` changes:
   - Store `index() + 1` instead of `index()` to so the range of possible stored values is contiguous for minor codegen improvements.
   - The hash value of a variant should depend on its `index()` as well as the stored value so `variant<int, int>{in_place_index<0>, 42}` and `variant<int, int>{in_place_index<1>, 42}` don't collide.
@@ -35,6 +44,7 @@ More Work
 * Ensure that `future<const T>` and `promise<const T>` work with the overhauled representation (was [#2599](https://github.com/microsoft/STL/issues/2599))
 * We should regularly *add* exports to prevent people from assuming they can use old DLLs
 * The `/ALTERNATENAME` machinery is a trainwreck of complexity; consider removing it
+* Figure out a "no exceptions" story and clean out the weirdness of `_HAS_EXCEPTIONS=0`.
 
 Compiler Work
 ===
