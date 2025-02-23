@@ -13,7 +13,7 @@ Salvage The Old vNext Branch
 * Remove `tr1`
   + This could be done without breaking ABI.
 * Other changes?
-* *Don't* salvage "vcplatform" - 
+* *Don't* salvage "vcplatform" - it has been superseded
 
 Major Overhauls
 ===
