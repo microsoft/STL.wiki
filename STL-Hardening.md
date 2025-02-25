@@ -367,8 +367,6 @@ We plan to initially ship this as disabled-by-default, but plan to change it to 
 
 This defaults to `uintptr_t{19937}`, but can be entirely replaced. If replaced with a function call, it should be `::fully::qualified()`.
 
-If users replace this with `uintptr_t{0}`, they should get destructor idempotency for `vector` and `basic_string` (which we don't recommend, but previously had to support).
-
 ## Special considerations
 
 This is applicable to raw pointers only. We'll use `if constexpr` to avoid messing with (extremely unusual) fancy pointers.
