@@ -37,40 +37,10 @@ of some of these Code Review Meetings public! They will be posted on YouTube on 
 | [#2032][]: [P1518R2][] Stop Overconstraining<br>Allocators In Container Deduction Guides                    | 2021-08-19 | https://youtu.be/I3QIr7ho3qc |
 | [#2158][]: Extend `memcpy`, `memmove`,<br>and `memcmp` optimizations                                        | 2021-09-02 | https://youtu.be/aQ4isF4f0bY |
 | [#2158][] (part 2): Extend `memcpy`, `memmove`,<br>and `memcmp` optimizations                               | 2021-09-09 | https://youtu.be/YojGZFdCH-k |
-| [#2043][]: Optimize `is_permutation`<br>for reversed sequences                                              | 2021-09-23 | Coming soon... |
-| [#2217][]: Replace tag dispatch with `if constexpr`<br>for `_Choose_pocca`, `_Choose_pocma`                 | 2021-09-30 | Coming soon... |
-| [#2071][]: `<vector>`: Add ASan annotations.                                                                | 2021-10-14 | Coming soon... |
-| [#2258][]: Implement [P1072R10][]<br>`basic_string::resize_and_overwrite`                                   | 2021-11-04 | Coming soon... |
-| [#2301][]: Implement [P0798R8][] monadic<br>operations for `std::optional`                                  | 2021-11-18 | Coming soon... |
-| [#2350][]: [P2077R3][] Heterogeneous Erasure Overloads                                                      | 2021-12-02 | Coming soon... |
-| [#2380][]: Untag dispatch `find`                                                                            | 2021-12-09 | Coming soon... |
-| [#2450][]: `<ratio>`: Use `constexpr`<br>functions instead of TMPs                                          | 2022-01-13 | Coming soon... |
-| [#2437][]: `<format>`: Compile-time<br>string size estimation                                               | 2022-01-27 | Coming soon... |
-| [#2498][]: `constexpr` all the<br>`generate_canonical` parameters                                           | 2022-02-03 | Coming soon... |
-| [#2443][]: `<format>`: `std::format` should<br>work for `volatile` arguments                                | 2022-02-17 | Coming soon... |
-| [#2502][]: `<stacktrace>`                                                                                   | 2022-03-10 | Coming soon... |
-| [#2434][]: SSE2 & AVX2 `std::find` & `std::count`                                                           | 2022-03-24 | Coming soon... |
-| [#2619][]: Implement [P2441R2][] `views::join_with`                                                         | 2022-03-31 | Coming soon... |
-| [#2643][]: `<expected>` Implement [P0323R12][]                                                              | 2022-04-14 | Coming soon... |
-| [#2643][] (part 2): `<expected>` Implement [P0323R12][]                                                     | 2022-04-28 | Coming soon... |
-| [#2447][]: Implement vectorized<br>`min_` / `max_element` for ints                                          | 2022-05-12 | Coming soon... |
 | [#2580][]: Implement [P2440R1][] `ranges::iota`,<br>`ranges::shift_left`, `ranges::shift_right`             | 2022-05-26 | https://youtu.be/Waeq-IJ38AI |
 | [#1794][]: Use `iterator` concept<br>in `vector`'s range constructor                                        | 2022-06-09 | https://youtu.be/o4fYwtKpoz4 |
-| [#2806][]: [P1206R7][] Conversions<br>From Ranges To Containers                                             | 2022-06-23 | Coming soon... |
-| [#2806][] (part 2): [P1206R7][] Conversions<br>From Ranges To Containers                                    | 2022-07-07 | Coming soon... |
-| [#2661][]: [P2387R3][] Pipe for<br>user defined range adaptors                                              | 2022-07-14 | Coming soon... |
-| [#2981][]: [P1899R3][]: `views::stride`                                                                     | 2022-08-04 | Coming soon... |
 | [#2211][]: `[[nodiscard]]` messages                                                                         | 2022-08-25 | https://youtu.be/FwLRIvUV584 |
-| [#3099][]: Folding algorithms                                                                               | 2022-09-15 | Coming soon... |
 | [#3035][]: [P2321R2][]: Added `std::views::zip`.                                                            | 2022-10-13 | https://youtu.be/mHQ5fn_9sXA |
-| [#3164][]: Re-enable ASAN string annotations                                                                | 2022-11-03 | Coming soon... |
-| [#3268][]: [P1223R5][]: find_last, et al.                                                                   | 2022-12-08 | Coming soon... |
-| [#3322][]: [P2321R2][]: Added `std::views::zip_transform`.                                                  | 2023-01-12 | Coming soon... |
-| [#3361][]: Implement [P2505R5][] Monadic Functions<br>For `std::expected`                                   | 2023-02-07 | Coming soon... | 
-| [#3353][]: \[vector.bool\] Optimize<br>copy / move algorithms                                               | 2023-02-23 | Coming soon... | 
-| [#3337][]: [P2093R14][]: Formatted Output                                                                   | 2023-03-16 | Coming soon... | 
-| [#3364][]: Implement [LWG-2381][] Inconsistency<br>in parsing floating point numbers                        | 2023-04-06 | Coming soon... | 
-| [#3656][]: Implement the `?` format specifier<br>for strings and characters                                 | 2023-04-27 | Coming soon... | 
 
 [#1131]: https://github.com/microsoft/STL/pull/1131
 [#1502]: https://github.com/microsoft/STL/pull/1502
