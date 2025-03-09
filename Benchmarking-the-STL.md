@@ -40,12 +40,10 @@ The steps to creating a benchmark are as follows:
      ```
    + make _certain_ that you use `benchmark::DoNotOptimize(...)` on any data that you don't want the compiler to be able to see,
      so that it doesn't optimize away anything.
-2. Call your benchmark function with different parameters using the `BENCHMARK` and `BENCHMARK_TEMPLATE<N>` macros:
-   + If your function doesn't take a template parameter, just use:
+2. Call your benchmark function with different parameters using the `BENCHMARK` macro:
      ```cxx
      BENCHMARK(function)->Range(0, 1 << N); // N should be replaced with something like 15 or 18, try to keep it not taking too long
      ```
-   + For templates, you can use `BENCHMARK_TEMPLATE1(ftemp, <type>)`, or `BENCHMARK_TEMPLATE2(ftemp, <type>, <type>)`, etc.
 3. Add your new file (if you created a new file) to the build:
    + At the bottom of `benchmarks/CMakeLists.txt`, add a new call to `add_benchmark`:
      ```cmake
