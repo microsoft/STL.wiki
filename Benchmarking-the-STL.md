@@ -26,5 +26,22 @@ Read [our README's Benchmarking section][].
 * More advanced usage can call your benchmark function with varying arguments.
   + See examples where `BENCHMARK(meow)` is followed by `->Apply`, `->Range`, and so forth, where `state.range(0)` gets the varying arguments (and `state.range(1)` can get a second varying argument, etc.).
 
+## Calculating Speedups
+
+Read [What We Talk About When We Talk About Performance][] by Bruce Dawson.
+
+* Always calculate speedups as Old Time / New Time. Never present them in any other way.
+  + For example, if something previously took 22 seconds, and now takes 7 seconds, that's a 3.14x speedup.
+* To get your New Times, ensure that you've merged `main` into your branch (`git merge main` should report "Already up to date."), then build and run your benchmarks.
+* To get your Old Times, you can temporarily revert your product code changes, then build and run your benchmarks. This will create a throwaway branch:
+  ```
+  git switch -c REVERT-PRODUCT-CODE
+  git restore --source=main stl
+  git add stl
+  git commit -m "Temporarily revert product code"
+  ```
+* Then you can prepare a Markdown table with Old Time, New Time, and Speedup columns.
+
 [our README's Benchmarking section]: https://github.com/microsoft/STL#benchmarking
 [Google Benchmark's User Guide]: https://github.com/google/benchmark/blob/main/docs/user_guide.md
+[What We Talk About When We Talk About Performance]: https://randomascii.wordpress.com/2018/02/04/what-we-talk-about-when-we-talk-about-performance/
