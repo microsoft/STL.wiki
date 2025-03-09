@@ -1,58 +1,30 @@
-## Running Benchmarks
+## Building and Running Benchmarks
 
-In order to run benchmarks, you'll need to build the STL with benchmarking support:
-
-```cmd
-cmake -B out\bench -S . -G Ninja -DSTL_BUILD_BENCHMARKING=ON
-cmake --build out\bench
-```
-
-once you've done this, you can run a specific benchmark with:
-
-```cmd
-out\bench\benchmarks\benchmark-<benchmark_name>.exe --benchmark_out=<file> --benchmark_out_format=csv
-```
-
-This will give you pretty output to the command prompt, and additionally output a CSV file that you can open in a spreadsheet program like Excel.
+Read [our README's Benchmarking section][].
 
 ## Writing a New Benchmark
 
-The STL uses [Google Benchmark][] to benchmark, and the documentation there will be very helpful.
-Additionally, take a look at the existing benchmarks to see how the STL uses it.
+* Read [Google Benchmark's User Guide][].
+* Review the existing benchmarks and follow our conventions.
+  + Please avoid shadowing Standard Library names. For example, the benchmark for `std::sort()` shouldn't be called `sort()`.
+* Decide whether you should create a new file or extend an existing file.
+  + If you create a new file, you'll need to add it to the build. At the bottom of `benchmarks/CMakeLists.txt`, insert `add_benchmark(MEOW src/MEOW.cpp)`, where MEOW is the name of your file. Keep the list of benchmarks in sorted order.
+* Your benchmark function should take `(benchmark::State& state)` and return `void`. A basic benchmark example:
+  ```cpp
+  void meow(benchmark::State& state) {
+      // setup code
+      for (auto _ : state) {
+          benchmark::DoNotOptimize(/* input */);
+          // code that you want to benchmark
+          benchmark::DoNotOptimize(/* output */);
+      }
+  }
+  ```
+* Use `benchmark::DoNotOptimize(...)` to prevent the compiler from optimizing away what you're trying to measure.
+* Call your benchmark with `BENCHMARK(meow);`.
+  + If you're creating a new file, you'll also need `BENCHMARK_MAIN();` at the end.
+* More advanced usage can call your benchmark function with varying arguments.
+  + See examples where `BENCHMARK(meow)` is followed by `->Apply`, `->Range`, and so forth, where `state.range(0)` gets the varying arguments (and `state.range(1)` can get a second varying argument, etc.).
 
-In order to add a new benchmark, see if it would make sense in an existing benchmark file; if not, create a new file.
-Follow the existing naming convention.
-
-The steps to creating a benchmark are as follows:
-
-1. Create your benchmark function. This should take a `benchmark::State&`, and return `void`; it can be a template or not.
-   + The basic structure of the function should be something like:
-     ```cxx
-     void f(benchmark::State& state) {
-         // setup
-         // use `state.range(0)` for the length of arrays, `state.range(1)` for the rows of matrices, etc.
-         for ([[maybe_unused]] auto _ : state) {
-             benchmark::DoNotOptimize(/* input */);
-             // benchmark stuff
-             benchmark::DoNotOptimize(/* output */);
-         }
-     }
-     ```
-   + make _certain_ that you use `benchmark::DoNotOptimize(...)` on any data that you don't want the compiler to be able to see,
-     so that it doesn't optimize away anything.
-2. Call your benchmark function with different parameters using the `BENCHMARK` macro:
-     ```cxx
-     BENCHMARK(function)->Range(0, 1 << N); // N should be replaced with something like 15 or 18, try to keep it not taking too long
-     ```
-3. Add your new file (if you created a new file) to the build:
-   + At the bottom of `benchmarks/CMakeLists.txt`, add a new call to `add_benchmark`:
-     ```cmake
-     add_benchmark(<benchmark-name>
-         <source_files>
-         CXX_STANDARD <standard> # if you want a non-latest standard version, for some reason
-     )
-     ```
-
-And finally, run your new benchmark by following the [instructions above!](#running-benchmarks)
-
-[Google Benchmark]: https://github.com/google/benchmark
+[our README's Benchmarking section]: https://github.com/microsoft/STL#benchmarking
+[Google Benchmark's User Guide]: https://github.com/google/benchmark/blob/main/docs/user_guide.md
