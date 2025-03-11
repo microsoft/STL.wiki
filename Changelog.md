@@ -1,7 +1,7 @@
 # Table of Contents
 - [VC Redist Lockdown](#vc-redist-lockdown)
 - [Expected in VS 2022 17.14 Preview 3](#expected-in-vs-2022-1714-preview-3)
-- [Expected in VS 2022 17.14 Preview 2](#expected-in-vs-2022-1714-preview-2)
+- [VS 2022 17.14 Preview 2](#vs-2022-1714-preview-2)
 - [VS 2022 17.14 Preview 1](#vs-2022-1714-preview-1) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
 - [VS 2022 17.13](#vs-2022-1713) - latest production version, see the [VS 2022 Release Notes][]
 - [VS 2022 17.12](#vs-2022-1712)
@@ -55,7 +55,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Updated Python to 3.13.2.
 - Updated `_MSVC_STL_UPDATE`. [#5264](https://github.com/microsoft/STL/pull/5264)
 
-## Expected in VS 2022 17.14 Preview 2
+## VS 2022 17.14 Preview 2
 - Fixed bugs:
   * Fixed integer overflow in `this_thread::sleep_for()` with extremely small units (e.g. picoseconds). [#5237](https://github.com/microsoft/STL/pull/5237)
   * Fixed `basic_string::reserve()`'s ASan annotations to detect writes to its unused capacity. [#5252](https://github.com/microsoft/STL/pull/5252)
