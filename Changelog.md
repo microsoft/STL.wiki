@@ -56,7 +56,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Updated Clang to 19.1.5.
     + Updated Google Benchmark to 1.9.1.
     + Updated Python to 3.13.2.
-- Updated `_MSVC_STL_UPDATE`. [#5264](https://github.com/microsoft/STL/pull/5264)
+- Updated `_MSVC_STL_UPDATE`. [#5264](https://github.com/microsoft/STL/pull/5264) [#5323](https://github.com/microsoft/STL/pull/5323)
 
 ## VS 2022 17.14 Preview 2
 - Fixed bugs:
