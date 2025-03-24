@@ -32,6 +32,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + `basic_string::find_first_not_of()` and `basic_string::find_last_not_of()` for multiple characters. [#5206](https://github.com/microsoft/STL/pull/5206)
     + `adjacent_find()` and `ranges::adjacent_find`. [#5331](https://github.com/microsoft/STL/pull/5331)
     + `unique()` and `ranges::unique`. [#5092](https://github.com/microsoft/STL/pull/5092)
+- Code cleanups:
+  * Various cleanups (described in detail in the PRs, not repeated here). [#5343](https://github.com/microsoft/STL/pull/5343)
 
 <!-- For when we create a GitHub release: VS 2022 17.14 is 1f6e5b16ec02216665624c1e762f3732605cf2b4. -->
 # VS 2022 17.14
