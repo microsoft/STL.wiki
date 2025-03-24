@@ -26,6 +26,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 # VS 18.0
 
 ## Expected in VS 18.0 Preview 1
+- Fixed bugs:
+  * Fixed `regex`'s `basic` and `grep` grammars to properly handle `^` caret characters. [#5165](https://github.com/microsoft/STL/pull/5165)
 - Improved performance:
   * Added vectorized implementations of:
     + `basic_string::find_first_not_of()` and `basic_string::find_last_not_of()` for one character. [#5102](https://github.com/microsoft/STL/pull/5102)
