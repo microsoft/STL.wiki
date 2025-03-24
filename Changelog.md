@@ -27,8 +27,10 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 
 ## Expected in VS 18.0 Preview 1
 - Fixed bugs:
-  * Fixed `regex`'s `basic` and `grep` grammars to properly handle `^` caret characters. [#5165](https://github.com/microsoft/STL/pull/5165)
-  * Fixed `regex`'s behavior for capture groups to follow ECMAScript's depth-first and POSIX's leftmost-longest matching rules. [#5218](https://github.com/microsoft/STL/pull/5218)
+  * Fixed `regex`'s behavior:
+    + For the `basic` and `grep` grammars to properly handle `^` caret characters. [#5165](https://github.com/microsoft/STL/pull/5165)
+    + For capture groups to follow ECMAScript's depth-first and POSIX's leftmost-longest matching rules. [#5218](https://github.com/microsoft/STL/pull/5218)
+    + For character ranges with `regex_constants::collate` to follow the locale's collation order. [#5238](https://github.com/microsoft/STL/pull/5238)
 - Improved performance:
   * Added vectorized implementations of:
     + `basic_string::find_first_not_of()` and `basic_string::find_last_not_of()` for one character. [#5102](https://github.com/microsoft/STL/pull/5102)
