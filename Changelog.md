@@ -39,6 +39,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + `adjacent_find()` and `ranges::adjacent_find`. [#5331](https://github.com/microsoft/STL/pull/5331)
     + `unique()` and `ranges::unique`. [#5092](https://github.com/microsoft/STL/pull/5092)
   * Optimized `search_n()` and `ranges::search_n` for n=1 to internally call `find()` and `ranges::find`. [#5346](https://github.com/microsoft/STL/pull/5346)
+- Improved test coverage:
+  * Updated our LLVM submodule, including new tests. [#5349](https://github.com/microsoft/STL/pull/5349)
 - Code cleanups:
   * Simplified the control flow in `ranges::search_n`. [#5343](https://github.com/microsoft/STL/pull/5343)
   * Simplified the implementation of `regex` quantifiers. [#5253](https://github.com/microsoft/STL/pull/5253)
