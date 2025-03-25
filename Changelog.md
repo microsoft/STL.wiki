@@ -39,7 +39,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + `unique()` and `ranges::unique`. [#5092](https://github.com/microsoft/STL/pull/5092)
   * Optimized `search_n()` and `ranges::search_n` for n=1 to internally call `find()` and `ranges::find`. [#5346](https://github.com/microsoft/STL/pull/5346)
 - Code cleanups:
-  * Various cleanups (described in detail in the PRs, not repeated here). [#5343](https://github.com/microsoft/STL/pull/5343)
+  * Simplified the control flow in `ranges::search_n`. [#5343](https://github.com/microsoft/STL/pull/5343)
+  * Simplified the implementation of `regex` quantifiers. [#5253](https://github.com/microsoft/STL/pull/5253)
 
 <!-- For when we create a GitHub release: VS 2022 17.14 is 1f6e5b16ec02216665624c1e762f3732605cf2b4. -->
 # VS 2022 17.14
