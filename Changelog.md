@@ -41,6 +41,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Optimized `search_n()` and `ranges::search_n` for n=1 to internally call `find()` and `ranges::find`. [#5346](https://github.com/microsoft/STL/pull/5346)
 - Improved test coverage:
   * Updated our LLVM submodule, including new tests. [#5349](https://github.com/microsoft/STL/pull/5349)
+  * Updated an `iter_rvalue_reference_t` test in response to a compiler change. [#5378](https://github.com/microsoft/STL/pull/5378)
 - Code cleanups:
   * Simplified the control flow in `ranges::search_n`. [#5343](https://github.com/microsoft/STL/pull/5343)
   * Simplified the implementation of `regex` quantifiers. [#5253](https://github.com/microsoft/STL/pull/5253)
