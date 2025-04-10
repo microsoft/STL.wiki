@@ -2,8 +2,8 @@
 - [VC Redist Lockdown](#vc-redist-lockdown)
 - [Expected in VS 18.0 Preview 1](#expected-in-vs-180-preview-1)
 - [Expected in VS 2022 17.14 Preview 3](#expected-in-vs-2022-1714-preview-3)
-- [VS 2022 17.14 Preview 2](#vs-2022-1714-preview-2)
-- [VS 2022 17.14 Preview 1](#vs-2022-1714-preview-1) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.14 Preview 2](#vs-2022-1714-preview-2) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.14 Preview 1](#vs-2022-1714-preview-1)
 - [VS 2022 17.13](#vs-2022-1713) - latest production version, see the [VS 2022 Release Notes][]
 - [VS 2022 17.12](#vs-2022-1712)
 - [VS 2022 17.11](#vs-2022-1711)
