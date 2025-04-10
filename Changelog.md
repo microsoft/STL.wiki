@@ -26,6 +26,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 # VS 18.0
 
 ## Expected in VS 18.0 Preview 1
+- Merged C++26 features:
+  * [P0472R3](https://wg21.link/P0472R3) [#5382](https://github.com/microsoft/STL/pull/5382) Put `monostate` In `<utility>`
 - Fixed bugs:
   * Fixed `regex`'s behavior:
     + For the `basic` and `grep` grammars to properly handle `^` caret characters. [#5165](https://github.com/microsoft/STL/pull/5165)
