@@ -65,6 +65,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Infrastructure improvements:
   * Updated dependencies. [#5370](https://github.com/microsoft/STL/pull/5370)
     + Updated Google Benchmark to 1.9.2.
+- Updated `_MSVC_STL_UPDATE`. [#5385](https://github.com/microsoft/STL/pull/5385)
 
 <!-- For when we create a GitHub release: VS 2022 17.14 is 1f6e5b16ec02216665624c1e762f3732605cf2b4. -->
 # VS 2022 17.14
