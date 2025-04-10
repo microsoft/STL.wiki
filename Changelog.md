@@ -56,6 +56,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Used a new Clang compiler intrinsic to implement `is_scoped_enum`. [#5358](https://github.com/microsoft/STL/pull/5358)
 - Improved debugger visualization:
   * Fixed an off-by-one mistake in the displayed year for `system_clock::time_point`. [#5389](https://github.com/microsoft/STL/pull/5389)
+  * Updated the visualizer for `system_clock::time_point` to recognize the synonymous but slightly different type name emitted by Clang. [#5390](https://github.com/microsoft/STL/pull/5390)
 - Improved test coverage:
   * Updated our LLVM submodule, including new tests. [#5349](https://github.com/microsoft/STL/pull/5349)
   * Updated an `iter_rvalue_reference_t` test in response to a compiler change. [#5378](https://github.com/microsoft/STL/pull/5378)
