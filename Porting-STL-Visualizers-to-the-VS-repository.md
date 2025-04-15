@@ -7,7 +7,7 @@ The copy in the VS repo is the one that actually ships with VS. The existence of
 
 The VS update process is more complicated than the simple mirror we do between GitHub and MSVC. With enlistments available for VS and MSVC or STL:
 1. Copy the MSVC / STL `STL.natvis` over the copy in your VS enlistment, and verify that the changes are as expected with `git diff`.
-2. Create a VS branch - I like `dev/cacarter/natvis` - and prepare a commit message. Ideally the commit message will list the GitHub PRs that contributed the changes to `STL.natvis`. See [VS-PR-582133](https://devdiv.visualstudio.com/DevDiv/_git/VS/pullrequest/582133) for an example.
+2. Create a VS branch - like `dev/USERNAME/natvis` - and prepare a commit message. Ideally the commit message will list the GitHub PRs that contributed the changes to `STL.natvis`. See [VS-PR-582133](https://devdiv.visualstudio.com/DevDiv/_git/VS/pullrequest/582133) for an example.
 3. Push your branch and open a draft PR for VS. Queue the build ("CloudBuild - PR") and "Request GlassTests (Debugger)".
 4. The pipelines will add comments to the PR. When the Glass tests complete, [the corresponding comment will be updated with information on failed tests (click to expand "Failed details")](https://devdiv.visualstudio.com/DefaultCollection/DevDiv/_git/VS/pullRequest/582133#1727755169).
    * The Glass tests tend to be pretty flaky in general, so much so that the comments are annotated to indicate tests that are considered flaky or broken. Not every failure you see will be a consequence of your changes. 
@@ -18,7 +18,7 @@ The VS update process is more complicated than the simple mirror we do between G
    * The presence of `vsassert.txt` generally indicates Very Bad Things&trade; caused the test to crash. To my knowledge this always indicates either a bug in the debugger or Glass, or a transient test failure of some kind; ignore or rerun. 
    * Otherwise, the attached `Errors.log` should contain a diff of the pertinent baseline file (`EETestN.baseline.xml` or `EETestN.baseline.x64.xml`) with the attached observed result. 
    * If the diff is consistent with your expectations from the `STL.natvis` changes, replace the baseline in your branch with the attached observed result. 
-   * If the diff isn't consistent with your expectations, things get more complicated quickly. An unexpected event indicates a problem with the debugger or debuggee. Reach out to the CppEE owner on @&lt;VS Debugger&gt; (@&lt;Xinyu Sui&gt; as of this writing) for help or ask @&lt;Casey Carter&gt;.
+   * If the diff isn't consistent with your expectations, things get more complicated quickly. An unexpected event indicates a problem with the debugger or debuggee. Reach out to the CppEE owner on @&lt;VS Debugger&gt; (@&lt;Xinyu Sui&gt; as of this writing) for help.
 6. Once you've reviewed the failures and locally committed baseline changes, push the update to your PR and "Publish" it in Azure DevOps. Make sure the required pipelines and the Glass tests are all queued. Add @&lt;VC Libraries&gt; and the CppEE maintainer as optional reviewers.
 7. Get approvers to check off so you can merge the PR. Promise them candy.
 8. If you've ported new visualizers or significant updates, add a [Changelog](https://github.com/microsoft/STL/wiki/Changelog) entry indicating when they will ship.
