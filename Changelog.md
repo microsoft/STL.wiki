@@ -1,8 +1,8 @@
 # Table of Contents
 - [VC Redist Lockdown](#vc-redist-lockdown)
 - [Expected in VS 18.0 Preview 1](#expected-in-vs-180-preview-1)
-- [Expected in VS 2022 17.14 Preview 3](#expected-in-vs-2022-1714-preview-3)
-- [VS 2022 17.14 Preview 2](#vs-2022-1714-preview-2) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.14 Preview 3](#vs-2022-1714-preview-3) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
+- [VS 2022 17.14 Preview 2](#vs-2022-1714-preview-2)
 - [VS 2022 17.14 Preview 1](#vs-2022-1714-preview-1)
 - [VS 2022 17.13](#vs-2022-1713) - latest production version, see the [VS 2022 Release Notes][]
 - [VS 2022 17.12](#vs-2022-1712)
@@ -74,7 +74,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 <!-- For when we create a GitHub release: VS 2022 17.14 is 1f6e5b16ec02216665624c1e762f3732605cf2b4. -->
 # VS 2022 17.14
 
-## Expected in VS 2022 17.14 Preview 3
+## VS 2022 17.14 Preview 3
 - Merged *partial* C++26 features:
   * [P3471R4](https://wg21.link/P3471R4) [#5274](https://github.com/microsoft/STL/pull/5274) Standard Library Hardening
     + Currently disabled by default.
