@@ -19,6 +19,10 @@ The VS update process is more complicated than the simple mirror we do between G
    * Otherwise, the attached `Errors.log` should contain a diff of the pertinent baseline file (`EETestN.baseline.xml` or `EETestN.baseline.x64.xml`) with the attached observed result. 
    * If the diff is consistent with your expectations from the `STL.natvis` changes, replace the baseline in your branch with the attached observed result. 
    * If the diff isn't consistent with your expectations, things get more complicated quickly. An unexpected event indicates a problem with the debugger or debuggee. Reach out to the CppEE owner on @&lt;VS Debugger&gt; (@&lt;Xinyu Sui&gt; as of this writing) for help.
-6. Once you've reviewed the failures and locally committed baseline changes, push the update to your PR and "Publish" it in Azure DevOps. Make sure the required pipelines and the Glass tests are all queued. Add @&lt;VC Libraries&gt; and the CppEE maintainer as optional reviewers.
+6. Once you've reviewed the failures and locally committed baseline changes, push the update to your PR and "Publish" it in Azure DevOps. Make sure the required pipelines and the Glass tests are all queued. Add optional reviewers:
+   * @&lt;VC Libraries&gt;
+   * @&lt;Xinyu Sui&gt; (the CppEE maintainer)
+   * @&lt;Austen Ott&gt;
+   * @&lt;Debugger Glass Tests Support Group&gt;
 7. Get approvers to check off so you can merge the PR. Promise them candy.
 8. If you've ported new visualizers or significant updates, add a [Changelog](https://github.com/microsoft/STL/wiki/Changelog) entry indicating when they will ship.
