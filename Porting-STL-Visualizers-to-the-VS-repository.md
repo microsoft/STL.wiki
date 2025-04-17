@@ -7,7 +7,7 @@ The copy in the VS repo is the one that actually ships with VS. The existence of
 
 The VS update process is more complicated than the simple mirror we do between GitHub and MSVC. With enlistments available for VS and MSVC or STL:
 1. Copy the MSVC / STL `STL.natvis` over the copy in your VS enlistment, and verify that the changes are as expected with `git diff`.
-2. Create a VS branch - like `dev/USERNAME/natvis` - and prepare a commit message. Ideally the commit message will list the GitHub PRs that contributed the changes to `STL.natvis`. See [VS-PR-582133](https://devdiv.visualstudio.com/DevDiv/_git/VS/pullrequest/582133) for an example.
+2. Create a VS branch - like `dev/USERNAME/natvis` - and prepare a commit message. Ideally the commit message will list the GitHub PRs that contributed the changes to `STL.natvis`. See [VS-PR-582133](https://devdiv.visualstudio.com/DevDiv/_git/VS/pullrequest/582133) and [VS-PR-627142](https://devdiv.visualstudio.com/DevDiv/_git/VS/pullrequest/627142) for examples.
 3. Push your branch and open a draft PR for VS. Queue the build ("CloudBuild - PR") and "Request GlassTests (Debugger)".
 4. The pipelines will add comments to the PR. When the Glass tests complete, the corresponding comment will be updated with information on failed tests (click to expand "Failure details"). [Example.](https://devdiv.visualstudio.com/DefaultCollection/DevDiv/_git/VS/pullRequest/582133#1727755169)
    * The Glass tests tend to be pretty flaky in general, so much so that the comments are annotated to indicate tests that are considered flaky or broken. Not every failure you see will be a consequence of your changes. 
