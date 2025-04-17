@@ -46,7 +46,36 @@ Toolset Update
 3. Run `$/azure-devops/create-1es-hosted-pool.ps1`. This should take approximately 40 minutes.
    * Update this page if the expected time seems to be consistently wrong.
 4. Update `$/azure-devops/config.yml` to point to the new pool.
-5. Update `$/README.md` to mention any new toolset/dependency versions.
+
+5. Update version numbers:
+   * VS/MSVC
+     + Mentioned in `$/README.md`
+     + Checked in `$/CMakeLists.txt`
+     + Checked in `$/stl/inc/yvals_core.h` (coarse-grained, limited by MSVC-internal toolset)
+   * WinSDK
+     + Mentioned in `$/README.md`
+     + Checked in `$/CMakeLists.txt`
+     + Selected in `$/azure-devops/provision-image.ps1`
+     + Should match MSVC-internal `.corext/Configs/default.config`
+   * CMake
+     + Mentioned in `$/README.md`
+     + Checked in `$/**/CMakeLists.txt`
+   * Ninja
+     + Mentioned in `$/README.md`
+   * Python
+     + Mentioned in `$/README.md`
+     + Checked in `$/tests/CMakeLists.txt`
+     + Selected in `$/azure-devops/provision-image.ps1`
+   * Clang
+     + Checked in `$/stl/inc/yvals_core.h` (coarse-grained)
+     + Follow update instructions in `$/.clang-format`
+     + Checked in `$/tools/format/CMakeLists.txt`
+     + Update table in [Macro _MSVC_STL_UPDATE][]
+     + Should match MSVC-internal `.corext/Configs/default.config`, `src/qa/distrib.yaml`, `src/vctools/setenv/setenv_common.cmd`
+   * CUDA
+     + Checked in `$/stl/inc/yvals_core.h`
+     + Selected in `$/azure-devops/provision-image.ps1`
+     + Update table in [Macro _MSVC_STL_UPDATE][]
 6. Create/update a PR from your branch to microsoft/STL.
    * You must manually grant permission:
      1. Click **Details** for the STL-CI check.
@@ -57,6 +86,8 @@ Toolset Update
    * If there are substantial code review changes, cleanup the abandoned pool and resource group (see below), make the code review requested changes, and restart from step 3.
 7. After merging your PR, wait for a successful CI run, then cleanup the old pool and resource group (see below).
 8. :warning: The next STL-ASan-CI run will also need to be granted permission!
+
+[Macro _MSVC_STL_UPDATE]: https://github.com/microsoft/STL/wiki/Macro-_MSVC_STL_UPDATE
 
 Cleanup
 ===
