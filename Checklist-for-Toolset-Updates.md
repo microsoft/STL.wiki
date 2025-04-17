@@ -29,8 +29,7 @@ Toolset Update
 ===
 1. Create a new branch in your own fork.
 2. Edit `$/azure-devops/create-1es-hosted-pool.ps1` and `$/azure-devops/provision-image.ps1` to make the changes/updates you want to make. Most changes will be merely updating version numbers which happens in `provision-image.ps1`.
-   * Check the [internal price list](https://microsoft.sharepoint.com/teams/azureinternal/Pricing/SitePages/Home.aspx).
-   * To find available VM sizes:
+   * To find available VM sizes: (also check the [internal VM price list][])
      ```pwsh
      (Get-AzVMSize -Location eastus2).Name | Sort-Object
      ```
@@ -85,6 +84,7 @@ Toolset Update
 7. After merging your PR, wait for a successful CI run, then cleanup the old pool and resource group (see below).
 8. :warning: The next STL-ASan-CI run will also need to be granted permission!
 
+[internal VM price list]: https://microsoft.sharepoint.com/teams/azureinternal/Pricing/SitePages/Home.aspx
 [Macro _MSVC_STL_UPDATE]: https://github.com/microsoft/STL/wiki/Macro-_MSVC_STL_UPDATE
 
 Cleanup
