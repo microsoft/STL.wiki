@@ -43,11 +43,7 @@ Toolset Update
      ((Get-AzVMImage -Location eastus2 -PublisherName MicrosoftWindowsServer -Offer WindowsServer -Skus 2025-datacenter-azure-edition).Version | Sort-Object -Descending { [version] $_ })[0]
      ```
      + For Azure Edition, the second component of the version number might not match, so inspect the third component. For example, on Patch Tuesday 2025-03-11, the website listed January as 26100.2894, February as 26100.3194, and March as 26100.3476. The `Get-AzVMImage` incantation returned 26100.2894.250306. The second component looks like January's version number, but the third component denotes \[20\]25-03-06, i.e. a 5-day-old image, which indicates that it's good to use. We believe this happens because Azure Edition is capable of hotpatching. If the third component *doesn't* appear to be recent, then there may have been a delay in preparing updated images, so you might want to wait before preparing a toolset update.
-3. Run `$/azure-devops/create-1es-hosted-pool.ps1`. This should take approximately 40 minutes.
-   * Update this page if the expected time seems to be consistently wrong.
-4. Update `$/azure-devops/config.yml` to point to the new pool.
-
-5. Update version numbers:
+3. To update version numbers:
    * VS/MSVC
      + Mentioned in `$/README.md`
      + Checked in `$/CMakeLists.txt`
@@ -80,6 +76,9 @@ Toolset Update
      + The GitHub submodule should match MSVC-internal `src/vctools/vcpkg_overlay_ports/boost-math`
    * PowerShell
      + Selected in `$/azure-devops/provision-image.ps1`
+4. Run `$/azure-devops/create-1es-hosted-pool.ps1`. This should take approximately 40 minutes.
+   * Update this page if the expected time seems to be consistently wrong.
+5. Update `$/azure-devops/config.yml` to point to the new pool.
 6. Create/update a PR from your branch to microsoft/STL.
    * You must manually grant permission:
      1. Click **Details** for the STL-CI check.
