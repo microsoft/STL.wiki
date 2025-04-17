@@ -38,11 +38,6 @@ Toolset Update
      ```pwsh
      (Get-AzVMImageSku -Location eastus2 -PublisherName MicrosoftWindowsServer -Offer WindowsServer).Skus
      ```
-   * To compare [Windows Server 2025 update history](https://support.microsoft.com/en-us/help/5047442) with the latest available version:
-     ```pwsh
-     ((Get-AzVMImage -Location eastus2 -PublisherName MicrosoftWindowsServer -Offer WindowsServer -Skus 2025-datacenter-azure-edition).Version | Sort-Object -Descending { [version] $_ })[0]
-     ```
-     + For Azure Edition, the second component of the version number might not match, so inspect the third component. For example, on Patch Tuesday 2025-03-11, the website listed January as 26100.2894, February as 26100.3194, and March as 26100.3476. The `Get-AzVMImage` incantation returned 26100.2894.250306. The second component looks like January's version number, but the third component denotes \[20\]25-03-06, i.e. a 5-day-old image, which indicates that it's good to use. We believe this happens because Azure Edition is capable of hotpatching. If the third component *doesn't* appear to be recent, then there may have been a delay in preparing updated images, so you might want to wait before preparing a toolset update.
 3. To update version numbers:
    * VS/MSVC
      + Mentioned in `$/README.md`
