@@ -78,6 +78,8 @@ Toolset Update
      + Update table in [Macro _MSVC_STL_UPDATE][]
    * boost-math
      + The GitHub submodule should match MSVC-internal `src/vctools/vcpkg_overlay_ports/boost-math`
+   * PowerShell
+     + Selected in `$/azure-devops/provision-image.ps1`
 6. Create/update a PR from your branch to microsoft/STL.
    * You must manually grant permission:
      1. Click **Details** for the STL-CI check.
