@@ -1,8 +1,9 @@
 Initial Setup
 ===
-This is a one-time process on your development machine:
+On your development machine:
 
-1. [Install PowerShell 7.x.](https://github.com/PowerShell/PowerShell/releases/latest) This installs `pwsh.exe`.
+1. [Install PowerShell 7.x.](https://github.com/PowerShell/PowerShell/releases/latest)
+   * This installs `pwsh.exe`.
 2. [Install Azure PowerShell.](https://docs.microsoft.com/en-us/powershell/azure/install-az-ps)
    * To install:
      ```pwsh
