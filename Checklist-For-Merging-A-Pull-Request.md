@@ -3,8 +3,7 @@
 PRs with submodule changes require special handling, not described here.
 
 1. Update each PR to indicate that you're processing it.
-   * Change its Status to Merging,
-   * Self-assign it, and
+   * Change its Status to Merging, and
    * Post a comment like "I'm mirroring this to the MSVC-internal repo - please notify me if any further changes are pushed."
 2. Copy each PR's title and number:
    ```
