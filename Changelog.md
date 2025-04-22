@@ -41,6 +41,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
       - POSIX grammars now accept `\]` as an identity escape for a right square bracket. [#5399](https://github.com/microsoft/STL/pull/5399)
     + For capture groups to follow ECMAScript's depth-first and POSIX's leftmost-longest matching rules. [#5218](https://github.com/microsoft/STL/pull/5218)
       - Removed unnecessary code for POSIX's leftmost-longest rule, reducing stack space consumption. [#5405](https://github.com/microsoft/STL/pull/5405)
+    + For negated character class escapes (`\D` for non-digits, `\S` for non-whitespace, `\W` for non-words) inside square-bracket character classes when matching against Unicode characters. [#5403](https://github.com/microsoft/STL/pull/5403)
+      - This completes a series of fixes started by [#5160](https://github.com/microsoft/STL/pull/5160) and [#5214](https://github.com/microsoft/STL/pull/5214) in VS 2022 17.14.
     + For character ranges with `regex_constants::collate` to follow the locale's collation order. [#5238](https://github.com/microsoft/STL/pull/5238)
     + For collating symbols and equivalence classes. [#5392](https://github.com/microsoft/STL/pull/5392)
   * Fixed `collate<wchar_t>` to follow the locale's collation order when compiling with [`/Zc:wchar_t-`](https://learn.microsoft.com/en-us/cpp/build/reference/zc-wchar-t-wchar-t-is-native-type?view=msvc-170) (making `wchar_t` a non-Standard typedef for `unsigned short`) and linking to the STL dynamically (with `/MD` or `/MDd`). [#5361](https://github.com/microsoft/STL/pull/5361)
