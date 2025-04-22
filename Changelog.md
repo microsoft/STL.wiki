@@ -66,6 +66,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Optimized `search_n()` and `ranges::search_n` for n=1 to internally call `find()` and `ranges::find`. [#5346](https://github.com/microsoft/STL/pull/5346)
   * Improved codegen for `has_single_bit()`. [#5367](https://github.com/microsoft/STL/pull/5367)
   * Optimized `poisson_distribution`'s constructor by avoiding unnecessary work. [#5411](https://github.com/microsoft/STL/pull/5411)
+  * Implemented an exponential speedup (yes, literally) for `minstd_rand` and `minstd_rand0`'s `discard()` member function. [#5412](https://github.com/microsoft/STL/pull/5412)
 - Enhanced behavior:
   * Used a new Clang compiler intrinsic to implement `is_scoped_enum`. [#5358](https://github.com/microsoft/STL/pull/5358)
 - Improved debugger visualization:
