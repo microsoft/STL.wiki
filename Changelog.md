@@ -46,7 +46,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + For character ranges with `regex_constants::collate` to follow the locale's collation order. [#5238](https://github.com/microsoft/STL/pull/5238)
     + For collating symbols and equivalence classes. [#5392](https://github.com/microsoft/STL/pull/5392)
   * Fixed `collate<wchar_t>` to follow the locale's collation order when compiling with [`/Zc:wchar_t-`](https://learn.microsoft.com/en-us/cpp/build/reference/zc-wchar-t-wchar-t-is-native-type?view=msvc-170) (making `wchar_t` a non-Standard typedef for `unsigned short`) and linking to the STL dynamically (with `/MD` or `/MDd`). [#5361](https://github.com/microsoft/STL/pull/5361)
-  * Fixed `ranges::enable_view` to correctly report `false` for `ranges::view_interface` itself. [#5369](https://github.com/microsoft/STL/pull/5369)
+  * Fixed `ranges::enable_view` to correctly report `false` for `ranges::view_interface` itself. [#5369](https://github.com/microsoft/STL/pull/5369) [#5407](https://github.com/microsoft/STL/pull/5407)
   * Fixed `<filesystem>` status functions to avoid failing for invalid paths when the current directory is a network path. [#5381](https://github.com/microsoft/STL/pull/5381)
   * Fixed compiler errors in `repeat_view`'s piecewise constructor for certain scenarios. [#5388](https://github.com/microsoft/STL/pull/5388)
   * Fixed compiler errors in `constexpr` `copy()` for `vector<bool>`. [#5347](https://github.com/microsoft/STL/pull/5347)
