@@ -49,6 +49,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed compiler errors in `repeat_view`'s piecewise constructor for certain scenarios. [#5388](https://github.com/microsoft/STL/pull/5388)
   * Fixed compiler errors in `constexpr` `copy()` for `vector<bool>`. [#5347](https://github.com/microsoft/STL/pull/5347)
     + This fixed a regression that was introduced by [#3353](https://github.com/microsoft/STL/pull/3353) in VS 2022 17.9.
+  * Fixed the `barrier` constructor's exception specification to be conditionally "strengthened", instead of unconditionally. [#5398](https://github.com/microsoft/STL/pull/5398)
 - Improved performance:
   * Started using `[[msvc::no_unique_address]]` as a space optimization in several C++23 components. [#4960](https://github.com/microsoft/STL/pull/4960)
   * Added vectorized implementations of:
