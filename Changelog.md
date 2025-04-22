@@ -57,6 +57,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + `adjacent_find()` and `ranges::adjacent_find`. [#5331](https://github.com/microsoft/STL/pull/5331)
     + `unique()` and `ranges::unique`. [#5092](https://github.com/microsoft/STL/pull/5092) [#5363](https://github.com/microsoft/STL/pull/5363)
     + `search_n()` and `ranges::search_n` for small values of n. [#5352](https://github.com/microsoft/STL/pull/5352)
+    + `remove_copy()`, `ranges::remove_copy`, `unique_copy()`, and `ranges::unique_copy`. [#5355](https://github.com/microsoft/STL/pull/5355)
   * Optimized `search_n()` and `ranges::search_n` for n=1 to internally call `find()` and `ranges::find`. [#5346](https://github.com/microsoft/STL/pull/5346)
   + Improved codegen for `has_single_bit()`. [#5367](https://github.com/microsoft/STL/pull/5367)
 - Enhanced behavior:
