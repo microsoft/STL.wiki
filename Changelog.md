@@ -81,6 +81,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Improved the consistency of how `normal_distribution` is used in benchmarks and tests. [#5404](https://github.com/microsoft/STL/pull/5404)
 - Improved documentation:
   * Clarified our machine-searchable SPDX-License-Identifier comments to properly describe how we used [Ryu](https://github.com/ulfjack/ryu) to implement `<charconv>`. [#5401](https://github.com/microsoft/STL/pull/5401)
+  * Fixed confusing comments around the control macro for vectorizing algorithms with floating-point types. [#5417](https://github.com/microsoft/STL/pull/5417)
 - Code cleanups:
   * Simplified the control flow in `ranges::search_n`. [#5343](https://github.com/microsoft/STL/pull/5343)
   * Simplified the implementation of `regex` quantifiers. [#5253](https://github.com/microsoft/STL/pull/5253)
