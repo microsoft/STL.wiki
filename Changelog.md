@@ -71,6 +71,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Updated an `iter_rvalue_reference_t` test in response to a compiler change. [#5378](https://github.com/microsoft/STL/pull/5378)
   * Changed the benchmark build from `/O2 /Ob1` to [`/O2 /Ob2`](https://learn.microsoft.com/en-us/cpp/build/reference/ob-inline-function-expansion?view=msvc-170), producing more realistic and useful results. [#5370](https://github.com/microsoft/STL/pull/5370)
   * Fixed sporadic test failures by avoiding excessive compiler memory consumption. [#5383](https://github.com/microsoft/STL/pull/5383)
+  * Added benchmarks for `fill()` and `fill_n()`. [#5400](https://github.com/microsoft/STL/pull/5400)
 - Code cleanups:
   * Simplified the control flow in `ranges::search_n`. [#5343](https://github.com/microsoft/STL/pull/5343)
   * Simplified the implementation of `regex` quantifiers. [#5253](https://github.com/microsoft/STL/pull/5253)
