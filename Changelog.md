@@ -74,6 +74,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Changed the benchmark build from `/O2 /Ob1` to [`/O2 /Ob2`](https://learn.microsoft.com/en-us/cpp/build/reference/ob-inline-function-expansion?view=msvc-170), producing more realistic and useful results. [#5370](https://github.com/microsoft/STL/pull/5370)
   * Fixed sporadic test failures by avoiding excessive compiler memory consumption. [#5383](https://github.com/microsoft/STL/pull/5383)
   * Added benchmarks for `fill()` and `fill_n()`. [#5400](https://github.com/microsoft/STL/pull/5400)
+  * Improved the consistency of how `normal_distribution` is used in benchmarks and tests. [#5404](https://github.com/microsoft/STL/pull/5404)
 - Improved documentation:
   * Clarified our machine-searchable SPDX-License-Identifier comments to properly describe how we used [Ryu](https://github.com/ulfjack/ryu) to implement `<charconv>`. [#5401](https://github.com/microsoft/STL/pull/5401)
 - Code cleanups:
