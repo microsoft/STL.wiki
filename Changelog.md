@@ -54,6 +54,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed the `barrier` constructor's exception specification to be conditionally "strengthened", instead of unconditionally. [#5398](https://github.com/microsoft/STL/pull/5398)
   * Fixed heap-use-after-free bugs in our undocumented/quasi-supported `_HAS_EXCEPTIONS=0` mode when constructing `system_error`, `chrono::ambiguous_local_time`, and `chrono::nonexistent_local_time`. [#5406](https://github.com/microsoft/STL/pull/5406)
   * Fixed compiler errors when passing `volatile` ranges to `basic_string`'s `from_range` constructor and `append_range()`, `assign_range()`, `insert_range()`, and `replace_with_range()` member functions. [#5409](https://github.com/microsoft/STL/pull/5409)
+  * Fixed `nth_element()` and `ranges::nth_element` to have worst-case linear complexity, instead of quadratic. [#5100](https://github.com/microsoft/STL/pull/5100)
 - Improved performance:
   * Started using `[[msvc::no_unique_address]]` as a space optimization in several C++23 components. [#4960](https://github.com/microsoft/STL/pull/4960)
   * Added vectorized implementations of:
