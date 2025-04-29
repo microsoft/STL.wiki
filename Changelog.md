@@ -74,6 +74,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Improved codegen for `has_single_bit()`. [#5367](https://github.com/microsoft/STL/pull/5367)
   * Optimized `poisson_distribution`'s constructor by avoiding unnecessary work. [#5411](https://github.com/microsoft/STL/pull/5411)
   * Implemented an exponential speedup (yes, literally) for `minstd_rand` and `minstd_rand0`'s `discard()` member function. [#5412](https://github.com/microsoft/STL/pull/5412)
+  * Improved `linear_congruential_engine` performance by using our modern internal implementation of 128-bit integers. [#5436](https://github.com/microsoft/STL/pull/5436)
 - Enhanced behavior:
   * Used a new Clang compiler intrinsic to implement `is_scoped_enum`. [#5358](https://github.com/microsoft/STL/pull/5358)
 - Improved debugger visualization:
