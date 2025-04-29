@@ -26,6 +26,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 # VS 18.0
 
 ## Expected in VS 18.0 Preview 1
+- The STL no longer supports targeting Windows 7 and Server 2008 R2:
+  * Improved the performance of `system_clock::now()` and `atomic::wait()` by directly calling APIs that were added in Windows 8. [#5432](https://github.com/microsoft/STL/pull/5432)
 - Merged C++26 features:
   * [P0472R3](https://wg21.link/P0472R3) [#5382](https://github.com/microsoft/STL/pull/5382) Put `monostate` In `<utility>`
 - Fixed bugs:
