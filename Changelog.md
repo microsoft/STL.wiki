@@ -102,6 +102,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Improved the runtime performance of the major test for vectorized algorithms. [#5425](https://github.com/microsoft/STL/pull/5425)
   * Added more test coverage for `search_n()` and `ranges::search_n`. [#5439](https://github.com/microsoft/STL/pull/5439) [#5440](https://github.com/microsoft/STL/pull/5440)
   * Increased the consistency of several benchmarks by adding allocators to control alignment. [#5443](https://github.com/microsoft/STL/pull/5443)
+  * Updated the test harness to properly detect the locale name `"Czech_Czechia.1250"`. [#5480](https://github.com/microsoft/STL/pull/5480)
 - Improved documentation:
   * Clarified our machine-searchable SPDX-License-Identifier comments to properly describe how we used [Ryu](https://github.com/ulfjack/ryu) to implement `<charconv>`. [#5401](https://github.com/microsoft/STL/pull/5401)
   * Fixed confusing comments around the control macro for vectorizing algorithms with floating-point types. [#5417](https://github.com/microsoft/STL/pull/5417)
