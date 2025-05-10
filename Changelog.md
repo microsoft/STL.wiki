@@ -116,7 +116,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + Updated build compiler to VS 2022 17.14 Preview 3.
     + Updated Google Benchmark to 1.9.3.
     + Updated Python to 3.13.3.
-- Updated `_MSVC_STL_UPDATE`. [#5385](https://github.com/microsoft/STL/pull/5385)
+- Updated `_MSVC_STL_UPDATE` and `_MSVC_STL_VERSION`. [#5385](https://github.com/microsoft/STL/pull/5385) [#5464](https://github.com/microsoft/STL/pull/5464)
 
 <!-- For when we create a GitHub release: VS 2022 17.14 is 1f6e5b16ec02216665624c1e762f3732605cf2b4. -->
 # VS 2022 17.14
