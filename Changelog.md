@@ -32,6 +32,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Simplified the `<filesystem>` implementation by unconditionally calling APIs that were added in Windows 8. [#5434](https://github.com/microsoft/STL/pull/5434)
 - Merged C++26 features:
   * [P0472R3](https://wg21.link/P0472R3) [#5382](https://github.com/microsoft/STL/pull/5382) Put `monostate` In `<utility>`
+- Merged LWG issue resolutions:
+  * [LWG-4186](https://cplusplus.github.io/LWG/issue4186) [#5444](https://github.com/microsoft/STL/pull/5444) `regex_traits::transform_primary` mistakenly detects `typeid` of a function
 - Fixed bugs:
   * Fixed `regex`'s behavior:
     + For the `basic` and `grep` grammars to properly handle `^` caret characters. [#5165](https://github.com/microsoft/STL/pull/5165)
@@ -49,7 +51,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
       - This completes a series of fixes started by [#5160](https://github.com/microsoft/STL/pull/5160) and [#5214](https://github.com/microsoft/STL/pull/5214) in VS 2022 17.14.
     + For combinations of character class escapes inside square-bracket character classes (like `[\w\s]` for words and whitespace) when matching against Unicode characters. [#5438](https://github.com/microsoft/STL/pull/5438)
     + For character ranges with `regex_constants::collate` to follow the locale's collation order. [#5238](https://github.com/microsoft/STL/pull/5238)
-    + For collating symbols and equivalence classes. [#5392](https://github.com/microsoft/STL/pull/5392)
+    + For collating symbols and equivalence classes. [#5392](https://github.com/microsoft/STL/pull/5392) [#5444](https://github.com/microsoft/STL/pull/5444)
     + For small character ranges containing U+00FF and U+0100. [#5437](https://github.com/microsoft/STL/pull/5437)
   * Fixed `collate<wchar_t>` to follow the locale's collation order when compiling with [`/Zc:wchar_t-`](https://learn.microsoft.com/en-us/cpp/build/reference/zc-wchar-t-wchar-t-is-native-type?view=msvc-170) (making `wchar_t` a non-Standard typedef for `unsigned short`) and linking to the STL dynamically (with `/MD` or `/MDd`). [#5361](https://github.com/microsoft/STL/pull/5361)
   * Fixed how `collate::do_transform()` handles wrongly encoded input. [#5431](https://github.com/microsoft/STL/pull/5431)
