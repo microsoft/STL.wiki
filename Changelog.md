@@ -47,6 +47,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
       - Removed unnecessary code for POSIX's leftmost-longest rule, reducing stack space consumption. [#5405](https://github.com/microsoft/STL/pull/5405)
     + For negated character class escapes (`\D` for non-digits, `\S` for non-whitespace, `\W` for non-words) inside square-bracket character classes when matching against Unicode characters. [#5403](https://github.com/microsoft/STL/pull/5403)
       - This completes a series of fixes started by [#5160](https://github.com/microsoft/STL/pull/5160) and [#5214](https://github.com/microsoft/STL/pull/5214) in VS 2022 17.14.
+    + For combinations of character class escapes inside square-bracket character classes (like `[\w\s]` for words and whitespace) when matching against Unicode characters. [#5438](https://github.com/microsoft/STL/pull/5438)
     + For character ranges with `regex_constants::collate` to follow the locale's collation order. [#5238](https://github.com/microsoft/STL/pull/5238)
     + For collating symbols and equivalence classes. [#5392](https://github.com/microsoft/STL/pull/5392)
     + For small character ranges containing U+00FF and U+0100. [#5437](https://github.com/microsoft/STL/pull/5437)
