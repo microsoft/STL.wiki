@@ -69,6 +69,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed compiler errors when passing iterators with unusual integer-class difference types to vectorized algorithms. [#5471](https://github.com/microsoft/STL/pull/5471)
   * Fixed `destroy()`, `destroy_at()`, `destroy_n()`, `ranges::destroy`, `ranges::destroy_at`, and `ranges::destroy_n` to destroy objects during constant evaluation even when they're trivially destructible. [#5449](https://github.com/microsoft/STL/pull/5449)
   * Fixed `num_get::do_get()` for `bool` to properly handle bad digit groupings. [#5476](https://github.com/microsoft/STL/pull/5476)
+  * Fixed `thread::hardware_concurrency()` to correctly report the total number of logical processors when more than 64 are available, for both single-socket and multi-socket machines. [#5459](https://github.com/microsoft/STL/pull/5459)
 - Improved performance:
   * Started using `[[msvc::no_unique_address]]` as a space optimization in several C++23 components. [#4960](https://github.com/microsoft/STL/pull/4960)
   * Added vectorized implementations of:
