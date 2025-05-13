@@ -2,10 +2,9 @@ We've implemented the Standard's [feature-test macros][feature_test], which are 
 
 Here are the historical values of this macro, verified from actual installations of released (non-preview) Visual Studio updates:
 
-<!-- VS 2022 17.14 will require Clang 19 -->
-
 [`_MSC_VER`][predefined_macros] | Visual Studio | `_MSVC_STL_UPDATE` | Required Clang | Required CUDA | Notes
 ------:|:-----------------|:----------|:---------|:------------|:--------------------------------------------
+`1944` | VS 2022 17.14    | `202503L` | Clang 19 |             |
 `1943` | VS 2022 17.13    | `202411L` | Clang 18 |             |
 `1942` | VS 2022 17.12    | `202408L` |          |             |
 `1941` | VS 2022 17.11    | `202405L` |          | CUDA 12.4.0 |
