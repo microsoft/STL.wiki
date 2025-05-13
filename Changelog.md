@@ -1,10 +1,8 @@
 # Table of Contents
 - [VC Redist Lockdown](#vc-redist-lockdown)
-- [Expected in VS 18.0 Preview 1](#expected-in-vs-180-preview-1)
-- [VS 2022 17.14 Preview 3](#vs-2022-1714-preview-3) - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][]
-- [VS 2022 17.14 Preview 2](#vs-2022-1714-preview-2)
-- [VS 2022 17.14 Preview 1](#vs-2022-1714-preview-1)
-- [VS 2022 17.13](#vs-2022-1713) - latest production version, see the [VS 2022 Release Notes][]
+- [Expected in VS 18.0 Preview 1](#expected-in-vs-180-preview-1) <!-- - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][] -->
+- [VS 2022 17.14](#vs-2022-1714) - latest production version, see the [VS 2022 Release Notes][]
+- [VS 2022 17.13](#vs-2022-1713)
 - [VS 2022 17.12](#vs-2022-1712)
 - [VS 2022 Changelog][]
 - [VS 2019 Changelog][]
@@ -120,66 +118,24 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 
 <!-- For when we create a GitHub release: VS 2022 17.14 is 1f6e5b16ec02216665624c1e762f3732605cf2b4. -->
 # VS 2022 17.14
-
-## VS 2022 17.14 Preview 3
+- Merged C++26 features:
+  * [P3323R1](https://wg21.link/P3323R1) [#5213](https://github.com/microsoft/STL/pull/5213) Forbid `atomic<cv T>`, Specify `atomic_ref<cv T>`
 - Merged *partial* C++26 features:
   * [P3471R4](https://wg21.link/P3471R4) [#5274](https://github.com/microsoft/STL/pull/5274) Standard Library Hardening
     + Currently disabled by default.
     + This can be enabled (for any Standard mode) by defining `_MSVC_STL_HARDENING` to `1` project-wide.
     + As [C++26 Contracts](https://github.com/microsoft/STL/issues/5286) are not yet implemented, this defaults to calling [`__fastfail()`](https://learn.microsoft.com/en-us/cpp/intrinsics/fastfail?view=msvc-170) for hardened precondition violations.
-- Merged LWG issue resolutions:
-  * [LWG-3899](https://cplusplus.github.io/LWG/issue3899) [#5303](https://github.com/microsoft/STL/pull/5303) `co_yield`ing elements of an lvalue `generator` is unnecessarily inefficient
-  * [LWG-3956](https://cplusplus.github.io/LWG/issue3956) [#5334](https://github.com/microsoft/STL/pull/5334) `chrono::parse` uses `from_stream` as a customization point
-  * [LWG-4172](https://cplusplus.github.io/LWG/issue4172) [#5337](https://github.com/microsoft/STL/pull/5337) `unique_lock` self-move-assignment is broken
-- Fixed bugs:
-  * Fixed how `<format>` handles field width for alternate form general floating-point. [#5261](https://github.com/microsoft/STL/pull/5261)
-  * Fixed compiler errors when constructing a `basic_ispanstream` from a modifiable `basic_string`. [#5309](https://github.com/microsoft/STL/pull/5309)
-    + This fixed a regression that was introduced by [#4938](https://github.com/microsoft/STL/pull/4938) in VS 2022 17.13.
-  * Fixed compiler errors when using `<format>` in a CUDA project, by adding a compiler bug workaround. [#5335](https://github.com/microsoft/STL/pull/5335)
-  * Fixed compiler errors when converting between different specializations of `basic_const_iterator`. [#5325](https://github.com/microsoft/STL/pull/5325)
-- Improved performance:
-  * The STL now takes advantage of compiler support for C++23 [P1169R4](https://wg21.link/P1169R4) `static operator()` in earlier Standard modes, slightly improving codegen. [#5284](https://github.com/microsoft/STL/pull/5284) [#5312](https://github.com/microsoft/STL/pull/5312)
-  * Optimized the `minstd_rand` and `minstd_rand0` random number engines by avoiding constant divisions. [#5256](https://github.com/microsoft/STL/pull/5256)
-  * Slightly improved `move_only_function`'s constructors to do less work when setting the object to be empty. [#5328](https://github.com/microsoft/STL/pull/5328)
-- Enhanced behavior:
-  * Improved the STL's debug checks with better messages and fewer branches. [#5270](https://github.com/microsoft/STL/pull/5270)
+- Related behavior enhancement:
   * Implemented "destructor tombstones" to mitigate use-after-free mistakes. [#5318](https://github.com/microsoft/STL/pull/5318)
     + Currently disabled by default.
     + This can be enabled by defining `_MSVC_STL_DESTRUCTOR_TOMBSTONES` to `1` project-wide.
-- Improved test coverage:
-  * Added test coverage for the ASan annotations in `basic_string::reserve()` and `vector::reserve()`. [#5241](https://github.com/microsoft/STL/pull/5241)
-  * Skipped `libcxx` tests in response to a new compiler warning C5321, which warns when the resolution to [CWG-1656](https://cplusplus.github.io/CWG/issues/1656.html) affects a `u8` string literal. [#5283](https://github.com/microsoft/STL/pull/5283)
-- Code cleanups:
-  * Removed compiler bug workarounds. [#5284](https://github.com/microsoft/STL/pull/5284) [#5335](https://github.com/microsoft/STL/pull/5335)
-  * Various cleanups (described in detail in the PRs, not repeated here). [#5336](https://github.com/microsoft/STL/pull/5336)
-- Infrastructure improvements:
-  * Updated dependencies. [#5284](https://github.com/microsoft/STL/pull/5284) [#5335](https://github.com/microsoft/STL/pull/5335)
-    + Updated build compiler to VS 2022 17.14 Preview 2 (now required).
-    + Updated Clang to 19.1.5.
-    + Updated Google Benchmark to 1.9.1.
-    + Updated Python to 3.13.2.
-- Updated `_MSVC_STL_UPDATE`. [#5264](https://github.com/microsoft/STL/pull/5264) [#5323](https://github.com/microsoft/STL/pull/5323)
-
-## VS 2022 17.14 Preview 2
-- Fixed bugs:
-  * Fixed integer overflow in `this_thread::sleep_for()` with extremely small units (e.g. picoseconds). [#5237](https://github.com/microsoft/STL/pull/5237)
-  * Fixed `basic_string::reserve()`'s ASan annotations to detect writes to its unused capacity. [#5252](https://github.com/microsoft/STL/pull/5252)
-- Code cleanups:
-  * Removed compiler bug workarounds. [#5247](https://github.com/microsoft/STL/pull/5247) [#5257](https://github.com/microsoft/STL/pull/5257)
-  * Removed usage of `[[likely]]` and `[[unlikely]]`, which are discouraged by the compiler team. [#5255](https://github.com/microsoft/STL/pull/5255)
-- Infrastructure improvements:
-  * Updated dependencies. [#5247](https://github.com/microsoft/STL/pull/5247) [#5257](https://github.com/microsoft/STL/pull/5257)
-    + Updated build compiler to VS 2022 17.13 Preview 4.
-    + Updated Clang to 19.1.1 (now required).
-
-## VS 2022 17.14 Preview 1
-- Merged C++26 features:
-  * [P3323R1](https://wg21.link/P3323R1) [#5213](https://github.com/microsoft/STL/pull/5213) Forbid `atomic<cv T>`, Specify `atomic_ref<cv T>`
 - Merged LWG issue resolutions:
   * [LWG-3133](https://cplusplus.github.io/LWG/issue3133) [#5157](https://github.com/microsoft/STL/pull/5157) Modernizing numeric type requirements
   * [LWG-3886](https://cplusplus.github.io/LWG/issue3886) [#5232](https://github.com/microsoft/STL/pull/5232) Monad mo' problems (in `optional` and `expected`)
+  * [LWG-3899](https://cplusplus.github.io/LWG/issue3899) [#5303](https://github.com/microsoft/STL/pull/5303) `co_yield`ing elements of an lvalue `generator` is unnecessarily inefficient
   * [LWG-3900](https://cplusplus.github.io/LWG/issue3900) [#5150](https://github.com/microsoft/STL/pull/5150) The `allocator_arg_t` overloads of `generator::promise_type::operator new` should not be constrained
   * [LWG-3918](https://cplusplus.github.io/LWG/issue3918) [#5135](https://github.com/microsoft/STL/pull/5135) [#5170](https://github.com/microsoft/STL/pull/5170) `std::uninitialized_move/_n` and guaranteed copy elision
+  * [LWG-3956](https://cplusplus.github.io/LWG/issue3956) [#5334](https://github.com/microsoft/STL/pull/5334) `chrono::parse` uses `from_stream` as a customization point
   * [LWG-4014](https://cplusplus.github.io/LWG/issue4014) [#5132](https://github.com/microsoft/STL/pull/5132) [LWG-3809](https://cplusplus.github.io/LWG/issue3809) changes behavior of some existing `std::subtract_with_carry_engine` code
   * [LWG-4027](https://cplusplus.github.io/LWG/issue4027) [#5221](https://github.com/microsoft/STL/pull/5221) *`possibly-const-range`* should prefer returning `const R&`
   * [LWG-4084](https://cplusplus.github.io/LWG/issue4084) [#5151](https://github.com/microsoft/STL/pull/5151) `std::fixed` ignores `std::uppercase`
@@ -190,23 +146,25 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * [LWG-4140](https://cplusplus.github.io/LWG/issue4140) [#5129](https://github.com/microsoft/STL/pull/5129) Useless default constructors for bit reference types
   * [LWG-4144](https://cplusplus.github.io/LWG/issue4144) [#5201](https://github.com/microsoft/STL/pull/5201) Disallow `unique_ptr<T&, D>`
   * [LWG-4169](https://cplusplus.github.io/LWG/issue4169) [#5128](https://github.com/microsoft/STL/pull/5128) `std::atomic<T>`'s default constructor should be constrained
+  * [LWG-4172](https://cplusplus.github.io/LWG/issue4172) [#5337](https://github.com/microsoft/STL/pull/5337) `unique_lock` self-move-assignment is broken
 - Merged *proposed* resolutions for LWG issues (not yet accepted for the C++ Working Draft, but we've chosen to implement this speculatively):
   * [LWG-3424](https://cplusplus.github.io/LWG/issue3424) [#5232](https://github.com/microsoft/STL/pull/5232) `optional::value_or` should never return a *cv*-qualified type
 - Fixed bugs:
   * Fixed `system_category().message()` to prefer US English, followed by the system locale, with an ultimate fallback of [`FormatMessageA`](https://learn.microsoft.com/en-us/windows/win32/api/winbase/nf-winbase-formatmessagea#parameters)'s behavior for `dwLanguageId == 0`. [#5104](https://github.com/microsoft/STL/pull/5104)
     + This is consistent with `generic_category().message()` (which always returns US English in our implementation) and has the best chance of returning something intelligible instead of `"unknown error"` or `"???"`.
     + This fixed a regression that was introduced by [#2669](https://github.com/microsoft/STL/pull/2669) in VS 2022 17.3.
+  * Fixed `regex`'s behavior:
+    + To reject bogus character class ranges like `R"([\d-e])"`. [#5158](https://github.com/microsoft/STL/pull/5158)
+    + For negated character class escapes (`\D` for non-digits, `\S` for non-whitespace, `\W` for non-words) when matching against Unicode characters:
+      - Outside square-bracket character classes. [#5160](https://github.com/microsoft/STL/pull/5160)
+      - Inside square-bracket character classes (partially fixed). [#5214](https://github.com/microsoft/STL/pull/5214)
+    + For character ranges in case-insensitive mode. [#5164](https://github.com/microsoft/STL/pull/5164)
+    + For the `basic` grammar to parse a single digit for backreferences. [#5167](https://github.com/microsoft/STL/pull/5167)
+    + For its internal buffers to grow geometrically. [#5175](https://github.com/microsoft/STL/pull/5175)
+    + For the special character `.` (dot). [#5192](https://github.com/microsoft/STL/pull/5192)
+    + For its constructor to accept (null, zero) arguments. [#5211](https://github.com/microsoft/STL/pull/5211)
   * Fixed `filesystem::equivalent()` to return correct results when shared folders are involved. [#5130](https://github.com/microsoft/STL/pull/5130)
   * Fixed `chrono::weekday`'s constructor to avoid integer overflow for extreme inputs. [#5156](https://github.com/microsoft/STL/pull/5156)
-  * Fixed `regex` to reject bogus character class ranges like `R"([\d-e])"`. [#5158](https://github.com/microsoft/STL/pull/5158)
-  * Fixed `wregex` to correctly handle negated character class escapes (`\D` for non-digits, `\S` for non-whitespace, `\W` for non-words) when matching against Unicode characters. [#5160](https://github.com/microsoft/STL/pull/5160)
-    + This fix is limited to negated character class escapes outside of square-bracket character classes.
-  * Partially fixed `wregex`'s behavior for negated character class escapes inside square-bracket character classes. [#5214](https://github.com/microsoft/STL/pull/5214)
-  * Fixed multiple `regex` bugs involving character ranges in case-insensitive mode. [#5164](https://github.com/microsoft/STL/pull/5164)
-  * Fixed `regex`'s `basic` grammar to parse a single digit for backreferences. [#5167](https://github.com/microsoft/STL/pull/5167)
-  * Fixed `regex`'s internal buffers to grow geometrically. [#5175](https://github.com/microsoft/STL/pull/5175)
-  * Fixed `regex`'s behavior for the special character `.` (dot). [#5192](https://github.com/microsoft/STL/pull/5192)
-  * Fixed `regex`'s constructor to accept (null, zero) arguments. [#5211](https://github.com/microsoft/STL/pull/5211)
   * Fixed `push_range()` for `stack`, `queue`, and `priority_queue` to forward the range to `c.append_range()` when possible, exactly as depicted in the Standard. [#5168](https://github.com/microsoft/STL/pull/5168)
   * Fixed code to call `ranges::begin` and `ranges::end` exactly as depicted in the Standard:
     + `ranges::to`. [#5173](https://github.com/microsoft/STL/pull/5173)
@@ -214,17 +172,28 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed compiler errors in `range_formatter` involving highly unusual contiguous ranges. [#5187](https://github.com/microsoft/STL/pull/5187)
   * Fixed heterogeneous lookup for unordered containers to follow the Standard, allowing braced initializer lists to be used as arguments. [#5208](https://github.com/microsoft/STL/pull/5208)
   * Fixed compiler errors in `views::counted` involving highly unusual types. [#5223](https://github.com/microsoft/STL/pull/5223)
+  * Fixed integer overflow in `this_thread::sleep_for()` with extremely small units (e.g. picoseconds). [#5237](https://github.com/microsoft/STL/pull/5237)
+  * Fixed `basic_string::reserve()`'s ASan annotations to detect writes to its unused capacity. [#5252](https://github.com/microsoft/STL/pull/5252)
+  * Fixed how `<format>` handles field width for alternate form general floating-point. [#5261](https://github.com/microsoft/STL/pull/5261)
+  * Fixed compiler errors when constructing a `basic_ispanstream` from a modifiable `basic_string`. [#5309](https://github.com/microsoft/STL/pull/5309)
+    + This fixed a regression that was introduced by [#4938](https://github.com/microsoft/STL/pull/4938) in VS 2022 17.13.
+  * Fixed compiler errors when using `<format>` in a CUDA project, by adding a compiler bug workaround. [#5335](https://github.com/microsoft/STL/pull/5335)
+  * Fixed compiler errors when converting between different specializations of `basic_const_iterator`. [#5325](https://github.com/microsoft/STL/pull/5325)
 - Improved performance:
   * Added vectorized implementations of:
     + `basic_string::find()` for a character. [#5101](https://github.com/microsoft/STL/pull/5101)
   * Improved the vectorized implementations of:
     + `basic_string::find_first_of()` and `basic_string::find_last_of()`. [#5029](https://github.com/microsoft/STL/pull/5029)
   * `regex_traits::translate()` is now an identity function, as required by the Standard, instead of an expensive locale operation. [#5209](https://github.com/microsoft/STL/pull/5209)
+  * The STL now takes advantage of compiler support for C++23 [P1169R4](https://wg21.link/P1169R4) `static operator()` in earlier Standard modes, slightly improving codegen. [#5284](https://github.com/microsoft/STL/pull/5284) [#5312](https://github.com/microsoft/STL/pull/5312)
+  * Optimized the `minstd_rand` and `minstd_rand0` random number engines by avoiding constant divisions. [#5256](https://github.com/microsoft/STL/pull/5256)
+  * Slightly improved `move_only_function`'s constructors to do less work when setting the object to be empty. [#5328](https://github.com/microsoft/STL/pull/5328)
 - Enhanced behavior:
   * `std::expected`, `std::unexpected`, and all STL exception types are now marked `[[nodiscard]]`. [#5174](https://github.com/microsoft/STL/pull/5174)
     + This affects all user-defined functions returning these types by value. It also affects any directly constructed temporaries that are immediately discarded.
   * Deprecated the non-Standard `locale::empty()` static member function. [#5197](https://github.com/microsoft/STL/pull/5197)
   * Changed the STL to avoid using `is_trivial`, which is being deprecated in C++26. [#5202](https://github.com/microsoft/STL/pull/5202)
+  * Improved the STL's debug checks with better messages and fewer branches. [#5270](https://github.com/microsoft/STL/pull/5270)
 - Improved debugger visualization:
   * Improved the visualizers for `basic_string_view` and its iterators by suppressing irrelevant pointer values. [#5176](https://github.com/microsoft/STL/pull/5176)
   * Dramatically simplified how the visualizers for `basic_string` and its iterators are implemented. [#5177](https://github.com/microsoft/STL/pull/5177)
@@ -233,14 +202,20 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Improved the test harness to warn only once when a compiler is missing. [#5199](https://github.com/microsoft/STL/pull/5199)
   * Categorized libcxx test failures. [#5231](https://github.com/microsoft/STL/pull/5231)
   * Updated our LLVM submodule, including new tests. [#5235](https://github.com/microsoft/STL/pull/5235)
+  * Added test coverage for the ASan annotations in `basic_string::reserve()` and `vector::reserve()`. [#5241](https://github.com/microsoft/STL/pull/5241)
+  * Skipped `libcxx` tests in response to a new compiler warning C5321, which warns when the resolution to [CWG-1656](https://cplusplus.github.io/CWG/issues/1656.html) affects a `u8` string literal. [#5283](https://github.com/microsoft/STL/pull/5283)
 - Code cleanups:
-  * Removed compiler bug workarounds. [#5186](https://github.com/microsoft/STL/pull/5186)
+  * Removed compiler bug workarounds. [#5186](https://github.com/microsoft/STL/pull/5186) [#5247](https://github.com/microsoft/STL/pull/5247) [#5257](https://github.com/microsoft/STL/pull/5257) [#5284](https://github.com/microsoft/STL/pull/5284) [#5335](https://github.com/microsoft/STL/pull/5335)
+  * Removed usage of `[[likely]]` and `[[unlikely]]`, which are discouraged by the compiler team. [#5255](https://github.com/microsoft/STL/pull/5255)
+  * Various cleanups (described in detail in the PRs, not repeated here). [#5336](https://github.com/microsoft/STL/pull/5336)
 - Infrastructure improvements:
-  * Updated dependencies. [#5186](https://github.com/microsoft/STL/pull/5186)
-    + Updated build compiler to VS 2022 17.13 Preview 2.
-    + Updated Python to 3.13.1.
+  * Updated dependencies. [#5186](https://github.com/microsoft/STL/pull/5186) [#5247](https://github.com/microsoft/STL/pull/5247) [#5257](https://github.com/microsoft/STL/pull/5257) [#5284](https://github.com/microsoft/STL/pull/5284) [#5335](https://github.com/microsoft/STL/pull/5335)
+    + Updated build compiler to VS 2022 17.14 Preview 2 (now required).
+    + Updated Clang to 19.1.5 (now required).
+    + Updated Google Benchmark to 1.9.1.
+    + Updated Python to 3.13.2.
     + Updated VMs to compute-optimized [F32as_v6](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/compute-optimized/fasv6-series).
-- Updated `_MSVC_STL_UPDATE`. [#5162](https://github.com/microsoft/STL/pull/5162) [#5217](https://github.com/microsoft/STL/pull/5217)
+- Updated `_MSVC_STL_UPDATE`. [#5162](https://github.com/microsoft/STL/pull/5162) [#5217](https://github.com/microsoft/STL/pull/5217) [#5264](https://github.com/microsoft/STL/pull/5264) [#5323](https://github.com/microsoft/STL/pull/5323)
 
 # VS 2022 17.13
 - Merged C++23 features:
