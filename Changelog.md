@@ -91,6 +91,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 - Enhanced behavior:
   * Used a new Clang compiler intrinsic to implement `is_scoped_enum`. [#5358](https://github.com/microsoft/STL/pull/5358)
   * Added debug checks for overlapping ranges in `replace_copy()`, `replace_copy_if()`, `reverse_copy()`, `rotate_copy()`, and their `ranges` counterparts. [#5495](https://github.com/microsoft/STL/pull/5495)
+  * Improved `<mdspan>`'s debug checks in `layout_stride::mapping<E>`'s constructor. [#5505](https://github.com/microsoft/STL/pull/5505)
 - Improved debugger visualization:
   * Fixed an off-by-one mistake in the displayed year for `system_clock::time_point`. [#5389](https://github.com/microsoft/STL/pull/5389)
   * Updated the visualizer for `system_clock::time_point` to recognize the synonymous but slightly different type name emitted by Clang. [#5390](https://github.com/microsoft/STL/pull/5390)
