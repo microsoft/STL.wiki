@@ -79,6 +79,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + `is_sorted_until()` and `ranges::is_sorted_until`. [#5420](https://github.com/microsoft/STL/pull/5420)
     + `search()`, `ranges::search`, `default_searcher`, `find_end()`, and `ranges::find_end`, for 4-byte and 8-byte elements. [#5484](https://github.com/microsoft/STL/pull/5484)
       - They were vectorized for 1-byte and 2-byte elements in VS 2022 17.13.
+  * Improved the vectorized implementations of:
+    + `reverse_copy()` and `ranges::reverse_copy`. [#5493](https://github.com/microsoft/STL/pull/5493)
   * Optimized `search_n()` and `ranges::search_n` for n=1 to internally call `find()` and `ranges::find`. [#5346](https://github.com/microsoft/STL/pull/5346)
   * Improved codegen for `has_single_bit()`. [#5367](https://github.com/microsoft/STL/pull/5367)
   * Optimized `poisson_distribution`'s constructor by avoiding unnecessary work. [#5411](https://github.com/microsoft/STL/pull/5411)
@@ -95,7 +97,9 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Updated an `iter_rvalue_reference_t` test in response to a compiler change. [#5378](https://github.com/microsoft/STL/pull/5378)
   * Changed the benchmark build from `/O2 /Ob1` to [`/O2 /Ob2`](https://learn.microsoft.com/en-us/cpp/build/reference/ob-inline-function-expansion?view=msvc-170), producing more realistic and useful results. [#5370](https://github.com/microsoft/STL/pull/5370)
   * Fixed sporadic test failures by avoiding excessive compiler memory consumption. [#5383](https://github.com/microsoft/STL/pull/5383)
-  * Added benchmarks for `fill()` and `fill_n()`. [#5400](https://github.com/microsoft/STL/pull/5400)
+  * Added benchmarks for:
+    + `fill()` and `fill_n()`. [#5400](https://github.com/microsoft/STL/pull/5400)
+    + `reverse()` and `reverse_copy()`. [#5493](https://github.com/microsoft/STL/pull/5493)
   * Improved the consistency of how `normal_distribution` is used in benchmarks and tests. [#5404](https://github.com/microsoft/STL/pull/5404)
   * Improved the runtime performance of the major test for vectorized algorithms. [#5425](https://github.com/microsoft/STL/pull/5425)
   * Added more test coverage for `search_n()` and `ranges::search_n`. [#5439](https://github.com/microsoft/STL/pull/5439) [#5440](https://github.com/microsoft/STL/pull/5440)
