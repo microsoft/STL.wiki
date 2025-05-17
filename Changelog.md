@@ -22,10 +22,11 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
 # VS 18.0
 
 ## Expected in VS 18.0 Preview 1
-- The STL no longer supports targeting Windows 7 and Server 2008 R2:
+- The STL no longer supports targeting Windows 7 / Server 2008 R2, Windows 8 / Server 2012, and Windows 8.1 / Server 2012 R2:
   * Improved the performance of `system_clock::now()` and `atomic::wait()` by directly calling APIs that were added in Windows 8. [#5432](https://github.com/microsoft/STL/pull/5432) [#5496](https://github.com/microsoft/STL/pull/5496)
   * Improved the performance of STL Hardening by using the MSVC [`__fastfail`](https://learn.microsoft.com/en-us/cpp/intrinsics/fastfail?view=msvc-170) intrinsic that was added in Windows 8, and the Clang [`__builtin_verbose_trap`](https://clang.llvm.org/docs/LanguageExtensions.html#builtin-verbose-trap) intrinsic. [#5433](https://github.com/microsoft/STL/pull/5433) [#5458](https://github.com/microsoft/STL/pull/5458)
   * Simplified the `<filesystem>` implementation by unconditionally calling APIs that were added in Windows 8. [#5434](https://github.com/microsoft/STL/pull/5434)
+  * Windows 10 / Server 2016 are our minimum supported operating systems. [#5510](https://github.com/microsoft/STL/pull/5510)
 - Merged C++26 features:
   * [P0472R3](https://wg21.link/P0472R3) [#5382](https://github.com/microsoft/STL/pull/5382) Put `monostate` In `<utility>`
 - Merged LWG issue resolutions:
