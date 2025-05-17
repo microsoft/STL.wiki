@@ -109,7 +109,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Simplified the implementation of `regex` quantifiers. [#5253](https://github.com/microsoft/STL/pull/5253)
   * Removed comments that were citing proposed resolutions for LWG issues, now that those issues have been officially resolved by the November 2024 meeting. [#5360](https://github.com/microsoft/STL/pull/5360)
   * Removed compiler bug workarounds. [#5410](https://github.com/microsoft/STL/pull/5410)
-  * Significantly cleaned up the implementation of vectorized algorithms. [#5429](https://github.com/microsoft/STL/pull/5429) [#5450](https://github.com/microsoft/STL/pull/5450)
+  * Significantly cleaned up the implementation of vectorized algorithms. [#5429](https://github.com/microsoft/STL/pull/5429) [#5450](https://github.com/microsoft/STL/pull/5450) [#5485](https://github.com/microsoft/STL/pull/5485)
   * Removed an unnecessarily verbose internal macro. [#5475](https://github.com/microsoft/STL/pull/5475)
 - Infrastructure improvements:
   * Added an "Early Build ARM64EC" stage to Azure Pipelines. [#5492](https://github.com/microsoft/STL/pull/5492)
