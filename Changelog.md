@@ -110,6 +110,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Significantly cleaned up the implementation of vectorized algorithms. [#5429](https://github.com/microsoft/STL/pull/5429) [#5450](https://github.com/microsoft/STL/pull/5450)
   * Removed an unnecessarily verbose internal macro. [#5475](https://github.com/microsoft/STL/pull/5475)
 - Infrastructure improvements:
+  * Added an "Early Build ARM64EC" stage to Azure Pipelines. [#5492](https://github.com/microsoft/STL/pull/5492)
   * Updated dependencies. [#5370](https://github.com/microsoft/STL/pull/5370) [#5410](https://github.com/microsoft/STL/pull/5410) [#5478](https://github.com/microsoft/STL/pull/5478) [#5512](https://github.com/microsoft/STL/pull/5512)
     + Updated build compiler to VS 2022 17.14 Preview 7.
     + Updated CMake to 3.31 (now required).
