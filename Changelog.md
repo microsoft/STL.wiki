@@ -81,6 +81,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
     + `is_sorted_until()` and `ranges::is_sorted_until`. [#5420](https://github.com/microsoft/STL/pull/5420)
     + `search()`, `ranges::search`, `default_searcher`, `find_end()`, and `ranges::find_end`, for 4-byte and 8-byte elements. [#5484](https://github.com/microsoft/STL/pull/5484)
       - They were vectorized for 1-byte and 2-byte elements in VS 2022 17.13.
+    + `rotate()` and `ranges::rotate`. [#5502](https://github.com/microsoft/STL/pull/5502)
   * Improved the vectorized implementations of:
     + `reverse_copy()` and `ranges::reverse_copy`. [#5493](https://github.com/microsoft/STL/pull/5493)
   * Optimized `search_n()` and `ranges::search_n` for n=1 to internally call `find()` and `ranges::find`. [#5346](https://github.com/microsoft/STL/pull/5346)
