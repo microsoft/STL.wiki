@@ -110,8 +110,9 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Significantly cleaned up the implementation of vectorized algorithms. [#5429](https://github.com/microsoft/STL/pull/5429) [#5450](https://github.com/microsoft/STL/pull/5450)
   * Removed an unnecessarily verbose internal macro. [#5475](https://github.com/microsoft/STL/pull/5475)
 - Infrastructure improvements:
-  * Updated dependencies. [#5370](https://github.com/microsoft/STL/pull/5370) [#5410](https://github.com/microsoft/STL/pull/5410) [#5478](https://github.com/microsoft/STL/pull/5478)
-    + Updated build compiler to VS 2022 17.14 Preview 3.
+  * Updated dependencies. [#5370](https://github.com/microsoft/STL/pull/5370) [#5410](https://github.com/microsoft/STL/pull/5410) [#5478](https://github.com/microsoft/STL/pull/5478) [#5512](https://github.com/microsoft/STL/pull/5512)
+    + Updated build compiler to VS 2022 17.14 Preview 7.
+    + Updated CMake to 3.31 (now required).
     + Updated Google Benchmark to 1.9.3.
     + Updated Python to 3.13.3.
 - Updated `_MSVC_STL_UPDATE` and `_MSVC_STL_VERSION`. [#5385](https://github.com/microsoft/STL/pull/5385) [#5464](https://github.com/microsoft/STL/pull/5464)
