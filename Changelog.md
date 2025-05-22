@@ -72,6 +72,8 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Fixed `num_get::do_get()` for `bool` to properly handle bad digit groupings. [#5476](https://github.com/microsoft/STL/pull/5476)
   * Fixed `thread::hardware_concurrency()` to correctly report the total number of logical processors when more than 64 are available, for both single-socket and multi-socket machines. [#5459](https://github.com/microsoft/STL/pull/5459)
   * Fixed `<mdspan>`'s `layout_stride::mapping<E>::is_exhaustive()` to correctly handle unusual extents. [#5477](https://github.com/microsoft/STL/pull/5477)
+  * Fixed `reverse_copy()` and `ranges::reverse_copy` being improperly vectorized for `pair<T&, U&>` on 32-bit targets (where such `pair`s are 8 bytes). [#5528](https://github.com/microsoft/STL/pull/5528)
+    + This fixed a regression that was introduced by [#804](https://github.com/microsoft/STL/pull/804) in VS 2019 16.8.
 - Improved performance:
   * Started using `[[msvc::no_unique_address]]` as a space optimization in several C++23 components. [#4960](https://github.com/microsoft/STL/pull/4960)
   * Added vectorized implementations of:
