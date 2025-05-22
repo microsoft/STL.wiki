@@ -91,6 +91,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Improved `linear_congruential_engine` performance by using our modern internal implementation of 128-bit integers. [#5436](https://github.com/microsoft/STL/pull/5436) [#5473](https://github.com/microsoft/STL/pull/5473)
   * Avoided quadratic complexity when a `regex` starts with a `?` question mark quantifier or several alternatives. [#5457](https://github.com/microsoft/STL/pull/5457)
   * Significantly improved performance when a `regex` starts with a `+` plus quantifier (or `{min,}` or `{min,max}` quantifiers requiring at least 1 repetition). [#5509](https://github.com/microsoft/STL/pull/5509)
+  * Avoided unnecessary allocations when a `regex` contains no capture groups. [#5518](https://github.com/microsoft/STL/pull/5518)
 - Enhanced behavior:
   * Used a new Clang compiler intrinsic to implement `is_scoped_enum`. [#5358](https://github.com/microsoft/STL/pull/5358)
   * Added debug checks for overlapping ranges in `replace_copy()`, `replace_copy_if()`, `reverse_copy()`, `rotate_copy()`, and their `ranges` counterparts. [#5495](https://github.com/microsoft/STL/pull/5495)
