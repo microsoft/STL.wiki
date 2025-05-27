@@ -1,6 +1,5 @@
 # Table of Contents
-- [VC Redist Lockdown](#vc-redist-lockdown)
-- [Expected in VS 18.0 Preview 1](#expected-in-vs-180-preview-1) <!-- - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][] -->
+- [Upcoming Changes](#upcoming-changes) <!-- - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][] -->
 - [VS 2022 17.14](#vs-2022-1714) - latest production version, see the [VS 2022 Release Notes][]
 - [VS 2022 17.13](#vs-2022-1713)
 - [VS 2022 17.12](#vs-2022-1712)
@@ -15,13 +14,8 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 [VS 2019 Changelog]: https://github.com/microsoft/STL/wiki/VS-2019-Changelog
 [std_options]: https://learn.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=msvc-170
 
-## VC Redist Lockdown
-To reduce the frequency of required reboots when updating VS (and VS Previews), we "lock down" the Visual C++ Redistributable containing the STL's `msvcp140.dll`. (Most of the STL is header-only, so most changes are unaffected.) Approximately twice a year, specific VS Previews will be "unlocked", so the VC Redist will contain updated DLLs. VS 18.0 Preview 1 will be unlocked.
-
-<!-- For when we create a GitHub release: VS 18.0 is <COMMIT>. -->
-# VS 18.0
-
-## Expected in VS 18.0 Preview 1
+<!-- For when we create a GitHub release: <COMMIT> -->
+# Upcoming Changes
 - The STL no longer supports targeting Windows 7 / Server 2008 R2, Windows 8 / Server 2012, and Windows 8.1 / Server 2012 R2:
   * Improved the performance of `system_clock::now()` and `atomic::wait()` by directly calling APIs that were added in Windows 8. [#5432](https://github.com/microsoft/STL/pull/5432) [#5496](https://github.com/microsoft/STL/pull/5496)
   * Improved the performance of STL Hardening by using the MSVC [`__fastfail`](https://learn.microsoft.com/en-us/cpp/intrinsics/fastfail?view=msvc-170) intrinsic that was added in Windows 8, and the Clang [`__builtin_verbose_trap`](https://clang.llvm.org/docs/LanguageExtensions.html#builtin-verbose-trap) intrinsic. [#5433](https://github.com/microsoft/STL/pull/5433) [#5458](https://github.com/microsoft/STL/pull/5458)
@@ -434,7 +428,7 @@ To reduce the frequency of required reboots when updating VS (and VS Previews), 
   * Removed a significant amount of unused code calling `GetCurrentPackageId`. [#4742](https://github.com/microsoft/STL/pull/4742)
   * Simplified how `ranges::equal` compares sizes. [#4864](https://github.com/microsoft/STL/pull/4864)
 - Reverted change:
-  * Removed then temporarily restored support for targeting Windows 7 and Server 2008 R2. This will be permanently removed in 18.0 Preview 1. [#4742](https://github.com/microsoft/STL/pull/4742) [#4857](https://github.com/microsoft/STL/pull/4857)
+  * Removed then temporarily restored support for targeting Windows 7 and Server 2008 R2. This will be permanently removed in the future. [#4742](https://github.com/microsoft/STL/pull/4742) [#4857](https://github.com/microsoft/STL/pull/4857)
 - Infrastructure improvements:
   * The STL now clearly rejects attempts to:
     - Build a preset whose architecture doesn't match the compiler command prompt. [#4709](https://github.com/microsoft/STL/pull/4709)
