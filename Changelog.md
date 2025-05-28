@@ -121,7 +121,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Simplified the implementation of `regex` quantifiers. [#5253](https://github.com/microsoft/STL/pull/5253)
   * Removed comments that were citing proposed resolutions for LWG issues, now that those issues have been officially resolved by the November 2024 meeting. [#5360](https://github.com/microsoft/STL/pull/5360)
   * Removed compiler bug workarounds. [#5410](https://github.com/microsoft/STL/pull/5410)
-  * Significantly cleaned up the implementation of vectorized algorithms. [#5429](https://github.com/microsoft/STL/pull/5429) [#5450](https://github.com/microsoft/STL/pull/5450) [#5485](https://github.com/microsoft/STL/pull/5485)
+  * Significantly cleaned up the implementation of vectorized algorithms. [#5429](https://github.com/microsoft/STL/pull/5429) [#5450](https://github.com/microsoft/STL/pull/5450) [#5485](https://github.com/microsoft/STL/pull/5485) [#5532](https://github.com/microsoft/STL/pull/5532)
   * Removed an unnecessarily verbose internal macro. [#5475](https://github.com/microsoft/STL/pull/5475)
   * Removed unnecessary code for constant evaluation in `char_traits::assign()`. [#5488](https://github.com/microsoft/STL/pull/5488)
   * Various cleanups (described in detail in the PRs, not repeated here). [#5498](https://github.com/microsoft/STL/pull/5498) [#5500](https://github.com/microsoft/STL/pull/5500)
