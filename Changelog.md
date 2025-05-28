@@ -93,6 +93,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + Avoided quadratic complexity when a `regex` starts with a `?` question mark quantifier or several alternatives. [#5457](https://github.com/microsoft/STL/pull/5457)
     + Significantly improved performance when a `regex` starts with a `+` plus quantifier (or `{min,}` or `{min,max}` quantifiers requiring at least 1 repetition). [#5509](https://github.com/microsoft/STL/pull/5509)
     + Avoided unnecessary allocations when a `regex` contains no capture groups. [#5518](https://github.com/microsoft/STL/pull/5518)
+    + Avoided generating unnecessary "if" nodes with a single branch, improving performance for all `regex` patterns. [#5539](https://github.com/microsoft/STL/pull/5539)
 - Enhanced behavior:
   * Used a new Clang compiler intrinsic to implement `is_scoped_enum`. [#5358](https://github.com/microsoft/STL/pull/5358)
   * Added debug checks for overlapping ranges in `replace_copy()`, `replace_copy_if()`, `reverse_copy()`, `rotate_copy()`, and their `ranges` counterparts. [#5495](https://github.com/microsoft/STL/pull/5495)
