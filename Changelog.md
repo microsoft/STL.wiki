@@ -38,6 +38,8 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + For the `ECMAScript` grammar's `\c` escapes to require the following ControlLetter to be an ASCII alphabetic character. [#5524](https://github.com/microsoft/STL/pull/5524)
       - That is, only `\ca` through `\cz` and `\cA` through `\cZ` are allowed.
     + For the `ECMAScript` grammar to reset all capture groups to "unmatched" at the start of each repetition of a loop. [#5456](https://github.com/microsoft/STL/pull/5456)
+    + For the `ECMAScript` grammar to reject bogus groups by throwing a `regex_error` with the code `regex_constants::error_badrepeat`, removing the non-Standard code `regex_constants::error_syntax` that was previously used. [#5542](https://github.com/microsoft/STL/pull/5542)
+      - That is, only non-capture groups `(?:meow)` and positive/negative lookahead assertions `(?=meow)`/`(?!meow)` are allowed; other characters following `(?` are bogus. Notably, the C++ Standard doesn't support the lookbehind assertions `(?<=meow)`/`(?<!meow)` that were added in later versions of ECMAScript.
     + For the `ECMAScript`, `basic`, `grep`, and `awk` grammars to properly handle escape sequences. [#5380](https://github.com/microsoft/STL/pull/5380)
       - POSIX grammars now accept `\]` as an identity escape for a right square bracket. [#5399](https://github.com/microsoft/STL/pull/5399)
     + For capture groups to follow ECMAScript's depth-first and POSIX's leftmost-longest matching rules. [#5218](https://github.com/microsoft/STL/pull/5218)
