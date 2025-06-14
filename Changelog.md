@@ -78,6 +78,12 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Fixed `reverse_copy()` and `ranges::reverse_copy` being improperly vectorized for `pair<T&, U&>` on 32-bit targets (where such `pair`s are 8 bytes). [#5528](https://github.com/microsoft/STL/pull/5528)
     + This fixed a regression that was introduced by [#804](https://github.com/microsoft/STL/pull/804) in VS 2019 16.8.
 - Improved performance:
+  * Improved performance for `regex` matching:
+    + Avoided quadratic complexity when a `regex` starts with a `?` question mark quantifier or several alternatives. [#5457](https://github.com/microsoft/STL/pull/5457)
+    + Significantly improved performance when a `regex` starts with a `+` plus quantifier (or `{min,}` or `{min,max}` quantifiers requiring at least 1 repetition). [#5509](https://github.com/microsoft/STL/pull/5509)
+    + Avoided unnecessary allocations when a `regex` contains no capture groups. [#5518](https://github.com/microsoft/STL/pull/5518)
+    + Avoided generating unnecessary "if" nodes with a single branch, improving performance for all `regex` patterns. [#5539](https://github.com/microsoft/STL/pull/5539)
+    + When a `regex` starts with positive/negative word boundary assertions `\b`/`\B` and lookahead assertions `(?=meow)`/`(?!meow)`. [#5576](https://github.com/microsoft/STL/pull/5576)
   * Started using `[[msvc::no_unique_address]]` as a space optimization in several C++23 components. [#4960](https://github.com/microsoft/STL/pull/4960)
   * Added vectorized implementations of:
     + `basic_string::find_first_not_of()` and `basic_string::find_last_not_of()` for one character. [#5102](https://github.com/microsoft/STL/pull/5102)
@@ -99,12 +105,6 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Optimized `poisson_distribution`'s constructor by avoiding unnecessary work. [#5411](https://github.com/microsoft/STL/pull/5411)
   * Implemented an exponential speedup (yes, literally) for `minstd_rand` and `minstd_rand0`'s `discard()` member function. [#5412](https://github.com/microsoft/STL/pull/5412)
   * Improved `linear_congruential_engine` performance by using our modern internal implementation of 128-bit integers. [#5436](https://github.com/microsoft/STL/pull/5436) [#5473](https://github.com/microsoft/STL/pull/5473)
-  * Improved performance for `regex` matching:
-    + Avoided quadratic complexity when a `regex` starts with a `?` question mark quantifier or several alternatives. [#5457](https://github.com/microsoft/STL/pull/5457)
-    + Significantly improved performance when a `regex` starts with a `+` plus quantifier (or `{min,}` or `{min,max}` quantifiers requiring at least 1 repetition). [#5509](https://github.com/microsoft/STL/pull/5509)
-    + Avoided unnecessary allocations when a `regex` contains no capture groups. [#5518](https://github.com/microsoft/STL/pull/5518)
-    + Avoided generating unnecessary "if" nodes with a single branch, improving performance for all `regex` patterns. [#5539](https://github.com/microsoft/STL/pull/5539)
-    + When a `regex` starts with positive/negative word boundary assertions `\b`/`\B` and lookahead assertions `(?=meow)`/`(?!meow)`. [#5576](https://github.com/microsoft/STL/pull/5576)
   * Significantly improved performance for `chrono::tzdb::locate_zone()` by using binary searches for time zone names. [#5548](https://github.com/microsoft/STL/pull/5548)
 - Enhanced behavior:
   * Used a new Clang compiler intrinsic to implement `is_scoped_enum`. [#5358](https://github.com/microsoft/STL/pull/5358)
