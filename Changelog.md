@@ -146,6 +146,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 - Infrastructure improvements:
   * Added ARM64EC stages to Azure Pipelines. [#5492](https://github.com/microsoft/STL/pull/5492) [#5517](https://github.com/microsoft/STL/pull/5517) [#5521](https://github.com/microsoft/STL/pull/5521)
     + Including an Early Build, benchmarks, and tests.
+  * Improved code format validation to report line numbers in error messages. [#5559](https://github.com/microsoft/STL/pull/5559)
   * Updated dependencies. [#5370](https://github.com/microsoft/STL/pull/5370) [#5410](https://github.com/microsoft/STL/pull/5410) [#5478](https://github.com/microsoft/STL/pull/5478) [#5512](https://github.com/microsoft/STL/pull/5512) [#5530](https://github.com/microsoft/STL/pull/5530) [#5580](https://github.com/microsoft/STL/pull/5580)
     + Updated build compiler to VS 2022 17.14.5 Preview 1.
     + Updated CMake to 3.31 (now required).
