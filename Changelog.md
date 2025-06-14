@@ -24,6 +24,12 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 - Merged C++26 features:
   * [P0472R3](https://wg21.link/P0472R3) [#5382](https://github.com/microsoft/STL/pull/5382) Put `monostate` In `<utility>`
 - Merged LWG issue resolutions:
+  * [LWG-2503](https://cplusplus.github.io/LWG/issue2503) [#5535](https://github.com/microsoft/STL/pull/5535) `multiline` option should be added to `syntax_option_type`
+    + For us, this is a `regex` behavioral change, so we added an escape hatch. By default, we define `_REGEX_LEGACY_MULTILINE_MODE` to `0`, which requests Standard behavior:
+      - For ECMAScript, matching is non-multiline by default, but `regex_constants::multiline` can be requested.
+      - For POSIX grammars, matching is non-multiline, and `regex_constants::multiline` is ignored; see [N5008](https://wg21.link/N5008) \[tab:re.synopt\].
+    + Defining `_REGEX_LEGACY_MULTILINE_MODE` to `1` requests legacy behavior:
+      - For all grammars, matching is multiline, and `regex_constants::multiline` is redundant.
   * [LWG-4186](https://cplusplus.github.io/LWG/issue4186) [#5444](https://github.com/microsoft/STL/pull/5444) `regex_traits::transform_primary` mistakenly detects `typeid` of a function
 - Fixed bugs:
   * Fixed `regex`'s behavior:
