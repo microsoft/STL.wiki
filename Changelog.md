@@ -78,6 +78,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Fixed `reverse_copy()` and `ranges::reverse_copy` being improperly vectorized for `pair<T&, U&>` on 32-bit targets (where such `pair`s are 8 bytes). [#5528](https://github.com/microsoft/STL/pull/5528)
     + This fixed a regression that was introduced by [#804](https://github.com/microsoft/STL/pull/804) in VS 2019 16.8.
   * Fixed `chrono::zoned_time` to provide a fallback time zone abbreviation (of the form `"-05"` or `"+0530"`) when the system's code page can't represent the localized abbreviation that would normally be returned. [#5558](https://github.com/microsoft/STL/pull/5558)
+  * Fixed `counting_semaphore::try_acquire_for()` to consistently use `steady_clock`. [#5575](https://github.com/microsoft/STL/pull/5575)
 - Improved performance:
   * Improved performance for `regex` matching:
     + When a `regex` starts with a `?` question mark quantifier or several alternatives, by avoiding quadratic complexity. [#5457](https://github.com/microsoft/STL/pull/5457)
