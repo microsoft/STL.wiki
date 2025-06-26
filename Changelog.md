@@ -1,5 +1,6 @@
 # Table of Contents
-- [Upcoming Changes](#upcoming-changes) <!-- - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][] -->
+- [Upcoming Changes, Preview 2](#upcoming-changes-preview-2)
+- [Upcoming Changes, Preview 1](#upcoming-changes-preview-1) <!-- - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][] -->
 - [VS 2022 17.14](#vs-2022-1714) - latest production version, see the [VS 2022 Release Notes][]
 - [VS 2022 17.13](#vs-2022-1713)
 - [VS 2022 17.12](#vs-2022-1712)
@@ -15,7 +16,10 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 [std_options]: https://learn.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=msvc-170
 
 <!-- For when we create a GitHub release: <COMMIT> -->
-# Upcoming Changes
+# Upcoming Changes, Preview 2
+- No changes yet.
+
+# Upcoming Changes, Preview 1
 - The STL no longer supports targeting Windows 7 / Server 2008 R2, Windows 8 / Server 2012, and Windows 8.1 / Server 2012 R2:
   * Improved the performance of `system_clock::now()` and `atomic::wait()` by directly calling APIs that were added in Windows 8. [#5432](https://github.com/microsoft/STL/pull/5432) [#5496](https://github.com/microsoft/STL/pull/5496)
   * Improved the performance of STL Hardening by using the MSVC [`__fastfail`](https://learn.microsoft.com/en-us/cpp/intrinsics/fastfail?view=msvc-170) intrinsic that was added in Windows 8, and the Clang [`__builtin_verbose_trap`](https://clang.llvm.org/docs/LanguageExtensions.html#builtin-verbose-trap) intrinsic. [#5433](https://github.com/microsoft/STL/pull/5433) [#5458](https://github.com/microsoft/STL/pull/5458)
