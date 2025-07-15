@@ -32,6 +32,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 - Code cleanups:
   * Removed compiler bug workarounds. [#5634](https://github.com/microsoft/STL/pull/5634)
   * Removed comments that were citing proposed resolutions for LWG issues, now that those issues have been officially resolved by the June 2025 meeting. [#5584](https://github.com/microsoft/STL/pull/5584)
+  * Various cleanups (described in detail in the PRs, not repeated here). [#5636](https://github.com/microsoft/STL/pull/5636)
 - Infrastructure improvements:
   * Updated dependencies. [#5641](https://github.com/microsoft/STL/pull/5641)
     + Updated build compiler to VS 2022 17.14.8 Preview 1.
