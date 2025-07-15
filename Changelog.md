@@ -31,6 +31,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Simplified the `includes()` benchmark. [#5595](https://github.com/microsoft/STL/pull/5595)
 - Code cleanups:
   * Removed compiler bug workarounds. [#5634](https://github.com/microsoft/STL/pull/5634)
+  * Restructured code to `if constexpr (condition) { ... } else { ... }`, improving clarity and avoiding unreachable code. [#5643](https://github.com/microsoft/STL/pull/5643)
   * Removed comments that were citing proposed resolutions for LWG issues, now that those issues have been officially resolved by the June 2025 meeting. [#5584](https://github.com/microsoft/STL/pull/5584)
   * Various cleanups (described in detail in the PRs, not repeated here). [#5636](https://github.com/microsoft/STL/pull/5636)
 - Infrastructure improvements:
