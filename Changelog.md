@@ -19,6 +19,9 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 <!-- Fuse #5595 into #5543. -->
 # Upcoming Changes, Preview 2
 - The STL no longer supports targeting 32-bit ARM. [#5594](https://github.com/microsoft/STL/pull/5594)
+- Improved performance:
+  * Improved the vectorized implementations of:
+    + `find()` and `ranges::find` for ARM64EC. [#5597](https://github.com/microsoft/STL/pull/5597)
 - Enhanced behavior:
   * Improved `regex` parsing to detect excessive recursion (caused by extreme numbers of non-capturing groups or lookahead assertions) and throw a `regex_error` with the code `regex_constants::error_stack`. [#5588](https://github.com/microsoft/STL/pull/5588)
 - Improved test coverage:
