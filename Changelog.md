@@ -22,6 +22,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 - Improved performance:
   * Improved the vectorized implementations of:
     + `find()` and `ranges::find` for ARM64EC. [#5597](https://github.com/microsoft/STL/pull/5597)
+  * Improved the performance of `ranges::find` for 2-byte elements on ARM64, matching `find()`'s behavior. [#5628](https://github.com/microsoft/STL/pull/5628)
 - Enhanced behavior:
   * Improved `regex` parsing to detect excessive recursion (caused by extreme numbers of non-capturing groups or lookahead assertions) and throw a `regex_error` with the code `regex_constants::error_stack`. [#5588](https://github.com/microsoft/STL/pull/5588)
   * Silenced CodeQL warnings. [#5625](https://github.com/microsoft/STL/pull/5625)
