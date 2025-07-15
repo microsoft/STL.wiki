@@ -36,6 +36,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Updated dependencies. [#5641](https://github.com/microsoft/STL/pull/5641)
     + Updated build compiler to VS 2022 17.14.8 Preview 1.
     + Updated Python to 3.13.5.
+- Updated `_MSVC_STL_UPDATE`. [#5633](https://github.com/microsoft/STL/pull/5633)
 
 # Upcoming Changes, Preview 1
 - The STL no longer supports targeting Windows 7 / Server 2008 R2, Windows 8 / Server 2012, and Windows 8.1 / Server 2012 R2:
