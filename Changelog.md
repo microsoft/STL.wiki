@@ -18,6 +18,8 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 <!-- For when we create a GitHub release: <COMMIT> -->
 # Upcoming Changes, Preview 2
 - The STL no longer supports targeting 32-bit ARM. [#5594](https://github.com/microsoft/STL/pull/5594)
+- Code cleanups:
+  * Removed compiler bug workarounds. [#5634](https://github.com/microsoft/STL/pull/5634)
 
 # Upcoming Changes, Preview 1
 - The STL no longer supports targeting Windows 7 / Server 2008 R2, Windows 8 / Server 2012, and Windows 8.1 / Server 2012 R2:
