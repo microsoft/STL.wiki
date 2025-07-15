@@ -16,12 +16,14 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 [std_options]: https://learn.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=msvc-170
 
 <!-- For when we create a GitHub release: <COMMIT> -->
+<!-- Fuse #5595 into #5543. -->
 # Upcoming Changes, Preview 2
 - The STL no longer supports targeting 32-bit ARM. [#5594](https://github.com/microsoft/STL/pull/5594)
 - Enhanced behavior:
   * Improved `regex` parsing to detect excessive recursion (caused by extreme numbers of non-capturing groups or lookahead assertions) and throw a `regex_error` with the code `regex_constants::error_stack`. [#5588](https://github.com/microsoft/STL/pull/5588)
 - Improved test coverage:
   * Categorized the remaining `<regex>` test failures in the libcxx suite. [#5587](https://github.com/microsoft/STL/pull/5587)
+  * Simplified the `includes()` benchmark. [#5595](https://github.com/microsoft/STL/pull/5595)
 - Code cleanups:
   * Removed compiler bug workarounds. [#5634](https://github.com/microsoft/STL/pull/5634)
   * Removed comments that were citing proposed resolutions for LWG issues, now that those issues have been officially resolved by the June 2025 meeting. [#5584](https://github.com/microsoft/STL/pull/5584)
