@@ -20,6 +20,10 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 - The STL no longer supports targeting 32-bit ARM. [#5594](https://github.com/microsoft/STL/pull/5594)
 - Code cleanups:
   * Removed compiler bug workarounds. [#5634](https://github.com/microsoft/STL/pull/5634)
+- Infrastructure improvements:
+  * Updated dependencies. [#5641](https://github.com/microsoft/STL/pull/5641)
+    + Updated build compiler to VS 2022 17.14.8 Preview 1.
+    + Updated Python to 3.13.5.
 
 # Upcoming Changes, Preview 1
 - The STL no longer supports targeting Windows 7 / Server 2008 R2, Windows 8 / Server 2012, and Windows 8.1 / Server 2012 R2:
