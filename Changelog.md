@@ -18,6 +18,8 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 <!-- For when we create a GitHub release: <COMMIT> -->
 # Upcoming Changes, Preview 2
 - The STL no longer supports targeting 32-bit ARM. [#5594](https://github.com/microsoft/STL/pull/5594)
+- Improved test coverage:
+  * Categorized the remaining `<regex>` test failures in the libcxx suite. [#5587](https://github.com/microsoft/STL/pull/5587)
 - Code cleanups:
   * Removed compiler bug workarounds. [#5634](https://github.com/microsoft/STL/pull/5634)
   * Removed comments that were citing proposed resolutions for LWG issues, now that those issues have been officially resolved by the June 2025 meeting. [#5584](https://github.com/microsoft/STL/pull/5584)
