@@ -17,6 +17,8 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 
 <!-- For when we create a GitHub release: <COMMIT> -->
 # Upcoming Changes, Preview 2
+- Code cleanups:
+  * Removed compiler bug workarounds. [#5661](https://github.com/microsoft/STL/pull/5661)
 - Infrastructure improvements:
   * Updated dependencies. [#5659](https://github.com/microsoft/STL/pull/5659)
 
