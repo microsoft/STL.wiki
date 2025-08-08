@@ -31,7 +31,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Fixed `regex`'s behavior:
     + For extremely unusual user-defined character types. [#5592](https://github.com/microsoft/STL/pull/5592)
   * Fixed compiler errors involving incomplete types in `<chrono>`. [#5629](https://github.com/microsoft/STL/pull/5629)
-  * Fixed occurrences of Clang's new `-Wcharacter-conversion` warning in `<locale>` by avoiding implicit conversions between `charN_t` types. [#5653](https://github.com/microsoft/STL/pull/5653)
+  * Fixed occurrences of Clang 21's new `-Wcharacter-conversion` warning in `<locale>` by avoiding implicit conversions between `charN_t` types. [#5653](https://github.com/microsoft/STL/pull/5653)
 - Improved performance:
   * Improved performance for `regex` matching:
     + By calling `std::search()` internally. [#5586](https://github.com/microsoft/STL/pull/5586)
