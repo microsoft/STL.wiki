@@ -17,6 +17,8 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 
 <!-- For when we create a GitHub release: <COMMIT> -->
 # Upcoming Changes, Preview 2
+- Merged C++26 features:
+  * [P3223R2](https://wg21.link/P3223R2) [#5604](https://github.com/microsoft/STL/pull/5604) Making `istream::ignore()` Less Surprising
 - Merged LWG issue resolutions:
   * [LWG-4222](https://cplusplus.github.io/LWG/issue4222) [#5602](https://github.com/microsoft/STL/pull/5602) `expected` constructor from a single value missing a constraint
   * [LWG-4242](https://cplusplus.github.io/LWG/issue4242) [#5603](https://github.com/microsoft/STL/pull/5603) `ranges::distance` does not work with volatile iterators
