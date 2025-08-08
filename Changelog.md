@@ -42,6 +42,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Simplified how `<chrono>` initializes a `tm` struct. [#5662](https://github.com/microsoft/STL/pull/5662)
 - Infrastructure improvements:
   * Updated dependencies. [#5659](https://github.com/microsoft/STL/pull/5659)
+- Updated `_MSVC_STL_UPDATE`. [#5664](https://github.com/microsoft/STL/pull/5664)
 
 # Upcoming Changes, Preview 1
 - The STL no longer supports targeting Windows 7 / Server 2008 R2, Windows 8 / Server 2012, and Windows 8.1 / Server 2012 R2:
