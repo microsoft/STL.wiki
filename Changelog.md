@@ -17,6 +17,8 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 
 <!-- For when we create a GitHub release: <COMMIT> -->
 # Upcoming Changes, Preview 2
+- Merged LWG issue resolutions:
+  * [LWG-4222](https://cplusplus.github.io/LWG/issue4222) [#5602](https://github.com/microsoft/STL/pull/5602) `expected` constructor from a single value missing a constraint
 - Merged *proposed* resolutions for LWG issues (not yet accepted for the C++ Working Draft, but we've chosen to implement this speculatively):
   * [LWG-4270](https://cplusplus.github.io/LWG/issue4270) [#5572](https://github.com/microsoft/STL/pull/5572) Diagnose misuse of `std::projected::operator*`
   * [LWG-4273](https://cplusplus.github.io/LWG/issue4273) [#5578](https://github.com/microsoft/STL/pull/5578) Standard execution policy types should be conventional tag class types
