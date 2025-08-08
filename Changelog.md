@@ -30,6 +30,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Silenced a static analysis warning C6510 emitted by the extremely unusual scenario of `basic_string<char_like_struct>`. [#5563](https://github.com/microsoft/STL/pull/5563)
   * Fixed `regex`'s behavior:
     + For extremely unusual user-defined character types. [#5592](https://github.com/microsoft/STL/pull/5592)
+  * Fixed compiler errors involving incomplete types in `<chrono>`. [#5629](https://github.com/microsoft/STL/pull/5629)
 - Improved performance:
   * Improved performance for `regex` matching:
     + By calling `std::search()` internally. [#5586](https://github.com/microsoft/STL/pull/5586)
