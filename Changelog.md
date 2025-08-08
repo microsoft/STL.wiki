@@ -17,6 +17,8 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 
 <!-- For when we create a GitHub release: <COMMIT> -->
 # Upcoming Changes, Preview 2
+- Merged *proposed* resolutions for LWG issues (not yet accepted for the C++ Working Draft, but we've chosen to implement this speculatively):
+  * [LWG-4270](https://cplusplus.github.io/LWG/issue4270) [#5572](https://github.com/microsoft/STL/pull/5572) Diagnose misuse of `std::projected::operator*`
 - Fixed bugs:
   * Silenced a static analysis warning C6510 emitted by the extremely unusual scenario of `basic_string<char_like_struct>`. [#5563](https://github.com/microsoft/STL/pull/5563)
 - Code cleanups:
