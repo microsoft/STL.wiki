@@ -22,6 +22,9 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * [LWG-4273](https://cplusplus.github.io/LWG/issue4273) [#5578](https://github.com/microsoft/STL/pull/5578) Standard execution policy types should be conventional tag class types
 - Fixed bugs:
   * Silenced a static analysis warning C6510 emitted by the extremely unusual scenario of `basic_string<char_like_struct>`. [#5563](https://github.com/microsoft/STL/pull/5563)
+- Improved performance:
+  * Improved performance for `regex` matching:
+    + By calling `std::search()` internally. [#5586](https://github.com/microsoft/STL/pull/5586)
 - Code cleanups:
   * Removed compiler bug workarounds. [#5661](https://github.com/microsoft/STL/pull/5661)
 - Infrastructure improvements:
