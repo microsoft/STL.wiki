@@ -30,6 +30,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Silenced a static analysis warning C6510 emitted by the extremely unusual scenario of `basic_string<char_like_struct>`. [#5563](https://github.com/microsoft/STL/pull/5563)
   * Fixed `regex`'s behavior:
     + For extremely unusual user-defined character types. [#5592](https://github.com/microsoft/STL/pull/5592)
+    + To avoid requiring non-Standard typedefs in custom regex traits classes. [#5671](https://github.com/microsoft/STL/pull/5671)
   * Fixed compiler errors involving incomplete types in `<chrono>`. [#5629](https://github.com/microsoft/STL/pull/5629)
   * Fixed occurrences of Clang 21's new `-Wcharacter-conversion` warning in `<locale>` by avoiding implicit conversions between `charN_t` types. [#5653](https://github.com/microsoft/STL/pull/5653)
 - Improved performance:
