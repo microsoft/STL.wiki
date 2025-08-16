@@ -38,10 +38,12 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 - Improved test coverage:
   * Avoided/suppressed compiler warnings in tests. [#5654](https://github.com/microsoft/STL/pull/5654) [#5655](https://github.com/microsoft/STL/pull/5655) [#5656](https://github.com/microsoft/STL/pull/5656) [#5657](https://github.com/microsoft/STL/pull/5657)
 - Code cleanups:
-  * Removed compiler bug workarounds. [#5661](https://github.com/microsoft/STL/pull/5661)
+  * Removed compiler bug workarounds. [#5661](https://github.com/microsoft/STL/pull/5661) [#5674](https://github.com/microsoft/STL/pull/5674)
   * Simplified how `<chrono>` initializes a `tm` struct. [#5662](https://github.com/microsoft/STL/pull/5662)
 - Infrastructure improvements:
-  * Updated dependencies. [#5659](https://github.com/microsoft/STL/pull/5659)
+  * Updated dependencies. [#5659](https://github.com/microsoft/STL/pull/5659) [#5674](https://github.com/microsoft/STL/pull/5674)
+    + Updated build compiler to VS 2022 17.14.12 Preview 1.
+    + Updated Python to 3.13.6.
 - Updated `_MSVC_STL_UPDATE`. [#5664](https://github.com/microsoft/STL/pull/5664)
 
 # Upcoming Changes, Preview 1
