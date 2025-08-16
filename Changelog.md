@@ -36,6 +36,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 - Improved performance:
   * Improved performance for `regex` matching:
     + By calling `std::search()` internally. [#5586](https://github.com/microsoft/STL/pull/5586)
+    + By avoiding unnecessary work in `regex_constants::collate` mode. [#5672](https://github.com/microsoft/STL/pull/5672)
 - Improved test coverage:
   * Avoided/suppressed compiler warnings in tests. [#5654](https://github.com/microsoft/STL/pull/5654) [#5655](https://github.com/microsoft/STL/pull/5655) [#5656](https://github.com/microsoft/STL/pull/5656) [#5657](https://github.com/microsoft/STL/pull/5657)
 - Code cleanups:
