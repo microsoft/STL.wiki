@@ -41,6 +41,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + By avoiding unnecessary work in `regex_constants::collate` mode. [#5672](https://github.com/microsoft/STL/pull/5672)
 - Improved test coverage:
   * Avoided/suppressed compiler warnings in tests. [#5654](https://github.com/microsoft/STL/pull/5654) [#5655](https://github.com/microsoft/STL/pull/5655) [#5656](https://github.com/microsoft/STL/pull/5656) [#5657](https://github.com/microsoft/STL/pull/5657) [#5676](https://github.com/microsoft/STL/pull/5676)
+  * Worked around assertions in the `lerp()` test on ARM64. [#5687](https://github.com/microsoft/STL/pull/5687)
 - Code cleanups:
   * Removed compiler bug workarounds. [#5661](https://github.com/microsoft/STL/pull/5661) [#5674](https://github.com/microsoft/STL/pull/5674)
   * Simplified how `<chrono>` initializes a `tm` struct. [#5662](https://github.com/microsoft/STL/pull/5662)
