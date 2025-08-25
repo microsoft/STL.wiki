@@ -43,6 +43,8 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + By calling `std::search()` internally. [#5586](https://github.com/microsoft/STL/pull/5586)
     + By avoiding unnecessary work in `regex_constants::collate` mode. [#5672](https://github.com/microsoft/STL/pull/5672)
   * Improved the performance of `count()` for `vector<bool>`. [#5640](https://github.com/microsoft/STL/pull/5640)
+- Enhanced behavior:
+  * Changed `<regex>` matching to use heap allocations for saved match state, slightly reducing stack pressure. [#5682](https://github.com/microsoft/STL/pull/5682)
 - Improved test coverage:
   * Avoided/suppressed compiler warnings in tests. [#5654](https://github.com/microsoft/STL/pull/5654) [#5655](https://github.com/microsoft/STL/pull/5655) [#5656](https://github.com/microsoft/STL/pull/5656) [#5657](https://github.com/microsoft/STL/pull/5657) [#5676](https://github.com/microsoft/STL/pull/5676)
   * Worked around assertions in the `lerp()` test on ARM64. [#5687](https://github.com/microsoft/STL/pull/5687)
