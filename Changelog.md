@@ -35,6 +35,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Fixed occurrences of Clang 21's new `-Wcharacter-conversion` warning in `<locale>` by avoiding implicit conversions between `charN_t` types. [#5653](https://github.com/microsoft/STL/pull/5653)
   * Fixed integer overflow in `stable_sort()` and `ranges::stable_sort` when sorting huge inputs on x86. [#5677](https://github.com/microsoft/STL/pull/5677)
     + This affected 32-bit architectures with over a billion 1-byte elements. 64-bit architectures were immune.
+  * Fixed `filesystem::temp_directory_path(error_code&)` to return an empty `filesystem::path` when an error is encountered. [#5570](https://github.com/microsoft/STL/pull/5570)
 - Improved performance:
   * Improved performance for `regex` matching:
     + By calling `std::search()` internally. [#5586](https://github.com/microsoft/STL/pull/5586)
