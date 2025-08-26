@@ -1,4 +1,5 @@
 # Table of Contents
+- [Future Changes, Preview 1](#future-changes-preview-1)
 - [Upcoming Changes, Preview 2](#upcoming-changes-preview-2)
 - [Upcoming Changes, Preview 1](#upcoming-changes-preview-1) <!-- - latest preview version with STL changes, see the [VS 2022 Preview Release Notes][] -->
 - [VS 2022 17.14](#vs-2022-1714) - latest production version, see the [VS 2022 Release Notes][]
@@ -15,7 +16,11 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 [VS 2019 Changelog]: https://github.com/microsoft/STL/wiki/VS-2019-Changelog
 [std_options]: https://learn.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=msvc-170
 
-<!-- For when we create a GitHub release: <COMMIT> -->
+<!-- For when we create a GitHub release: COMMIT -->
+# Future Changes, Preview 1
+- No changes yet.
+
+<!-- For when we create a GitHub release: 37d575ede5ade50ad95b857f22ed7f1be4b1f2df -->
 # Upcoming Changes, Preview 2
 - Merged C++26 features:
   * [P3223R2](https://wg21.link/P3223R2) [#5604](https://github.com/microsoft/STL/pull/5604) Making `istream::ignore()` Less Surprising
@@ -49,6 +54,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Avoided/suppressed compiler warnings in tests. [#5654](https://github.com/microsoft/STL/pull/5654) [#5655](https://github.com/microsoft/STL/pull/5655) [#5656](https://github.com/microsoft/STL/pull/5656) [#5657](https://github.com/microsoft/STL/pull/5657) [#5676](https://github.com/microsoft/STL/pull/5676)
   * Worked around assertions in the `lerp()` test on ARM64. [#5687](https://github.com/microsoft/STL/pull/5687)
   * Added a benchmark for the `count()` optimization for `vector<bool>`. [#5684](https://github.com/microsoft/STL/pull/5684)
+  * Updated our LLVM submodule, including new tests. [#5688](https://github.com/microsoft/STL/pull/5688)
 - Code cleanups:
   * Removed compiler bug workarounds. [#5661](https://github.com/microsoft/STL/pull/5661) [#5674](https://github.com/microsoft/STL/pull/5674)
   * Simplified how `<chrono>` initializes a `tm` struct. [#5662](https://github.com/microsoft/STL/pull/5662)
