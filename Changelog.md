@@ -18,10 +18,9 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 
 <!-- For when we create a GitHub release: COMMIT -->
 # Future Changes, Preview 1
-
-<!-- Move this to Upcoming Changes, Preview 2 after MSVC-PR-666534 lands, and update commit to 8722a5e68f18f236052e841dfdee45547f6145a0 -->
 - Enhanced behavior:
-  * Silenced spurious static analysis warnings in `vector<bool>::max_size()`. [#5707](https://github.com/microsoft/STL/pull/5707)
+  * Silenced spurious static analysis warnings in `vector<bool>::max_size()`. [#5707](https://github.com/microsoft/STL/pull/5707) <!-- Move this to Upcoming Changes, Preview 2 after MSVC-PR-666534 lands, and update commit to 8722a5e68f18f236052e841dfdee45547f6145a0 -->
+  * Silenced CodeQL warnings. [#5711](https://github.com/microsoft/STL/pull/5711)
 
 <!-- For when we create a GitHub release: 37d575ede5ade50ad95b857f22ed7f1be4b1f2df -->
 # Upcoming Changes, Preview 2
