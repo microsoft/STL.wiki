@@ -1,5 +1,4 @@
 # Table of Contents
-
 - [MSVC 14.51 Preview 1](#msvc-1451-preview-1)
 - [VS 2026 18.0 / MSVC 14.50 Preview 2](#vs-2026-180--msvc-1450-preview-2)
 - [VS 2026 18.0 / MSVC 14.50 Preview 1](#vs-2026-180--msvc-1450-preview-1) - latest preview version with STL changes, see the [VS 2026 Insiders Release Notes][]
