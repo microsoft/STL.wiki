@@ -29,6 +29,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Silenced spurious static analysis warnings in `vector<bool>::max_size()`. [#5707](https://github.com/microsoft/STL/pull/5707) <!-- Move this to VS 2026 18.0 / MSVC 14.50 Preview 2 if MSVC-PR-666534 lands, and update commit to 8722a5e68f18f236052e841dfdee45547f6145a0 -->
   * Silenced CodeQL warnings. [#5711](https://github.com/microsoft/STL/pull/5711)
   * Prepared `<regex>` for another round of improvements. [#5703](https://github.com/microsoft/STL/pull/5703)
+  * Improved `<random>`'s engines and distributions to no longer derive from their non-Standard TR1 predecessors. [#5712](https://github.com/microsoft/STL/pull/5712)
 - Code cleanups:
   * Reduced code duplication for `<bit>` machinery. [#5696](https://github.com/microsoft/STL/pull/5696)
 - Infrastructure improvements:
