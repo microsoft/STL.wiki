@@ -27,6 +27,8 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 - Enhanced behavior:
   * Silenced spurious static analysis warnings in `vector<bool>::max_size()`. [#5707](https://github.com/microsoft/STL/pull/5707) <!-- Move this to VS 2026 18.0 / MSVC 14.50 Preview 2 if MSVC-PR-666534 lands, and update commit to 8722a5e68f18f236052e841dfdee45547f6145a0 -->
   * Silenced CodeQL warnings. [#5711](https://github.com/microsoft/STL/pull/5711)
+- Code cleanups:
+  * Reduced code duplication for `<bit>` machinery. [#5696](https://github.com/microsoft/STL/pull/5696)
 - Infrastructure improvements:
   * Improved CI reliability by not building the benchmarks with Clang for x86. [#5704](https://github.com/microsoft/STL/pull/5704)
     + This avoids a sporadic crash in lld-link.exe.
