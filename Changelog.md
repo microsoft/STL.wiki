@@ -36,6 +36,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + This avoids a sporadic crash in lld-link.exe.
 - Build system improvements:
   * Added compiler and linker options to the GitHub CMake build system, fixing divergence with the MSVC-internal MSBuild build system. [#5652](https://github.com/microsoft/STL/pull/5652)
+- Updated `_MSVC_STL_UPDATE`. [#5709](https://github.com/microsoft/STL/pull/5709)
 
 <!-- For when we create a GitHub release: 37d575ede5ade50ad95b857f22ed7f1be4b1f2df -->
 # VS 2026 18.0 / MSVC 14.50
