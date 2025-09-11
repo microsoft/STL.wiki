@@ -2,6 +2,8 @@ We've implemented the Standard's [feature-test macros][feature_test], which are 
 
 Here are the historical values of this macro, verified from actual installations of released (non-preview) Visual Studio updates:
 
+<!-- 1950 will require Clang 20 -->
+
 MSVC Compiler [`_MSC_VER`][predefined_macros] | MSVC Build Tools | Visual Studio | `_MSVC_STL_UPDATE` | Required Clang | Required CUDA | Notes
 ------:|:------|:-----------------|:----------|:---------|:------------|:--------------------------------------------
 `1944` | 14.44 | VS 2022 17.14    | `202503L` | Clang 19 |             |
