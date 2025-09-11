@@ -39,8 +39,7 @@ Toolset Update
      (Get-AzVMImageSku -Location eastus2 -PublisherName MicrosoftWindowsServer -Offer WindowsServer).Skus
      ```
 3. To update version numbers:
-   * VS/MSVC
-     + Mentioned in `$/README.md`
+   * MSVC
      + Checked in `$/CMakeLists.txt`
      + Checked in `$/stl/inc/yvals_core.h` (coarse-grained, limited by MSVC-internal toolset)
    * WinSDK
@@ -49,15 +48,13 @@ Toolset Update
      + Selected in `$/azure-devops/provision-image.ps1`
      + Should match MSVC-internal `.corext/Configs/default.config`
    * CMake
-     + Mentioned in `$/README.md`
      + Checked in `$/**/CMakeLists.txt`
-   * Ninja
-     + Mentioned in `$/README.md`
    * Python
      + Mentioned in `$/README.md`
      + Checked in `$/tests/CMakeLists.txt`
      + Selected in `$/azure-devops/provision-image.ps1`
    * Clang
+     + Mentioned in `$/README.md`
      + Checked in `$/stl/inc/yvals_core.h` (coarse-grained)
      + Follow update instructions in `$/.clang-format`
      + Checked in `$/tools/format/CMakeLists.txt`
