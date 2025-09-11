@@ -1,7 +1,7 @@
 # Table of Contents
 - [MSVC 14.51 Preview 1](#msvc-1451-preview-1)
-- [VS 2026 18.0 / MSVC 14.50 Preview 2](#vs-2026-180--msvc-1450-preview-2)
-- [VS 2026 18.0 / MSVC 14.50 Preview 1](#vs-2026-180--msvc-1450-preview-1) - latest preview version with STL changes, see the [VS 2026 Insiders Release Notes][]
+- [VS 2026 18.0 Insiders / MSVC 14.50 Preview 2](#vs-2026-180-insiders--msvc-1450-preview-2)
+- [VS 2026 18.0 Insiders / MSVC 14.50 Preview 1](#vs-2026-180-insiders--msvc-1450-preview-1) - latest preview version with STL changes, see the [VS 2026 Insiders Release Notes][]
 - [VS 2022 17.14](#vs-2022-1714) - latest production version, see the [VS 2022 Release Notes][]
 - [VS 2022 17.13](#vs-2022-1713)
 - [VS 2022 17.12](#vs-2022-1712)
@@ -42,7 +42,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 <!-- For when we create a GitHub release: 37d575ede5ade50ad95b857f22ed7f1be4b1f2df -->
 # VS 2026 18.0 / MSVC 14.50
 
-## VS 2026 18.0 / MSVC 14.50 Preview 2
+## VS 2026 18.0 Insiders / MSVC 14.50 Preview 2
 - Merged C++26 features:
   * [P3223R2](https://wg21.link/P3223R2) [#5604](https://github.com/microsoft/STL/pull/5604) Making `istream::ignore()` Less Surprising
 - Merged *partial* C++26 features:
@@ -85,7 +85,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + Updated Python to 3.13.6.
 - Updated `_MSVC_STL_UPDATE`. [#5664](https://github.com/microsoft/STL/pull/5664)
 
-## VS 2026 18.0 / MSVC 14.50 Preview 1
+## VS 2026 18.0 Insiders / MSVC 14.50 Preview 1
 - The STL no longer supports targeting Windows 7 / Server 2008 R2, Windows 8 / Server 2012, and Windows 8.1 / Server 2012 R2:
   * Improved the performance of `system_clock::now()` and `atomic::wait()` by directly calling APIs that were added in Windows 8. [#5432](https://github.com/microsoft/STL/pull/5432) [#5496](https://github.com/microsoft/STL/pull/5496)
   * Improved the performance of STL Hardening by using the MSVC [`__fastfail`](https://learn.microsoft.com/en-us/cpp/intrinsics/fastfail?view=msvc-170) intrinsic that was added in Windows 8, and the Clang [`__builtin_verbose_trap`](https://clang.llvm.org/docs/LanguageExtensions.html#builtin-verbose-trap) intrinsic. [#5433](https://github.com/microsoft/STL/pull/5433) [#5458](https://github.com/microsoft/STL/pull/5458)
