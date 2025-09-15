@@ -30,11 +30,18 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Silenced CodeQL warnings. [#5711](https://github.com/microsoft/STL/pull/5711)
   * Prepared `<regex>` for another round of improvements. [#5703](https://github.com/microsoft/STL/pull/5703)
   * Improved `<random>`'s engines and distributions to no longer derive from their non-Standard TR1 predecessors. [#5712](https://github.com/microsoft/STL/pull/5712)
+- Improved test coverage:
+  * Enabled ARM64EC test coverage for Clang. [#5717](https://github.com/microsoft/STL/pull/5717)
 - Code cleanups:
   * Reduced code duplication for `<bit>` machinery. [#5696](https://github.com/microsoft/STL/pull/5696)
+  * Removed compiler bug workarounds. [#5717](https://github.com/microsoft/STL/pull/5717)
 - Infrastructure improvements:
   * Improved CI reliability by not building the benchmarks with Clang for x86. [#5704](https://github.com/microsoft/STL/pull/5704)
     + This avoids a sporadic crash in lld-link.exe.
+  * Updated dependencies. [#5717](https://github.com/microsoft/STL/pull/5717)
+    + Updated MSVC Compiler to 19.50 Preview 1 (now required).
+    + Updated Clang to 20.1.8 (now required).
+    + Updated Python to 3.13.7.
 - Build system improvements:
   * Added compiler and linker options to the GitHub CMake build system, fixing divergence with the MSVC-internal MSBuild build system. [#5652](https://github.com/microsoft/STL/pull/5652)
 - Updated `_MSVC_STL_UPDATE`. [#5709](https://github.com/microsoft/STL/pull/5709)
