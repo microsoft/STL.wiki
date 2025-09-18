@@ -45,6 +45,7 @@ More Work
 * We should regularly *add* exports to prevent people from assuming they can use old DLLs
 * The `/ALTERNATENAME` machinery is a trainwreck of complexity; consider removing it
 * Figure out a "no exceptions" story and clean out the weirdness of `_HAS_EXCEPTIONS=0`.
+* Number-suffixed types (`_Meow2`, `_Meow3`) should be cleaned up. The suffixes allowed us to change representations while avoiding ABI mismatch with the original names.
 
 Compiler Work
 ===
