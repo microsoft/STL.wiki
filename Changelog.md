@@ -25,6 +25,8 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Added a compiler bug workaround for Clang x86, fixing 64-bit `atomic` behavior. [#5708](https://github.com/microsoft/STL/pull/5708)
   * Fixed `<regex>` bugs when parsing repetitions in extremely unusual cases. [#5716](https://github.com/microsoft/STL/pull/5716)
   * Fixed the `vector<bool>` optimization for `copy()` to avoid a forbidden negative shift in a specific scenario. [#5726](https://github.com/microsoft/STL/pull/5726)
+  * Fixed compiler errors in `vector` when programs are taking advantage of our non-Standard legacy support for mismatched allocator types (i.e. `vector<T, MyAlloc<U>>`, which is forbidden by the Standard). [#5729](https://github.com/microsoft/STL/pull/5729)
+    + This fixed a regression that was introduced by [#4977](https://github.com/microsoft/STL/pull/4977) in VS 2022 17.13.
 - Improved performance:
   * Improved `<ranges>` performance by adding an optimized implementation of divide-ceiling for 128-bit integers. [#5637](https://github.com/microsoft/STL/pull/5637)
   * Updated `<complex>` to use Fused Multiply-Add (FMA) intrinsics for Clang. [#5721](https://github.com/microsoft/STL/pull/5721)
