@@ -32,6 +32,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Improved `<random>`'s engines and distributions to no longer derive from their non-Standard TR1 predecessors. [#5712](https://github.com/microsoft/STL/pull/5712)
 - Improved test coverage:
   * Enabled ARM64EC test coverage for Clang. [#5717](https://github.com/microsoft/STL/pull/5717)
+  * Removed `/analyze` from the libcxx test suite to reduce compiler memory consumption, as we have sufficient test coverage elsewhere. [#5724](https://github.com/microsoft/STL/pull/5724)
 - Code cleanups:
   * Reduced code duplication for `<bit>` machinery. [#5696](https://github.com/microsoft/STL/pull/5696)
   * Removed compiler bug workarounds. [#5717](https://github.com/microsoft/STL/pull/5717)
