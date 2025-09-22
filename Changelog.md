@@ -26,6 +26,8 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 - Improved performance:
   * Improved `<ranges>` performance by adding an optimized implementation of divide-ceiling for 128-bit integers. [#5637](https://github.com/microsoft/STL/pull/5637)
 - Enhanced behavior:
+  * Implemented compiler warnings when the Standard forbids user-defined specializations of Standard Library templates. [#5536](https://github.com/microsoft/STL/pull/5536)
+    + This uses the recently-implemented attributes `[[msvc::no_specializations("reason")]]` and `[[clang::no_specializations("reason")]]`.
   * Silenced spurious static analysis warnings in `vector<bool>::max_size()`. [#5707](https://github.com/microsoft/STL/pull/5707) <!-- Move this to VS 2026 18.0 / MSVC 14.50 Preview 2 if MSVC-PR-666534 lands, and update commit to 8722a5e68f18f236052e841dfdee45547f6145a0 -->
   * Silenced CodeQL warnings. [#5711](https://github.com/microsoft/STL/pull/5711)
   * Prepared `<regex>` for another round of improvements. [#5703](https://github.com/microsoft/STL/pull/5703)
