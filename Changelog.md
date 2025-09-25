@@ -49,6 +49,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Reduced code duplication for `<bit>` machinery. [#5696](https://github.com/microsoft/STL/pull/5696)
   * Removed compiler bug workarounds. [#5717](https://github.com/microsoft/STL/pull/5717)
   * Fixed a typo. [#5713](https://github.com/microsoft/STL/pull/5713)
+  * Reduced code duplication for `vector<bool>` benchmarks. [#5732](https://github.com/microsoft/STL/pull/5732)
 - Infrastructure improvements:
   * Improved CI reliability by not building the benchmarks with Clang for x86. [#5704](https://github.com/microsoft/STL/pull/5704)
     + This avoids a sporadic crash in lld-link.exe.
