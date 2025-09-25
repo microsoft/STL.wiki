@@ -20,6 +20,9 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 # MSVC Build Tools 14.51
 
 ## MSVC Build Tools 14.51 Preview 1
+- Merged C++23 features:
+  * [P2674R1](https://wg21.link/P2674R1) [#5445](https://github.com/microsoft/STL/pull/5445) `is_implicit_lifetime`
+    + Initially supported for Clang only.
 - Fixed bugs:
   * Fixed `basic_string::resize_and_overwrite()` to require the given operation to return an integer-like type. [#5695](https://github.com/microsoft/STL/pull/5695)
   * Added a compiler bug workaround for Clang x86, fixing 64-bit `atomic` behavior. [#5708](https://github.com/microsoft/STL/pull/5708)
