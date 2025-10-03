@@ -21,6 +21,8 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 
 ## MSVC Build Tools 14.51 Preview 1
 - Merged C++23 features:
+  * [P2255R2](https://wg21.link/P2255R2) [#5537](https://github.com/microsoft/STL/pull/5537) Type Traits To Detect References Binding To Temporaries
+    + Initially supported for Clang only.
   * [P2674R1](https://wg21.link/P2674R1) [#5445](https://github.com/microsoft/STL/pull/5445) `is_implicit_lifetime`
     + Initially supported for Clang only.
 - Fixed bugs:
