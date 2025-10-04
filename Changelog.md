@@ -25,6 +25,11 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + Initially supported for Clang only.
   * [P2674R1](https://wg21.link/P2674R1) [#5445](https://github.com/microsoft/STL/pull/5445) `is_implicit_lifetime`
     + Initially supported for Clang only.
+- Merged *partial* C++20 features:
+  * [P0466R5](https://wg21.link/P0466R5) Layout-Compatibility And Pointer-Interconvertibility Traits
+    + This feature was fully implemented for MSVC by [#1575](https://github.com/microsoft/STL/pull/1575) in VS 2019 16.10.
+    + `is_layout_compatible` and `is_pointer_interconvertible_base_of` are now implemented for Clang, as the necessary compiler builtins recently became available. [#5621](https://github.com/microsoft/STL/pull/5621)
+    + `is_pointer_interconvertible_with_class()` and `is_corresponding_member()` remain to be implemented for Clang, as the necessary compiler builtins are not yet available.
 - Fixed bugs:
   * Fixed `basic_string::resize_and_overwrite()` to require the given operation to return an integer-like type. [#5695](https://github.com/microsoft/STL/pull/5695)
   * Added a compiler bug workaround for Clang x86, fixing 64-bit `atomic` behavior. [#5708](https://github.com/microsoft/STL/pull/5708)
