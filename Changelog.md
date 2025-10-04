@@ -63,6 +63,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Fixed bogus tests for the most triumphant type trait functions `is_corresponding_member()` and `is_pointer_interconvertible_with_class()`. [#5730](https://github.com/microsoft/STL/pull/5730) [#5737](https://github.com/microsoft/STL/pull/5737)
   * Added test coverage for `constexpr` `vector<bool>`. [#5728](https://github.com/microsoft/STL/pull/5728)
   * Reactivated test coverage using Clang's Undefined Behavior Sanitizer (UBSan). [#5746](https://github.com/microsoft/STL/pull/5746)
+  * Improved test coverage for `<filesystem>`. [#5749](https://github.com/microsoft/STL/pull/5749)
 - Code cleanups:
   * Reduced code duplication for `<bit>` machinery. [#5696](https://github.com/microsoft/STL/pull/5696)
   * Removed compiler bug workarounds. [#5717](https://github.com/microsoft/STL/pull/5717)
