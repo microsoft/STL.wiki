@@ -46,6 +46,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Improved the vectorized implementations of:
     + `search_n()` and `ranges::search_n`. [#5544](https://github.com/microsoft/STL/pull/5544)
     + `mismatch()` and `ranges::mismatch`. [#5591](https://github.com/microsoft/STL/pull/5591)
+  * Optimized `any::swap()` by avoiding unnecessary copies. [#5710](https://github.com/microsoft/STL/pull/5710)
 - Enhanced behavior:
   * Implemented compiler warnings when the Standard forbids user-defined specializations of Standard Library templates. [#5536](https://github.com/microsoft/STL/pull/5536)
     + This uses the recently-implemented attributes `[[msvc::no_specializations("reason")]]` and `[[clang::no_specializations("reason")]]`.
