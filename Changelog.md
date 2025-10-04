@@ -60,6 +60,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Enabled ARM64EC test coverage for Clang. [#5717](https://github.com/microsoft/STL/pull/5717)
   * Removed `/analyze` from the libcxx test suite to reduce compiler memory consumption, as we have sufficient test coverage elsewhere. [#5724](https://github.com/microsoft/STL/pull/5724)
   * Fixed bogus tests for the most triumphant type trait functions `is_corresponding_member()` and `is_pointer_interconvertible_with_class()`. [#5730](https://github.com/microsoft/STL/pull/5730) [#5737](https://github.com/microsoft/STL/pull/5737)
+  * Added test coverage for `constexpr` `vector<bool>`. [#5728](https://github.com/microsoft/STL/pull/5728)
 - Code cleanups:
   * Reduced code duplication for `<bit>` machinery. [#5696](https://github.com/microsoft/STL/pull/5696)
   * Removed compiler bug workarounds. [#5717](https://github.com/microsoft/STL/pull/5717)
