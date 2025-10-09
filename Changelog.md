@@ -1,7 +1,6 @@
 # Table of Contents
-- [MSVC Build Tools 14.51 Preview 1](#msvc-build-tools-1451-preview-1)
-- [MSVC Build Tools 14.50 Preview 2](#msvc-build-tools-1450-preview-2)
-- [MSVC Build Tools 14.50 Preview 1](#msvc-build-tools-1450-preview-1) - latest preview version with STL changes, see the [VS 2026 Insiders Release Notes][]
+- [MSVC Build Tools 14.51 Insiders](#msvc-build-tools-1451-insiders) - see the [VS 2026 Insiders Release Notes][]
+- [MSVC Build Tools 14.50 Insiders](#msvc-build-tools-1450-insiders)
 - [VS 2022 17.14](#vs-2022-1714) - latest production version, see the [VS 2022 Release Notes][]
 - [VS 2022 17.13](#vs-2022-1713)
 - [VS 2022 17.12](#vs-2022-1712)
@@ -16,10 +15,11 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 [VS 2019 Changelog]: https://github.com/microsoft/STL/wiki/VS-2019-Changelog
 [std_options]: https://learn.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=msvc-170
 
-<!-- For when we create a GitHub release: COMMIT -->
 # MSVC Build Tools 14.51
+<!-- When we create a GitHub release: COMMIT -->
+<!-- This shipped in VS 2026 18.x. -->
 
-## MSVC Build Tools 14.51 Preview 1
+## MSVC Build Tools 14.51 Insiders
 - Merged C++23 features:
   * [P2255R2](https://wg21.link/P2255R2) [#5537](https://github.com/microsoft/STL/pull/5537) Type Traits To Detect References Binding To Temporaries
     + Initially supported for Clang only.
@@ -50,7 +50,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 - Enhanced behavior:
   * Implemented compiler warnings when the Standard forbids user-defined specializations of Standard Library templates. [#5536](https://github.com/microsoft/STL/pull/5536)
     + This uses the recently-implemented attributes `[[msvc::no_specializations("reason")]]` and `[[clang::no_specializations("reason")]]`.
-  * Silenced spurious static analysis warnings in `vector<bool>::max_size()`. [#5707](https://github.com/microsoft/STL/pull/5707) <!-- Move this to VS 2026 18.0 / MSVC 14.50 Preview 2 if MSVC-PR-666534 lands, and update commit to 8722a5e68f18f236052e841dfdee45547f6145a0 -->
+  * Silenced spurious static analysis warnings in `vector<bool>::max_size()`. [#5707](https://github.com/microsoft/STL/pull/5707)
   * Silenced CodeQL warnings. [#5711](https://github.com/microsoft/STL/pull/5711)
   * Prepared `<regex>` for another round of improvements to reduce stack space consumption by processing things non-recursively: [#5703](https://github.com/microsoft/STL/pull/5703)
     + Positive lookahead assertions. [#5714](https://github.com/microsoft/STL/pull/5714)
@@ -85,54 +85,11 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * The STL now clearly rejects attempts to build a preset or test a build whose architecture doesn't match the Developer Command Prompt (which is x86-native, but very slightly different from the x86 Native Tools Command Prompt where enforcement was previously validated). [#5731](https://github.com/microsoft/STL/pull/5731)
 - Updated `_MSVC_STL_UPDATE`. [#5709](https://github.com/microsoft/STL/pull/5709) [#5752](https://github.com/microsoft/STL/pull/5752)
 
-<!-- For when we create a GitHub release: 37d575ede5ade50ad95b857f22ed7f1be4b1f2df -->
-<!-- Potentially record that this shipped in VS 2026 18.0 -->
 # MSVC Build Tools 14.50
+<!-- When we create a GitHub release: 37d575ede5ade50ad95b857f22ed7f1be4b1f2df -->
+This shipped in VS 2026 18.0.
 
-## MSVC Build Tools 14.50 Preview 2
-- Merged C++26 features:
-  * [P3223R2](https://wg21.link/P3223R2) [#5604](https://github.com/microsoft/STL/pull/5604) Making `istream::ignore()` Less Surprising
-- Merged *partial* C++26 features:
-  * [P3697R1](https://wg21.link/P3697R1) [#5650](https://github.com/microsoft/STL/pull/5650) Minor Additions To Standard Library Hardening
-- Merged LWG issue resolutions:
-  * [LWG-4222](https://cplusplus.github.io/LWG/issue4222) [#5602](https://github.com/microsoft/STL/pull/5602) `expected` constructor from a single value missing a constraint
-  * [LWG-4242](https://cplusplus.github.io/LWG/issue4242) [#5603](https://github.com/microsoft/STL/pull/5603) `ranges::distance` does not work with volatile iterators
-- Merged *proposed* resolutions for LWG issues (not yet accepted for the C++ Working Draft, but we've chosen to implement this speculatively):
-  * [LWG-4270](https://cplusplus.github.io/LWG/issue4270) [#5572](https://github.com/microsoft/STL/pull/5572) Diagnose misuse of `std::projected::operator*`
-  * [LWG-4273](https://cplusplus.github.io/LWG/issue4273) [#5578](https://github.com/microsoft/STL/pull/5578) Standard execution policy types should be conventional tag class types
-  * [LWG-4303](https://cplusplus.github.io/LWG/issue4303) [#5603](https://github.com/microsoft/STL/pull/5603) `std::decay_t` in the specification of `ranges::distance` is problematic
-- Fixed bugs:
-  * Silenced a static analysis warning C6510 emitted by the extremely unusual scenario of `basic_string<char_like_struct>`. [#5563](https://github.com/microsoft/STL/pull/5563)
-  * Fixed `regex`'s behavior:
-    + For extremely unusual user-defined character types. [#5592](https://github.com/microsoft/STL/pull/5592) [#5675](https://github.com/microsoft/STL/pull/5675)
-    + To avoid requiring non-Standard typedefs in custom regex traits classes. [#5671](https://github.com/microsoft/STL/pull/5671)
-  * Fixed compiler errors involving incomplete types in `<chrono>`. [#5629](https://github.com/microsoft/STL/pull/5629)
-  * Fixed occurrences of Clang 21's new `-Wcharacter-conversion` warning in `<locale>` by avoiding implicit conversions between `charN_t` types. [#5653](https://github.com/microsoft/STL/pull/5653)
-  * Fixed integer overflow in `stable_sort()` and `ranges::stable_sort` when sorting huge inputs on x86. [#5677](https://github.com/microsoft/STL/pull/5677)
-    + This affected 32-bit architectures with over a billion 1-byte elements. 64-bit architectures were immune.
-  * Fixed `filesystem::temp_directory_path(error_code&)` to return an empty `filesystem::path` when an error is encountered. [#5570](https://github.com/microsoft/STL/pull/5570)
-- Improved performance:
-  * Improved performance for `regex` matching:
-    + By calling `std::search()` internally. [#5586](https://github.com/microsoft/STL/pull/5586)
-    + By avoiding unnecessary work in `regex_constants::collate` mode. [#5672](https://github.com/microsoft/STL/pull/5672)
-  * Improved the performance of `count()` for `vector<bool>`. [#5640](https://github.com/microsoft/STL/pull/5640)
-- Enhanced behavior:
-  * Changed `<regex>` matching to use heap allocations for saved match state, slightly reducing stack pressure. [#5682](https://github.com/microsoft/STL/pull/5682)
-- Improved test coverage:
-  * Avoided/suppressed compiler warnings in tests. [#5654](https://github.com/microsoft/STL/pull/5654) [#5655](https://github.com/microsoft/STL/pull/5655) [#5656](https://github.com/microsoft/STL/pull/5656) [#5657](https://github.com/microsoft/STL/pull/5657) [#5676](https://github.com/microsoft/STL/pull/5676)
-  * Worked around assertions in the `lerp()` test on ARM64. [#5687](https://github.com/microsoft/STL/pull/5687)
-  * Added a benchmark for the `count()` optimization for `vector<bool>`. [#5684](https://github.com/microsoft/STL/pull/5684)
-  * Updated our LLVM submodule, including new tests. [#5688](https://github.com/microsoft/STL/pull/5688)
-- Code cleanups:
-  * Removed compiler bug workarounds. [#5661](https://github.com/microsoft/STL/pull/5661) [#5674](https://github.com/microsoft/STL/pull/5674)
-  * Simplified how `<chrono>` initializes a `tm` struct. [#5662](https://github.com/microsoft/STL/pull/5662)
-- Infrastructure improvements:
-  * Updated dependencies. [#5659](https://github.com/microsoft/STL/pull/5659) [#5674](https://github.com/microsoft/STL/pull/5674)
-    + Updated build compiler to VS 2022 17.14.12 Preview 1.
-    + Updated Python to 3.13.6.
-- Updated `_MSVC_STL_UPDATE`. [#5664](https://github.com/microsoft/STL/pull/5664)
-
-## MSVC Build Tools 14.50 Preview 1
+## MSVC Build Tools 14.50 Insiders
 - The STL no longer supports targeting Windows 7 / Server 2008 R2, Windows 8 / Server 2012, and Windows 8.1 / Server 2012 R2:
   * Improved the performance of `system_clock::now()` and `atomic::wait()` by directly calling APIs that were added in Windows 8. [#5432](https://github.com/microsoft/STL/pull/5432) [#5496](https://github.com/microsoft/STL/pull/5496)
   * Improved the performance of STL Hardening by using the MSVC [`__fastfail`](https://learn.microsoft.com/en-us/cpp/intrinsics/fastfail?view=msvc-170) intrinsic that was added in Windows 8, and the Clang [`__builtin_verbose_trap`](https://clang.llvm.org/docs/LanguageExtensions.html#builtin-verbose-trap) intrinsic. [#5433](https://github.com/microsoft/STL/pull/5433) [#5458](https://github.com/microsoft/STL/pull/5458)
@@ -141,6 +98,9 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 - The STL no longer supports targeting 32-bit ARM. [#5594](https://github.com/microsoft/STL/pull/5594)
 - Merged C++26 features:
   * [P0472R3](https://wg21.link/P0472R3) [#5382](https://github.com/microsoft/STL/pull/5382) Put `monostate` In `<utility>`
+  * [P3223R2](https://wg21.link/P3223R2) [#5604](https://github.com/microsoft/STL/pull/5604) Making `istream::ignore()` Less Surprising
+- Merged *partial* C++26 features:
+  * [P3697R1](https://wg21.link/P3697R1) [#5650](https://github.com/microsoft/STL/pull/5650) Minor Additions To Standard Library Hardening
 - Merged LWG issue resolutions:
   * [LWG-2503](https://cplusplus.github.io/LWG/issue2503) [#5535](https://github.com/microsoft/STL/pull/5535) `multiline` option should be added to `syntax_option_type`
     + For us, this is a `regex` behavioral change, so we added an escape hatch. By default, we define `_REGEX_LEGACY_MULTILINE_MODE` to `0`, which requests Standard behavior:
@@ -149,6 +109,12 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + Defining `_REGEX_LEGACY_MULTILINE_MODE` to `1` requests legacy behavior:
       - For all grammars, matching is multiline, and `regex_constants::multiline` is redundant.
   * [LWG-4186](https://cplusplus.github.io/LWG/issue4186) [#5444](https://github.com/microsoft/STL/pull/5444) `regex_traits::transform_primary` mistakenly detects `typeid` of a function
+  * [LWG-4222](https://cplusplus.github.io/LWG/issue4222) [#5602](https://github.com/microsoft/STL/pull/5602) `expected` constructor from a single value missing a constraint
+  * [LWG-4242](https://cplusplus.github.io/LWG/issue4242) [#5603](https://github.com/microsoft/STL/pull/5603) `ranges::distance` does not work with volatile iterators
+- Merged *proposed* resolutions for LWG issues (not yet accepted for the C++ Working Draft, but we've chosen to implement this speculatively):
+  * [LWG-4270](https://cplusplus.github.io/LWG/issue4270) [#5572](https://github.com/microsoft/STL/pull/5572) Diagnose misuse of `std::projected::operator*`
+  * [LWG-4273](https://cplusplus.github.io/LWG/issue4273) [#5578](https://github.com/microsoft/STL/pull/5578) Standard execution policy types should be conventional tag class types
+  * [LWG-4303](https://cplusplus.github.io/LWG/issue4303) [#5603](https://github.com/microsoft/STL/pull/5603) `std::decay_t` in the specification of `ranges::distance` is problematic
 - Fixed bugs:
   * Fixed `regex`'s behavior:
     + For the `basic` and `grep` grammars to properly handle `^` caret characters. [#5165](https://github.com/microsoft/STL/pull/5165)
@@ -176,6 +142,8 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + For collating symbols and equivalence classes. [#5392](https://github.com/microsoft/STL/pull/5392) [#5444](https://github.com/microsoft/STL/pull/5444)
     + For small character ranges containing U+00FF and U+0100. [#5437](https://github.com/microsoft/STL/pull/5437)
     + For `regex_constants::icase` and `regex_constants::collate` to translate each character exactly once before any comparisons. [#5553](https://github.com/microsoft/STL/pull/5553)
+    + For extremely unusual user-defined character types. [#5592](https://github.com/microsoft/STL/pull/5592) [#5675](https://github.com/microsoft/STL/pull/5675)
+    + To avoid requiring non-Standard typedefs in custom regex traits classes. [#5671](https://github.com/microsoft/STL/pull/5671)
   * Fixed `collate<wchar_t>` to follow the locale's collation order when compiling with [`/Zc:wchar_t-`](https://learn.microsoft.com/en-us/cpp/build/reference/zc-wchar-t-wchar-t-is-native-type?view=msvc-170) (making `wchar_t` a non-Standard typedef for `unsigned short`) and linking to the STL dynamically (with `/MD` or `/MDd`). [#5361](https://github.com/microsoft/STL/pull/5361)
   * Fixed how `collate::do_transform()` handles wrongly encoded input. [#5431](https://github.com/microsoft/STL/pull/5431)
   * Fixed `collate::do_hash()` to return equal hashes for strings that collate as equivalent. [#5469](https://github.com/microsoft/STL/pull/5469)
@@ -197,6 +165,12 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + This fixed a regression that was introduced by [#804](https://github.com/microsoft/STL/pull/804) in VS 2019 16.8.
   * Fixed `chrono::zoned_time` to provide a fallback time zone abbreviation (of the form `"-05"` or `"+0530"`) when the system's code page can't represent the localized abbreviation that would normally be returned. [#5558](https://github.com/microsoft/STL/pull/5558)
   * Fixed `counting_semaphore::try_acquire_for()` to consistently use `steady_clock`. [#5575](https://github.com/microsoft/STL/pull/5575)
+  * Silenced a static analysis warning C6510 emitted by the extremely unusual scenario of `basic_string<char_like_struct>`. [#5563](https://github.com/microsoft/STL/pull/5563)
+  * Fixed compiler errors involving incomplete types in `<chrono>`. [#5629](https://github.com/microsoft/STL/pull/5629)
+  * Fixed occurrences of Clang 21's new `-Wcharacter-conversion` warning in `<locale>` by avoiding implicit conversions between `charN_t` types. [#5653](https://github.com/microsoft/STL/pull/5653)
+  * Fixed integer overflow in `stable_sort()` and `ranges::stable_sort` when sorting huge inputs on x86. [#5677](https://github.com/microsoft/STL/pull/5677)
+    + This affected 32-bit architectures with over a billion 1-byte elements. 64-bit architectures were immune.
+  * Fixed `filesystem::temp_directory_path(error_code&)` to return an empty `filesystem::path` when an error is encountered. [#5570](https://github.com/microsoft/STL/pull/5570)
 - Improved performance:
   * Improved performance for `regex` matching:
     + When a `regex` starts with a `?` question mark quantifier or several alternatives, by avoiding quadratic complexity. [#5457](https://github.com/microsoft/STL/pull/5457)
@@ -204,6 +178,8 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + When a `regex` contains no capture groups, by avoiding unnecessary allocations. [#5518](https://github.com/microsoft/STL/pull/5518)
     + For all `regex` patterns, by not generating unnecessary "if" nodes with a single branch. [#5539](https://github.com/microsoft/STL/pull/5539)
     + When a `regex` starts with positive/negative word boundary assertions `\b`/`\B` and lookahead assertions `(?=meow)`/`(?!meow)`. [#5576](https://github.com/microsoft/STL/pull/5576)
+    + By calling `std::search()` internally. [#5586](https://github.com/microsoft/STL/pull/5586)
+    + By avoiding unnecessary work in `regex_constants::collate` mode. [#5672](https://github.com/microsoft/STL/pull/5672)
   * Started using `[[msvc::no_unique_address]]` as a space optimization in several C++23 components. [#4960](https://github.com/microsoft/STL/pull/4960)
   * Added vectorized implementations of:
     + `basic_string::find_first_not_of()` and `basic_string::find_last_not_of()` for one character. [#5102](https://github.com/microsoft/STL/pull/5102)
@@ -229,6 +205,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Improved `linear_congruential_engine` performance by using our modern internal implementation of 128-bit integers. [#5436](https://github.com/microsoft/STL/pull/5436) [#5473](https://github.com/microsoft/STL/pull/5473)
   * Significantly improved performance for `chrono::tzdb::locate_zone()` by using binary searches for time zone names. [#5548](https://github.com/microsoft/STL/pull/5548)
   * Improved `std::includes()` to have the same performance as `ranges::includes`. [#5543](https://github.com/microsoft/STL/pull/5543) [#5595](https://github.com/microsoft/STL/pull/5595)
+  * Improved the performance of `count()` for `vector<bool>`. [#5640](https://github.com/microsoft/STL/pull/5640)
 - Enhanced behavior:
   * Used a new Clang compiler intrinsic to implement `is_scoped_enum`. [#5358](https://github.com/microsoft/STL/pull/5358)
   * Added debug checks for overlapping ranges in `replace_copy()`, `replace_copy_if()`, `reverse_copy()`, `rotate_copy()`, and their `ranges` counterparts. [#5495](https://github.com/microsoft/STL/pull/5495)
@@ -236,27 +213,31 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Avoided compiler warnings in `vector<bool>::max_size()` with the compiler's upcoming implementation of Defect Report [P2280R4](https://wg21.link/P2280R4). [#5550](https://github.com/microsoft/STL/pull/5550) [#5566](https://github.com/microsoft/STL/pull/5566)
   * Updated several checks for precondition violations and impossible situations to use the STL's usual error reporting mechanism. [#5560](https://github.com/microsoft/STL/pull/5560)
   * Improved `regex` parsing to detect excessive recursion (caused by extreme numbers of non-capturing groups or lookahead assertions) and throw a `regex_error` with the code `regex_constants::error_stack`. [#5588](https://github.com/microsoft/STL/pull/5588)
+  * Changed `<regex>` matching to use heap allocations for saved match state, slightly reducing stack pressure. [#5682](https://github.com/microsoft/STL/pull/5682)
   * Silenced CodeQL warnings. [#5625](https://github.com/microsoft/STL/pull/5625)
   * Silenced a new compiler warning C5291 throughout the STL. [#5645](https://github.com/microsoft/STL/pull/5645)
 - Improved debugger visualization:
   * Fixed an off-by-one mistake in the displayed year for `system_clock::time_point`. [#5389](https://github.com/microsoft/STL/pull/5389)
   * Updated the visualizer for `system_clock::time_point` to recognize the synonymous but slightly different type name emitted by Clang. [#5390](https://github.com/microsoft/STL/pull/5390)
 - Improved test coverage:
-  * Updated our LLVM submodule, including new tests. [#5349](https://github.com/microsoft/STL/pull/5349) [#5467](https://github.com/microsoft/STL/pull/5467)
-  * Updated an `iter_rvalue_reference_t` test in response to a compiler change. [#5378](https://github.com/microsoft/STL/pull/5378)
+  * Updated our LLVM submodule, including new tests. [#5349](https://github.com/microsoft/STL/pull/5349) [#5467](https://github.com/microsoft/STL/pull/5467) [#5688](https://github.com/microsoft/STL/pull/5688)
   * Changed the benchmark build from `/O2 /Ob1` to [`/O2 /Ob2`](https://learn.microsoft.com/en-us/cpp/build/reference/ob-inline-function-expansion?view=msvc-170), producing more realistic and useful results. [#5370](https://github.com/microsoft/STL/pull/5370)
-  * Fixed sporadic test failures by avoiding excessive compiler memory consumption. [#5383](https://github.com/microsoft/STL/pull/5383)
   * Added benchmarks for:
     + `fill()` and `fill_n()`. [#5400](https://github.com/microsoft/STL/pull/5400)
     + `reverse()` and `reverse_copy()`. [#5493](https://github.com/microsoft/STL/pull/5493)
+    + The `count()` optimization for `vector<bool>`. [#5684](https://github.com/microsoft/STL/pull/5684)
   * Improved the consistency of how `normal_distribution` is used in benchmarks and tests. [#5404](https://github.com/microsoft/STL/pull/5404)
+  * Increased the consistency of several benchmarks by adding allocators to control alignment. [#5443](https://github.com/microsoft/STL/pull/5443)
+  * Updated the benchmarks to support being built with Clang. [#5533](https://github.com/microsoft/STL/pull/5533)
+  * Updated an `iter_rvalue_reference_t` test in response to a compiler change. [#5378](https://github.com/microsoft/STL/pull/5378)
+  * Fixed sporadic test failures by avoiding excessive compiler memory consumption. [#5383](https://github.com/microsoft/STL/pull/5383)
   * Improved the runtime performance of the major test for vectorized algorithms. [#5425](https://github.com/microsoft/STL/pull/5425)
   * Added more test coverage for `search_n()` and `ranges::search_n`. [#5439](https://github.com/microsoft/STL/pull/5439) [#5440](https://github.com/microsoft/STL/pull/5440)
-  * Increased the consistency of several benchmarks by adding allocators to control alignment. [#5443](https://github.com/microsoft/STL/pull/5443)
   * Updated the test harness to properly detect the locale name `"Czech_Czechia.1250"`. [#5480](https://github.com/microsoft/STL/pull/5480)
   * Updated `source_location` test coverage to handle upcoming changes in the EDG front-end used for IntelliSense. [#5551](https://github.com/microsoft/STL/pull/5551)
-  * Updated the benchmarks to support being built with Clang. [#5533](https://github.com/microsoft/STL/pull/5533)
   * Categorized the remaining `<regex>` test failures in the libcxx suite. [#5587](https://github.com/microsoft/STL/pull/5587)
+  * Avoided/suppressed compiler warnings in tests. [#5654](https://github.com/microsoft/STL/pull/5654) [#5655](https://github.com/microsoft/STL/pull/5655) [#5656](https://github.com/microsoft/STL/pull/5656) [#5657](https://github.com/microsoft/STL/pull/5657) [#5676](https://github.com/microsoft/STL/pull/5676)
+  * Worked around assertions in the `lerp()` test on ARM64. [#5687](https://github.com/microsoft/STL/pull/5687)
 - Improved documentation:
   * Clarified our machine-searchable SPDX-License-Identifier comments to properly describe how we used [Ryu](https://github.com/ulfjack/ryu) to implement `<charconv>`. [#5401](https://github.com/microsoft/STL/pull/5401)
   * Fixed confusing comments around the control macro for vectorizing algorithms with floating-point types. [#5417](https://github.com/microsoft/STL/pull/5417)
@@ -264,23 +245,24 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Simplified the control flow in `ranges::search_n`. [#5343](https://github.com/microsoft/STL/pull/5343)
   * Simplified the implementation of `regex` quantifiers. [#5253](https://github.com/microsoft/STL/pull/5253)
   * Removed comments that were citing proposed resolutions for LWG issues, now that those issues have been officially resolved by the November 2024 and June 2025 meetings. [#5360](https://github.com/microsoft/STL/pull/5360) [#5584](https://github.com/microsoft/STL/pull/5584)
-  * Removed compiler bug workarounds. [#5410](https://github.com/microsoft/STL/pull/5410) [#5580](https://github.com/microsoft/STL/pull/5580) [#5634](https://github.com/microsoft/STL/pull/5634)
+  * Removed compiler bug workarounds. [#5410](https://github.com/microsoft/STL/pull/5410) [#5580](https://github.com/microsoft/STL/pull/5580) [#5634](https://github.com/microsoft/STL/pull/5634) [#5661](https://github.com/microsoft/STL/pull/5661) [#5674](https://github.com/microsoft/STL/pull/5674)
   * Significantly cleaned up the implementation of vectorized algorithms. [#5429](https://github.com/microsoft/STL/pull/5429) [#5450](https://github.com/microsoft/STL/pull/5450) [#5485](https://github.com/microsoft/STL/pull/5485) [#5532](https://github.com/microsoft/STL/pull/5532)
   * Removed an unnecessarily verbose internal macro. [#5475](https://github.com/microsoft/STL/pull/5475)
   * Removed unnecessary code for constant evaluation in `char_traits::assign()`. [#5488](https://github.com/microsoft/STL/pull/5488)
   * Various cleanups (described in detail in the PRs, not repeated here). [#5498](https://github.com/microsoft/STL/pull/5498) [#5500](https://github.com/microsoft/STL/pull/5500) [#5541](https://github.com/microsoft/STL/pull/5541) [#5565](https://github.com/microsoft/STL/pull/5565) [#5636](https://github.com/microsoft/STL/pull/5636)
   * Restructured code to `if constexpr (condition) { ... } else { ... }`, improving clarity and avoiding unreachable code. [#5643](https://github.com/microsoft/STL/pull/5643)
+  * Simplified how `<chrono>` initializes a `tm` struct. [#5662](https://github.com/microsoft/STL/pull/5662)
 - Infrastructure improvements:
   * Added ARM64EC stages to Azure Pipelines. [#5492](https://github.com/microsoft/STL/pull/5492) [#5517](https://github.com/microsoft/STL/pull/5517) [#5521](https://github.com/microsoft/STL/pull/5521)
     + Including an Early Build, benchmarks, and tests.
   * Improved code format validation to report line numbers in error messages. [#5559](https://github.com/microsoft/STL/pull/5559)
-  * Updated dependencies. [#5370](https://github.com/microsoft/STL/pull/5370) [#5410](https://github.com/microsoft/STL/pull/5410) [#5478](https://github.com/microsoft/STL/pull/5478) [#5512](https://github.com/microsoft/STL/pull/5512) [#5530](https://github.com/microsoft/STL/pull/5530) [#5580](https://github.com/microsoft/STL/pull/5580) [#5641](https://github.com/microsoft/STL/pull/5641)
-    + Updated build compiler to VS 2022 17.14.8 Preview 1.
+  * Updated dependencies. [#5370](https://github.com/microsoft/STL/pull/5370) [#5410](https://github.com/microsoft/STL/pull/5410) [#5478](https://github.com/microsoft/STL/pull/5478) [#5512](https://github.com/microsoft/STL/pull/5512) [#5530](https://github.com/microsoft/STL/pull/5530) [#5580](https://github.com/microsoft/STL/pull/5580) [#5641](https://github.com/microsoft/STL/pull/5641) [#5659](https://github.com/microsoft/STL/pull/5659) [#5674](https://github.com/microsoft/STL/pull/5674)
+    + Updated build compiler to VS 2022 17.14.12 Preview 1.
     + Updated CMake to 3.31 (now required).
     + Updated Google Benchmark to 1.9.4.
-    + Updated Python to 3.13.5.
+    + Updated Python to 3.13.6.
     + Updated to Windows 11 SDK 26100. This is now required for building and testing the STL, but not for using it.
-- Updated `_MSVC_STL_UPDATE` and `_MSVC_STL_VERSION`. [#5385](https://github.com/microsoft/STL/pull/5385) [#5464](https://github.com/microsoft/STL/pull/5464) [#5568](https://github.com/microsoft/STL/pull/5568) [#5633](https://github.com/microsoft/STL/pull/5633)
+- Updated `_MSVC_STL_UPDATE` and `_MSVC_STL_VERSION`. [#5385](https://github.com/microsoft/STL/pull/5385) [#5464](https://github.com/microsoft/STL/pull/5464) [#5568](https://github.com/microsoft/STL/pull/5568) [#5633](https://github.com/microsoft/STL/pull/5633) [#5664](https://github.com/microsoft/STL/pull/5664)
 
 # VS 2022 17.14
 - Merged C++26 features:
