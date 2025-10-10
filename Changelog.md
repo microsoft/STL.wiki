@@ -77,7 +77,8 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Cleaned up the separately compiled implementations of vectorized algorithms:
     + Added `template` and `typename` keywords as required by the Standard. [#5743](https://github.com/microsoft/STL/pull/5743)
     + Removed unused functions. [#5744](https://github.com/microsoft/STL/pull/5744)
-    + Avoided unnecessary `reinterpret_cast`s in `bitset`'s constructors from strings. [#5759](https://github.com/microsoft/STL/pull/5759)
+    + Avoided unnecessary unaligned memory accesses in `bitset`'s constructors from strings. [#5759](https://github.com/microsoft/STL/pull/5759)
+    + Avoided unnecessary unaligned memory accesses in `swap_ranges()`, `ranges::swap_ranges`, `rotate()`, and `ranges::rotate`. [#5760](https://github.com/microsoft/STL/pull/5760)
   * Various cleanups (described in detail in the PRs, not repeated here). [#5753](https://github.com/microsoft/STL/pull/5753)
 - Infrastructure improvements:
   * Improved CI reliability by not building the benchmarks with Clang for x86. [#5704](https://github.com/microsoft/STL/pull/5704)
