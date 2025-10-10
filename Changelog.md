@@ -41,6 +41,8 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Fixed compiler warnings and errors in `basic_string` for allocators with unusual `size_type`s. [#5562](https://github.com/microsoft/STL/pull/5562)
   * Fixed a crash in the vectorized implementations of `wstring::find_first_of()` and `wstring::find_last_of()` that was specific to searching for certain combinations of characters inside and outside the \[0, 255\] range. [#5758](https://github.com/microsoft/STL/pull/5758)
     + This fixed a regression that was introduced by [#5029](https://github.com/microsoft/STL/pull/5029) in VS 2022 17.14.
+  * Fixed `std::pow(dbl, 2)` to return `dbl * dbl` as a special case, working around an accuracy issue in UCRT `::pow()` that affects ~0.04% of `double` values. [#5771](https://github.com/microsoft/STL/pull/5771)
+    + This fixed a regression that was introduced by [#903](https://github.com/microsoft/STL/pull/903) in VS 2019 16.8.
 - Improved performance:
   * Improved `<ranges>` performance by adding an optimized implementation of divide-ceiling for 128-bit integers. [#5637](https://github.com/microsoft/STL/pull/5637)
   * Updated `<complex>` to use Fused Multiply-Add (FMA) intrinsics for Clang. [#5721](https://github.com/microsoft/STL/pull/5721)
