@@ -21,7 +21,8 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 
 ## MSVC Build Tools 14.51 Insiders
 - Removed non-Standard features:
-  * TR1. [#5763](https://github.com/microsoft/STL/pull/5763)
+  * TR1, including the `std::tr1` namespace, the old `array::assign()` member function, the old `<random>` engines, and the old `<random>` distributions `uniform_int` and `uniform_real`.
+ [#5763](https://github.com/microsoft/STL/pull/5763)
     + Deprecated since VS 2017 15.5 in December 2017.
   * `<hash_map>` and `<hash_set>`. [#5764](https://github.com/microsoft/STL/pull/5764)
     + Deprecated since VS 2015 in July 2015.
