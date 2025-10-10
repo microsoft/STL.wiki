@@ -22,9 +22,11 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 ## MSVC Build Tools 14.51 Insiders
 - Removed non-Standard features:
   * TR1. [#5763](https://github.com/microsoft/STL/pull/5763)
-    + Deprecated since VS 2017 15.5 in Dec 2017.
+    + Deprecated since VS 2017 15.5 in December 2017.
   * `<hash_map>` and `<hash_set>`. [#5764](https://github.com/microsoft/STL/pull/5764)
     + Deprecated since VS 2015 in July 2015.
+  * `<experimental/filesystem>`. [#5765](https://github.com/microsoft/STL/pull/5765)
+    + Deprecated since VS 2019 16.3 in September 2019.
 - Merged C++23 features:
   * [P2255R2](https://wg21.link/P2255R2) [#5537](https://github.com/microsoft/STL/pull/5537) Type Traits To Detect References Binding To Temporaries
     + Initially supported for Clang only.
