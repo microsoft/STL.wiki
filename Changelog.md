@@ -97,7 +97,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Improved CI reliability by not building the benchmarks with Clang for x86. [#5704](https://github.com/microsoft/STL/pull/5704)
     + This avoids a sporadic crash in lld-link.exe.
   * Updated dependencies. [#5717](https://github.com/microsoft/STL/pull/5717)
-    + Updated MSVC Compiler to 19.50 Preview 1 (now required).
+    + Updated MSVC Compiler to 19.50.35503 (now required).
     + Updated Clang to 20.1.8 (now required).
     + Updated Python to 3.13.7.
 - Build system improvements:
