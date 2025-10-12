@@ -66,6 +66,7 @@ Toolset Update
      + Update table in [Macro _MSVC_STL_UPDATE][]
    * boost-math
      + The GitHub submodule should match MSVC-internal `src/vctools/vcpkg_overlay_ports/boost-math`
+     + Follow the instructions at MSVC-internal `src/vctools/docs/src/workflow_demos/OpenSourceDependencies/oss_dependency.md` to update Central Feed Services
    * PowerShell
      + Selected in `$/azure-devops/provision-image.ps1`
 4. Run `$/azure-devops/create-1es-hosted-pool.ps1`. This should take approximately 40 minutes.
