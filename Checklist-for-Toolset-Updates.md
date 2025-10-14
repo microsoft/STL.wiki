@@ -11,7 +11,7 @@ On your development machine:
      ```
    * To sign in:
      ```pwsh
-     Connect-AzAccount
+     Connect-AzAccount -Subscription 'CPP_STL_GitHub'
      ```
    * To check the latest installed version of Azure PowerShell:
      ```pwsh
