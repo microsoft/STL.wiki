@@ -98,6 +98,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + Avoided unnecessary unaligned memory accesses in `swap_ranges()`, `ranges::swap_ranges`, `rotate()`, and `ranges::rotate`. [#5760](https://github.com/microsoft/STL/pull/5760)
     + Removed a bogus assumption (which was fortunately harmless). [#5761](https://github.com/microsoft/STL/pull/5761)
   * Various cleanups (described in detail in the PRs, not repeated here). [#5753](https://github.com/microsoft/STL/pull/5753)
+  * Simplified `<any>`'s implementation. [#5784](https://github.com/microsoft/STL/pull/5784)
 - Infrastructure improvements:
   * Improved CI reliability by not building the benchmarks with Clang for x86. [#5704](https://github.com/microsoft/STL/pull/5704)
     + This avoids a sporadic crash in lld-link.exe.
