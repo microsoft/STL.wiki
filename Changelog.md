@@ -82,9 +82,10 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Added test coverage for `constexpr` `vector<bool>`. [#5728](https://github.com/microsoft/STL/pull/5728)
   * Reactivated test coverage using Clang's Undefined Behavior Sanitizer (UBSan). [#5746](https://github.com/microsoft/STL/pull/5746)
   * Improved test coverage for `<filesystem>`. [#5749](https://github.com/microsoft/STL/pull/5749)
+  * Added test coverage for `<filesystem>`'s long path support. [#5783](https://github.com/microsoft/STL/pull/5783)
 - Code cleanups:
   * Reduced code duplication for `<bit>` machinery. [#5696](https://github.com/microsoft/STL/pull/5696)
-  * Removed compiler bug workarounds. [#5717](https://github.com/microsoft/STL/pull/5717)
+  * Removed compiler bug workarounds. [#5717](https://github.com/microsoft/STL/pull/5717) [#5783](https://github.com/microsoft/STL/pull/5783)
   * Fixed a typo. [#5713](https://github.com/microsoft/STL/pull/5713)
   * Reduced code duplication for `vector<bool>` benchmarks. [#5732](https://github.com/microsoft/STL/pull/5732) [#5742](https://github.com/microsoft/STL/pull/5742)
   * Cleaned up the separately compiled implementations of vectorized algorithms:
@@ -97,10 +98,12 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 - Infrastructure improvements:
   * Improved CI reliability by not building the benchmarks with Clang for x86. [#5704](https://github.com/microsoft/STL/pull/5704)
     + This avoids a sporadic crash in lld-link.exe.
-  * Updated dependencies. [#5717](https://github.com/microsoft/STL/pull/5717)
-    + Updated MSVC Compiler to 19.50.35503 (now required).
+  * Updated dependencies. [#5717](https://github.com/microsoft/STL/pull/5717) [#5783](https://github.com/microsoft/STL/pull/5783)
+    + Updated MSVC Compiler to 19.50.35702 (now required).
     + Updated Clang to 20.1.8 (now required).
-    + Updated Python to 3.13.7.
+    + Updated CMake to 4.1.1 (now required).
+    + Updated Python to 3.14.0 (now required).
+    + Updated Boost.Math to 1.89.0.
 - Build system improvements:
   * Added compiler and linker options to the GitHub CMake build system, fixing divergence with the MSVC-internal MSBuild build system. [#5652](https://github.com/microsoft/STL/pull/5652)
   * The STL now clearly rejects attempts to build a preset or test a build whose architecture doesn't match the Developer Command Prompt (which is x86-native, but very slightly different from the x86 Native Tools Command Prompt where enforcement was previously validated). [#5731](https://github.com/microsoft/STL/pull/5731)
