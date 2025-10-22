@@ -73,6 +73,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + Disjunctions. [#5745](https://github.com/microsoft/STL/pull/5745)
     + The minimum number of repetitions in simple loops. [#5762](https://github.com/microsoft/STL/pull/5762)
     + Non-greedy and longest-mode simple loops. [#5774](https://github.com/microsoft/STL/pull/5774)
+    + Greedy simple loops. [#5790](https://github.com/microsoft/STL/pull/5790)
   * Improved `<random>`'s engines and distributions to no longer derive from their non-Standard TR1 predecessors. [#5712](https://github.com/microsoft/STL/pull/5712)
   * Updated `tuple` to apply the resolution of [LWG-3677](https://wg21.link/lwg3677) "Is a *cv*-qualified `pair` specially handled in uses-allocator construction?". [#5669](https://github.com/microsoft/STL/pull/5669)
     + This was originally implemented for `pair` by [#3396](https://github.com/microsoft/STL/pull/3396) in VS 2022 17.7.
