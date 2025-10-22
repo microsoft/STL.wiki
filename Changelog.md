@@ -44,6 +44,8 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Fixed `basic_string::resize_and_overwrite()` to require the given operation to return an integer-like type. [#5695](https://github.com/microsoft/STL/pull/5695)
   * Added a compiler bug workaround for Clang x86, fixing 64-bit `atomic` behavior. [#5708](https://github.com/microsoft/STL/pull/5708)
   * Fixed `<regex>` bugs when parsing repetitions in extremely unusual cases. [#5716](https://github.com/microsoft/STL/pull/5716)
+  * Fixed `<regex>` to avoid throwing a `regex_error` when a repeated pattern contains a lookahead assertion. [#5793](https://github.com/microsoft/STL/pull/5793)
+    + This fixed a regression that was introduced by [#5456](https://github.com/microsoft/STL/pull/5456) in the MSVC Build Tools 14.50.
   * Fixed the `vector<bool>` optimization for `copy()` to avoid a forbidden negative shift in a specific scenario. [#5726](https://github.com/microsoft/STL/pull/5726)
   * Fixed `independent_bits_engine` to avoid forbidden full shifts in specific scenarios. [#5740](https://github.com/microsoft/STL/pull/5740)
   * Fixed compiler errors in `vector` when programs are taking advantage of our non-Standard legacy support for mismatched allocator types (i.e. `vector<T, MyAlloc<U>>`, which is forbidden by the Standard). [#5729](https://github.com/microsoft/STL/pull/5729)
