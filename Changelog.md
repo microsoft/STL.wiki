@@ -70,6 +70,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + `mismatch()` and `ranges::mismatch`. [#5591](https://github.com/microsoft/STL/pull/5591)
     + `count()`, `find()`, `find_last()`, `remove()`, `remove_copy()`, `replace()`, and their `ranges` counterparts. [#5767](https://github.com/microsoft/STL/pull/5767)
   * Optimized `any::swap()` by avoiding unnecessary copies. [#5710](https://github.com/microsoft/STL/pull/5710)
+  * Optimized `transform()` for `vector<bool>` with the unary function object `logical_not` and the binary function objects `logical_and`, `logical_or`, `equal_to`, and `not_equal_to`. [#5769](https://github.com/microsoft/STL/pull/5769)
 - Enhanced behavior:
   * Implemented compiler warnings when the Standard forbids user-defined specializations of Standard Library templates. [#5536](https://github.com/microsoft/STL/pull/5536)
     + This uses the recently-implemented attributes `[[msvc::no_specializations("reason")]]` and `[[clang::no_specializations("reason")]]`.
