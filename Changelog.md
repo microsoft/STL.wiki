@@ -94,7 +94,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Added test coverage for `constexpr` `vector<bool>`. [#5728](https://github.com/microsoft/STL/pull/5728)
   * Reactivated test coverage using Clang's Undefined Behavior Sanitizer (UBSan). [#5746](https://github.com/microsoft/STL/pull/5746)
   * Improved test coverage for `<filesystem>`. [#5749](https://github.com/microsoft/STL/pull/5749)
-  * Added test coverage for `<filesystem>`'s long path support. [#5783](https://github.com/microsoft/STL/pull/5783)
+  * Added test coverage for `<filesystem>`'s long path support. [#5783](https://github.com/microsoft/STL/pull/5783) [#5799](https://github.com/microsoft/STL/pull/5799)
   * Added benchmarks for `<charconv>`'s floating-point `to_chars()`. [#5700](https://github.com/microsoft/STL/pull/5700)
 - Code cleanups:
   * Reduced code duplication for `<bit>` machinery. [#5696](https://github.com/microsoft/STL/pull/5696)
