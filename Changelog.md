@@ -109,6 +109,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + Removed a bogus assumption (which was fortunately harmless). [#5761](https://github.com/microsoft/STL/pull/5761)
   * Various cleanups (described in detail in the PRs, not repeated here). [#5753](https://github.com/microsoft/STL/pull/5753)
   * Simplified `<any>`'s implementation. [#5784](https://github.com/microsoft/STL/pull/5784)
+  * Updated the STL's internal implementation to be compatible with .NET 8.0. [#5814](https://github.com/microsoft/STL/pull/5814)
 - Infrastructure improvements:
   * Improved CI reliability by not building the benchmarks with Clang for x86. [#5704](https://github.com/microsoft/STL/pull/5704)
     + This avoids a sporadic crash in lld-link.exe.
