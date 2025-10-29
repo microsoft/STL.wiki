@@ -92,9 +92,10 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Added test coverage for `<filesystem>`'s long path support. [#5783](https://github.com/microsoft/STL/pull/5783) [#5799](https://github.com/microsoft/STL/pull/5799)
   * Added benchmarks for `<charconv>`'s floating-point `to_chars()`. [#5700](https://github.com/microsoft/STL/pull/5700)
 - Code cleanups:
-  * Reduced code duplication for `<bit>` machinery. [#5696](https://github.com/microsoft/STL/pull/5696)
-  * Reduced code duplication for `vector<bool>` benchmarks. [#5732](https://github.com/microsoft/STL/pull/5732) [#5742](https://github.com/microsoft/STL/pull/5742)
-  * Reduced code duplication for `move_only_function`. [#5810](https://github.com/microsoft/STL/pull/5810)
+  * Reduced code duplication for:
+    + `<bit>` machinery. [#5696](https://github.com/microsoft/STL/pull/5696)
+    + `vector<bool>` benchmarks. [#5732](https://github.com/microsoft/STL/pull/5732) [#5742](https://github.com/microsoft/STL/pull/5742)
+    + `move_only_function`. [#5810](https://github.com/microsoft/STL/pull/5810)
   * Removed compiler bug workarounds. [#5717](https://github.com/microsoft/STL/pull/5717) [#5783](https://github.com/microsoft/STL/pull/5783) [#5809](https://github.com/microsoft/STL/pull/5809)
   * Fixed a typo. [#5713](https://github.com/microsoft/STL/pull/5713)
   * Cleaned up the separately compiled implementations of vectorized algorithms:
