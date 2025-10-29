@@ -109,6 +109,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Updated the STL's internal implementation to be compatible with .NET 8.0. [#5814](https://github.com/microsoft/STL/pull/5814)
   * Avoided internal usage of a deprecated type trait. [#5811](https://github.com/microsoft/STL/pull/5811)
 - Infrastructure improvements:
+  * Added ARM64 runtime test coverage. [#5815](https://github.com/microsoft/STL/pull/5815)
   * Improved CI reliability by not building the benchmarks with Clang for x86. [#5704](https://github.com/microsoft/STL/pull/5704)
     + This avoids a sporadic crash in lld-link.exe.
   * Updated dependencies. [#5717](https://github.com/microsoft/STL/pull/5717) [#5783](https://github.com/microsoft/STL/pull/5783)
