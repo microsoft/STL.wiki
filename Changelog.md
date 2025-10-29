@@ -59,6 +59,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + This fixed a regression that was introduced by [#903](https://github.com/microsoft/STL/pull/903) in VS 2019 16.8.
     + For example, the square of 0.96211481342217475276612503876094706356525421142578125 (hexfloat `0x1.ec9a50154a6f9p-1`) is mathematically 0.9256649142063861358000347706773514725967013405547974870554600612150564220570458928705193102359771728515625, which cannot be exactly represented as a 64-bit `double`. UCRT `::pow(x, 2.0)` returns 0.92566491420638608023097049226635135710239410400390625 (hexfloat `0x1.d9f0c06b2463dp-1`), but `x * x` returns 0.9256649142063861912532729547820053994655609130859375 (hexfloat `0x1.d9f0c06b2463ep-1`). The `double` value of `x * x` is slightly closer to the mathematically exact square, therefore it is correctly rounded and should be returned.
   * Fixed `ranges::to`, allowing it to create unions. [#5794](https://github.com/microsoft/STL/pull/5794)
+  * Fixed `stable_sort()`, `stable_partition()`, and `inplace_merge()` to handle over-aligned elements by default. [#5807](https://github.com/microsoft/STL/pull/5807)
 - Improved performance:
   * Improved `<ranges>` performance by adding an optimized implementation of divide-ceiling for 128-bit integers. [#5637](https://github.com/microsoft/STL/pull/5637)
   * Updated `<complex>` to use Fused Multiply-Add (FMA) intrinsics for Clang. [#5721](https://github.com/microsoft/STL/pull/5721)
