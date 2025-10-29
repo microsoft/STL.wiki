@@ -41,11 +41,12 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + `is_layout_compatible` and `is_pointer_interconvertible_base_of` are now implemented for Clang, as the necessary compiler builtins recently became available. [#5621](https://github.com/microsoft/STL/pull/5621)
     + `is_pointer_interconvertible_with_class()` and `is_corresponding_member()` remain to be implemented for Clang, as the necessary compiler builtins are not yet available.
 - Fixed bugs:
-  * Fixed `basic_string::resize_and_overwrite()` to require the given operation to return an integer-like type. [#5695](https://github.com/microsoft/STL/pull/5695)
-  * Added a compiler bug workaround for Clang x86, fixing 64-bit `atomic` behavior. [#5708](https://github.com/microsoft/STL/pull/5708)
+  * Fixed `<regex>` to perform matching non-recursively, avoiding stack overflows. [#5703](https://github.com/microsoft/STL/pull/5703) [#5714](https://github.com/microsoft/STL/pull/5714) [#5734](https://github.com/microsoft/STL/pull/5734) [#5745](https://github.com/microsoft/STL/pull/5745) [#5762](https://github.com/microsoft/STL/pull/5762) [#5774](https://github.com/microsoft/STL/pull/5774) [#5790](https://github.com/microsoft/STL/pull/5790) [#5798](https://github.com/microsoft/STL/pull/5798)
   * Fixed `<regex>` bugs when parsing repetitions in extremely unusual cases. [#5716](https://github.com/microsoft/STL/pull/5716)
   * Fixed `<regex>` to avoid throwing a `regex_error` when a repeated pattern contains a lookahead assertion. [#5793](https://github.com/microsoft/STL/pull/5793)
     + This fixed a regression that was introduced by [#5456](https://github.com/microsoft/STL/pull/5456) in the MSVC Build Tools 14.50.
+  * Fixed `basic_string::resize_and_overwrite()` to require the given operation to return an integer-like type. [#5695](https://github.com/microsoft/STL/pull/5695)
+  * Added a compiler bug workaround for Clang x86, fixing 64-bit `atomic` behavior. [#5708](https://github.com/microsoft/STL/pull/5708)
   * Fixed the `vector<bool>` optimization for `copy()` to avoid a forbidden negative shift in a specific scenario. [#5726](https://github.com/microsoft/STL/pull/5726)
   * Fixed `independent_bits_engine` to avoid forbidden full shifts in specific scenarios. [#5740](https://github.com/microsoft/STL/pull/5740)
   * Fixed compiler errors in `vector` when programs are taking advantage of our non-Standard legacy support for mismatched allocator types (i.e. `vector<T, MyAlloc<U>>`, which is forbidden by the Standard). [#5729](https://github.com/microsoft/STL/pull/5729)
@@ -76,13 +77,6 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + This uses the recently-implemented attributes `[[msvc::no_specializations("reason")]]` and `[[clang::no_specializations("reason")]]`.
   * Silenced spurious static analysis warnings in `vector<bool>::max_size()`. [#5707](https://github.com/microsoft/STL/pull/5707)
   * Silenced CodeQL warnings. [#5711](https://github.com/microsoft/STL/pull/5711)
-  * Prepared `<regex>` for another round of improvements to reduce stack space consumption by processing things non-recursively: [#5703](https://github.com/microsoft/STL/pull/5703)
-    + Positive lookahead assertions. [#5714](https://github.com/microsoft/STL/pull/5714)
-    + Negative lookahead assertions. [#5734](https://github.com/microsoft/STL/pull/5734)
-    + Disjunctions. [#5745](https://github.com/microsoft/STL/pull/5745)
-    + The minimum number of repetitions in simple loops. [#5762](https://github.com/microsoft/STL/pull/5762)
-    + Non-greedy and longest-mode simple loops. [#5774](https://github.com/microsoft/STL/pull/5774)
-    + Greedy simple loops. [#5790](https://github.com/microsoft/STL/pull/5790)
   * Improved `<random>`'s engines and distributions to no longer derive from their non-Standard TR1 predecessors. [#5712](https://github.com/microsoft/STL/pull/5712)
   * Updated `tuple` to apply the resolution of [LWG-3677](https://wg21.link/lwg3677) "Is a *cv*-qualified `pair` specially handled in uses-allocator construction?". [#5669](https://github.com/microsoft/STL/pull/5669)
     + This was originally implemented for `pair` by [#3396](https://github.com/microsoft/STL/pull/3396) in VS 2022 17.7.
