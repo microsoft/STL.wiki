@@ -13,15 +13,15 @@ On your development machine:
      ```pwsh
      Connect-AzAccount -Subscription 'CPP_STL_GitHub'
      ```
-   * To check the latest installed version of Azure PowerShell:
+   * To check the latest installed version:
      ```pwsh
      (Get-InstalledModule -Name Az -AllVersions).Version
      ```
-   * To update Azure PowerShell:
+   * To update:
      ```pwsh
      Update-Module -Name Az -Scope CurrentUser
      ```
-   * If you ever need to uninstall Azure PowerShell (unusual), delete:
+   * To uninstall (unusual), delete:
      ```
      %OneDrive%\Documents\PowerShell
      ```
@@ -30,7 +30,8 @@ Toolset Update
 ===
 1. Create a new branch in your own fork.
 2. Edit `$/azure-devops/create-1es-hosted-pool.ps1` and `$/azure-devops/provision-image.ps1` to make the changes/updates you want to make. Most changes will be merely updating version numbers which happens in `provision-image.ps1`.
-   * To find available VM sizes: (also check the [internal VM price list][])
+   * To find a new location, check [Azure Capacity Guidance][].
+   * To find available VM sizes, check [Azure Internal Pricing][] and run:
      ```pwsh
      (Get-AzVMSize -Location eastus2).Name | Sort-Object
      ```
@@ -69,29 +70,33 @@ Toolset Update
      + Follow the instructions at MSVC-internal `src/vctools/docs/src/workflow_demos/OpenSourceDependencies/oss_dependency.md` to update Central Feed Services
    * PowerShell
      + Selected in `$/azure-devops/provision-image.ps1`
-4. Run `$/azure-devops/create-1es-hosted-pool.ps1`. This should take approximately 40 minutes.
-   * Update this page if the expected time seems to be consistently wrong.
-5. Update `$/azure-devops/config.yml` to point to the new pool.
-6. Create/update a PR from your branch to microsoft/STL.
+4. Run `$/azure-devops/create-1es-hosted-pool.ps1 -Arch 'x64'`.
+   * This should take approximately 40 minutes. Update this page if the expected time seems to be consistently wrong.
+5. Update `poolName` in `$/azure-devops/config.yml`.
+6. Run `$/azure-devops/create-1es-hosted-pool.ps1 -Arch 'arm64'`.
+7. Update `arm64PoolName` in `$/azure-devops/config.yml`.
+8. Create/update a PR from your branch to microsoft/STL.
    * You must manually grant permission:
      1. Click **Details** for the STL-CI check.
      2. Click **View more details on Azure Pipelines**.
      3. Click **View** on the banner that says, "This pipeline needs permission to access a resource before this run can continue to Code Format".
      4. Click **Permit**.
      5. Click **Permit** again.
-   * If there are substantial code review changes, cleanup the abandoned pool and resource group (see below), make the code review requested changes, and restart from step 3.
-7. After merging your PR, wait for a successful CI run, then cleanup the old pool and resource group (see below).
-8. :warning: The next STL-ASan-CI run will also need to be granted permission!
+   * You'll need to do this again when the ARM64 checks use the ARM64 pool.
+   * If there are substantial code review changes, cleanup the abandoned pools and resource groups (see below), make the code review requested changes, and restart the process.
+9. After merging your PR, wait for a successful CI run, then cleanup the old pools and resource groups (see below).
+10. :warning: The next STL-ASan-CI run will also need to be granted permission!
 
-[internal VM price list]: https://microsoft.sharepoint.com/teams/azureinternal/Pricing/SitePages/Home.aspx
+[Azure Capacity Guidance]: https://aka.ms/azurecapacity
+[Azure Internal Pricing]: https://microsoft.sharepoint.com/teams/azureinternal/Pricing/SitePages/Home.aspx
 [Macro _MSVC_STL_UPDATE]: https://github.com/microsoft/STL/wiki/Macro-_MSVC_STL_UPDATE
 
 Cleanup
 ===
 :warning: Be careful! Don't delete machinery that's in use!
 
-1. Delete the pool from https://dev.azure.com/vclibs/_settings/agentpools .
-2. Delete the resource group from the Azure portal.
+1. Delete the old pools from https://dev.azure.com/vclibs/_settings/agentpools .
+2. Delete the old resource groups from the Azure portal.
 
 Resource Groups
 ===
