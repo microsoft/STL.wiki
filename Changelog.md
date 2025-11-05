@@ -28,6 +28,8 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + Deprecated since VS 2015 in July 2015.
   * `<experimental/filesystem>`. [#5765](https://github.com/microsoft/STL/pull/5765)
     + Deprecated since VS 2019 16.3 in September 2019.
+  * `stdext::checked_array_iterator` and `stdext::unchecked_array_iterator`. [#5817](https://github.com/microsoft/STL/pull/5817)
+    + Deprecated since VS 2022 17.8 in November 2023 (for C++17 and later) and VS 2022 17.11 in August 2024 (unconditionally).
 - Merged C++26 features:
   * [P3349R1](https://wg21.link/P3349R1) [#5683](https://github.com/microsoft/STL/pull/5683) Converting Contiguous Iterators To Pointers
   * [P3503R3](https://wg21.link/P3503R3) [#5630](https://github.com/microsoft/STL/pull/5630) Make Type-Erased Allocator Use In `promise` And `packaged_task` Consistent
