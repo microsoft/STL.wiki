@@ -29,6 +29,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * `<experimental/filesystem>`. [#5765](https://github.com/microsoft/STL/pull/5765)
     + Deprecated since VS 2019 16.3 in September 2019.
 - Merged C++26 features:
+  * [P3349R1](https://wg21.link/P3349R1) [#5683](https://github.com/microsoft/STL/pull/5683) Converting Contiguous Iterators To Pointers
   * [P3503R3](https://wg21.link/P3503R3) [#5630](https://github.com/microsoft/STL/pull/5630) Make Type-Erased Allocator Use In `promise` And `packaged_task` Consistent
 - Merged C++23 features:
   * [P2255R2](https://wg21.link/P2255R2) [#5537](https://github.com/microsoft/STL/pull/5537) Type Traits To Detect References Binding To Temporaries
