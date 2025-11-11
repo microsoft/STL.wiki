@@ -1,7 +1,7 @@
 # Table of Contents
 - [MSVC Build Tools 14.51 Insiders](#msvc-build-tools-1451-insiders) - see the [VS 2026 Insiders Release Notes][]
-- [MSVC Build Tools 14.50 Insiders](#msvc-build-tools-1450-insiders)
-- [VS 2022 17.14](#vs-2022-1714) - latest production version, see the [VS 2022 Release Notes][]
+- [MSVC Build Tools 14.50](#msvc-build-tools-1450) - latest production version, see the [VS 2026 Release Notes][]
+- [VS 2022 17.14](#vs-2022-1714) - see the [VS 2022 Release Notes][]
 - [VS 2022 17.13](#vs-2022-1713)
 - [VS 2022 17.12](#vs-2022-1712)
 - [VS 2022 Changelog][]
@@ -9,7 +9,8 @@
 
 C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][std_options] compiler options.
 
-[VS 2026 Insiders Release Notes]: https://learn.microsoft.com/en-us/visualstudio/releases/vs18/release-notes-insiders
+[VS 2026 Insiders Release Notes]: https://learn.microsoft.com/en-us/visualstudio/releases/2026/release-notes-insiders
+[VS 2026 Release Notes]: https://learn.microsoft.com/en-us/visualstudio/releases/2026/release-notes
 [VS 2022 Release Notes]: https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes
 [VS 2022 Changelog]: https://github.com/microsoft/STL/wiki/VS-2022-Changelog
 [VS 2019 Changelog]: https://github.com/microsoft/STL/wiki/VS-2019-Changelog
@@ -135,7 +136,6 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 <!-- When we create a GitHub release: 37d575ede5ade50ad95b857f22ed7f1be4b1f2df -->
 This shipped in VS 2026 18.0.
 
-## MSVC Build Tools 14.50 Insiders
 - The STL no longer supports targeting Windows 7 / Server 2008 R2, Windows 8 / Server 2012, and Windows 8.1 / Server 2012 R2:
   * Improved the performance of `system_clock::now()` and `atomic::wait()` by directly calling APIs that were added in Windows 8. [#5432](https://github.com/microsoft/STL/pull/5432) [#5496](https://github.com/microsoft/STL/pull/5496)
   * Improved the performance of STL Hardening by using the MSVC [`__fastfail`](https://learn.microsoft.com/en-us/cpp/intrinsics/fastfail?view=msvc-170) intrinsic that was added in Windows 8, and the Clang [`__builtin_verbose_trap`](https://clang.llvm.org/docs/LanguageExtensions.html#builtin-verbose-trap) intrinsic. [#5433](https://github.com/microsoft/STL/pull/5433) [#5458](https://github.com/microsoft/STL/pull/5458)
