@@ -115,6 +115,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Simplified `<any>`'s implementation. [#5784](https://github.com/microsoft/STL/pull/5784)
   * Updated the STL's internal implementation to be compatible with .NET 8.0. [#5814](https://github.com/microsoft/STL/pull/5814)
   * Avoided internal usage of a deprecated type trait. [#5811](https://github.com/microsoft/STL/pull/5811)
+  * Deleted dozens of files containing thousands of lines of unnecessary code for floating-point functions. [#5836](https://github.com/microsoft/STL/pull/5836)
 - Infrastructure improvements:
   * Added ARM64 runtime test coverage. [#5815](https://github.com/microsoft/STL/pull/5815)
   * Added ARM64EC runtime test coverage. [#5831](https://github.com/microsoft/STL/pull/5831)
