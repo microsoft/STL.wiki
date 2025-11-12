@@ -83,7 +83,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Optimized `any::swap()` by avoiding unnecessary copies. [#5710](https://github.com/microsoft/STL/pull/5710)
   * Optimized `transform()` for `vector<bool>` with the unary function object `logical_not` and the binary function objects `logical_and`, `logical_or`, `equal_to`, and `not_equal_to`. [#5769](https://github.com/microsoft/STL/pull/5769)
   * Constructing a `move_only_function` from a `std::function` now avoids double-wrapping. [#5808](https://github.com/microsoft/STL/pull/5808)
-  * Optimized `steady_clock::now()` to more efficiently convert from a `QueryPerformanceFrequency()` of 24 MHz (commonly seen on ARM64 systems) to nanoseconds. [#5832](https://github.com/microsoft/STL/pull/5832)
+  * Optimized `steady_clock::now()` to more efficiently convert from a performance counter frequency of 24 MHz (commonly seen on ARM64 systems) to nanoseconds. [#5832](https://github.com/microsoft/STL/pull/5832)
 - Enhanced behavior:
   * Deprecated the non-Standard `<experimental/coroutine>`, `<experimental/generator>`, and `<experimental/resumable>` headers. [#5804](https://github.com/microsoft/STL/pull/5804)
   * Implemented compiler warnings when the Standard forbids user-defined specializations of Standard Library templates. [#5536](https://github.com/microsoft/STL/pull/5536)
