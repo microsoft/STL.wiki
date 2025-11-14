@@ -59,7 +59,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Fixed compiler errors in `vector` when programs are taking advantage of our non-Standard legacy support for mismatched allocator types (i.e. `vector<T, MyAlloc<U>>`, which is forbidden by the Standard). [#5729](https://github.com/microsoft/STL/pull/5729)
     + This fixed a regression that was introduced by [#4977](https://github.com/microsoft/STL/pull/4977) in VS 2022 17.13.
   * Fixed compiler warnings and errors in `basic_string` for allocators with unusual `size_type`s. [#5562](https://github.com/microsoft/STL/pull/5562) [#5775](https://github.com/microsoft/STL/pull/5775)
-  * Fixed a crash in the vectorized implementations of `wstring::find_first_of()` and `wstring::find_last_of()` that was specific to searching for certain combinations of characters inside and outside the \[0, 255\] range. [#5758](https://github.com/microsoft/STL/pull/5758)
+  * Fixed a crash in the x64/x86 vectorized implementations of `wstring::find_first_of()` and `wstring::find_last_of()` that was specific to searching for certain combinations of characters inside and outside the \[0, 255\] range. [#5758](https://github.com/microsoft/STL/pull/5758)
     + This fixed a regression that was introduced by [#5029](https://github.com/microsoft/STL/pull/5029) in VS 2022 17.14.
     + This fix was backported to VS 2022 17.14.20 and the MSVC Build Tools 14.50.
   * Fixed `std::pow(dbl, 2)` to return `dbl * dbl` as a special case, working around an accuracy issue in UCRT `::pow()` that affects ~0.04% of `double` values. [#5771](https://github.com/microsoft/STL/pull/5771)
@@ -112,7 +112,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Removed compiler bug workarounds. [#5717](https://github.com/microsoft/STL/pull/5717) [#5783](https://github.com/microsoft/STL/pull/5783) [#5809](https://github.com/microsoft/STL/pull/5809)
   * Fixed a typo. [#5713](https://github.com/microsoft/STL/pull/5713)
   * Reworked internal macros to make it easier to add vectorized algorithms for ARM64. [#5801](https://github.com/microsoft/STL/pull/5801)
-  * Cleaned up the separately compiled implementations of vectorized algorithms:
+  * Cleaned up the separately compiled implementations of x64/x86 vectorized algorithms:
     + Added `template` and `typename` keywords as required by the Standard. [#5743](https://github.com/microsoft/STL/pull/5743)
     + Removed unused functions. [#5744](https://github.com/microsoft/STL/pull/5744)
     + Avoided unnecessary unaligned memory accesses in `bitset`'s constructors from strings. [#5759](https://github.com/microsoft/STL/pull/5759)
@@ -214,7 +214,7 @@ This shipped in VS 2026 18.0.
   * Fixed `num_get::do_get()` for `bool` to properly handle bad digit groupings. [#5476](https://github.com/microsoft/STL/pull/5476)
   * Fixed `thread::hardware_concurrency()` to correctly report the total number of logical processors when more than 64 are available, for both single-socket and multi-socket machines. [#5459](https://github.com/microsoft/STL/pull/5459)
   * Fixed `<mdspan>`'s `layout_stride::mapping<E>::is_exhaustive()` to correctly handle unusual extents. [#5477](https://github.com/microsoft/STL/pull/5477)
-  * Fixed `reverse_copy()` and `ranges::reverse_copy` being improperly vectorized for `pair<T&, U&>` on 32-bit targets (where such `pair`s are 8 bytes). [#5528](https://github.com/microsoft/STL/pull/5528)
+  * Fixed `reverse_copy()` and `ranges::reverse_copy` being improperly vectorized for `pair<T&, U&>` on x86 (where such `pair`s are 8 bytes). [#5528](https://github.com/microsoft/STL/pull/5528)
     + This fixed a regression that was introduced by [#804](https://github.com/microsoft/STL/pull/804) in VS 2019 16.8.
   * Fixed `chrono::zoned_time` to provide a fallback time zone abbreviation (of the form `"-05"` or `"+0530"`) when the system's code page can't represent the localized abbreviation that would normally be returned. [#5558](https://github.com/microsoft/STL/pull/5558)
   * Fixed `counting_semaphore::try_acquire_for()` to consistently use `steady_clock`. [#5575](https://github.com/microsoft/STL/pull/5575)
@@ -235,7 +235,7 @@ This shipped in VS 2026 18.0.
     + By calling `std::search()` internally. [#5586](https://github.com/microsoft/STL/pull/5586)
     + By avoiding unnecessary work in `regex_constants::collate` mode. [#5672](https://github.com/microsoft/STL/pull/5672)
   * Started using `[[msvc::no_unique_address]]` as a space optimization in several C++23 components. [#4960](https://github.com/microsoft/STL/pull/4960)
-  * Added vectorized implementations of:
+  * Added x64/x86 vectorized implementations of:
     + `basic_string::find_first_not_of()` and `basic_string::find_last_not_of()` for one character. [#5102](https://github.com/microsoft/STL/pull/5102)
     + `basic_string::find_first_not_of()` and `basic_string::find_last_not_of()` for multiple characters. [#5206](https://github.com/microsoft/STL/pull/5206)
     + `adjacent_find()` and `ranges::adjacent_find`. [#5331](https://github.com/microsoft/STL/pull/5331)
@@ -246,9 +246,10 @@ This shipped in VS 2026 18.0.
     + `search()`, `ranges::search`, `default_searcher`, `find_end()`, and `ranges::find_end`, for 4-byte and 8-byte elements. [#5484](https://github.com/microsoft/STL/pull/5484) [#5519](https://github.com/microsoft/STL/pull/5519)
       - They were vectorized for 1-byte and 2-byte elements in VS 2022 17.13.
     + `rotate()` and `ranges::rotate`. [#5502](https://github.com/microsoft/STL/pull/5502) [#5525](https://github.com/microsoft/STL/pull/5525)
-  * Improved the vectorized implementations of:
+  * Improved the x64/x86 vectorized implementations of:
     + `reverse_copy()` and `ranges::reverse_copy`. [#5493](https://github.com/microsoft/STL/pull/5493)
-    + `find()` and `ranges::find` for ARM64EC. [#5597](https://github.com/microsoft/STL/pull/5597)
+  * Improved the ARM64EC vectorized implementations of:
+    + `find()` and `ranges::find`. [#5597](https://github.com/microsoft/STL/pull/5597)
   * Improved the performance of `ranges::find` for 2-byte elements on ARM64, matching `find()`'s behavior. [#5628](https://github.com/microsoft/STL/pull/5628)
   * Used Clang's builtin `__is_trivially_equality_comparable` to improve the performance of `equal()`, `ranges::equal`, and many vectorized algorithms for more types. [#5527](https://github.com/microsoft/STL/pull/5527)
   * Optimized `search_n()` and `ranges::search_n` for n=1 to internally call `find()` and `ranges::find`. [#5346](https://github.com/microsoft/STL/pull/5346)
@@ -300,7 +301,7 @@ This shipped in VS 2026 18.0.
   * Simplified the implementation of `regex` quantifiers. [#5253](https://github.com/microsoft/STL/pull/5253)
   * Removed comments that were citing proposed resolutions for LWG issues, now that those issues have been officially resolved by the November 2024 and June 2025 meetings. [#5360](https://github.com/microsoft/STL/pull/5360) [#5584](https://github.com/microsoft/STL/pull/5584)
   * Removed compiler bug workarounds. [#5410](https://github.com/microsoft/STL/pull/5410) [#5580](https://github.com/microsoft/STL/pull/5580) [#5634](https://github.com/microsoft/STL/pull/5634) [#5661](https://github.com/microsoft/STL/pull/5661) [#5674](https://github.com/microsoft/STL/pull/5674)
-  * Significantly cleaned up the implementation of vectorized algorithms. [#5429](https://github.com/microsoft/STL/pull/5429) [#5450](https://github.com/microsoft/STL/pull/5450) [#5485](https://github.com/microsoft/STL/pull/5485) [#5532](https://github.com/microsoft/STL/pull/5532)
+  * Significantly cleaned up the implementation of x64/x86 vectorized algorithms. [#5429](https://github.com/microsoft/STL/pull/5429) [#5450](https://github.com/microsoft/STL/pull/5450) [#5485](https://github.com/microsoft/STL/pull/5485) [#5532](https://github.com/microsoft/STL/pull/5532)
   * Removed an unnecessarily verbose internal macro. [#5475](https://github.com/microsoft/STL/pull/5475)
   * Removed unnecessary code for constant evaluation in `char_traits::assign()`. [#5488](https://github.com/microsoft/STL/pull/5488)
   * Various cleanups (described in detail in the PRs, not repeated here). [#5498](https://github.com/microsoft/STL/pull/5498) [#5500](https://github.com/microsoft/STL/pull/5500) [#5541](https://github.com/microsoft/STL/pull/5541) [#5565](https://github.com/microsoft/STL/pull/5565) [#5636](https://github.com/microsoft/STL/pull/5636)
