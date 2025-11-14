@@ -140,7 +140,6 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 - Updated `_MSVC_STL_UPDATE`. [#5709](https://github.com/microsoft/STL/pull/5709) [#5752](https://github.com/microsoft/STL/pull/5752) [#5822](https://github.com/microsoft/STL/pull/5822)
 
 # MSVC Build Tools 14.50
-<!-- When we create a GitHub release: 37d575ede5ade50ad95b857f22ed7f1be4b1f2df -->
 This shipped in VS 2026 18.0.
 
 - The STL no longer supports targeting Windows 7 / Server 2008 R2, Windows 8 / Server 2012, and Windows 8.1 / Server 2012 R2:
