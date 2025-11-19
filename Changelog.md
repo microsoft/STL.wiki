@@ -137,6 +137,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Added ARM64EC runtime test coverage. [#5831](https://github.com/microsoft/STL/pull/5831)
   * Improved CI reliability by not building the benchmarks with Clang for x86. [#5704](https://github.com/microsoft/STL/pull/5704)
     + This avoids a sporadic crash in lld-link.exe.
+  * Updated the CI to print a histogram of test run times and a list of the slowest running tests. [#5878](https://github.com/microsoft/STL/pull/5878)
   * Updated dependencies. [#5717](https://github.com/microsoft/STL/pull/5717) [#5783](https://github.com/microsoft/STL/pull/5783) [#5879](https://github.com/microsoft/STL/pull/5879)
     + Updated MSVC Compiler to 19.50.35717 (now required).
     + Updated Clang to 20.1.8 (now required).
