@@ -111,6 +111,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Improved test coverage for `<filesystem>`. [#5749](https://github.com/microsoft/STL/pull/5749)
   * Added test coverage for `<filesystem>`'s long path support. [#5783](https://github.com/microsoft/STL/pull/5783) [#5799](https://github.com/microsoft/STL/pull/5799)
   * Added benchmarks for `<charconv>`'s floating-point `to_chars()`. [#5700](https://github.com/microsoft/STL/pull/5700)
+  * Centralized test machinery for exercising code with varying levels of Instruction Set Architecture (ISA) extensions, and added assertions to verify that tests are being run on machines that actually support the highest level of ISA extensions being used. [#5874](https://github.com/microsoft/STL/pull/5874)
 - Code cleanups:
   * Reduced code duplication for:
     + `<bit>` machinery. [#5696](https://github.com/microsoft/STL/pull/5696)
