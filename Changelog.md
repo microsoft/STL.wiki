@@ -49,6 +49,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 - Merged LWG issue resolutions:
   * [LWG-4243](https://cplusplus.github.io/LWG/issue4243) [#5867](https://github.com/microsoft/STL/pull/5867) `as_bytes`/`as_writable_bytes` is broken with `span<volatile T>`
   * [LWG-4253](https://cplusplus.github.io/LWG/issue4253) [#5868](https://github.com/microsoft/STL/pull/5868) `basic_const_iterator` should provide `iterator_type`
+  * [LWG-4294](https://cplusplus.github.io/LWG/issue4294) [#5869](https://github.com/microsoft/STL/pull/5869) `bitset(const CharT*)` constructor needs to be constrained
 - Fixed bugs:
   * Fixed `<regex>` to perform matching non-recursively, avoiding stack overflows. [#5703](https://github.com/microsoft/STL/pull/5703) [#5714](https://github.com/microsoft/STL/pull/5714) [#5734](https://github.com/microsoft/STL/pull/5734) [#5745](https://github.com/microsoft/STL/pull/5745) [#5762](https://github.com/microsoft/STL/pull/5762) [#5774](https://github.com/microsoft/STL/pull/5774) [#5790](https://github.com/microsoft/STL/pull/5790) [#5798](https://github.com/microsoft/STL/pull/5798) [#5818](https://github.com/microsoft/STL/pull/5818) [#5828](https://github.com/microsoft/STL/pull/5828) [#5835](https://github.com/microsoft/STL/pull/5835) [#5865](https://github.com/microsoft/STL/pull/5865)
   * Fixed `<regex>` bugs when parsing repetitions in extremely unusual cases. [#5716](https://github.com/microsoft/STL/pull/5716)
