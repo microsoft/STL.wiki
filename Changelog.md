@@ -95,6 +95,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Updated `tuple` to apply the resolution of [LWG-3677](https://wg21.link/lwg3677) "Is a *cv*-qualified `pair` specially handled in uses-allocator construction?". [#5669](https://github.com/microsoft/STL/pull/5669)
     + This was originally implemented for `pair` by [#3396](https://github.com/microsoft/STL/pull/3396) in VS 2022 17.7.
   * Updated `<format>` to handle Unicode 17. [#5571](https://github.com/microsoft/STL/pull/5571) [#5803](https://github.com/microsoft/STL/pull/5803)
+  * Updated the Standard Library Modules, when used with the UCRT from the Windows 11 SDK 10.0.26100.6901 or newer, to remove a workaround that affected various `<ctime>` functions. [#5805](https://github.com/microsoft/STL/pull/5805)
 - Improved test coverage:
   * Enabled ARM64EC test coverage for Clang. [#5717](https://github.com/microsoft/STL/pull/5717)
   * Removed `/analyze` from the libcxx test suite to reduce compiler memory consumption, as we have sufficient test coverage elsewhere. [#5724](https://github.com/microsoft/STL/pull/5724)
