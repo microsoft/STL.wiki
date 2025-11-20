@@ -29,7 +29,7 @@ On your development machine:
 Toolset Update
 ===
 1. Create a new branch in your own fork.
-2. Edit `$/azure-devops/create-1es-hosted-pool.ps1` and `$/azure-devops/provision-image.ps1` to make the changes/updates you want to make. Most changes will be merely updating version numbers which happens in `provision-image.ps1`.
+2. Edit `$/azure-devops/create-1es-hosted-pool.ps1` and `$/azure-devops/provision-image.ps1` as needed. You'll need to cycle locations in `create-1es-hosted-pool.ps1` and update version numbers in `provision-image.ps1` and elsewhere (see below).
    * To find a new location, check [Azure Capacity Guidance][].
    * To find available VM sizes, check [Azure Internal Pricing][] and run:
      ```pwsh
@@ -76,13 +76,12 @@ Toolset Update
 6. Run `$/azure-devops/create-1es-hosted-pool.ps1 -Arch 'arm64'`.
 7. Update `arm64PoolName` in `$/azure-devops/config.yml`.
 8. Create/update a PR from your branch to microsoft/STL.
-   * You must manually grant permission:
+   * You must manually grant permission to access the x64 and ARM64 pools:
      1. Click **Details** for the STL-CI check.
      2. Click **View more details on Azure Pipelines**.
      3. Click **View** on the banner that says, "This pipeline needs permission to access a resource before this run can continue to Code Format".
      4. Click **Permit**.
      5. Click **Permit** again.
-   * You'll need to do this again when the ARM64 checks use the ARM64 pool.
    * If there are substantial code review changes, cleanup the abandoned pools and resource groups (see below), make the code review requested changes, and restart the process.
 9. After merging your PR, wait for a successful CI run, then cleanup the old pools and resource groups (see below).
 10. :warning: The next STL-ASan-CI run will also need to be granted permission!
