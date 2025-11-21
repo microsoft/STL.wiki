@@ -1,11 +1,12 @@
 We've implemented the Standard's [feature-test macros][feature_test], which are the best way to determine whether a feature is supported by your current combination of compiler vendor, compiler version, library vendor, library version, and build settings. However, it can occasionally be useful to query the library version directly. We provide an implementation-specific macro `_MSVC_STL_UPDATE` defined in the STL's central internal header [`yvals_core.h`][yvals_core]; users should include `<version>` or any other Standard header to get this macro. This macro follows the year-month format of Standard feature-test macros, but isn't related to any of them. We simply intend to update the value of `_MSVC_STL_UPDATE` every month, so when a Visual Studio update ships, it captures a new value.
 
-Here are the historical values of this macro, verified from actual installations of released (non-preview) Visual Studio updates:
+Here are the historical values of this macro, verified from actual installations of released Visual Studio updates:
 
-<!-- 1950 will require Clang 20 -->
+<!-- 1951 will require Clang 20 -->
 
 MSVC Compiler [`_MSC_VER`][predefined_macros] | MSVC Build Tools | Visual Studio | `_MSVC_STL_UPDATE` | Required Clang | Required CUDA | Notes
 ------:|:------|:-----------------|:----------|:---------|:------------|:--------------------------------------------
+`1950` | 14.50 | VS 2026 18.0     | `202508L` |          |             |
 `1944` | 14.44 | VS 2022 17.14    | `202503L` | Clang 19 |             |
 `1943` | 14.43 | VS 2022 17.13    | `202411L` | Clang 18 |             |
 `1942` | 14.42 | VS 2022 17.12    | `202408L` |          |             |
