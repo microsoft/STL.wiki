@@ -1,5 +1,5 @@
 # Table of Contents
-- [MSVC Build Tools 14.51 Insiders](#msvc-build-tools-1451-insiders) - see the [VS 2026 Insiders Release Notes][]
+- [MSVC Build Tools 14.51 Preview](#msvc-build-tools-1451-preview) - see the [VS 2026 Insiders Release Notes][]
 - [MSVC Build Tools 14.50](#msvc-build-tools-1450) - latest production version, see the [VS 2026 Release Notes][]
 - [VS 2022 Changelog][] - see the [VS 2022 Release History][]
 - [VS 2019 Changelog][] - see the [VS 2019 Release History][]
@@ -18,7 +18,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 <!-- When we create a GitHub release: COMMIT -->
 <!-- This shipped in VS 2026 18.x. -->
 
-## MSVC Build Tools 14.51 Insiders
+## MSVC Build Tools 14.51 Preview
 - Removed non-Standard features:
   * TR1, including the `std::tr1` namespace, the old `array::assign()` member function, the old `<random>` engines, and the old `<random>` distributions `uniform_int` and `uniform_real`.
  [#5763](https://github.com/microsoft/STL/pull/5763)
