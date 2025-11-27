@@ -55,6 +55,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * [LWG-4274](https://cplusplus.github.io/LWG/issue4274) [#5893](https://github.com/microsoft/STL/pull/5893) The `chrono::hh_mm_ss` constructor is ill-formed for unsigned durations
   * [LWG-4294](https://cplusplus.github.io/LWG/issue4294) [#5869](https://github.com/microsoft/STL/pull/5869) `bitset(const CharT*)` constructor needs to be constrained
   * [LWG-4301](https://cplusplus.github.io/LWG/issue4301) [#5885](https://github.com/microsoft/STL/pull/5885) `condition_variable{_any}::wait_{for, until}` should take timeout by value
+  * [LWG-4312](https://cplusplus.github.io/LWG/issue4312) [#5904](https://github.com/microsoft/STL/pull/5904) Const and value category mismatch for `allocator_arg_t`/`allocator_arg` in the description of uses-allocator construction
   * [LWG-4366](https://cplusplus.github.io/LWG/issue4366) [#5896](https://github.com/microsoft/STL/pull/5896) Heterogeneous comparison of `expected` may be ill-formed
   * [LWG-4398](https://cplusplus.github.io/LWG/issue4398) [#5883](https://github.com/microsoft/STL/pull/5883) `enable_nonlocking_formatter_optimization` should be disabled for container adaptors
   * [LWG-4399](https://cplusplus.github.io/LWG/issue4399) [#5897](https://github.com/microsoft/STL/pull/5897) `enable_nonlocking_formatter_optimization` for `pair` and `tuple` needs `remove_cvref_t`
