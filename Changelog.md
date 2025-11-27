@@ -113,6 +113,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Updated the Standard Library Modules, when used with the UCRT from the Windows 11 SDK 10.0.26100.6901 or newer, to remove a workaround that affected various `<ctime>` functions. [#5805](https://github.com/microsoft/STL/pull/5805)
   * Updated C++23 `move_only_function` to prepare for future interactions with C++26 features. [#5849](https://github.com/microsoft/STL/pull/5849)
   * Improved `is_clock_v` to perform stricter checks beyond the Standard's minimum requirements. [#5892](https://github.com/microsoft/STL/pull/5892)
+  * Improved the accuracy of `poisson_distribution` and `binomial_distribution` by calling the UCRT's `lgamma()` function instead of highly inaccurate handwritten code. [#5891](https://github.com/microsoft/STL/pull/5891)
 - Improved test coverage:
   * Enabled ARM64EC test coverage for Clang. [#5717](https://github.com/microsoft/STL/pull/5717)
   * Removed `/analyze` from the libcxx test suite to reduce compiler memory consumption, as we have sufficient test coverage elsewhere. [#5724](https://github.com/microsoft/STL/pull/5724)
