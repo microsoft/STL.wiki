@@ -146,6 +146,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Avoided compiler warnings in the STL's separately compiled source files. [#5875](https://github.com/microsoft/STL/pull/5875) [#5876](https://github.com/microsoft/STL/pull/5876)
   * Removed comments that were citing proposed resolutions for LWG issues, now that those issues have been officially resolved by the November 2025 meeting. [#5909](https://github.com/microsoft/STL/pull/5909)
   * Simplified how `<chrono>` formatting validates modifier characters. [#5905](https://github.com/microsoft/STL/pull/5905)
+  * Improved `zoned_time`'s constructors to be constrained with concepts instead of SFINAE. [#5907](https://github.com/microsoft/STL/pull/5907)
 - Infrastructure improvements:
   * Added ARM64 runtime test coverage. [#5815](https://github.com/microsoft/STL/pull/5815)
   * Added ARM64EC runtime test coverage. [#5831](https://github.com/microsoft/STL/pull/5831)
