@@ -145,6 +145,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Deleted dozens of files containing thousands of lines of unnecessary code for floating-point functions. [#5836](https://github.com/microsoft/STL/pull/5836)
   * Avoided compiler warnings in the STL's separately compiled source files. [#5875](https://github.com/microsoft/STL/pull/5875) [#5876](https://github.com/microsoft/STL/pull/5876)
   * Removed comments that were citing proposed resolutions for LWG issues, now that those issues have been officially resolved by the November 2025 meeting. [#5909](https://github.com/microsoft/STL/pull/5909)
+  * Simplified how `<chrono>` formatting validates modifier characters. [#5905](https://github.com/microsoft/STL/pull/5905)
 - Infrastructure improvements:
   * Added ARM64 runtime test coverage. [#5815](https://github.com/microsoft/STL/pull/5815)
   * Added ARM64EC runtime test coverage. [#5831](https://github.com/microsoft/STL/pull/5831)
