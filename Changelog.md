@@ -49,6 +49,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 - Merged LWG issue resolutions:
   * [LWG-4243](https://cplusplus.github.io/LWG/issue4243) [#5867](https://github.com/microsoft/STL/pull/5867) `as_bytes`/`as_writable_bytes` is broken with `span<volatile T>`
   * [LWG-4253](https://cplusplus.github.io/LWG/issue4253) [#5868](https://github.com/microsoft/STL/pull/5868) `basic_const_iterator` should provide `iterator_type`
+  * [LWG-4257](https://cplusplus.github.io/LWG/issue4257) [#5895](https://github.com/microsoft/STL/pull/5895) Stream insertion for `chrono::local_time` should be constrained
   * [LWG-4266](https://cplusplus.github.io/LWG/issue4266) [#5880](https://github.com/microsoft/STL/pull/5880) `layout_stride::mapping` should treat empty mappings as exhaustive
   * [LWG-4274](https://cplusplus.github.io/LWG/issue4274) [#5893](https://github.com/microsoft/STL/pull/5893) The `chrono::hh_mm_ss` constructor is ill-formed for unsigned durations
   * [LWG-4294](https://cplusplus.github.io/LWG/issue4294) [#5869](https://github.com/microsoft/STL/pull/5869) `bitset(const CharT*)` constructor needs to be constrained
