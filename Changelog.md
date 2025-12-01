@@ -47,6 +47,8 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + `is_layout_compatible` and `is_pointer_interconvertible_base_of` are now implemented for Clang, as the necessary compiler builtins recently became available. [#5621](https://github.com/microsoft/STL/pull/5621)
     + `is_pointer_interconvertible_with_class()` and `is_corresponding_member()` remain to be implemented for Clang, as the necessary compiler builtins are not yet available.
 - Merged LWG issue resolutions:
+  * [LWG-3617](https://cplusplus.github.io/LWG/issue3617) [#5921](https://github.com/microsoft/STL/pull/5921) `function`/`packaged_task` deduction guides and deducing `this`
+    + This was originally implemented for MSVC by [#2966](https://github.com/microsoft/STL/pull/2966) in VS 2022 17.4. It's now implemented for Clang, after Clang 19 added complete support for [P0847R7](https://wg21.link/P0847R7) "Deducing `this`".
   * [LWG-4243](https://cplusplus.github.io/LWG/issue4243) [#5867](https://github.com/microsoft/STL/pull/5867) `as_bytes`/`as_writable_bytes` is broken with `span<volatile T>`
   * [LWG-4253](https://cplusplus.github.io/LWG/issue4253) [#5868](https://github.com/microsoft/STL/pull/5868) `basic_const_iterator` should provide `iterator_type`
   * [LWG-4257](https://cplusplus.github.io/LWG/issue4257) [#5895](https://github.com/microsoft/STL/pull/5895) Stream insertion for `chrono::local_time` should be constrained
