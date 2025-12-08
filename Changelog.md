@@ -84,6 +84,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Fixed `ranges::to`, allowing it to create unions. [#5794](https://github.com/microsoft/STL/pull/5794)
   * Fixed `stable_sort()`, `stable_partition()`, and `inplace_merge()` to handle over-aligned elements by default. [#5807](https://github.com/microsoft/STL/pull/5807)
   * Fixed `ranges::partition` to meet the Standard's complexity requirements for bidirectional non-common ranges. [#5887](https://github.com/microsoft/STL/pull/5887)
+  * Fixed the `noexcept` specification of an internal helper function for debug checks of strict weak orderings, affecting extremely unusual comparison function objects with non-`bool` return types. [#5931](https://github.com/microsoft/STL/pull/5931)
 - Improved performance:
   * Improved `<ranges>` performance by adding an optimized implementation of divide-ceiling for 128-bit integers. [#5637](https://github.com/microsoft/STL/pull/5637)
   * Updated `<complex>` to use Fused Multiply-Add (FMA) intrinsics for Clang. [#5721](https://github.com/microsoft/STL/pull/5721)
