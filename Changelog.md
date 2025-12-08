@@ -105,8 +105,10 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Constructing a `move_only_function` from a `std::function` now avoids double-wrapping. [#5808](https://github.com/microsoft/STL/pull/5808) [#5919](https://github.com/microsoft/STL/pull/5919)
   * Optimized `steady_clock::now()` to more efficiently convert from a performance counter frequency of 24 MHz (commonly seen on ARM64 systems) to nanoseconds. [#5832](https://github.com/microsoft/STL/pull/5832)
 - Enhanced behavior:
-  * In C++20 mode, enabled the C++23 feature [P2404R3](https://wg21.link/P2404R3) Move-Only Types For Comparison Concepts. [#5928](https://github.com/microsoft/STL/pull/5928)
-    + This was originally implemented by [#3345](https://github.com/microsoft/STL/pull/3345) in VS 2022 17.6.
+  * For C++20, enabled [P2404R3](https://wg21.link/P2404R3) Move-Only Types For Comparison Concepts. [#5928](https://github.com/microsoft/STL/pull/5928)
+    + This was originally implemented for C++23 by [#3345](https://github.com/microsoft/STL/pull/3345) in VS 2022 17.6.
+  * Unconditionally enabled [LWG-3187](https://cplusplus.github.io/LWG/issue3187) for uses-allocator construction.
+    + This was originally implemented for C++20 by [#1668](https://github.com/microsoft/STL/pull/1668) in VS 2019 16.10.
   * Deprecated the non-Standard `<experimental/coroutine>`, `<experimental/generator>`, and `<experimental/resumable>` headers. [#5804](https://github.com/microsoft/STL/pull/5804)
   * Removed the confusing escape hatch macro `_ALLOW_RTCc_IN_STL`. The STL doesn't support the [`/RTCc`](https://learn.microsoft.com/en-us/cpp/build/reference/rtc-run-time-error-checks?view=msvc-170) compiler option because it rejects conformant code with runtime termination. Previously, the STL blocked `/RTCc` with a compiler error, but provided an escape hatch macro to suppress that compiler error (so that compile-time STL components, like `<type_traits>`, could theoretically be used). This escape hatch intentionally did nothing to the STL's conformant code that would attempt to avoid runtime termination, occasionally confusing users. Now that the escape hatch has been removed, users must remove the `/RTCc` compiler option. [#5906](https://github.com/microsoft/STL/pull/5906)
     + Note: The `/RTCs` and `/RTCu` compiler options (combined into `/RTC1`) are good and unaffected. They only complain about undefined behavior, and the STL is perfectly compatible with them.
