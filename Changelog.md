@@ -159,7 +159,9 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Removed comments that were citing proposed resolutions for LWG issues, now that those issues have been officially resolved by the November 2025 meeting. [#5909](https://github.com/microsoft/STL/pull/5909)
   * Simplified how `<chrono>` formatting validates modifier characters. [#5905](https://github.com/microsoft/STL/pull/5905)
   * Improved `zoned_time`'s constructors to be constrained with concepts instead of SFINAE. [#5907](https://github.com/microsoft/STL/pull/5907)
-  * Used `if constexpr` to simplify locale helper functions. [#5923](https://github.com/microsoft/STL/pull/5923)
+  * Used `if constexpr` to simplify:
+    + Locale helper functions. [#5923](https://github.com/microsoft/STL/pull/5923)
+    + `lock()` and `try_lock()`. [#5941](https://github.com/microsoft/STL/pull/5941)
 - Infrastructure improvements:
   * Added ARM64 runtime test coverage. [#5815](https://github.com/microsoft/STL/pull/5815)
   * Added ARM64EC runtime test coverage. [#5831](https://github.com/microsoft/STL/pull/5831)
