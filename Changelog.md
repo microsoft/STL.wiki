@@ -173,7 +173,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 - Build system improvements:
   * Added compiler and linker options to the GitHub CMake build system, fixing divergence with the MSVC-internal MSBuild build system. [#5652](https://github.com/microsoft/STL/pull/5652)
   * The STL now clearly rejects attempts to build a preset or test a build whose architecture doesn't match the Developer Command Prompt (which is x86-native, but very slightly different from the x86 Native Tools Command Prompt where enforcement was previously validated). [#5731](https://github.com/microsoft/STL/pull/5731)
-- Updated `_MSVC_STL_UPDATE`. [#5709](https://github.com/microsoft/STL/pull/5709) [#5752](https://github.com/microsoft/STL/pull/5752) [#5822](https://github.com/microsoft/STL/pull/5822)
+- Updated `_MSVC_STL_UPDATE`. [#5709](https://github.com/microsoft/STL/pull/5709) [#5752](https://github.com/microsoft/STL/pull/5752) [#5822](https://github.com/microsoft/STL/pull/5822) [#5930](https://github.com/microsoft/STL/pull/5930)
 
 # MSVC Build Tools 14.50
 This shipped in VS 2026 18.0.
