@@ -139,6 +139,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Centralized test machinery for exercising code with varying levels of Instruction Set Architecture (ISA) extensions, and added assertions to verify that tests are being run on machines that actually support the highest level of ISA extensions being used. [#5874](https://github.com/microsoft/STL/pull/5874)
   * Updated our LLVM submodule, including new tests. [#5888](https://github.com/microsoft/STL/pull/5888) [#5955](https://github.com/microsoft/STL/pull/5955)
   * Improved messages for syntax errors in expected test results. [#5948](https://github.com/microsoft/STL/pull/5948)
+  * Updated tests for upcoming compiler changes to `consteval`. [#5960](https://github.com/microsoft/STL/pull/5960)
 - Code cleanups:
   * Reduced code duplication for:
     + `<bit>` machinery. [#5696](https://github.com/microsoft/STL/pull/5696)
