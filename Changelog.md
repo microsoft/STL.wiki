@@ -292,8 +292,6 @@ This shipped in VS 2026 18.0.
     + `rotate()` and `ranges::rotate`. [#5502](https://github.com/microsoft/STL/pull/5502) [#5525](https://github.com/microsoft/STL/pull/5525)
   * Improved the x64/x86 vectorized implementations of:
     + `reverse_copy()` and `ranges::reverse_copy`. [#5493](https://github.com/microsoft/STL/pull/5493)
-  * Improved the ARM64EC vectorized implementations of:
-    + `find()` and `ranges::find`. [#5597](https://github.com/microsoft/STL/pull/5597)
   * Improved the performance of `ranges::find` for 2-byte elements on ARM64, matching `find()`'s behavior. [#5628](https://github.com/microsoft/STL/pull/5628)
   * Used Clang's builtin `__is_trivially_equality_comparable` to improve the performance of `equal()`, `ranges::equal`, and many vectorized algorithms for more types. [#5527](https://github.com/microsoft/STL/pull/5527)
   * Optimized `search_n()` and `ranges::search_n` for n=1 to internally call `find()` and `ranges::find`. [#5346](https://github.com/microsoft/STL/pull/5346)
