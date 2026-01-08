@@ -99,6 +99,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + `swap_ranges()` and `ranges::swap_ranges`. [#5819](https://github.com/microsoft/STL/pull/5819)
     + `rotate()` and `ranges::rotate`. [#5845](https://github.com/microsoft/STL/pull/5845)
     + `reverse()`, `reverse_copy()`, `ranges::reverse`, and `ranges::reverse_copy`. [#5870](https://github.com/microsoft/STL/pull/5870)
+    + `min_element()`, `max_element()`, `minmax_element()`, `ranges::min_element`, `ranges::max_element`, and `ranges::minmax_element`. [#5949](https://github.com/microsoft/STL/pull/5949)
   * Improved the x64/x86 vectorized implementations of:
     + `search_n()` and `ranges::search_n`. [#5544](https://github.com/microsoft/STL/pull/5544)
     + `mismatch()` and `ranges::mismatch`. [#5591](https://github.com/microsoft/STL/pull/5591)
