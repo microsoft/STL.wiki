@@ -34,6 +34,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * `locale::empty()`. [#5834](https://github.com/microsoft/STL/pull/5834)
     + Deprecated since VS 2022 17.14 in May 2025.
 - Merged C++26 features:
+  * [P3016R6](https://wg21.link/P3016R6) [#5847](https://github.com/microsoft/STL/pull/5847) Resolve Inconsistencies In `begin`/`end` For `valarray` And Braced Initializer Lists
   * [P3349R1](https://wg21.link/P3349R1) [#5683](https://github.com/microsoft/STL/pull/5683) Converting Contiguous Iterators To Pointers
   * [P3503R3](https://wg21.link/P3503R3) [#5630](https://github.com/microsoft/STL/pull/5630) Make Type-Erased Allocator Use In `promise` And `packaged_task` Consistent
 - Merged C++23 features:
