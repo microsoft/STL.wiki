@@ -169,6 +169,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Used `if constexpr` to simplify:
     + Locale helper functions. [#5923](https://github.com/microsoft/STL/pull/5923)
     + `lock()` and `try_lock()`. [#5941](https://github.com/microsoft/STL/pull/5941)
+  * Simplified `<atomic>`'s implementation by using `bit_cast()`. [#5973](https://github.com/microsoft/STL/pull/5973)
 - Infrastructure improvements:
   * Added ARM64 runtime test coverage. [#5815](https://github.com/microsoft/STL/pull/5815)
   * Added ARM64EC runtime test coverage. [#5831](https://github.com/microsoft/STL/pull/5831)
