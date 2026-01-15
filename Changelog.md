@@ -178,11 +178,11 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Improved CI reliability by not building the benchmarks with Clang for x86. [#5704](https://github.com/microsoft/STL/pull/5704)
     + This avoids a sporadic crash in lld-link.exe.
   * Updated the CI to print a histogram of test run times and a list of the slowest running tests. [#5878](https://github.com/microsoft/STL/pull/5878)
-  * Updated dependencies. [#5717](https://github.com/microsoft/STL/pull/5717) [#5783](https://github.com/microsoft/STL/pull/5783) [#5879](https://github.com/microsoft/STL/pull/5879) [#5888](https://github.com/microsoft/STL/pull/5888) [#5955](https://github.com/microsoft/STL/pull/5955)
-    + Updated MSVC Compiler to 19.50.35720 (now required).
+  * Updated dependencies. [#5717](https://github.com/microsoft/STL/pull/5717) [#5783](https://github.com/microsoft/STL/pull/5783) [#5879](https://github.com/microsoft/STL/pull/5879) [#5888](https://github.com/microsoft/STL/pull/5888) [#5955](https://github.com/microsoft/STL/pull/5955) [#6011](https://github.com/microsoft/STL/pull/6011)
+    + Updated MSVC Compiler to 19.50.35722 (now required).
     + Updated Clang to 20.1.8 (now required).
-    + Updated CMake to 4.1.1 (now required).
-    + Updated Python to 3.14.0 (now required).
+    + Updated CMake to 4.1.2 (now required).
+    + Updated Python to 3.14.2 (now required).
     + Updated Boost.Math to 1.89.0.
 - Build system improvements:
   * Added compiler and linker options to the GitHub CMake build system, fixing divergence with the MSVC-internal MSBuild build system. [#5652](https://github.com/microsoft/STL/pull/5652)
