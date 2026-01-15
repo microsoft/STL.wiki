@@ -131,6 +131,8 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Improved `is_clock_v` to perform stricter checks beyond the Standard's minimum requirements. [#5892](https://github.com/microsoft/STL/pull/5892)
   * Improved the accuracy of `poisson_distribution` and `binomial_distribution` by calling the UCRT's `lgamma()` function instead of highly inaccurate handwritten code. [#5891](https://github.com/microsoft/STL/pull/5891)
   * Improved `num_put::do_put()` to avoid any possibility of casting a negative `sprintf_s()` return value to `size_t`. [#5925](https://github.com/microsoft/STL/pull/5925)
+- Improved debugger visualization:
+  * Added a `c_str()` intrinsic function to `basic_string`'s visualizer, allowing conditional breakpoints like `strcmp(cat_name.c_str(), "Juliette Andromeda Meow") == 0`. [#5997](https://github.com/microsoft/STL/pull/5997)
 - Improved test coverage:
   * Enabled ARM64EC test coverage for Clang. [#5717](https://github.com/microsoft/STL/pull/5717)
   * Removed `/analyze` from the libcxx test suite to reduce compiler memory consumption, as we have sufficient test coverage elsewhere. [#5724](https://github.com/microsoft/STL/pull/5724)
