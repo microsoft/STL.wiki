@@ -138,6 +138,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 - Improved debugger visualization:
   * Added a `c_str()` intrinsic function to `basic_string`'s visualizer, allowing conditional breakpoints like `strcmp(cat_name.c_str(), "Juliette Andromeda Meow") == 0`. [#5997](https://github.com/microsoft/STL/pull/5997)
   * Added visualizers for more comparison function objects. [#6016](https://github.com/microsoft/STL/pull/6016)
+  * Improved visualizers for various iterators. [#6019](https://github.com/microsoft/STL/pull/6019)
 - Improved test coverage:
   * Enabled ARM64EC test coverage for Clang. [#5717](https://github.com/microsoft/STL/pull/5717)
   * Removed `/analyze` from the libcxx test suite to reduce compiler memory consumption, as we have sufficient test coverage elsewhere. [#5724](https://github.com/microsoft/STL/pull/5724)
