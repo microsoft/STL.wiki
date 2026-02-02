@@ -88,6 +88,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Fixed the `noexcept` specification of an internal helper function for debug checks of strict weak orderings, affecting extremely unusual comparison function objects with non-`bool` return types. [#5931](https://github.com/microsoft/STL/pull/5931)
   * Fixed various classes and functions to accept only cv-unqualified types as standard signed and unsigned integer types. [#5946](https://github.com/microsoft/STL/pull/5946)
   * Fixed compiler errors in `<chrono>` formatting for `duration`s with unsigned representation types. [#5947](https://github.com/microsoft/STL/pull/5947)
+  * Fixed `piecewise_constant_distribution`, `piecewise_linear_distribution`, and their `param_type`s to avoid inheriting from `discrete_distribution` and its `param_type`. [#6032](https://github.com/microsoft/STL/pull/6032)
 - Improved performance:
   * Improved `<ranges>` performance by adding an optimized implementation of divide-ceiling for 128-bit integers. [#5637](https://github.com/microsoft/STL/pull/5637)
   * Updated `<complex>` to use Fused Multiply-Add (FMA) intrinsics for Clang. [#5721](https://github.com/microsoft/STL/pull/5721)
