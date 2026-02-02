@@ -156,7 +156,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Added test coverage for `<filesystem>`'s long path support. [#5783](https://github.com/microsoft/STL/pull/5783) [#5799](https://github.com/microsoft/STL/pull/5799)
   * Added benchmarks for `<charconv>`'s floating-point `to_chars()`. [#5700](https://github.com/microsoft/STL/pull/5700)
   * Centralized test machinery for exercising code with varying levels of Instruction Set Architecture (ISA) extensions, and added assertions to verify that tests are being run on machines that actually support the highest level of ISA extensions being used. [#5874](https://github.com/microsoft/STL/pull/5874)
-  * Updated our LLVM submodule, including new tests. [#5888](https://github.com/microsoft/STL/pull/5888) [#5955](https://github.com/microsoft/STL/pull/5955) [#6006](https://github.com/microsoft/STL/pull/6006)
+  * Updated our LLVM submodule, including new tests. [#5888](https://github.com/microsoft/STL/pull/5888) [#5955](https://github.com/microsoft/STL/pull/5955) [#6006](https://github.com/microsoft/STL/pull/6006) [#6058](https://github.com/microsoft/STL/pull/6058)
   * Improved messages for syntax errors in expected test results. [#5948](https://github.com/microsoft/STL/pull/5948)
   * Updated tests for upcoming compiler changes to `consteval`. [#5960](https://github.com/microsoft/STL/pull/5960)
   * Added test coverage to ensure that various Standard headers (e.g. `<vector>`) provide the iterator range access functions (e.g. non-member `begin()` and `end()`). [#5968](https://github.com/microsoft/STL/pull/5968)
@@ -197,12 +197,13 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Improved CI reliability by not building the benchmarks with Clang for x86. [#5704](https://github.com/microsoft/STL/pull/5704)
     + This avoids a sporadic crash in lld-link.exe.
   * Updated the CI to print a histogram of test run times and a list of the slowest running tests. [#5878](https://github.com/microsoft/STL/pull/5878)
-  * Updated dependencies. [#5717](https://github.com/microsoft/STL/pull/5717) [#5783](https://github.com/microsoft/STL/pull/5783) [#5879](https://github.com/microsoft/STL/pull/5879) [#5888](https://github.com/microsoft/STL/pull/5888) [#5955](https://github.com/microsoft/STL/pull/5955) [#6011](https://github.com/microsoft/STL/pull/6011)
+  * Updated dependencies. [#5717](https://github.com/microsoft/STL/pull/5717) [#5783](https://github.com/microsoft/STL/pull/5783) [#5879](https://github.com/microsoft/STL/pull/5879) [#5888](https://github.com/microsoft/STL/pull/5888) [#5955](https://github.com/microsoft/STL/pull/5955) [#6011](https://github.com/microsoft/STL/pull/6011) [#6058](https://github.com/microsoft/STL/pull/6058)
     + Updated MSVC Compiler to 19.50.35722 (now required).
     + Updated Clang to 20.1.8 (now required).
     + Updated CMake to 4.1.2 (now required).
     + Updated Python to 3.14.2 (now required).
-    + Updated Boost.Math to 1.89.0.
+    + Updated Boost.Math to 1.90.0.
+    + Updated Google Benchmark to 1.9.5.
 - Build system improvements:
   * Added compiler and linker options to the GitHub CMake build system, fixing divergence with the MSVC-internal MSBuild build system. [#5652](https://github.com/microsoft/STL/pull/5652)
   * The STL now clearly rejects attempts to build a preset or test a build whose architecture doesn't match the Developer Command Prompt (which is x86-native, but very slightly different from the x86 Native Tools Command Prompt where enforcement was previously validated). [#5731](https://github.com/microsoft/STL/pull/5731)
