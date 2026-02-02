@@ -157,6 +157,8 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Improved messages for syntax errors in expected test results. [#5948](https://github.com/microsoft/STL/pull/5948)
   * Updated tests for upcoming compiler changes to `consteval`. [#5960](https://github.com/microsoft/STL/pull/5960)
   * Added test coverage to ensure that various Standard headers (e.g. `<vector>`) provide the iterator range access functions (e.g. non-member `begin()` and `end()`). [#5968](https://github.com/microsoft/STL/pull/5968)
+- Improved documentation:
+  * Added comments. [#6039](https://github.com/microsoft/STL/pull/6039) [#6043](https://github.com/microsoft/STL/pull/6043)
 - Code cleanups:
   * Reduced code duplication for:
     + `<bit>` machinery. [#5696](https://github.com/microsoft/STL/pull/5696)
