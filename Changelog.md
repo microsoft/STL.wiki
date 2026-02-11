@@ -113,6 +113,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + `is_sorted_until()` and `ranges::is_sorted_until`. [#6018](https://github.com/microsoft/STL/pull/6018)
     + `ranges::find_last`. [#6030](https://github.com/microsoft/STL/pull/6030)
     + `count()` and `ranges::count`. [#6049](https://github.com/microsoft/STL/pull/6049)
+  * Added ARM64 processor feature detection for future vectorized algorithms. [#6067](https://github.com/microsoft/STL/pull/6067)
   * Improved the x64/x86 vectorized implementations of:
     + `search_n()` and `ranges::search_n`. [#5544](https://github.com/microsoft/STL/pull/5544)
     + `mismatch()` and `ranges::mismatch`. [#5591](https://github.com/microsoft/STL/pull/5591)
