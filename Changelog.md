@@ -45,6 +45,8 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + Initially supported for Clang only.
   * [P2674R1](https://wg21.link/P2674R1) [#5445](https://github.com/microsoft/STL/pull/5445) `is_implicit_lifetime`
     + Initially supported for Clang only.
+- Merged C++20 Defect Reports:
+  * [P3860R1](https://wg21.link/P3860R1) [#5846](https://github.com/microsoft/STL/pull/5846) Make `atomic_ref<T>` Convertible To `atomic_ref<const T>`
 - Merged *partial* C++20 features:
   * [P0466R5](https://wg21.link/P0466R5) Layout-Compatibility And Pointer-Interconvertibility Traits
     + This feature was fully implemented for MSVC by [#1575](https://github.com/microsoft/STL/pull/1575) in VS 2019 16.10.
