@@ -122,7 +122,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + `mismatch()` and `ranges::mismatch`. [#5591](https://github.com/microsoft/STL/pull/5591)
     + `count()`, `find()`, `find_last()`, `remove()`, `remove_copy()`, `replace()`, and their `ranges` counterparts. [#5767](https://github.com/microsoft/STL/pull/5767)
   * Optimized `any::swap()` by avoiding unnecessary copies. [#5710](https://github.com/microsoft/STL/pull/5710)
-  * Optimized `transform()` for `vector<bool>` with the unary function object `logical_not` and the binary function objects `logical_and`, `logical_or`, `equal_to`, and `not_equal_to`. [#5769](https://github.com/microsoft/STL/pull/5769)
+  * Optimized `transform()` for `vector<bool>` with the unary function object `logical_not` and the binary function objects `logical_and`, `logical_or`, `equal_to`, `not_equal_to`, `less`, `less_equal`, `greater`, and `greater_equal`. [#5769](https://github.com/microsoft/STL/pull/5769) [#5796](https://github.com/microsoft/STL/pull/5796)
   * Constructing a `move_only_function` from a `std::function` now avoids double-wrapping. [#5808](https://github.com/microsoft/STL/pull/5808) [#5919](https://github.com/microsoft/STL/pull/5919) [#5917](https://github.com/microsoft/STL/pull/5917) [#6031](https://github.com/microsoft/STL/pull/6031)
   * Optimized `steady_clock::now()` to more efficiently convert from a performance counter frequency of 24 MHz (commonly seen on ARM64 systems) to nanoseconds. [#5832](https://github.com/microsoft/STL/pull/5832)
   * Optimized `to_string()` and `to_wstring()` for integers by printing digits in pairs. [#5691](https://github.com/microsoft/STL/pull/5691)
