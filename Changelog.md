@@ -178,7 +178,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Added test coverage to ensure that various Standard headers (e.g. `<vector>`) provide the iterator range access functions (e.g. non-member `begin()` and `end()`). [#5968](https://github.com/microsoft/STL/pull/5968)
   * Categorized some test failures in the libcxx test suite. [#6073](https://github.com/microsoft/STL/pull/6073)
 - Improved documentation:
-  * Added comments. [#6039](https://github.com/microsoft/STL/pull/6039) [#6043](https://github.com/microsoft/STL/pull/6043)
+  * Added and updated comments. [#6039](https://github.com/microsoft/STL/pull/6039) [#6043](https://github.com/microsoft/STL/pull/6043) [#6081](https://github.com/microsoft/STL/pull/6081)
 - Code cleanups:
   * Reduced code duplication for:
     + `<bit>` machinery. [#5696](https://github.com/microsoft/STL/pull/5696)
