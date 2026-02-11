@@ -38,6 +38,9 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * [P3349R1](https://wg21.link/P3349R1) [#5683](https://github.com/microsoft/STL/pull/5683) Converting Contiguous Iterators To Pointers
   * [P3503R3](https://wg21.link/P3503R3) [#5630](https://github.com/microsoft/STL/pull/5630) Make Type-Erased Allocator Use In `promise` And `packaged_task` Consistent
 - Merged C++23 features:
+  * [P0429R9](https://wg21.link/P0429R9) [#6071](https://github.com/microsoft/STL/pull/6071) `<flat_map>`
+    + [P1222R4](https://wg21.link/P1222R4) `<flat_set>`
+    + [P3567R2](https://wg21.link/P3567R2) `flat_meow` Fixes
   * [P2255R2](https://wg21.link/P2255R2) [#5537](https://github.com/microsoft/STL/pull/5537) Type Traits To Detect References Binding To Temporaries
     + Initially supported for Clang only.
   * [P2674R1](https://wg21.link/P2674R1) [#5445](https://github.com/microsoft/STL/pull/5445) `is_implicit_lifetime`
