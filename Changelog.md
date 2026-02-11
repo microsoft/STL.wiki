@@ -207,6 +207,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + `lock()` and `try_lock()`. [#5941](https://github.com/microsoft/STL/pull/5941)
   * Simplified `<atomic>`'s implementation by using `bit_cast()`. [#5973](https://github.com/microsoft/STL/pull/5973)
   * Changed `<cmath>`'s implementations of `lerp()` for `long double` to be consistent with other functions. [#6021](https://github.com/microsoft/STL/pull/6021)
+  * Simplified internal macros for `[[nodiscard]]`. [#6061](https://github.com/microsoft/STL/pull/6061)
 - Infrastructure improvements:
   * Added ARM64 runtime test coverage. [#5815](https://github.com/microsoft/STL/pull/5815)
   * Added ARM64EC runtime test coverage. [#5831](https://github.com/microsoft/STL/pull/5831)
