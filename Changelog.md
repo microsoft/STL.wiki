@@ -121,6 +121,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + `search_n()` and `ranges::search_n`. [#5544](https://github.com/microsoft/STL/pull/5544)
     + `mismatch()` and `ranges::mismatch`. [#5591](https://github.com/microsoft/STL/pull/5591)
     + `count()`, `find()`, `find_last()`, `remove()`, `remove_copy()`, `replace()`, and their `ranges` counterparts. [#5767](https://github.com/microsoft/STL/pull/5767)
+    + `basic_string` and `basic_string_view`'s family of `find_meow_of()` member functions. [#6080](https://github.com/microsoft/STL/pull/6080)
   * Optimized `any::swap()` by avoiding unnecessary copies. [#5710](https://github.com/microsoft/STL/pull/5710)
   * Optimized `transform()` for `vector<bool>` with the unary function object `logical_not` and the binary function objects `logical_and`, `logical_or`, `equal_to`, `not_equal_to`, `less`, `less_equal`, `greater`, and `greater_equal`. [#5769](https://github.com/microsoft/STL/pull/5769) [#5796](https://github.com/microsoft/STL/pull/5796)
   * Optimized `all_of()`, `any_of()`, and `none_of()` for `vector<bool>` with the function objects `identity` and `logical_not`. [#5802](https://github.com/microsoft/STL/pull/5802)
