@@ -98,6 +98,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Fixed `piecewise_constant_distribution`, `piecewise_linear_distribution`, and their `param_type`s to avoid inheriting from `discrete_distribution` and its `param_type`. [#6032](https://github.com/microsoft/STL/pull/6032)
   * Fixed `<format>`'s handling of certain characters in non-Unicode code pages. [#6059](https://github.com/microsoft/STL/pull/6059)
   * Fixed `<locale>` to properly reject overlong UTF-8 forms. [#6060](https://github.com/microsoft/STL/pull/6060)
+  * Fixed `filesystem::copy()` for junctions on x86. [#6064](https://github.com/microsoft/STL/pull/6064)
 - Improved performance:
   * Improved `<ranges>` performance by adding an optimized implementation of divide-ceiling for 128-bit integers. [#5637](https://github.com/microsoft/STL/pull/5637)
   * Updated `<complex>` to use Fused Multiply-Add (FMA) intrinsics for Clang. [#5721](https://github.com/microsoft/STL/pull/5721)
