@@ -33,7 +33,7 @@ Toolset Update
    * To find a new location, check [Azure Capacity Guidance][].
    * To find available VM sizes, check [Azure Internal Pricing][] and run:
      ```pwsh
-     (Get-AzVMSize -Location eastus2).Name | Sort-Object
+     (Get-AzComputeResourceSku -Location eastus2).Name | Sort-Object
      ```
    * To find available OS SKUs:
      ```pwsh
