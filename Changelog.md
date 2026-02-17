@@ -190,12 +190,13 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Removed compiler bug workarounds. [#5717](https://github.com/microsoft/STL/pull/5717) [#5783](https://github.com/microsoft/STL/pull/5783) [#5809](https://github.com/microsoft/STL/pull/5809) [#6012](https://github.com/microsoft/STL/pull/6012)
   * Fixed a typo. [#5713](https://github.com/microsoft/STL/pull/5713)
   * Reworked internal macros to make it easier to add vectorized algorithms for ARM64. [#5801](https://github.com/microsoft/STL/pull/5801)
-  * Cleaned up the separately compiled implementations of x64/x86 vectorized algorithms:
+  * Cleaned up the separately compiled implementations of vectorized algorithms:
     + Added `template` and `typename` keywords as required by the Standard. [#5743](https://github.com/microsoft/STL/pull/5743)
     + Removed unused functions. [#5744](https://github.com/microsoft/STL/pull/5744)
     + Avoided unnecessary unaligned memory accesses in `bitset`'s constructors from strings. [#5759](https://github.com/microsoft/STL/pull/5759)
     + Avoided unnecessary unaligned memory accesses in `swap_ranges()`, `ranges::swap_ranges`, `rotate()`, and `ranges::rotate`. [#5760](https://github.com/microsoft/STL/pull/5760)
     + Removed a bogus assumption (which was fortunately harmless). [#5761](https://github.com/microsoft/STL/pull/5761)
+    + Added `const` and increased consistency for detecting 64-bit architectures. [#6089](https://github.com/microsoft/STL/pull/6089)
   * Various cleanups (described in detail in the PRs, not repeated here). [#5753](https://github.com/microsoft/STL/pull/5753) [#5922](https://github.com/microsoft/STL/pull/5922) [#5924](https://github.com/microsoft/STL/pull/5924)
   * Simplified `<any>`'s implementation. [#5784](https://github.com/microsoft/STL/pull/5784)
   * Updated the STL's internal implementation to be compatible with .NET 8.0. [#5814](https://github.com/microsoft/STL/pull/5814)
