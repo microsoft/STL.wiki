@@ -111,7 +111,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Added x64/x86 vectorized implementations of:
     + `includes()` and `ranges::includes`. [#5590](https://github.com/microsoft/STL/pull/5590)
     + `replace_copy()` and `ranges::replace_copy`. [#5980](https://github.com/microsoft/STL/pull/5980)
-  * Added ARM64 vectorized implementations of:
+  * Added ARM64/ARM64EC vectorized implementations of: [#6084](https://github.com/microsoft/STL/pull/6084)
     + `swap_ranges()` and `ranges::swap_ranges`. [#5819](https://github.com/microsoft/STL/pull/5819)
     + `rotate()` and `ranges::rotate`. [#5845](https://github.com/microsoft/STL/pull/5845)
     + `reverse()`, `reverse_copy()`, `ranges::reverse`, and `ranges::reverse_copy`. [#5870](https://github.com/microsoft/STL/pull/5870)
