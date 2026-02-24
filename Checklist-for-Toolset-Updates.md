@@ -31,6 +31,7 @@ Toolset Update
 1. Create a new branch in your own fork.
 2. Edit `$/azure-devops/create-1es-hosted-pool.ps1` and `$/azure-devops/provision-image.ps1` as needed. You'll need to cycle locations in `create-1es-hosted-pool.ps1` and update version numbers in `provision-image.ps1` and elsewhere (see below).
    * To find a new location, check [Azure Capacity Guidance][].
+   * To view quota, see [Managing Quota on 1ES Hosted Pools][].
    * To find available VM sizes, check [Azure Internal Pricing][] and run:
      ```pwsh
      (Get-AzComputeResourceSku -Location eastus2).Name | Sort-Object
@@ -87,6 +88,7 @@ Toolset Update
 10. :warning: The next STL-ASan-CI run will also need to be granted permission!
 
 [Azure Capacity Guidance]: https://aka.ms/azurecapacity
+[Managing Quota on 1ES Hosted Pools]: https://eng.ms/docs/coreai/devdiv/one-engineering-system-1es/1es-docs/1es-hosted-azure-devops-pools/quota-overview
 [Azure Internal Pricing]: https://microsoft.sharepoint.com/teams/azureinternal/Pricing/SitePages/Home.aspx
 [Macro _MSVC_STL_UPDATE]: https://github.com/microsoft/STL/wiki/Macro-_MSVC_STL_UPDATE
 
