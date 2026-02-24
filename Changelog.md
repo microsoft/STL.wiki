@@ -41,10 +41,9 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * [P0429R9](https://wg21.link/P0429R9) [#6071](https://github.com/microsoft/STL/pull/6071) `<flat_map>`
     + [P1222R4](https://wg21.link/P1222R4) `<flat_set>`
     + [P3567R2](https://wg21.link/P3567R2) `flat_meow` Fixes
-  * [P2255R2](https://wg21.link/P2255R2) [#5537](https://github.com/microsoft/STL/pull/5537) Type Traits To Detect References Binding To Temporaries
-    + Initially supported for Clang only.
-  * [P2674R1](https://wg21.link/P2674R1) [#5445](https://github.com/microsoft/STL/pull/5445) `is_implicit_lifetime`
-    + Initially supported for Clang only.
+  * [P2255R2](https://wg21.link/P2255R2) [#5537](https://github.com/microsoft/STL/pull/5537) [#6095](https://github.com/microsoft/STL/pull/6095) Type Traits To Detect References Binding To Temporaries
+  * [P2674R1](https://wg21.link/P2674R1) [#5445](https://github.com/microsoft/STL/pull/5445) [#6095](https://github.com/microsoft/STL/pull/6095) `is_implicit_lifetime`
+    + Initially supported for MSVC and Clang only. (EDG support will be enabled when the necessary compiler builtins become available.)
 - Merged C++20 Defect Reports:
   * [P3860R1](https://wg21.link/P3860R1) [#5846](https://github.com/microsoft/STL/pull/5846) Make `atomic_ref<T>` Convertible To `atomic_ref<const T>`
 - Merged *partial* C++20 features:
@@ -180,6 +179,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Added test coverage to ensure that various Standard headers (e.g. `<vector>`) provide the iterator range access functions (e.g. non-member `begin()` and `end()`). [#5968](https://github.com/microsoft/STL/pull/5968)
   * Categorized some test failures in the libcxx test suite. [#6073](https://github.com/microsoft/STL/pull/6073)
   * Enabled tests after an x86-specific ASan bug was fixed. [#6083](https://github.com/microsoft/STL/pull/6083)
+  * Added ARM64 ASan test coverage. [#6095](https://github.com/microsoft/STL/pull/6095)
 - Improved documentation:
   * Added and updated comments. [#6039](https://github.com/microsoft/STL/pull/6039) [#6043](https://github.com/microsoft/STL/pull/6043) [#6081](https://github.com/microsoft/STL/pull/6081)
 - Code cleanups:
@@ -187,7 +187,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + `<bit>` machinery. [#5696](https://github.com/microsoft/STL/pull/5696)
     + `vector<bool>` benchmarks. [#5732](https://github.com/microsoft/STL/pull/5732) [#5742](https://github.com/microsoft/STL/pull/5742)
     + `move_only_function`. [#5810](https://github.com/microsoft/STL/pull/5810)
-  * Removed compiler bug workarounds. [#5717](https://github.com/microsoft/STL/pull/5717) [#5783](https://github.com/microsoft/STL/pull/5783) [#5809](https://github.com/microsoft/STL/pull/5809) [#6012](https://github.com/microsoft/STL/pull/6012)
+  * Removed compiler bug workarounds. [#5717](https://github.com/microsoft/STL/pull/5717) [#5783](https://github.com/microsoft/STL/pull/5783) [#5809](https://github.com/microsoft/STL/pull/5809) [#6012](https://github.com/microsoft/STL/pull/6012) [#6095](https://github.com/microsoft/STL/pull/6095)
   * Fixed a typo. [#5713](https://github.com/microsoft/STL/pull/5713)
   * Reworked internal macros to make it easier to add vectorized algorithms for ARM64. [#5801](https://github.com/microsoft/STL/pull/5801)
   * Cleaned up the separately compiled implementations of vectorized algorithms:
@@ -219,11 +219,11 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Improved CI reliability by not building the benchmarks with Clang for x86. [#5704](https://github.com/microsoft/STL/pull/5704)
     + This avoids a sporadic crash in lld-link.exe.
   * Updated the CI to print a histogram of test run times and a list of the slowest running tests. [#5878](https://github.com/microsoft/STL/pull/5878)
-  * Updated dependencies. [#5717](https://github.com/microsoft/STL/pull/5717) [#5783](https://github.com/microsoft/STL/pull/5783) [#5879](https://github.com/microsoft/STL/pull/5879) [#5888](https://github.com/microsoft/STL/pull/5888) [#5955](https://github.com/microsoft/STL/pull/5955) [#6011](https://github.com/microsoft/STL/pull/6011) [#6058](https://github.com/microsoft/STL/pull/6058)
-    + Updated MSVC Compiler to 19.50.35722 (now required).
+  * Updated dependencies. [#5717](https://github.com/microsoft/STL/pull/5717) [#5783](https://github.com/microsoft/STL/pull/5783) [#5879](https://github.com/microsoft/STL/pull/5879) [#5888](https://github.com/microsoft/STL/pull/5888) [#5955](https://github.com/microsoft/STL/pull/5955) [#6011](https://github.com/microsoft/STL/pull/6011) [#6058](https://github.com/microsoft/STL/pull/6058) [#6095](https://github.com/microsoft/STL/pull/6095)
+    + Updated MSVC Compiler to 19.51.36014 (now required).
     + Updated Clang to 20.1.8 (now required).
-    + Updated CMake to 4.1.2 (now required).
-    + Updated Python to 3.14.2 (now required).
+    + Updated CMake to 4.2.1 (now required).
+    + Updated Python to 3.14.3 (now required).
     + Updated Boost.Math to 1.90.0.
     + Updated Google Benchmark to 1.9.5.
 - Build system improvements:
