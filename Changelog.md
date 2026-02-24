@@ -123,6 +123,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + `adjacent_find()` and `ranges::adjacent_find`. [#6066](https://github.com/microsoft/STL/pull/6066)
     + `mismatch()` and `ranges::mismatch`. [#6075](https://github.com/microsoft/STL/pull/6075)
     + `includes()` and `ranges::includes`. [#6076](https://github.com/microsoft/STL/pull/6076)
+    + `replace_copy()` and `ranges::replace_copy`. [#6090](https://github.com/microsoft/STL/pull/6090)
   * Added ARM64 processor feature detection for future vectorized algorithms. [#6067](https://github.com/microsoft/STL/pull/6067)
   * Improved the x64/x86 vectorized implementations of:
     + `search_n()` and `ranges::search_n`. [#5544](https://github.com/microsoft/STL/pull/5544)
