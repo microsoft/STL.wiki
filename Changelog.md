@@ -191,7 +191,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + `move_only_function`. [#5810](https://github.com/microsoft/STL/pull/5810)
   * Removed compiler bug workarounds. [#5717](https://github.com/microsoft/STL/pull/5717) [#5783](https://github.com/microsoft/STL/pull/5783) [#5809](https://github.com/microsoft/STL/pull/5809) [#6012](https://github.com/microsoft/STL/pull/6012) [#6095](https://github.com/microsoft/STL/pull/6095)
   * Fixed a typo. [#5713](https://github.com/microsoft/STL/pull/5713)
-  * Reworked internal macros to make it easier to add vectorized algorithms for ARM64. [#5801](https://github.com/microsoft/STL/pull/5801)
+  * Reworked internal macros to make it easier to add vectorized algorithms for ARM64. [#5801](https://github.com/microsoft/STL/pull/5801) [#6101](https://github.com/microsoft/STL/pull/6101)
   * Cleaned up the separately compiled implementations of vectorized algorithms:
     + Added `template` and `typename` keywords as required by the Standard. [#5743](https://github.com/microsoft/STL/pull/5743)
     + Removed unused functions. [#5744](https://github.com/microsoft/STL/pull/5744)
