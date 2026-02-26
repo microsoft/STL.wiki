@@ -109,8 +109,6 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Updated `<complex>` to use Fused Multiply-Add (FMA) intrinsics for Clang. [#5721](https://github.com/microsoft/STL/pull/5721)
   * Optimized `sample()`, `shuffle()`, `ranges::sample`, and `ranges::shuffle` by using Daniel Lemire's algorithm [Fast Random Integer Generation in an Interval](https://arxiv.org/abs/1805.10941).
     + This was originally implemented for `uniform_int_distribution` by [#3012](https://github.com/microsoft/STL/pull/3012) in VS 2022 17.5.
-  * Further optimized `shuffle()` and `ranges::shuffle` by using Nevin Brackett-Rozinsky and Daniel Lemire's algorithm [Batched Ranged Random Integer Generation](https://arxiv.org/pdf/2408.06213). [#5932](https://github.com/microsoft/STL/pull/5932)
-    + This is applicable when full 64-bit URNGs like `mt19937_64` are used.
   * Added x64/x86 vectorized implementations of:
     + `includes()` and `ranges::includes`. [#5590](https://github.com/microsoft/STL/pull/5590)
     + `replace_copy()` and `ranges::replace_copy`. [#5980](https://github.com/microsoft/STL/pull/5980)
