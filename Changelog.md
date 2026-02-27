@@ -179,7 +179,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Centralized test machinery for exercising code with varying levels of Instruction Set Architecture (ISA) extensions, and added assertions to verify that tests are being run on machines that actually support the highest level of ISA extensions being used. [#5874](https://github.com/microsoft/STL/pull/5874)
   * Updated our LLVM submodule, including new tests. [#5888](https://github.com/microsoft/STL/pull/5888) [#5955](https://github.com/microsoft/STL/pull/5955) [#6006](https://github.com/microsoft/STL/pull/6006) [#6058](https://github.com/microsoft/STL/pull/6058)
   * Improved messages for syntax errors in expected test results. [#5948](https://github.com/microsoft/STL/pull/5948) [#6002](https://github.com/microsoft/STL/pull/6002)
-  * Updated tests for upcoming compiler changes to `consteval`. [#5960](https://github.com/microsoft/STL/pull/5960)
+  * Updated tests for upcoming compiler changes. [#5960](https://github.com/microsoft/STL/pull/5960) [#6111](https://github.com/microsoft/STL/pull/6111)
   * Added test coverage to ensure that various Standard headers (e.g. `<vector>`) provide the iterator range access functions (e.g. non-member `begin()` and `end()`). [#5968](https://github.com/microsoft/STL/pull/5968)
   * Categorized some test failures in the libcxx test suite. [#6073](https://github.com/microsoft/STL/pull/6073)
   * Enabled tests after an x86-specific ASan bug was fixed. [#6083](https://github.com/microsoft/STL/pull/6083)
