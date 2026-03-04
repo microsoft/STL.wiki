@@ -191,6 +191,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Enabled tests after an x86-specific ASan bug was fixed. [#6083](https://github.com/microsoft/STL/pull/6083)
   * Added ARM64 ASan test coverage. [#6095](https://github.com/microsoft/STL/pull/6095)
   * Added test coverage for a `<regex>` regression that was fixed before it shipped. [#6122](https://github.com/microsoft/STL/pull/6122)
+  * Updated test coverage to handle the [`/Zc:alignedNew-`](https://learn.microsoft.com/cpp/build/reference/zc-alignednew) compiler option, although without adding regular configurations for it. [#6087](https://github.com/microsoft/STL/pull/6087)
 - Improved documentation:
   * Added and updated comments. [#6039](https://github.com/microsoft/STL/pull/6039) [#6043](https://github.com/microsoft/STL/pull/6043) [#6081](https://github.com/microsoft/STL/pull/6081)
 - Code cleanups:
