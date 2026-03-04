@@ -37,6 +37,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * [P3016R6](https://wg21.link/P3016R6) [#5847](https://github.com/microsoft/STL/pull/5847) Resolve Inconsistencies In `begin`/`end` For `valarray` And Braced Initializer Lists
   * [P3349R1](https://wg21.link/P3349R1) [#5683](https://github.com/microsoft/STL/pull/5683) Converting Contiguous Iterators To Pointers
   * [P3503R3](https://wg21.link/P3503R3) [#5630](https://github.com/microsoft/STL/pull/5630) Make Type-Erased Allocator Use In `promise` And `packaged_task` Consistent
+  * [P3612R1](https://wg21.link/P3612R1) [#5848](https://github.com/microsoft/STL/pull/5848) Harmonize Proxy-Reference Operations
 - Merged C++23 features:
   * [P0429R9](https://wg21.link/P0429R9) [#6071](https://github.com/microsoft/STL/pull/6071) `<flat_map>`
     + [P1222R4](https://wg21.link/P1222R4) `<flat_set>`
