@@ -4,7 +4,7 @@ On your development machine:
 
 1. [Install PowerShell 7.x.](https://github.com/PowerShell/PowerShell/releases/latest)
    * This installs `pwsh.exe`.
-2. [Install Azure PowerShell.](https://docs.microsoft.com/en-us/powershell/azure/install-az-ps)
+2. [Install Azure PowerShell.](https://learn.microsoft.com/powershell/azure/install-azure-powershell)
    * To install:
      ```pwsh
      Install-Module -Name Az -Scope CurrentUser -Repository PSGallery -Force
