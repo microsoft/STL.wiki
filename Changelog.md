@@ -6,13 +6,13 @@
 
 C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][std_options] compiler options.
 
-[VS 2026 Insiders Release Notes]: https://learn.microsoft.com/en-us/visualstudio/releases/2026/release-notes-insiders
-[VS 2026 Release Notes]: https://learn.microsoft.com/en-us/visualstudio/releases/2026/release-notes
+[VS 2026 Insiders Release Notes]: https://learn.microsoft.com/visualstudio/releases/2026/release-notes-insiders
+[VS 2026 Release Notes]: https://learn.microsoft.com/visualstudio/releases/2026/release-notes
 [VS 2022 Changelog]: https://github.com/microsoft/STL/wiki/VS-2022-Changelog
 [VS 2019 Changelog]: https://github.com/microsoft/STL/wiki/VS-2019-Changelog
-[VS 2022 Release History]: https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-history
-[VS 2019 Release History]: https://learn.microsoft.com/en-us/visualstudio/releases/2019/history
-[std_options]: https://learn.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=msvc-180
+[VS 2022 Release History]: https://learn.microsoft.com/visualstudio/releases/2022/release-history
+[VS 2019 Release History]: https://learn.microsoft.com/visualstudio/releases/2019/history
+[std_options]: https://learn.microsoft.com/cpp/build/reference/std-specify-language-standard-version
 
 # MSVC Build Tools 14.51
 <!-- When we create a GitHub release: COMMIT -->
@@ -153,7 +153,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Unconditionally enabled [LWG-3187](https://cplusplus.github.io/LWG/issue3187) for uses-allocator construction.
     + This was originally implemented for C++20 by [#1668](https://github.com/microsoft/STL/pull/1668) in VS 2019 16.10.
   * Deprecated the non-Standard `<experimental/coroutine>`, `<experimental/generator>`, and `<experimental/resumable>` headers. [#5804](https://github.com/microsoft/STL/pull/5804)
-  * Removed the confusing escape hatch macro `_ALLOW_RTCc_IN_STL`. The STL doesn't support the [`/RTCc`](https://learn.microsoft.com/en-us/cpp/build/reference/rtc-run-time-error-checks?view=msvc-170) compiler option because it rejects conformant code with runtime termination. Previously, the STL blocked `/RTCc` with a compiler error, but provided an escape hatch macro to suppress that compiler error (so that compile-time STL components, like `<type_traits>`, could theoretically be used). This escape hatch intentionally did nothing to the STL's conformant code that would attempt to avoid runtime termination, occasionally confusing users. Now that the escape hatch has been removed, users must remove the `/RTCc` compiler option. [#5906](https://github.com/microsoft/STL/pull/5906)
+  * Removed the confusing escape hatch macro `_ALLOW_RTCc_IN_STL`. The STL doesn't support the [`/RTCc`](https://learn.microsoft.com/cpp/build/reference/rtc-run-time-error-checks) compiler option because it rejects conformant code with runtime termination. Previously, the STL blocked `/RTCc` with a compiler error, but provided an escape hatch macro to suppress that compiler error (so that compile-time STL components, like `<type_traits>`, could theoretically be used). This escape hatch intentionally did nothing to the STL's conformant code that would attempt to avoid runtime termination, occasionally confusing users. Now that the escape hatch has been removed, users must remove the `/RTCc` compiler option. [#5906](https://github.com/microsoft/STL/pull/5906)
     + Note: The `/RTCs` and `/RTCu` compiler options (combined into `/RTC1`) are good and unaffected. They only complain about undefined behavior, and the STL is perfectly compatible with them.
   * Implemented compiler warnings when the Standard forbids user-defined specializations of Standard Library templates. [#5536](https://github.com/microsoft/STL/pull/5536) [#5937](https://github.com/microsoft/STL/pull/5937)
     + This uses the recently-implemented attributes `[[msvc::no_specializations("reason")]]` and `[[clang::no_specializations("reason")]]`.
@@ -168,7 +168,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Improved `is_clock_v` to perform stricter checks beyond the Standard's minimum requirements. [#5892](https://github.com/microsoft/STL/pull/5892)
   * Improved the accuracy of `poisson_distribution` and `binomial_distribution` by calling the UCRT's `lgamma()` function instead of highly inaccurate handwritten code. [#5891](https://github.com/microsoft/STL/pull/5891)
   * Improved `num_put::do_put()` to avoid any possibility of casting a negative `sprintf_s()` return value to `size_t`. [#5925](https://github.com/microsoft/STL/pull/5925)
-  * Silenced the off-by-default [warning C4365](https://learn.microsoft.com/en-us/cpp/error-messages/compiler-warnings/compiler-warning-level-4-c4365?view=msvc-170) (signed/unsigned mismatch) when compiling `vector<bool>` with the highly unusual compiler option [`/J`](https://learn.microsoft.com/en-us/cpp/build/reference/j-default-char-type-is-unsigned?view=msvc-170). [#6013](https://github.com/microsoft/STL/pull/6013)
+  * Silenced the off-by-default [warning C4365](https://learn.microsoft.com/cpp/error-messages/compiler-warnings/compiler-warning-level-4-c4365) (signed/unsigned mismatch) when compiling `vector<bool>` with the highly unusual compiler option [`/J`](https://learn.microsoft.com/cpp/build/reference/j-default-char-type-is-unsigned). [#6013](https://github.com/microsoft/STL/pull/6013)
     + In general, the STL does not attempt to be clean with respect to off-by-default warnings, but we occasionally address them on a case-by-case basis.
 - Improved debugger visualization:
   * Added a `c_str()` intrinsic function to `basic_string`'s visualizer, allowing conditional breakpoints like `strcmp(cat_name.c_str(), "Juliette Andromeda Meow") == 0`. [#5997](https://github.com/microsoft/STL/pull/5997)
@@ -252,7 +252,7 @@ This shipped in VS 2026 18.0.
 
 - The STL no longer supports targeting Windows 7 / Server 2008 R2, Windows 8 / Server 2012, and Windows 8.1 / Server 2012 R2:
   * Improved the performance of `system_clock::now()` and `atomic::wait()` by directly calling APIs that were added in Windows 8. [#5432](https://github.com/microsoft/STL/pull/5432) [#5496](https://github.com/microsoft/STL/pull/5496)
-  * Improved the performance of STL Hardening by using the MSVC [`__fastfail`](https://learn.microsoft.com/en-us/cpp/intrinsics/fastfail?view=msvc-170) intrinsic that was added in Windows 8, and the Clang [`__builtin_verbose_trap`](https://clang.llvm.org/docs/LanguageExtensions.html#builtin-verbose-trap) intrinsic. [#5433](https://github.com/microsoft/STL/pull/5433) [#5458](https://github.com/microsoft/STL/pull/5458)
+  * Improved the performance of STL Hardening by using the MSVC [`__fastfail`](https://learn.microsoft.com/cpp/intrinsics/fastfail) intrinsic that was added in Windows 8, and the Clang [`__builtin_verbose_trap`](https://clang.llvm.org/docs/LanguageExtensions.html#builtin-verbose-trap) intrinsic. [#5433](https://github.com/microsoft/STL/pull/5433) [#5458](https://github.com/microsoft/STL/pull/5458)
   * Simplified the `<filesystem>` implementation by unconditionally calling APIs that were added in Windows 8. [#5434](https://github.com/microsoft/STL/pull/5434)
   * Windows 10 / Server 2016 are our minimum supported operating systems. [#5510](https://github.com/microsoft/STL/pull/5510)
 - The STL no longer supports targeting 32-bit ARM. [#5594](https://github.com/microsoft/STL/pull/5594)
@@ -304,7 +304,7 @@ This shipped in VS 2026 18.0.
     + For `regex_constants::icase` and `regex_constants::collate` to translate each character exactly once before any comparisons. [#5553](https://github.com/microsoft/STL/pull/5553)
     + For extremely unusual user-defined character types. [#5592](https://github.com/microsoft/STL/pull/5592) [#5675](https://github.com/microsoft/STL/pull/5675)
     + To avoid requiring non-Standard typedefs in custom regex traits classes. [#5671](https://github.com/microsoft/STL/pull/5671)
-  * Fixed `collate<wchar_t>` to follow the locale's collation order when compiling with [`/Zc:wchar_t-`](https://learn.microsoft.com/en-us/cpp/build/reference/zc-wchar-t-wchar-t-is-native-type?view=msvc-170) (making `wchar_t` a non-Standard typedef for `unsigned short`) and linking to the STL dynamically (with `/MD` or `/MDd`). [#5361](https://github.com/microsoft/STL/pull/5361)
+  * Fixed `collate<wchar_t>` to follow the locale's collation order when compiling with [`/Zc:wchar_t-`](https://learn.microsoft.com/cpp/build/reference/zc-wchar-t-wchar-t-is-native-type) (making `wchar_t` a non-Standard typedef for `unsigned short`) and linking to the STL dynamically (with `/MD` or `/MDd`). [#5361](https://github.com/microsoft/STL/pull/5361)
   * Fixed how `collate::do_transform()` handles wrongly encoded input. [#5431](https://github.com/microsoft/STL/pull/5431)
   * Fixed `collate::do_hash()` to return equal hashes for strings that collate as equivalent. [#5469](https://github.com/microsoft/STL/pull/5469)
   * Fixed `ranges::enable_view` to correctly report `false` for `ranges::view_interface` itself. [#5369](https://github.com/microsoft/STL/pull/5369) [#5407](https://github.com/microsoft/STL/pull/5407)
@@ -359,7 +359,7 @@ This shipped in VS 2026 18.0.
   * Used Clang's builtin `__is_trivially_equality_comparable` to improve the performance of `equal()`, `ranges::equal`, and many vectorized algorithms for more types. [#5527](https://github.com/microsoft/STL/pull/5527)
   * Optimized `search_n()` and `ranges::search_n` for n=1 to internally call `find()` and `ranges::find`. [#5346](https://github.com/microsoft/STL/pull/5346)
   * Improved codegen for `has_single_bit()`, especially when `popcount()` intrinsics are unconditionally available. [#5367](https://github.com/microsoft/STL/pull/5367) [#5534](https://github.com/microsoft/STL/pull/5534)
-    + For example, x86/x64 with [`/arch:AVX`](https://learn.microsoft.com/en-us/cpp/build/reference/arch-x64?view=msvc-170) and ARM64 can unconditionally use `popcount()` intrinsics.
+    + For example, x86/x64 with [`/arch:AVX`](https://learn.microsoft.com/cpp/build/reference/arch-x64) and ARM64 can unconditionally use `popcount()` intrinsics.
   * Optimized `poisson_distribution`'s constructor by avoiding unnecessary work. [#5411](https://github.com/microsoft/STL/pull/5411)
   * Implemented an exponential speedup (yes, literally) for `minstd_rand` and `minstd_rand0`'s `discard()` member function. [#5412](https://github.com/microsoft/STL/pull/5412)
   * Improved `linear_congruential_engine` performance by using our modern internal implementation of 128-bit integers. [#5436](https://github.com/microsoft/STL/pull/5436) [#5473](https://github.com/microsoft/STL/pull/5473)
@@ -381,7 +381,7 @@ This shipped in VS 2026 18.0.
   * Updated the visualizer for `system_clock::time_point` to recognize the synonymous but slightly different type name emitted by Clang. [#5390](https://github.com/microsoft/STL/pull/5390)
 - Improved test coverage:
   * Updated our LLVM submodule, including new tests. [#5349](https://github.com/microsoft/STL/pull/5349) [#5467](https://github.com/microsoft/STL/pull/5467) [#5688](https://github.com/microsoft/STL/pull/5688)
-  * Changed the benchmark build from `/O2 /Ob1` to [`/O2 /Ob2`](https://learn.microsoft.com/en-us/cpp/build/reference/ob-inline-function-expansion?view=msvc-170), producing more realistic and useful results. [#5370](https://github.com/microsoft/STL/pull/5370)
+  * Changed the benchmark build from `/O2 /Ob1` to [`/O2 /Ob2`](https://learn.microsoft.com/cpp/build/reference/ob-inline-function-expansion), producing more realistic and useful results. [#5370](https://github.com/microsoft/STL/pull/5370)
   * Added benchmarks for:
     + `fill()` and `fill_n()`. [#5400](https://github.com/microsoft/STL/pull/5400)
     + `reverse()` and `reverse_copy()`. [#5493](https://github.com/microsoft/STL/pull/5493)
