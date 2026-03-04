@@ -20,8 +20,8 @@ For newer releases, see the current [Changelog][].
 C++20 and C++23 features generally require the [`/std:c++20` and `/std:c++latest`][std_options] compiler options, respectively.
 
 [Changelog]: https://github.com/microsoft/STL/wiki/Changelog
-[VS 2022 Release History]: https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-history
-[std_options]: https://learn.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=msvc-170
+[VS 2022 Release History]: https://learn.microsoft.com/visualstudio/releases/2022/release-history
+[std_options]: https://learn.microsoft.com/cpp/build/reference/std-specify-language-standard-version
 
 # VS 2022 17.14
 - Merged C++26 features:
@@ -30,7 +30,7 @@ C++20 and C++23 features generally require the [`/std:c++20` and `/std:c++latest
   * [P3471R4](https://wg21.link/P3471R4) [#5274](https://github.com/microsoft/STL/pull/5274) Standard Library Hardening
     + Currently disabled by default.
     + This can be enabled (for any Standard mode) by defining `_MSVC_STL_HARDENING` to `1` project-wide.
-    + As [C++26 Contracts](https://github.com/microsoft/STL/issues/5286) are not yet implemented, this defaults to calling [`__fastfail()`](https://learn.microsoft.com/en-us/cpp/intrinsics/fastfail?view=msvc-170) for hardened precondition violations.
+    + As [C++26 Contracts](https://github.com/microsoft/STL/issues/5286) are not yet implemented, this defaults to calling [`__fastfail()`](https://learn.microsoft.com/cpp/intrinsics/fastfail) for hardened precondition violations.
 - Related behavior enhancement:
   * Implemented "destructor tombstones" to mitigate use-after-free mistakes. [#5318](https://github.com/microsoft/STL/pull/5318)
     + Currently disabled by default.
@@ -56,7 +56,7 @@ C++20 and C++23 features generally require the [`/std:c++20` and `/std:c++latest
 - Merged *proposed* resolutions for LWG issues (not yet accepted for the C++ Working Draft, but we've chosen to implement this speculatively):
   * [LWG-3424](https://cplusplus.github.io/LWG/issue3424) [#5232](https://github.com/microsoft/STL/pull/5232) `optional::value_or` should never return a *cv*-qualified type
 - Fixed bugs:
-  * Fixed `system_category().message()` to prefer US English, followed by the system locale, with an ultimate fallback of [`FormatMessageA`](https://learn.microsoft.com/en-us/windows/win32/api/winbase/nf-winbase-formatmessagea#parameters)'s behavior for `dwLanguageId == 0`. [#5104](https://github.com/microsoft/STL/pull/5104)
+  * Fixed `system_category().message()` to prefer US English, followed by the system locale, with an ultimate fallback of [`FormatMessageA`](https://learn.microsoft.com/windows/win32/api/winbase/nf-winbase-formatmessagea#parameters)'s behavior for `dwLanguageId == 0`. [#5104](https://github.com/microsoft/STL/pull/5104)
     + This is consistent with `generic_category().message()` (which always returns US English in our implementation) and has the best chance of returning something intelligible instead of `"unknown error"` or `"???"`.
     + This fixed a regression that was introduced by [#2669](https://github.com/microsoft/STL/pull/2669) in VS 2022 17.3.
   * Fixed `regex`'s behavior:
@@ -120,7 +120,7 @@ C++20 and C++23 features generally require the [`/std:c++20` and `/std:c++latest
     + Updated Clang to 19.1.5 (now required).
     + Updated Google Benchmark to 1.9.1.
     + Updated Python to 3.13.2.
-    + Updated VMs to compute-optimized [F32as_v6](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/compute-optimized/fasv6-series).
+    + Updated VMs to compute-optimized [F32as_v6](https://learn.microsoft.com/azure/virtual-machines/sizes/compute-optimized/fasv6-series).
 - Updated `_MSVC_STL_UPDATE`. [#5162](https://github.com/microsoft/STL/pull/5162) [#5217](https://github.com/microsoft/STL/pull/5217) [#5264](https://github.com/microsoft/STL/pull/5264) [#5323](https://github.com/microsoft/STL/pull/5323)
 
 # VS 2022 17.13
@@ -243,7 +243,7 @@ C++20 and C++23 features generally require the [`/std:c++20` and `/std:c++latest
 - Merged *proposed* resolutions for LWG issues (not yet accepted for the C++ Working Draft, but we've chosen to implement this speculatively):
   * [LWG-4139](https://cplusplus.github.io/LWG/issue4139) [#4902](https://github.com/microsoft/STL/pull/4902) \[time.zone.leap\] recursive constraint in `<=>`
 - Fixed bugs:
-  * Fixed static analysis warning [C26818](https://learn.microsoft.com/en-us/cpp/code-quality/c26818?view=msvc-170) "Switch statement does not cover all cases. Consider adding a 'default' label (es.79)." [#4715](https://github.com/microsoft/STL/pull/4715)
+  * Fixed static analysis warning [C26818](https://learn.microsoft.com/cpp/code-quality/c26818) "Switch statement does not cover all cases. Consider adding a 'default' label (es.79)." [#4715](https://github.com/microsoft/STL/pull/4715)
     + *Note:* The STL has always attempted to be `/W4 /analyze` clean, but does not yet attempt to be clean with respect to all additional static analysis rulesets.
   * Fixed `atomic_ref::is_lock_free()` on x64 to return `true` for 1, 2, 4, 8, and 16 bytes only. [#4729](https://github.com/microsoft/STL/pull/4729)
   * Fixed `uniform_real_distribution<RealType>{min, max}` to stay within the inclusive-exclusive range `[min, max)` and never generate the `max` value exactly. [#4740](https://github.com/microsoft/STL/pull/4740)
@@ -277,7 +277,7 @@ C++20 and C++23 features generally require the [`/std:c++20` and `/std:c++latest
     + The `minmax_element()` and `minmax()` algorithm families. [#4659](https://github.com/microsoft/STL/pull/4659) [#4739](https://github.com/microsoft/STL/pull/4739)
   * Slightly improved the performance of `ranges::min`, `ranges::max`, and `ranges::minmax` for certain iterator types. [#4775](https://github.com/microsoft/STL/pull/4775)
   * On x86, the STL is now built with `/arch:SSE2` (which is the default) instead of `/arch:IA32`. [#4741](https://github.com/microsoft/STL/pull/4741)
-    + See [`/arch` (x86)](https://learn.microsoft.com/en-us/cpp/build/reference/arch-x86?view=msvc-170) on Microsoft Learn.
+    + See [`/arch` (x86)](https://learn.microsoft.com/cpp/build/reference/arch-x86) on Microsoft Learn.
   * Used Clang builtins to improve the performance of `<cmath>`'s floating-point comparison functions for mixed types. [#4648](https://github.com/microsoft/STL/pull/4648)
   * On x64, `atomic_ref<16 bytes>` now always uses the cmpxchg16b instruction. [#4751](https://github.com/microsoft/STL/pull/4751)
   * Streaming a small `bitset` to a `basic_ostream` now avoids dynamically allocating memory. [#4818](https://github.com/microsoft/STL/pull/4818)
@@ -327,7 +327,7 @@ C++20 and C++23 features generally require the [`/std:c++20` and `/std:c++latest
     + Updated Python to 3.12.5.
     + Updated Google Benchmark to 1.8.5. [#4851](https://github.com/microsoft/STL/pull/4851)
 - Build system improvements:
-  * Added [`/Zc:preprocessor`](https://learn.microsoft.com/en-us/cpp/build/reference/zc-preprocessor?view=msvc-170) to build the STL with the conformant preprocessor. [#4886](https://github.com/microsoft/STL/pull/4886)
+  * Added [`/Zc:preprocessor`](https://learn.microsoft.com/cpp/build/reference/zc-preprocessor) to build the STL with the conformant preprocessor. [#4886](https://github.com/microsoft/STL/pull/4886)
   * Improved how CMake searches for the clang-format executable. [#4888](https://github.com/microsoft/STL/pull/4888)
 - Updated `_MSVC_STL_UPDATE`. [#4706](https://github.com/microsoft/STL/pull/4706) [#4708](https://github.com/microsoft/STL/pull/4708) [#4754](https://github.com/microsoft/STL/pull/4754) [#4872](https://github.com/microsoft/STL/pull/4872)
 
@@ -359,7 +359,7 @@ C++20 and C++23 features generally require the [`/std:c++20` and `/std:c++latest
     + This was introduced by [#2434](https://github.com/microsoft/STL/pull/2434) in VS 2022 17.3.
   * Fixed incorrect results from the vectorized implementation of `ranges::find_last` for certain combinations of value and element types. [#4561](https://github.com/microsoft/STL/pull/4561)
     + This fixed a regression that was introduced by [#3925](https://github.com/microsoft/STL/pull/3925) in VS 2022 17.9.
-  * Fixed the STL to avoid emitting the off-by-default warning C4365 (signed/unsigned mismatch) when the [`/ZI` compiler option](https://learn.microsoft.com/en-us/cpp/build/reference/z7-zi-zi-debug-information-format?view=msvc-170) (debug info for Edit and Continue) is used. [#4487](https://github.com/microsoft/STL/pull/4487)
+  * Fixed the STL to avoid emitting the off-by-default warning C4365 (signed/unsigned mismatch) when the [`/ZI` compiler option](https://learn.microsoft.com/cpp/build/reference/z7-zi-zi-debug-information-format) (debug info for Edit and Continue) is used. [#4487](https://github.com/microsoft/STL/pull/4487)
     + These warnings were most noticeable when building the Standard Library Modules, but they were also emitted by classic includes.
   * Fixed the STL to avoid emitting the off-by-default warning C5246 (brace elision). [#4527](https://github.com/microsoft/STL/pull/4527)
   * Fixed compiler errors involving incomplete types in:
@@ -483,7 +483,7 @@ functions: [#4612](https://github.com/microsoft/STL/pull/4612)
   * [LWG-4001](https://wg21.link/lwg4001) [#4193](https://github.com/microsoft/STL/pull/4193) `iota_view` should provide `empty`
 - Fixed bugs:
   * Fixed `mutex`'s constructor to be `constexpr`. [#3824](https://github.com/microsoft/STL/pull/3824) [#4000](https://github.com/microsoft/STL/pull/4000) [#4339](https://github.com/microsoft/STL/pull/4339)
-    + *Note:* Programs that aren't following the documented [restrictions on binary compatibility](https://learn.microsoft.com/en-us/cpp/porting/binary-compat-2015-2017?view=msvc-170) may encounter null dereferences in `mutex` machinery. You **must** follow this rule:
+    + *Note:* Programs that aren't following the documented [restrictions on binary compatibility](https://learn.microsoft.com/cpp/porting/binary-compat-2015-2017) may encounter null dereferences in `mutex` machinery. You **must** follow this rule:
       > When you mix binaries built by different supported versions of the toolset, the Redistributable version must be at least as new as the latest toolset used by any app component.
     + You can define `_DISABLE_CONSTEXPR_MUTEX_CONSTRUCTOR` as an escape hatch.
   * Fixed `<format>`'s compile-time format string checking:
@@ -694,7 +694,7 @@ functions: [#4612](https://github.com/microsoft/STL/pull/4612)
   * Changed the `ranges` algorithms to be ordinary function objects. [#4098](https://github.com/microsoft/STL/pull/4098)
     + For example, this allows code like `views::transform(ranges::distance)` to compile.
   * Marked internal `extern "C"` functions as `noexcept`. [#4106](https://github.com/microsoft/STL/pull/4106) [#4150](https://github.com/microsoft/STL/pull/4150)
-    + This improves codegen for [`/EHs`](https://learn.microsoft.com/en-us/cpp/build/reference/eh-exception-handling-model?view=msvc-170) (versus `/EHsc`, where `extern "C"` already implies `noexcept`).
+    + This improves codegen for [`/EHs`](https://learn.microsoft.com/cpp/build/reference/eh-exception-handling-model) (versus `/EHsc`, where `extern "C"` already implies `noexcept`).
 - Improved test coverage:
   * Added an STL-ASan-CI pipeline. [#3987](https://github.com/microsoft/STL/pull/3987) [#3989](https://github.com/microsoft/STL/pull/3989) [#4029](https://github.com/microsoft/STL/pull/4029) [#4052](https://github.com/microsoft/STL/pull/4052) [#4068](https://github.com/microsoft/STL/pull/4068) [#4069](https://github.com/microsoft/STL/pull/4069) [#4075](https://github.com/microsoft/STL/pull/4075)
   * The test harness now cleans up emitted files as it runs. [#4086](https://github.com/microsoft/STL/pull/4086)
@@ -826,7 +826,7 @@ functions: [#4612](https://github.com/microsoft/STL/pull/4612)
   * Removed unused code. [#3936](https://github.com/microsoft/STL/pull/3936)
   * Improved the clarity and maintainability of `basic_string`'s implementation. [#3862](https://github.com/microsoft/STL/pull/3862)
   * Deprecated the non-standard `<cvt/meow>` headers and their provided character encoding conversion machinery. [#3924](https://github.com/microsoft/STL/pull/3924)
-    + Users should prefer to call [`MultiByteToWideChar()`](https://learn.microsoft.com/en-us/windows/win32/api/stringapiset/nf-stringapiset-multibytetowidechar) and [`WideCharToMultiByte()`](https://learn.microsoft.com/en-us/windows/win32/api/stringapiset/nf-stringapiset-widechartomultibyte).
+    + Users should prefer to call [`MultiByteToWideChar()`](https://learn.microsoft.com/windows/win32/api/stringapiset/nf-stringapiset-multibytetowidechar) and [`WideCharToMultiByte()`](https://learn.microsoft.com/windows/win32/api/stringapiset/nf-stringapiset-widechartomultibyte).
 - Improved documentation:
   * Added comments where the Standard requires `terminate()` to be called. [#3907](https://github.com/microsoft/STL/pull/3907)
   * Improved the consistency of preprocessor comments. [#3900](https://github.com/microsoft/STL/pull/3900) [#3951](https://github.com/microsoft/STL/pull/3951)
@@ -1039,7 +1039,7 @@ functions: [#4612](https://github.com/microsoft/STL/pull/4612)
   * Fixed `numeric_limits` to correctly report that `is_signed` is `true` for the STL's internal 128-bit signed-integer-class type. [#3291](https://github.com/microsoft/STL/pull/3291)
   * Fixed `<stacktrace>` to correctly pass `SYMOPT_FAIL_CRITICAL_ERRORS` to the Windows API. [#3292](https://github.com/microsoft/STL/pull/3292)
   * Fixed `<charconv>` (and headers that include it, like `<chrono>` and `<format>`) to avoid emitting warning C4365 "signed/unsigned mismatch" when being compiled with `/J`. [#3295](https://github.com/microsoft/STL/pull/3295)
-    + *Note:* We strongly discourage any use of the [`/J` compiler option](https://learn.microsoft.com/en-us/cpp/build/reference/j-default-char-type-is-unsigned?view=msvc-170), as it's a recipe for One Definition Rule violations and it doesn't improve Standard conformance.
+    + *Note:* We strongly discourage any use of the [`/J` compiler option](https://learn.microsoft.com/cpp/build/reference/j-default-char-type-is-unsigned), as it's a recipe for One Definition Rule violations and it doesn't improve Standard conformance.
   * Fixed `ranges::cbegin`, `ranges::cend`, `ranges::crbegin`, `ranges::crend`, and `ranges::cdata` to behave like their non-`const` counterparts when given array rvalues. [#3316](https://github.com/microsoft/STL/pull/3316)
   * Added compiler bug workarounds:
     + For Clang in `<expected>`. [#3326](https://github.com/microsoft/STL/pull/3326)
@@ -1308,7 +1308,7 @@ functions: [#4612](https://github.com/microsoft/STL/pull/4612)
     + Escape hatch: define `_LEGACY_CODE_ASSUMES_FUNCTIONAL_INCLUDES_MEMORY`. [#3027](https://github.com/microsoft/STL/pull/3027)
 - Enhanced behavior:
   * `<tuple>` is now a [core header](https://github.com/microsoft/STL/wiki/The-Difference-Between-Core-And-Non-Core-Headers). [#2730](https://github.com/microsoft/STL/pull/2730)
-  * The STL now supports enabling C++20 `char8_t` in C++14 and C++17 modes via [`/Zc:char8_t`](https://learn.microsoft.com/en-us/cpp/build/reference/zc-char8-t?view=msvc-170). [#2748](https://github.com/microsoft/STL/pull/2748)
+  * The STL now supports enabling C++20 `char8_t` in C++14 and C++17 modes via [`/Zc:char8_t`](https://learn.microsoft.com/cpp/build/reference/zc-char8-t). [#2748](https://github.com/microsoft/STL/pull/2748)
   * `complex<NonFloating>` now emits a deprecation warning explaining that it has unspecified behavior according to the Standard. [#2759](https://github.com/microsoft/STL/pull/2759)
   * When `wchar_t` is a real type, the STL now avoids emitting many specializations for `unsigned short` that are intended for fake `wchar_t` only (i.e. the non-Standard `/Zc:wchar_t-` option). [#2164](https://github.com/microsoft/STL/pull/2164)
   * The STL now marks all of its namespace-scope `constexpr` variables as `inline` in C++17-and-later mode. [#2792](https://github.com/microsoft/STL/pull/2792)
@@ -1322,7 +1322,7 @@ functions: [#4612](https://github.com/microsoft/STL/pull/4612)
   * Added visualizers for `unique_ptr`s and `vector`s storing character sequences. [#2843](https://github.com/microsoft/STL/pull/2843)
   * Added more visualizers for `<any>`, `<format>`, `<functional>`, `<mutex>`, and `<ranges>`. [#2191](https://github.com/microsoft/STL/pull/2191)
   * `<cstdlib>` now makes its `using`-declarations for `std::getenv()` and `std::system()` available to UWP apps. [#2850](https://github.com/microsoft/STL/pull/2850)
-  * `<filesystem>` and `<experimental/filesystem>` now use [`GetTempPath2W()`](https://learn.microsoft.com/en-us/windows/win32/api/fileapi/nf-fileapi-gettemppath2w) when it's available on Windows 11. [#2302](https://github.com/microsoft/STL/pull/2302)
+  * `<filesystem>` and `<experimental/filesystem>` now use [`GetTempPath2W()`](https://learn.microsoft.com/windows/win32/api/fileapi/nf-fileapi-gettemppath2w) when it's available on Windows 11. [#2302](https://github.com/microsoft/STL/pull/2302)
     + This is a security improvement for processes running as SYSTEM; there's no behavioral change for ordinary processes.
     + Follow-up: Fixed linker errors involving `_Init_locks::operator=` in unusual situations. [#3011](https://github.com/microsoft/STL/pull/3011)
   * Added a couple of warning numbers for easier lookup: [#2061](https://github.com/microsoft/STL/pull/2061)
@@ -1467,7 +1467,7 @@ functions: [#4612](https://github.com/microsoft/STL/pull/4612)
 - Improved test coverage:
   * Dramatically improved the compiler memory consumption and compile time of two `ranges` algorithm tests. [#2657](https://github.com/microsoft/STL/pull/2657)
   * Removed `/Za` test coverage. [#2714](https://github.com/microsoft/STL/pull/2714)
-    + `/Za` is ["not recommended"](https://learn.microsoft.com/en-us/cpp/build/reference/za-ze-disable-language-extensions?view=msvc-170) and has been superseded by `/permissive-`.
+    + `/Za` is ["not recommended"](https://learn.microsoft.com/cpp/build/reference/za-ze-disable-language-extensions) and has been superseded by `/permissive-`.
 - Code cleanups:
   * Removed compiler bug workarounds. [#2611](https://github.com/microsoft/STL/pull/2611)
   * Various cleanups (described in detail in the PRs, not repeated here). [#2595](https://github.com/microsoft/STL/pull/2595) [#2621](https://github.com/microsoft/STL/pull/2621) [#2656](https://github.com/microsoft/STL/pull/2656) [#2673](https://github.com/microsoft/STL/pull/2673) [#2674](https://github.com/microsoft/STL/pull/2674) [#2675](https://github.com/microsoft/STL/pull/2675) [#2676](https://github.com/microsoft/STL/pull/2676) [#2678](https://github.com/microsoft/STL/pull/2678) [#2679](https://github.com/microsoft/STL/pull/2679) [#2686](https://github.com/microsoft/STL/pull/2686)
@@ -1803,5 +1803,5 @@ functions: [#4612](https://github.com/microsoft/STL/pull/4612)
     + Updated Python to 3.9.6.
     + Updated vcpkg for Boost 1.76.0 (now required).
 - Build system improvements:
-  * The STL is now built with [MSVC's `/ZH:SHA_256` switch](https://learn.microsoft.com/en-us/cpp/build/reference/zh?view=msvc-160) to improve supply chain integrity. [#1829](https://github.com/microsoft/STL/pull/1829)
+  * The STL is now built with [MSVC's `/ZH:SHA_256` switch](https://learn.microsoft.com/cpp/build/reference/zh) to improve supply chain integrity. [#1829](https://github.com/microsoft/STL/pull/1829)
 - Updated `_MSVC_STL_UPDATE`. Also updated `_MSVC_STL_VERSION` to `143` for the VS 2022 release series. [#1897](https://github.com/microsoft/STL/pull/1897) [#1955](https://github.com/microsoft/STL/pull/1955) [#2035](https://github.com/microsoft/STL/pull/2035) [#2091](https://github.com/microsoft/STL/pull/2091)
