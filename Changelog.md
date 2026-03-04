@@ -143,7 +143,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Optimized `all_of()`, `any_of()`, and `none_of()` for `vector<bool>` with the function objects `identity` and `logical_not`. [#5802](https://github.com/microsoft/STL/pull/5802)
   * Constructing a `move_only_function` from a `std::function` now avoids double-wrapping. [#5808](https://github.com/microsoft/STL/pull/5808) [#5919](https://github.com/microsoft/STL/pull/5919) [#5917](https://github.com/microsoft/STL/pull/5917) [#6031](https://github.com/microsoft/STL/pull/6031)
   * Optimized `steady_clock::now()` to more efficiently convert from a performance counter frequency of 24 MHz (commonly seen on ARM64 systems) to nanoseconds. [#5832](https://github.com/microsoft/STL/pull/5832)
-  * Optimized `to_string()` and `to_wstring()` for integers by printing digits in pairs. [#5691](https://github.com/microsoft/STL/pull/5691)
+  * Optimized `to_string()`, `to_wstring()`, and `to_chars()` for integers by printing digits in pairs. [#5691](https://github.com/microsoft/STL/pull/5691) [#6007](https://github.com/microsoft/STL/pull/6007)
   * The STL is now optimized for speed instead of size. [#6110](https://github.com/microsoft/STL/pull/6110)
 - Enhanced behavior:
   * For C++20, enabled [P2404R3](https://wg21.link/P2404R3) Move-Only Types For Comparison Concepts. [#5928](https://github.com/microsoft/STL/pull/5928)
