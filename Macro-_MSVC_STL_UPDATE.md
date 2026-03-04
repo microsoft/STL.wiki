@@ -44,7 +44,7 @@ older  | older | older            | none      |          |             | `_MSVC_
 
 [feature_test]: https://isocpp.org/std/standing-documents/sd-6-sg10-feature-test-recommendations
 [yvals_core]: https://github.com/microsoft/STL/blob/main/stl/inc/yvals_core.h
-[predefined_macros]: https://learn.microsoft.com/en-us/cpp/preprocessor/predefined-macros?view=msvc-170
+[predefined_macros]: https://learn.microsoft.com/cpp/preprocessor/predefined-macros
 [#1929]: https://github.com/microsoft/STL/pull/1929
 [#2060]: https://github.com/microsoft/STL/pull/2060
 [cxx20_complete]: https://devblogs.microsoft.com/cppblog/msvcs-stl-completes-stdc20/
