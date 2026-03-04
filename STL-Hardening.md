@@ -2,7 +2,7 @@
 
 * CDL is `_CONTAINER_DEBUG_LEVEL`.
   + This was an earlier attempt at something resembling hardening which was never formally designed, and which was never adopted in practice. It is not enabled by default.
-* IDL is [`_ITERATOR_DEBUG_LEVEL`](https://learn.microsoft.com/en-us/cpp/standard-library/iterator-debug-level?view=msvc-170).
+* IDL is [`_ITERATOR_DEBUG_LEVEL`](https://learn.microsoft.com/cpp/standard-library/iterator-debug-level).
   + This is an ABI-breaking mode, where each setting (IDL=0, IDL=1, IDL=2) is incompatible with the others.
   + Release mode defaults to IDL=0 (no checking).
     - It stores no additional bookkeeping information.
@@ -109,7 +109,7 @@ We've successfully used coarse-grained + fine-grained macros for deprecation war
 There are three possibilities for the default setting:
 
 * Disabled-by-default (i.e. opt-in) would lead to the least security improvement. *Nobody discovers optional modes.* This would be adopted internally, but by <1% of external users. It would lead to the least performance complaints but would not reduce the amount of optimizer work needed. It could actually make optimizer issues harder to discover, with less usage.
-* Controlled by some other setting, e.g. implied by [`/sdl`](https://learn.microsoft.com/en-us/cpp/build/reference/sdl-enable-additional-security-checks?view=msvc-170).
+* Controlled by some other setting, e.g. implied by [`/sdl`](https://learn.microsoft.com/cpp/build/reference/sdl-enable-additional-security-checks).
 * Enabled-by-default (i.e. opt-out) would lead to the most security improvement. Some users will encounter performance issues, but a quick search will lead them to the opt-out macro, and the optimizer team will receive valuable reports to investigate.
 
 Stephan believes that if we're serious about doing this, if security is the company's top priority, then STL Hardening needs to be enabled by default. There is the risk of a counterproductive backlash, but:
