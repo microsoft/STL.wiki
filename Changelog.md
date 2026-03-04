@@ -105,6 +105,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Fixed iostreams to avoid changing the global locale permanently when the locale name contains non-ASCII characters. [#5781](https://github.com/microsoft/STL/pull/5781)
   * Fixed `<chrono>` to properly handle daylight saving time for time zones that used it in the past but later abolished it. [#6097](https://github.com/microsoft/STL/pull/6097)
   * Fixed compiler errors in `any`'s constructor involving unusual types. [#6114](https://github.com/microsoft/STL/pull/6114)
+  * Fixed `numeric_limits<IntegralType>::traps`. [#5816](https://github.com/microsoft/STL/pull/5816)
 - Improved performance:
   * Improved `<ranges>` performance by adding an optimized implementation of divide-ceiling for 128-bit integers. [#5637](https://github.com/microsoft/STL/pull/5637)
   * Updated `<complex>` to use Fused Multiply-Add (FMA) intrinsics for Clang. [#5721](https://github.com/microsoft/STL/pull/5721)
