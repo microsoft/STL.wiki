@@ -152,6 +152,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Optimized `steady_clock::now()` to more efficiently convert from a performance counter frequency of 24 MHz (commonly seen on ARM64 systems) to nanoseconds. [#5832](https://github.com/microsoft/STL/pull/5832)
   * Optimized `to_string()`, `to_wstring()`, and `to_chars()` for integers by printing digits in pairs. [#5691](https://github.com/microsoft/STL/pull/5691) [#6007](https://github.com/microsoft/STL/pull/6007)
   * The STL is now optimized for speed instead of size. [#6110](https://github.com/microsoft/STL/pull/6110)
+  * Improved the all-bits-zero optimization in the `fill()` family. [#6145](https://github.com/microsoft/STL/pull/6145)
 - Enhanced behavior:
   * For C++20, enabled [P2404R3](https://wg21.link/P2404R3) Move-Only Types For Comparison Concepts. [#5928](https://github.com/microsoft/STL/pull/5928)
     + This was originally implemented for C++23 by [#3345](https://github.com/microsoft/STL/pull/3345) in VS 2022 17.6.
