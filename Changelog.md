@@ -131,8 +131,12 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + `mismatch()` and `ranges::mismatch`. [#6075](https://github.com/microsoft/STL/pull/6075)
     + `includes()` and `ranges::includes`. [#6076](https://github.com/microsoft/STL/pull/6076)
     + `replace_copy()` and `ranges::replace_copy`. [#6090](https://github.com/microsoft/STL/pull/6090)
-    + `find_first_of()` and `ranges::find_first_of`. [#6094](https://github.com/microsoft/STL/pull/6094) [#6115](https://github.com/microsoft/STL/pull/6115)
+    + `find_first_of()` and `ranges::find_first_of`. [#6094](https://github.com/microsoft/STL/pull/6094) [#6115](https://github.com/microsoft/STL/pull/6115) [#6144](https://github.com/microsoft/STL/pull/6144)
+      - Also `basic_string` and `basic_string_view`'s `find_first_of()` and `find_first_not_of()` member functions.
     + `search_n()` and `ranges::search_n`. [#6108](https://github.com/microsoft/STL/pull/6108)
+    + `find_end()`, `search()`, `ranges::find_end`, and `ranges::search`. [#6139](https://github.com/microsoft/STL/pull/6139)
+    + `basic_string` and `basic_string_view`'s `find_last_of()` and `find_last_not_of()` member functions. [#6141](https://github.com/microsoft/STL/pull/6141)
+    + `remove()`, `remove_copy()`, `unique()`, `unique_copy()`, and their `ranges` counterparts. [#6143](https://github.com/microsoft/STL/pull/6143)
   * Added ARM64 processor feature detection for future vectorized algorithms. [#6067](https://github.com/microsoft/STL/pull/6067)
   * Improved the x64/x86 vectorized implementations of:
     + `search_n()` and `ranges::search_n`. [#5544](https://github.com/microsoft/STL/pull/5544)
