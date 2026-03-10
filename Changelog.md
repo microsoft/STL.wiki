@@ -58,6 +58,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * [LWG-3436](https://cplusplus.github.io/LWG/issue3436) [#5920](https://github.com/microsoft/STL/pull/5920) `std::construct_at` should support arrays
   * [LWG-3617](https://cplusplus.github.io/LWG/issue3617) [#5921](https://github.com/microsoft/STL/pull/5921) `function`/`packaged_task` deduction guides and deducing `this`
     + This was originally implemented for MSVC by [#2966](https://github.com/microsoft/STL/pull/2966) in VS 2022 17.4. It's now implemented for Clang, after Clang 19 added complete support for [P0847R7](https://wg21.link/P0847R7) "Deducing `this`".
+  * [LWG-4015](https://cplusplus.github.io/LWG/issue4015) [#6102](https://github.com/microsoft/STL/pull/6102) [LWG-3973](https://cplusplus.github.io/LWG/issue3973) broke `const` overloads of `std::optional` monadic operations
   * [LWG-4037](https://cplusplus.github.io/LWG/issue4037) [#6079](https://github.com/microsoft/STL/pull/6079) Static data members of `ctype_base` are not yet required to be usable in constant expressions
   * [LWG-4243](https://cplusplus.github.io/LWG/issue4243) [#5867](https://github.com/microsoft/STL/pull/5867) `as_bytes`/`as_writable_bytes` is broken with `span<volatile T>`
   * [LWG-4253](https://cplusplus.github.io/LWG/issue4253) [#5868](https://github.com/microsoft/STL/pull/5868) `basic_const_iterator` should provide `iterator_type`
