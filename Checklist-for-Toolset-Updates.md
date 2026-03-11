@@ -29,7 +29,7 @@ On your development machine:
 Toolset Update
 ===
 1. Create a new branch in your own fork.
-2. Edit `$/azure-devops/create-1es-hosted-pool.ps1` and `$/azure-devops/provision-image.ps1` as needed. You'll need to cycle locations in `create-1es-hosted-pool.ps1` and update version numbers in `provision-image.ps1` and elsewhere (see below).
+1. Edit `$/azure-devops/create-1es-hosted-pool.ps1` and `$/azure-devops/provision-image.ps1` as needed. You'll need to cycle locations in `create-1es-hosted-pool.ps1` and update version numbers in `provision-image.ps1` and elsewhere (see below).
    * To find a new location, check [Azure Capacity Guidance][].
    * To view quota, see [Managing Quota on 1ES Hosted Pools][].
    * To find available VM sizes, check [Azure Internal Pricing][] and run:
@@ -40,7 +40,7 @@ Toolset Update
      ```pwsh
      (Get-AzVMImageSku -Location eastus2 -PublisherName MicrosoftWindowsServer -Offer WindowsServer).Skus
      ```
-3. To update version numbers:
+1. To update version numbers:
    * MSVC
      + Checked in `$/CMakeLists.txt`
      + Checked in `$/stl/inc/yvals_core.h` (coarse-grained, limited by MSVC-internal toolset)
@@ -71,21 +71,22 @@ Toolset Update
      + Follow the instructions at MSVC-internal `src/vctools/docs/src/workflow_demos/OpenSourceDependencies/oss_dependency.md` to update Central Feed Services
    * PowerShell
      + Selected in `$/azure-devops/provision-image.ps1`
-4. Run `$/azure-devops/create-1es-hosted-pool.ps1 -Arch 'x64'`.
+1. Run the following commands to update the pool names in `$/azure-devops/config.yml`:
+   * Run `$/azure-devops/create-1es-hosted-pool.ps1 -VMSku 'Fasv6'` to update `x64SlowPoolName`.
+   * Run `$/azure-devops/create-1es-hosted-pool.ps1 -VMSku 'Fasv7'` to update `x64FastPoolName`.
+   * Run `$/azure-devops/create-1es-hosted-pool.ps1 -VMSku 'Dpsv6'` to update `arm64PoolName`.
+   * You can run these commands in parallel.
    * This should take approximately 40 minutes. Update this page if the expected time seems to be consistently wrong.
-5. Update `poolName` in `$/azure-devops/config.yml`.
-6. Run `$/azure-devops/create-1es-hosted-pool.ps1 -Arch 'arm64'`.
-7. Update `arm64PoolName` in `$/azure-devops/config.yml`.
-8. Create/update a PR from your branch to microsoft/STL.
-   * You must manually grant permission to access the x64 and ARM64 pools:
+1. Create/update a PR from your branch to microsoft/STL.
+   * You must manually grant permission to access the pools:
      1. Click **Details** for the STL-CI check.
      2. Click **View more details on Azure Pipelines**.
      3. Click **View** on the banner that says, "This pipeline needs permission to access a resource before this run can continue to Code Format".
      4. Click **Permit**.
      5. Click **Permit** again.
    * If there are substantial code review changes, cleanup the abandoned pools and resource groups (see below), make the code review requested changes, and restart the process.
-9. After merging your PR, wait for a successful CI run, then cleanup the old pools and resource groups (see below).
-10. :warning: The next STL-ASan-CI run will also need to be granted permission!
+1. After merging your PR, wait for a successful CI run, then cleanup the old pools and resource groups (see below).
+1. :warning: The next STL-ASan-CI run will also need to be granted permission!
 
 [Azure Capacity Guidance]: https://aka.ms/azurecapacity
 [Managing Quota on 1ES Hosted Pools]: https://eng.ms/docs/coreai/devdiv/one-engineering-system-1es/1es-docs/1es-hosted-azure-devops-pools/quota-overview
