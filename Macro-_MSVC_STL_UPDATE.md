@@ -6,7 +6,8 @@ Here are the historical values of this macro, verified from actual installations
 
 MSVC Compiler [`_MSC_VER`][predefined_macros] | MSVC Build Tools | Visual Studio | `_MSVC_STL_UPDATE` | Required Clang | Required CUDA | Notes
 ------:|:------|:-----------------|:----------|:---------|:------------|:--------------------------------------------
-`1950` | 14.50 | VS 2026 18.0     | `202508L` |          |             |
+`1951` | 14.51 | VS 2026 18.??    | TBD       | Clang 20 | CUDA 13.2   |
+`1950` | 14.50 | VS 2026 18.0     | `202508L` |          |             | CUDA 13.2 began allowing `_MSC_VER=1950`
 `1944` | 14.44 | VS 2022 17.14    | `202503L` | Clang 19 |             |
 `1943` | 14.43 | VS 2022 17.13    | `202411L` | Clang 18 |             |
 `1942` | 14.42 | VS 2022 17.12    | `202408L` |          |             |
