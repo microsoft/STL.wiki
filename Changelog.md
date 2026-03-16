@@ -197,7 +197,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Added test coverage to ensure that various Standard headers (e.g. `<vector>`) provide the iterator range access functions (e.g. non-member `begin()` and `end()`). [#5968](https://github.com/microsoft/STL/pull/5968)
   * Categorized some test failures in the libcxx test suite. [#6073](https://github.com/microsoft/STL/pull/6073) [#6136](https://github.com/microsoft/STL/pull/6136)
   * Enabled tests after an x86-specific ASan bug was fixed. [#6083](https://github.com/microsoft/STL/pull/6083)
-  * Added ARM64 ASan test coverage. [#6095](https://github.com/microsoft/STL/pull/6095)
+  * Added ARM64 ASan test coverage. [#6095](https://github.com/microsoft/STL/pull/6095) [#6157](https://github.com/microsoft/STL/pull/6157)
   * Added test coverage for a `<regex>` regression that was fixed before it shipped. [#6122](https://github.com/microsoft/STL/pull/6122)
   * Updated test coverage to handle the [`/Zc:alignedNew-`](https://learn.microsoft.com/cpp/build/reference/zc-alignednew) compiler option, although without adding regular configurations for it. [#6087](https://github.com/microsoft/STL/pull/6087)
   * Added test coverage for vectorized algorithms that are only used when mixing x64 and ARM64EC object files. [#6107](https://github.com/microsoft/STL/pull/6107) [#6142](https://github.com/microsoft/STL/pull/6142)
@@ -208,7 +208,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + `<bit>` machinery. [#5696](https://github.com/microsoft/STL/pull/5696)
     + `vector<bool>` benchmarks. [#5732](https://github.com/microsoft/STL/pull/5732) [#5742](https://github.com/microsoft/STL/pull/5742)
     + `move_only_function`. [#5810](https://github.com/microsoft/STL/pull/5810)
-  * Removed compiler bug workarounds. [#5717](https://github.com/microsoft/STL/pull/5717) [#5783](https://github.com/microsoft/STL/pull/5783) [#5809](https://github.com/microsoft/STL/pull/5809) [#6012](https://github.com/microsoft/STL/pull/6012) [#6095](https://github.com/microsoft/STL/pull/6095)
+  * Removed compiler bug workarounds. [#5717](https://github.com/microsoft/STL/pull/5717) [#5783](https://github.com/microsoft/STL/pull/5783) [#5809](https://github.com/microsoft/STL/pull/5809) [#6012](https://github.com/microsoft/STL/pull/6012) [#6095](https://github.com/microsoft/STL/pull/6095) [#6157](https://github.com/microsoft/STL/pull/6157)
   * Fixed a typo. [#5713](https://github.com/microsoft/STL/pull/5713)
   * Reworked internal macros to make it easier to add vectorized algorithms for ARM64. [#5801](https://github.com/microsoft/STL/pull/5801) [#6101](https://github.com/microsoft/STL/pull/6101)
   * Cleaned up the separately compiled implementations of vectorized algorithms:
@@ -241,13 +241,14 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + This avoids a sporadic crash in lld-link.exe.
   * Updated the CI to print a histogram of test run times and a list of the slowest running tests. [#5878](https://github.com/microsoft/STL/pull/5878)
   * Updated the CI to use a limited number of compute-optimized [Fasv7](https://learn.microsoft.com/azure/virtual-machines/sizes/compute-optimized/fasv7-series) VMs. [#6106](https://github.com/microsoft/STL/pull/6106)
-  * Updated dependencies. [#5717](https://github.com/microsoft/STL/pull/5717) [#5783](https://github.com/microsoft/STL/pull/5783) [#5879](https://github.com/microsoft/STL/pull/5879) [#5888](https://github.com/microsoft/STL/pull/5888) [#5955](https://github.com/microsoft/STL/pull/5955) [#6011](https://github.com/microsoft/STL/pull/6011) [#6058](https://github.com/microsoft/STL/pull/6058) [#6095](https://github.com/microsoft/STL/pull/6095)
-    + Updated MSVC Compiler to 19.51.36014 (now required).
+  * Updated dependencies. [#5717](https://github.com/microsoft/STL/pull/5717) [#5783](https://github.com/microsoft/STL/pull/5783) [#5879](https://github.com/microsoft/STL/pull/5879) [#5888](https://github.com/microsoft/STL/pull/5888) [#5955](https://github.com/microsoft/STL/pull/5955) [#6011](https://github.com/microsoft/STL/pull/6011) [#6058](https://github.com/microsoft/STL/pull/6058) [#6095](https://github.com/microsoft/STL/pull/6095) [#6157](https://github.com/microsoft/STL/pull/6157)
+    + Updated MSVC Compiler to 19.51.36122 (now required).
     + Updated Clang to 20.1.8 (now required).
-    + Updated CMake to 4.2.1 (now required).
+    + Updated CMake to 4.2.3 (now required).
     + Updated Python to 3.14.3 (now required).
     + Updated Boost.Math to 1.90.0.
     + Updated Google Benchmark to 1.9.5.
+    + Updated CUDA to 13.2 (now required).
 - Build system improvements:
   * Added compiler and linker options to the GitHub CMake build system, fixing divergence with the MSVC-internal MSBuild build system. [#5652](https://github.com/microsoft/STL/pull/5652)
   * The STL now clearly rejects attempts to build a preset or test a build whose architecture doesn't match the Developer Command Prompt (which is x86-native, but very slightly different from the x86 Native Tools Command Prompt where enforcement was previously validated). [#5731](https://github.com/microsoft/STL/pull/5731)
