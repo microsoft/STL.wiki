@@ -197,7 +197,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Added test coverage to ensure that various Standard headers (e.g. `<vector>`) provide the iterator range access functions (e.g. non-member `begin()` and `end()`). [#5968](https://github.com/microsoft/STL/pull/5968)
   * Categorized some test failures in the libcxx test suite. [#6073](https://github.com/microsoft/STL/pull/6073) [#6136](https://github.com/microsoft/STL/pull/6136)
   * Enabled tests after an x86-specific ASan bug was fixed. [#6083](https://github.com/microsoft/STL/pull/6083)
-  * Added ARM64 ASan test coverage. [#6095](https://github.com/microsoft/STL/pull/6095) [#6157](https://github.com/microsoft/STL/pull/6157)
+  * Added ARM64 ASan test coverage. [#6095](https://github.com/microsoft/STL/pull/6095) [#6157](https://github.com/microsoft/STL/pull/6157) [#6163](https://github.com/microsoft/STL/pull/6163)
   * Added test coverage for a `<regex>` regression that was fixed before it shipped. [#6122](https://github.com/microsoft/STL/pull/6122)
   * Updated test coverage to handle the [`/Zc:alignedNew-`](https://learn.microsoft.com/cpp/build/reference/zc-alignednew) compiler option, although without adding regular configurations for it. [#6087](https://github.com/microsoft/STL/pull/6087)
   * Added test coverage for vectorized algorithms that are only used when mixing x64 and ARM64EC object files. [#6107](https://github.com/microsoft/STL/pull/6107) [#6142](https://github.com/microsoft/STL/pull/6142)
