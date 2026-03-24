@@ -110,6 +110,8 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Fixed `numeric_limits<IntegralType>::traps`. [#5816](https://github.com/microsoft/STL/pull/5816)
   * Fixed a compiler error in `<complex>` with Clang 22. [#6137](https://github.com/microsoft/STL/pull/6137)
     + This involved the `_mm_fmsub_sd()` intrinsic.
+  * Fixed `time_get::do_get()` to properly handle the conversion specifications:
+    + `%c` and `%x`. [#6133](https://github.com/microsoft/STL/pull/6133)
 - Improved performance:
   * Improved `<ranges>` performance by adding an optimized implementation of divide-ceiling for 128-bit integers. [#5637](https://github.com/microsoft/STL/pull/5637)
   * Updated `<complex>` to use Fused Multiply-Add (FMA) intrinsics for Clang. [#5721](https://github.com/microsoft/STL/pull/5721)
