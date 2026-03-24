@@ -208,7 +208,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Updated test coverage to handle the [`/Zc:alignedNew-`](https://learn.microsoft.com/cpp/build/reference/zc-alignednew) compiler option, although without adding regular configurations for it. [#6087](https://github.com/microsoft/STL/pull/6087)
   * Added test coverage for vectorized algorithms that are only used when mixing x64 and ARM64EC object files. [#6107](https://github.com/microsoft/STL/pull/6107) [#6142](https://github.com/microsoft/STL/pull/6142)
 - Improved documentation:
-  * Added and updated comments. [#6039](https://github.com/microsoft/STL/pull/6039) [#6043](https://github.com/microsoft/STL/pull/6043) [#6081](https://github.com/microsoft/STL/pull/6081)
+  * Added and updated comments. [#6039](https://github.com/microsoft/STL/pull/6039) [#6043](https://github.com/microsoft/STL/pull/6043) [#6081](https://github.com/microsoft/STL/pull/6081) [#6160](https://github.com/microsoft/STL/pull/6160)
 - Code cleanups:
   * Reduced code duplication for:
     + `<bit>` machinery. [#5696](https://github.com/microsoft/STL/pull/5696)
