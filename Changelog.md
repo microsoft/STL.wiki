@@ -43,6 +43,9 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + [P1222R4](https://wg21.link/P1222R4) `<flat_set>`
     + [P3567R2](https://wg21.link/P3567R2) `flat_meow` Fixes
   * [P2255R2](https://wg21.link/P2255R2) [#5537](https://github.com/microsoft/STL/pull/5537) [#6095](https://github.com/microsoft/STL/pull/6095) Type Traits To Detect References Binding To Temporaries
+  * [P2590R2](https://wg21.link/P2590R2) [#6170](https://github.com/microsoft/STL/pull/6170) Explicit Lifetime Management
+    + [P2679R2](https://wg21.link/P2679R2) Fixing `start_lifetime_as` And `start_lifetime_as_array`
+    + Initially supported for MSVC only. (Clang and EDG support will be enabled when the necessary compiler builtins become available.)
   * [P2674R1](https://wg21.link/P2674R1) [#5445](https://github.com/microsoft/STL/pull/5445) [#6095](https://github.com/microsoft/STL/pull/6095) `is_implicit_lifetime`
     + Initially supported for MSVC and Clang only. (EDG support will be enabled when the necessary compiler builtins become available.)
 - Merged C++20 Defect Reports:
