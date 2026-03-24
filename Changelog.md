@@ -142,6 +142,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + `basic_string` and `basic_string_view`'s `find_last_of()` and `find_last_not_of()` member functions. [#6141](https://github.com/microsoft/STL/pull/6141)
     + `remove()`, `remove_copy()`, `unique()`, `unique_copy()`, and their `ranges` counterparts. [#6143](https://github.com/microsoft/STL/pull/6143)
     + `bitset::to_string()` and `operator<<(basic_ostream&, const bitset&)`. [#6153](https://github.com/microsoft/STL/pull/6153)
+    + `bitset`'s constructors from strings and `operator>>(basic_istream&, bitset&)`. [#6167](https://github.com/microsoft/STL/pull/6167)
   * Added ARM64 processor feature detection for future vectorized algorithms. [#6067](https://github.com/microsoft/STL/pull/6067)
   * Improved the x64/x86 vectorized implementations of:
     + `search_n()` and `ranges::search_n`. [#5544](https://github.com/microsoft/STL/pull/5544)
