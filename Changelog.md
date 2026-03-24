@@ -181,6 +181,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Improved `num_put::do_put()` to avoid any possibility of casting a negative `sprintf_s()` return value to `size_t`. [#5925](https://github.com/microsoft/STL/pull/5925)
   * Silenced the off-by-default [warning C4365](https://learn.microsoft.com/cpp/error-messages/compiler-warnings/compiler-warning-level-4-c4365) (signed/unsigned mismatch) when compiling `vector<bool>` with the highly unusual compiler option [`/J`](https://learn.microsoft.com/cpp/build/reference/j-default-char-type-is-unsigned). [#6013](https://github.com/microsoft/STL/pull/6013)
     + In general, the STL does not attempt to be clean with respect to off-by-default warnings, but we occasionally address them on a case-by-case basis.
+  * Prevented non-Standard construction of the comparison category types `partial_ordering`, `weak_ordering`, and `strong_ordering`. [#5911](https://github.com/microsoft/STL/pull/5911)
 - Improved debugger visualization:
   * Added a `c_str()` intrinsic function to `basic_string`'s visualizer, allowing conditional breakpoints like `strcmp(cat_name.c_str(), "Juliette Andromeda Meow") == 0`. [#5997](https://github.com/microsoft/STL/pull/5997)
   * Added visualizers for more comparison function objects. [#6016](https://github.com/microsoft/STL/pull/6016)
