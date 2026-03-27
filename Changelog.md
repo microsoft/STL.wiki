@@ -81,6 +81,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Fixed `<regex>` to avoid throwing a `regex_error` when a repeated pattern contains a lookahead assertion. [#5793](https://github.com/microsoft/STL/pull/5793)
     + This fixed a regression that was introduced by [#5456](https://github.com/microsoft/STL/pull/5456) in the MSVC Build Tools 14.50.
   * Fixed `<regex>` to perform matching correctly when a loop has a bounded number of repetitions and a context-dependent empty alternative. [#5820](https://github.com/microsoft/STL/pull/5820)
+  * Fixed `<regex>` to properly update `match_results` when matching with a default-constructed `basic_regex`. [#6185](https://github.com/microsoft/STL/pull/6185)
   * Fixed `basic_string::resize_and_overwrite()` to require the given operation to return an integer-like type. [#5695](https://github.com/microsoft/STL/pull/5695)
   * Added a compiler bug workaround for Clang x86, fixing 64-bit `atomic` behavior. [#5708](https://github.com/microsoft/STL/pull/5708)
   * Fixed the `vector<bool>` optimization for `copy()` to avoid a forbidden negative shift in a specific scenario. [#5726](https://github.com/microsoft/STL/pull/5726)
