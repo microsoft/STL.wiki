@@ -107,7 +107,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Fixed `get_money()` and `put_money()` to enforce the Standard's type requirements for `long double` or `basic_string`. [#6072](https://github.com/microsoft/STL/pull/6072)
   * Fixed the STL to follow [P2615R1](https://wg21.link/P2615R1) Meaningful Exports, which forbids `extern "C++"` from being directly applied to an explicit specialization. [#6074](https://github.com/microsoft/STL/pull/6074)
   * Fixed compiler errors in `variant`'s copy assignment operator involving unusual types with `explicit` copy constructors. [#6086](https://github.com/microsoft/STL/pull/6086)
-  * Fixed iostreams to avoid changing the global locale permanently when the locale name contains non-ASCII characters. [#5781](https://github.com/microsoft/STL/pull/5781)
+  * Fixed iostreams to avoid changing the global locale permanently when the locale name contains non-ASCII characters. [#5781](https://github.com/microsoft/STL/pull/5781) [#6179](https://github.com/microsoft/STL/pull/6179)
   * Fixed `<chrono>` to properly handle daylight saving time for time zones that used it in the past but later abolished it. [#6097](https://github.com/microsoft/STL/pull/6097)
   * Fixed compiler errors in `any`'s constructor involving unusual types. [#6114](https://github.com/microsoft/STL/pull/6114)
   * Fixed `numeric_limits<IntegralType>::traps`. [#5816](https://github.com/microsoft/STL/pull/5816)
