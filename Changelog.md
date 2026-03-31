@@ -120,6 +120,8 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + `%%`. [#6140](https://github.com/microsoft/STL/pull/6140)
   * Fixed `num_put::do_put()` to avoid relying on `frexp()`'s unspecified behavior for infinity and NaN. [#6168](https://github.com/microsoft/STL/pull/6168)
   * Fixed `filesystem::absolute()`'s behavior for empty paths to conform to the Standard. [#6132](https://github.com/microsoft/STL/pull/6132)
+  * Fixed `filesystem::equivalent()` (and `filesystem::copy()` with `overwrite_existing`) to behave correctly on filesystems like FAT32 that don't support 128-bit file IDs. [#6187](https://github.com/microsoft/STL/pull/6187)
+    + This fixed a regression that was introduced by [#5434](https://github.com/microsoft/STL/pull/5434) in the MSVC Build Tools 14.50.
 - Improved performance:
   * Improved `<ranges>` performance by adding an optimized implementation of divide-ceiling for 128-bit integers. [#5637](https://github.com/microsoft/STL/pull/5637)
   * Updated `<complex>` to use Fused Multiply-Add (FMA) intrinsics for Clang. [#5721](https://github.com/microsoft/STL/pull/5721)
