@@ -236,6 +236,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + Avoided unnecessary unaligned memory accesses in `swap_ranges()`, `ranges::swap_ranges`, `rotate()`, and `ranges::rotate`. [#5760](https://github.com/microsoft/STL/pull/5760)
     + Removed a bogus assumption (which was fortunately harmless). [#5761](https://github.com/microsoft/STL/pull/5761)
     + Added `const` and increased consistency for detecting 64-bit architectures. [#6089](https://github.com/microsoft/STL/pull/6089)
+    + Added `[[nodiscard]]`. [#6192](https://github.com/microsoft/STL/pull/6192)
   * Various cleanups (described in detail in the PRs, not repeated here). [#5753](https://github.com/microsoft/STL/pull/5753) [#5922](https://github.com/microsoft/STL/pull/5922) [#5924](https://github.com/microsoft/STL/pull/5924) [#6183](https://github.com/microsoft/STL/pull/6183)
   * Simplified `<any>`'s implementation. [#5784](https://github.com/microsoft/STL/pull/5784)
   * Updated the STL's internal implementation to be compatible with .NET 8.0. [#5814](https://github.com/microsoft/STL/pull/5814)
