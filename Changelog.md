@@ -106,6 +106,9 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Fixed `<format>`'s handling of certain characters in non-Unicode code pages. [#6059](https://github.com/microsoft/STL/pull/6059)
   * Fixed `<locale>` to properly reject overlong UTF-8 forms. [#6060](https://github.com/microsoft/STL/pull/6060)
   * Fixed `filesystem::copy()` for junctions on x86. [#6064](https://github.com/microsoft/STL/pull/6064)
+  * Fixed `filesystem::absolute()`'s behavior for empty paths to conform to the Standard. [#6132](https://github.com/microsoft/STL/pull/6132)
+  * Fixed `filesystem::equivalent()` (and `filesystem::copy()` with `overwrite_existing`) to behave correctly on filesystems like FAT32 that don't support 128-bit file IDs. [#6187](https://github.com/microsoft/STL/pull/6187)
+    + This fixed a regression that was introduced by [#5434](https://github.com/microsoft/STL/pull/5434) in the MSVC Build Tools 14.50.
   * Fixed `get_money()` and `put_money()` to enforce the Standard's type requirements for `long double` or `basic_string`. [#6072](https://github.com/microsoft/STL/pull/6072)
   * Fixed the STL to follow [P2615R1](https://wg21.link/P2615R1) Meaningful Exports, which forbids `extern "C++"` from being directly applied to an explicit specialization. [#6074](https://github.com/microsoft/STL/pull/6074)
   * Fixed compiler errors in `variant`'s copy assignment operator involving unusual types with `explicit` copy constructors. [#6086](https://github.com/microsoft/STL/pull/6086)
@@ -119,9 +122,6 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + `%c` and `%x`. [#6133](https://github.com/microsoft/STL/pull/6133)
     + `%%`. [#6140](https://github.com/microsoft/STL/pull/6140)
   * Fixed `num_put::do_put()` to avoid relying on `frexp()`'s unspecified behavior for infinity and NaN. [#6168](https://github.com/microsoft/STL/pull/6168)
-  * Fixed `filesystem::absolute()`'s behavior for empty paths to conform to the Standard. [#6132](https://github.com/microsoft/STL/pull/6132)
-  * Fixed `filesystem::equivalent()` (and `filesystem::copy()` with `overwrite_existing`) to behave correctly on filesystems like FAT32 that don't support 128-bit file IDs. [#6187](https://github.com/microsoft/STL/pull/6187)
-    + This fixed a regression that was introduced by [#5434](https://github.com/microsoft/STL/pull/5434) in the MSVC Build Tools 14.50.
 - Improved performance:
   * Improved `<ranges>` performance by adding an optimized implementation of divide-ceiling for 128-bit integers. [#5637](https://github.com/microsoft/STL/pull/5637)
   * Updated `<complex>` to use Fused Multiply-Add (FMA) intrinsics for Clang. [#5721](https://github.com/microsoft/STL/pull/5721)
