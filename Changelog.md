@@ -194,6 +194,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Prevented non-Standard construction of the comparison category types `partial_ordering`, `weak_ordering`, and `strong_ordering`. [#5911](https://github.com/microsoft/STL/pull/5911)
   * Added ASan annotations to `optional<T>` for non-trivially-destructible `T`. [#6010](https://github.com/microsoft/STL/pull/6010)
   * Added compiler bug workarounds. [#6177](https://github.com/microsoft/STL/pull/6177)
+  * Changed `unreachable()` to always fastfail in debug mode. [#6159](https://github.com/microsoft/STL/pull/6159)
 - Improved debugger visualization:
   * Added a `c_str()` intrinsic function to `basic_string`'s visualizer, allowing conditional breakpoints like `strcmp(cat_name.c_str(), "Juliette Andromeda Meow") == 0`. [#5997](https://github.com/microsoft/STL/pull/5997)
   * Added visualizers for more comparison function objects. [#6016](https://github.com/microsoft/STL/pull/6016)
