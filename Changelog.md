@@ -119,6 +119,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + `%c` and `%x`. [#6133](https://github.com/microsoft/STL/pull/6133)
     + `%%`. [#6140](https://github.com/microsoft/STL/pull/6140)
   * Fixed `num_put::do_put()` to avoid relying on `frexp()`'s unspecified behavior for infinity and NaN. [#6168](https://github.com/microsoft/STL/pull/6168)
+  * Fixed `filesystem::absolute()`'s behavior for empty paths to conform to the Standard. [#6132](https://github.com/microsoft/STL/pull/6132)
 - Improved performance:
   * Improved `<ranges>` performance by adding an optimized implementation of divide-ceiling for 128-bit integers. [#5637](https://github.com/microsoft/STL/pull/5637)
   * Updated `<complex>` to use Fused Multiply-Add (FMA) intrinsics for Clang. [#5721](https://github.com/microsoft/STL/pull/5721)
