@@ -15,7 +15,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 [std_options]: https://learn.microsoft.com/cpp/build/reference/std-specify-language-standard-version
 
 # MSVC Build Tools 14.51
-<!-- When we create a GitHub release: COMMIT -->
+<!-- When we create a GitHub release: edd1486e5fe753616b6fd3695da96f352b4092d2 -->
 <!-- This shipped in VS 2026 18.x. -->
 
 ## MSVC Build Tools 14.51 Preview
