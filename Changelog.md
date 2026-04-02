@@ -22,6 +22,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 ## MSVC Build Tools 14.52 Preview
 - Code cleanups:
   * Removed compiler bug workarounds. [#6197](https://github.com/microsoft/STL/pull/6197)
+  * Removed alternate codepaths for App and OneCore builds. [#6190](https://github.com/microsoft/STL/pull/6190)
 - Infrastructure improvements:
   * Updated dependencies. [#6197](https://github.com/microsoft/STL/pull/6197)
     + Updated MSVC Compiler to 19.51.36223.2 (now required).
