@@ -20,7 +20,11 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 <!-- This shipped in VS 2026 18.x. -->
 
 ## MSVC Build Tools 14.52 Preview
-- No changes yet.
+- Code cleanups:
+  * Removed compiler bug workarounds. [#6197](https://github.com/microsoft/STL/pull/6197)
+- Infrastructure improvements:
+  * Updated dependencies. [#6197](https://github.com/microsoft/STL/pull/6197)
+    + Updated MSVC Compiler to 19.51.36223.2 (now required).
 
 # MSVC Build Tools 14.51
 <!-- When we create a GitHub release: edd1486e5fe753616b6fd3695da96f352b4092d2 -->
