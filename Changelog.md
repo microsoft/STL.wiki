@@ -1,4 +1,5 @@
 # Table of Contents
+- [MSVC Build Tools 14.52 Preview](#msvc-build-tools-1452-preview)
 - [MSVC Build Tools 14.51 Preview](#msvc-build-tools-1451-preview) - see the [VS 2026 Insiders Release Notes][]
 - [MSVC Build Tools 14.50](#msvc-build-tools-1450) - latest production version, see the [VS 2026 Release Notes][]
 - [VS 2022 Changelog][] - see the [VS 2022 Release History][]
@@ -13,6 +14,13 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 [VS 2022 Release History]: https://learn.microsoft.com/visualstudio/releases/2022/release-history
 [VS 2019 Release History]: https://learn.microsoft.com/visualstudio/releases/2019/history
 [std_options]: https://learn.microsoft.com/cpp/build/reference/std-specify-language-standard-version
+
+# MSVC Build Tools 14.52
+<!-- When we create a GitHub release: COMMIT -->
+<!-- This shipped in VS 2026 18.x. -->
+
+## MSVC Build Tools 14.52 Preview
+- No changes yet.
 
 # MSVC Build Tools 14.51
 <!-- When we create a GitHub release: edd1486e5fe753616b6fd3695da96f352b4092d2 -->
