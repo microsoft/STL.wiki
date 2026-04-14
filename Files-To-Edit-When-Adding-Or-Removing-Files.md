@@ -40,7 +40,9 @@ Adds, renames, and deletes are handled identically, except that the IDE's list o
 * **src/qa/VC/FE/compiler/tests/cxx/modules/dependency-scanning/header-units/stl-header-units.dat**
   + When adding *headers* to `header-units.json`, this provides test coverage.
 * **infra/workflows/rel/MSVC-toolsets-packaging/layout**
-  + When adding *headers*, update the files in this directory (but not subdirectories). Use `rg --max-depth=1 "bitset"` to search for precedent.
+  + When adding *headers*, update the files in this directory (but not subdirectories). Use `rg --max-depth=1 bitset` to search for precedent.
+* **infra/nuget**
+  + When adding *headers*, update the files in this directory. Use `rg bitset` to search for precedent.
 * **src/vctools/crt/msdl_publishing/msdl_publishing.xml**
   + When adding *binaries* for which we want to publish private symbols and binaries to the public symbol server, we need to add each architecture and flavor of the DLL and its PDB to this file under the corresponding architecture. We need to run `msdl_publishing/checkmsdlxml.cmd` to ensure edits are reflected in the local build.
 
