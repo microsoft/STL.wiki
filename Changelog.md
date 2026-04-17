@@ -20,6 +20,9 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 <!-- This shipped in VS 2026 18.x. -->
 
 ## MSVC Build Tools 14.52 Preview
+- Improved performance:
+  * Improved `<regex>` performance:
+    + For lookahead assertions. [#6199](https://github.com/microsoft/STL/pull/6199)
 - Improved test coverage:
   * Updated tests for upcoming compiler changes. [#6165](https://github.com/microsoft/STL/pull/6165)
 - Code cleanups:
