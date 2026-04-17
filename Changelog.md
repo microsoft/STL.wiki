@@ -21,6 +21,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 
 ## MSVC Build Tools 14.52 Preview
 - Merged LWG issue resolutions:
+  * [LWG-2746](https://cplusplus.github.io/LWG/issue2746) [#6234](https://github.com/microsoft/STL/pull/6234) Inconsistency between requirements for `emplace` between `optional` and `variant`
   * [LWG-3831](https://cplusplus.github.io/LWG/issue3831) [#6227](https://github.com/microsoft/STL/pull/6227) Two-digit formatting of negative `year` is ambiguous
   * [LWG-3891](https://cplusplus.github.io/LWG/issue3891) [#6233](https://github.com/microsoft/STL/pull/6233) [LWG-3870](https://cplusplus.github.io/LWG/issue3870) breaks `std::expected<cv T, E>`
   * [LWG-4481](https://cplusplus.github.io/LWG/issue4481) [#6232](https://github.com/microsoft/STL/pull/6232) Disallow `chrono::duration<const T, P>`
