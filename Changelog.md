@@ -23,6 +23,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 - Improved performance:
   * Improved `<regex>` performance:
     + For lookahead assertions. [#6199](https://github.com/microsoft/STL/pull/6199)
+    + For empty alternatives. [#6249](https://github.com/microsoft/STL/pull/6249)
 - Improved test coverage:
   * Updated tests for upcoming compiler changes. [#6165](https://github.com/microsoft/STL/pull/6165)
 - Code cleanups:
