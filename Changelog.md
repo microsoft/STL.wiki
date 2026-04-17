@@ -7,6 +7,16 @@
 
 C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][std_options] compiler options.
 
+[This C++ Team Blog post][preview_build_tools] explains how to use the newest build tools (i.e. compiler/linker/libraries):
+
+- Install the Insiders IDE with the Preview Build Tools.
+  * Warning: All other combinations of (Stable / Insiders) IDE x (Latest / Preview) Build Tools provide older build tools.
+- Select the Preview Build Tools when setting up your environment.
+  * Command Prompt: Pass `-vcvars_ver=preview` to `vcvarsall.bat`.
+  * PowerShell: Pass `-Preview` to `Launch-VsDevShell.ps1`.
+  * IDE/MSBuild: Set `MSVC Build Tools Version` to `Latest supported` and set `Use MSVC Build Tools Preview` to `Yes`.
+- Verify that `cl.exe` prints its version number with "(PREVIEW)".
+
 [VS 2026 Insiders Release Notes]: https://learn.microsoft.com/visualstudio/releases/2026/release-notes-insiders
 [VS 2026 Release Notes]: https://learn.microsoft.com/visualstudio/releases/2026/release-notes
 [VS 2022 Changelog]: https://github.com/microsoft/STL/wiki/VS-2022-Changelog
@@ -14,6 +24,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 [VS 2022 Release History]: https://learn.microsoft.com/visualstudio/releases/2022/release-history
 [VS 2019 Release History]: https://learn.microsoft.com/visualstudio/releases/2019/history
 [std_options]: https://learn.microsoft.com/cpp/build/reference/std-specify-language-standard-version
+[preview_build_tools]: https://devblogs.microsoft.com/cppblog/microsoft-c-msvc-build-tools-v14-51-preview-released-how-to-opt-in/
 
 # MSVC Build Tools 14.52
 <!-- When we create a GitHub release: COMMIT -->
