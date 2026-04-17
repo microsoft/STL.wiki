@@ -31,6 +31,8 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * [LWG-4506](https://cplusplus.github.io/LWG/issue4506) [#6225](https://github.com/microsoft/STL/pull/6225) `source_location` is explicitly unspecified if is `constexpr` or not
   * [LWG-4510](https://cplusplus.github.io/LWG/issue4510) [#6224](https://github.com/microsoft/STL/pull/6224) Ambiguity of `std::ranges::advance` and `std::ranges::next` when the difference type is also a sentinel type
   * [LWG-4511](https://cplusplus.github.io/LWG/issue4511) [#6231](https://github.com/microsoft/STL/pull/6231) Inconsistency between the deduction guide of `std::mdspan` taking `(data_handle_type, mapping_type, accessor_type)` and the corresponding constructor
+- Fixed bugs:
+  * Fixed `mdspan` to require its `element_type` to be an object type. [#6251](https://github.com/microsoft/STL/pull/6251)
 - Improved performance:
   * Improved `<regex>` performance:
     + For lookahead assertions. [#6199](https://github.com/microsoft/STL/pull/6199)
