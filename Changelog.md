@@ -21,6 +21,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 
 ## MSVC Build Tools 14.52 Preview
 - Merged LWG issue resolutions:
+  * [LWG-4506](https://cplusplus.github.io/LWG/issue4506) [#6225](https://github.com/microsoft/STL/pull/6225) `source_location` is explicitly unspecified if is `constexpr` or not
   * [LWG-4510](https://cplusplus.github.io/LWG/issue4510) [#6224](https://github.com/microsoft/STL/pull/6224) Ambiguity of `std::ranges::advance` and `std::ranges::next` when the difference type is also a sentinel type
 - Improved performance:
   * Improved `<regex>` performance:
