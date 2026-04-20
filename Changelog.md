@@ -31,6 +31,9 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 <!-- This shipped in VS 2026 18.x. -->
 
 ## MSVC Build Tools 14.52 Preview
+- Merged C++23 features:
+  * [P2674R1](https://wg21.link/P2674R1) [#6260](https://github.com/microsoft/STL/pull/6260) `is_implicit_lifetime`
+    + Now implemented for EDG. Previously implemented for Clang by [#5445](https://github.com/microsoft/STL/pull/5445) and for MSVC by [#6095](https://github.com/microsoft/STL/pull/6095) in MSVC Build Tools 14.51.
 - Merged LWG issue resolutions:
   * [LWG-2746](https://cplusplus.github.io/LWG/issue2746) [#6234](https://github.com/microsoft/STL/pull/6234) Inconsistency between requirements for `emplace` between `optional` and `variant`
   * [LWG-3831](https://cplusplus.github.io/LWG/issue3831) [#6227](https://github.com/microsoft/STL/pull/6227) Two-digit formatting of negative `year` is ambiguous
@@ -53,13 +56,16 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Updated tests for upcoming compiler changes. [#6165](https://github.com/microsoft/STL/pull/6165)
   * Fixed CodeQL warnings in Python test scripts. [#6230](https://github.com/microsoft/STL/pull/6230)
 - Code cleanups:
-  * Removed compiler bug workarounds. [#6197](https://github.com/microsoft/STL/pull/6197)
+  * Removed compiler bug workarounds. [#6197](https://github.com/microsoft/STL/pull/6197) [#6260](https://github.com/microsoft/STL/pull/6260)
   * Removed alternate codepaths for App and OneCore builds. [#6190](https://github.com/microsoft/STL/pull/6190)
   * Removed an unnecessary escape hatch in `<random>`. [#6246](https://github.com/microsoft/STL/pull/6246)
   * Various cleanups (described in detail in the PRs, not repeated here). [#6256](https://github.com/microsoft/STL/pull/6256)
 - Infrastructure improvements:
-  * Updated dependencies. [#6197](https://github.com/microsoft/STL/pull/6197)
-    + Updated MSVC Compiler to 19.51.36223.2 (now required).
+  * Updated dependencies. [#6197](https://github.com/microsoft/STL/pull/6197) [#6260](https://github.com/microsoft/STL/pull/6260)
+    + Updated MSVC Compiler to 19.52.36307.1 (now required).
+    + Updated Python to 3.14.4 (now required).
+    + Updated Windows 11 SDK to 10.0.28000 (now required for STL development, but not usage).
+    + Updated CUDA to 13.2.1.
 
 # MSVC Build Tools 14.51
 <!-- When we create a GitHub release: edd1486e5fe753616b6fd3695da96f352b4092d2 -->
