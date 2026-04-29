@@ -60,6 +60,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Removed alternate codepaths for App and OneCore builds. [#6190](https://github.com/microsoft/STL/pull/6190)
   * Removed an unnecessary escape hatch in `<random>`. [#6246](https://github.com/microsoft/STL/pull/6246)
   * Various cleanups (described in detail in the PRs, not repeated here). [#6256](https://github.com/microsoft/STL/pull/6256)
+  * `<regex>` cleanups. [#6261](https://github.com/microsoft/STL/pull/6261)
 - Infrastructure improvements:
   * Updated dependencies. [#6197](https://github.com/microsoft/STL/pull/6197) [#6260](https://github.com/microsoft/STL/pull/6260)
     + Updated MSVC Compiler to 19.52.36307.1 (now required).
