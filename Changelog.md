@@ -56,6 +56,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 - Improved test coverage:
   * Updated tests for upcoming compiler changes. [#6165](https://github.com/microsoft/STL/pull/6165)
   * Fixed CodeQL warnings in Python test scripts. [#6230](https://github.com/microsoft/STL/pull/6230)
+  * Updated our LLVM submodule, including new tests. [#6265](https://github.com/microsoft/STL/pull/6265)
 - Code cleanups:
   * Removed compiler bug workarounds. [#6197](https://github.com/microsoft/STL/pull/6197) [#6260](https://github.com/microsoft/STL/pull/6260)
   * Removed alternate codepaths for App and OneCore builds. [#6190](https://github.com/microsoft/STL/pull/6190)
