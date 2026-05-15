@@ -59,6 +59,8 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + For `?` quantifiers. [#6267](https://github.com/microsoft/STL/pull/6267)
   * Improved the ARM64/ARM64EC vectorized implementations of:
     + `reverse()` and `ranges::reverse`. [#6275](https://github.com/microsoft/STL/pull/6275)
+- Enhanced behavior:
+  * Silenced a new compiler warning C4877 in the STL. [#6279](https://github.com/microsoft/STL/pull/6279)
 - Improved test coverage:
   * Updated tests for upcoming compiler changes. [#6165](https://github.com/microsoft/STL/pull/6165)
   * Fixed CodeQL warnings in Python test scripts. [#6230](https://github.com/microsoft/STL/pull/6230)
