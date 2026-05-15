@@ -48,6 +48,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 - Fixed bugs:
   * Fixed `mdspan` to require its `element_type` to be an object type. [#6251](https://github.com/microsoft/STL/pull/6251)
   * Fixed `start_lifetime_as()` and `start_lifetime_as_array()` to be `export`ed from the Standard Library Modules. [#6254](https://github.com/microsoft/STL/pull/6254)
+  * Fixed a stack buffer overflow in `chrono::parse()` with modified widths. [#6270](https://github.com/microsoft/STL/pull/6270)
 - Improved performance:
   * Improved `<regex>` performance:
     + For lookahead assertions. [#6199](https://github.com/microsoft/STL/pull/6199)
