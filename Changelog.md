@@ -36,6 +36,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + Now implemented for EDG. Previously implemented for Clang by [#5445](https://github.com/microsoft/STL/pull/5445) and for MSVC by [#6095](https://github.com/microsoft/STL/pull/6095) in MSVC Build Tools 14.51.
 - Merged LWG issue resolutions:
   * [LWG-2746](https://cplusplus.github.io/LWG/issue2746) [#6234](https://github.com/microsoft/STL/pull/6234) Inconsistency between requirements for `emplace` between `optional` and `variant`
+  * [LWG-3599](https://cplusplus.github.io/LWG/issue3599) [#6268](https://github.com/microsoft/STL/pull/6268) The `const` overload of `lazy_split_view::begin` should be constrained by `const Pattern`
   * [LWG-3831](https://cplusplus.github.io/LWG/issue3831) [#6227](https://github.com/microsoft/STL/pull/6227) Two-digit formatting of negative `year` is ambiguous
   * [LWG-3891](https://cplusplus.github.io/LWG/issue3891) [#6233](https://github.com/microsoft/STL/pull/6233) [LWG-3870](https://cplusplus.github.io/LWG/issue3870) breaks `std::expected<cv T, E>`
   * [LWG-4314](https://cplusplus.github.io/LWG/issue4314) [#6244](https://github.com/microsoft/STL/pull/6244) Missing move in `mdspan` layout `mapping::operator()`
