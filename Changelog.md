@@ -73,6 +73,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + Updated Python to 3.14.4 (now required).
     + Updated Windows 11 SDK to 10.0.28000 (now required for STL development, but not usage).
     + Updated CUDA to 13.2.1.
+- Updated `_MSVC_STL_UPDATE`. [#6271](https://github.com/microsoft/STL/pull/6271)
 
 # MSVC Build Tools 14.51
 <!-- When we create a GitHub release: edd1486e5fe753616b6fd3695da96f352b4092d2 -->
