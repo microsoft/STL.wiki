@@ -39,6 +39,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * [LWG-3599](https://cplusplus.github.io/LWG/issue3599) [#6268](https://github.com/microsoft/STL/pull/6268) The `const` overload of `lazy_split_view::begin` should be constrained by `const Pattern`
   * [LWG-3831](https://cplusplus.github.io/LWG/issue3831) [#6227](https://github.com/microsoft/STL/pull/6227) Two-digit formatting of negative `year` is ambiguous
   * [LWG-3891](https://cplusplus.github.io/LWG/issue3891) [#6233](https://github.com/microsoft/STL/pull/6233) [LWG-3870](https://cplusplus.github.io/LWG/issue3870) breaks `std::expected<cv T, E>`
+  * [LWG-4026](https://cplusplus.github.io/LWG/issue4026) [#6274](https://github.com/microsoft/STL/pull/6274) Assignment operators of `std::expected` should propagate triviality
   * [LWG-4314](https://cplusplus.github.io/LWG/issue4314) [#6244](https://github.com/microsoft/STL/pull/6244) Missing move in `mdspan` layout `mapping::operator()`
   * [LWG-4324](https://cplusplus.github.io/LWG/issue4324) [#6238](https://github.com/microsoft/STL/pull/6238) `unique_ptr<void>::operator*` is not SFINAE-friendly
   * [LWG-4481](https://cplusplus.github.io/LWG/issue4481) [#6232](https://github.com/microsoft/STL/pull/6232) Disallow `chrono::duration<const T, P>`
