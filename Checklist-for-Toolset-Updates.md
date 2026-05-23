@@ -62,6 +62,7 @@ Toolset Update
      + Checked in `$/tools/format/CMakeLists.txt`
      + Update table in [Macro _MSVC_STL_UPDATE][]
      + Should match MSVC-internal `.corext/Configs/default.config`, `src/qa/distrib.yaml`, `src/vctools/setenv/setenv_common.cmd`
+     + Search for more MSVC-internal files mentioning the old `LLVM<nn>` version
    * CUDA
      + Checked in `$/stl/inc/yvals_core.h`
      + Selected in `$/azure-devops/provision-image.ps1`
