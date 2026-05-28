@@ -67,15 +67,17 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Updated our LLVM submodule, including new tests. [#6265](https://github.com/microsoft/STL/pull/6265)
   * Worked around more assertions in the `lerp()` test on ARM64. [#6266](https://github.com/microsoft/STL/pull/6266)
 - Code cleanups:
-  * Removed compiler bug workarounds. [#6197](https://github.com/microsoft/STL/pull/6197) [#6260](https://github.com/microsoft/STL/pull/6260) [#6282](https://github.com/microsoft/STL/pull/6282)
+  * Removed compiler bug workarounds. [#6197](https://github.com/microsoft/STL/pull/6197) [#6260](https://github.com/microsoft/STL/pull/6260) [#6282](https://github.com/microsoft/STL/pull/6282) [#6296](https://github.com/microsoft/STL/pull/6296)
   * Removed alternate codepaths for App and OneCore builds. [#6190](https://github.com/microsoft/STL/pull/6190)
   * Removed an unnecessary escape hatch in `<random>`. [#6246](https://github.com/microsoft/STL/pull/6246)
   * Various cleanups (described in detail in the PRs, not repeated here). [#6256](https://github.com/microsoft/STL/pull/6256)
   * `<regex>` cleanups. [#6261](https://github.com/microsoft/STL/pull/6261)
 - Infrastructure improvements:
-  * Updated dependencies. [#6197](https://github.com/microsoft/STL/pull/6197) [#6260](https://github.com/microsoft/STL/pull/6260)
-    + Updated MSVC Compiler to 19.52.36307.1 (now required).
-    + Updated Python to 3.14.4 (now required).
+  * Updated dependencies. [#6197](https://github.com/microsoft/STL/pull/6197) [#6260](https://github.com/microsoft/STL/pull/6260) [#6296](https://github.com/microsoft/STL/pull/6296)
+    + Updated MSVC Compiler to 19.52.36405.1 (now required).
+    + Updated Clang to 22.1.3 (now required).
+    + Updated CMake to 4.3.1 (now required).
+    + Updated Python to 3.14.5 (now required).
     + Updated Windows 11 SDK to 10.0.28000 (now required for STL development, but not usage).
     + Updated CUDA to 13.2.1.
 - Updated `_MSVC_STL_UPDATE`. [#6271](https://github.com/microsoft/STL/pull/6271)
