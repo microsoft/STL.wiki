@@ -30,10 +30,10 @@ Adds, renames, and deletes are handled identically, except that the IDE's list o
   + Note: We need to notify them with a **new email** so it can be properly noticed and acted upon. Don't CC them on an existing email thread, and don't ping them in a code review - those can easily be missed.
 * **src/vctools/crt/lkgsync/updatelkgmanifest.cmd**
   + When adding *headers* or *sources*, run this to update scripts used for synchronizing libraries team code into the Windows tree.
-* **src/SetupPackages/swix/crt.headers/files.base.swr**
-  + Update this list to get new *headers* picked up by the Visual Studio installers.
-* **src/SetupPackages/swix/crt.source/files.base.swr**
-  + Update this list to get new *sources* picked up by the Visual Studio installers.
+* **src/SetupPackages/swix/modern/Microsoft.VisualCpp.CRT.Headers.swixproj**
+  + Update this list to get new *headers* picked up by the Visual Studio installers. It has a wildcard for `*.hpp`.
+* **src/SetupPackages/swix/modern/Microsoft.VisualCpp.CRT.Source.swixproj**
+  + Update this list to get new *sources* picked up by the Visual Studio installers. It has wildcards for `*.cpp` and `*.hpp`.
 * **src/vctools/crt/copy_crt/copy_crt_early.vcxproj**
   + When adding *headers*, this is used by parts of the build that consume the "live" headers.
 * **src/qa/VC/FE/compiler/tests/cxx/modules/dependency-scanning/header-units/deps.cpp**
