@@ -1,8 +1,7 @@
-The following are lists of files that need to be updated whenever we add a header file, source file, or binary to the STL.
+The following are lists of files that need to be updated whenever we add a header file or source file to the STL.
 
 * "Headers" are consumed directly or indirectly by users. Headers can be **public**, which means we intend for customers to include them directly and we consider their names and contents contractual, like `<vector>`. We also have private headers which are internal implementation details, like `<xutility>`.
 * "Sources" are compiled into msvcp140.dll/libcpmt.lib/etc. For example, filesystem.cpp and xmath.hpp.
-* "Binaries" are arch/flavor-specific DLLs (and their PDBs). For example, bin\i386\onecore\msvcp140_codecvt_ids.dll and bin\i386\msvcp140_codecvt_ids.i386.onecore.pdb.
 
 Adds, renames, and deletes are handled identically, except that the IDE's list of extensionless headers should generally never stop mentioning names.
 
@@ -39,8 +38,6 @@ Adds, renames, and deletes are handled identically, except that the IDE's list o
   + When adding *headers* to `header-units.json`, this provides test coverage.
 * **infra/nuget/*.nuspec.template**
   + When adding *headers*, update the files in this directory. Use `rg bitset -g "infra/nuget/*.nuspec.template"` to search for precedent.
-* **src/vctools/crt/msdl_publishing/msdl_publishing.xml**
-  + When adding *binaries* for which we want to publish private symbols and binaries to the public symbol server, we need to add each architecture and flavor of the DLL and its PDB to this file under the corresponding architecture. We need to run `msdl_publishing/checkmsdlxml.cmd` to ensure edits are reflected in the local build.
 
 ## VS Internal Repo
 
