@@ -25,8 +25,6 @@ Adds, renames, and deletes are handled identically, except that the IDE's list o
   + When adding **Standard** *public headers*, add test coverage for Standard Library Header Units and Modules.
 
 ## MSVC Internal Repo
-* Notify the **vctowner** and **msvc-qb** aliases when editing any installer-related files.
-  + Note: We need to notify them with a **new email** so it can be properly noticed and acted upon. Don't CC them on an existing email thread, and don't ping them in a code review - those can easily be missed.
 * **src/SetupPackages/swix/modern/Microsoft.VisualCpp.CRT.Headers.swixproj**
   + Update this list to get new *headers* picked up by the Visual Studio installers. It has a wildcard for `*.hpp`.
 * **src/SetupPackages/swix/modern/Microsoft.VisualCpp.CRT.Source.swixproj**
