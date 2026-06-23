@@ -83,7 +83,6 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 - Updated `_MSVC_STL_UPDATE`. [#6271](https://github.com/microsoft/STL/pull/6271)
 
 # MSVC Build Tools 14.51
-<!-- When we create a GitHub release: edd1486e5fe753616b6fd3695da96f352b4092d2 -->
 This shipped in VS 2026 18.6.
 
 - Removed non-Standard features:
