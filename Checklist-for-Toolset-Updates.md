@@ -29,7 +29,7 @@ On your development machine:
 Toolset Update
 ===
 1. Create a new branch in your own fork.
-1. Edit `$/azure-devops/create-1es-hosted-pool.ps1` and `$/azure-devops/provision-image.ps1` as needed. You'll need to cycle locations in `create-1es-hosted-pool.ps1` and update version numbers in `provision-image.ps1` and elsewhere (see below).
+1. Edit `$/azure-devops/create-1es-hosted-pool.ps1` and `$/azure-devops/provision-image.ps1` as needed.
    * To find a new location, check [Azure Capacity Guidance][].
    * To view quota, see [Managing Quota on 1ES Hosted Pools][].
    * To find available VM sizes, check [Azure Internal Pricing][] and run:
@@ -40,7 +40,8 @@ Toolset Update
      ```pwsh
      (Get-AzVMImageSku -Location eastus2 -PublisherName MicrosoftWindowsServer -Offer WindowsServer).Skus
      ```
-1. To update version numbers:
+1. Cycle locations in `create-1es-hosted-pool.ps1`.
+1. Update version numbers:
    * MSVC
      + Checked in `$/CMakeLists.txt`
      + Checked in `$/stl/inc/yvals_core.h` (coarse-grained, limited by MSVC-internal toolset)
