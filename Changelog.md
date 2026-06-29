@@ -51,6 +51,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Fixed `mdspan` to require its `element_type` to be an object type. [#6251](https://github.com/microsoft/STL/pull/6251)
   * Fixed `start_lifetime_as()` and `start_lifetime_as_array()` to be `export`ed from the Standard Library Modules. [#6254](https://github.com/microsoft/STL/pull/6254)
   * Fixed a stack buffer overflow in `chrono::parse()` with modified widths. [#6270](https://github.com/microsoft/STL/pull/6270) [#6280](https://github.com/microsoft/STL/pull/6280)
+  * Fixed Special Math `ellint_2()` to return correct results when the angle is close to `2 * pi`. [#6346](https://github.com/microsoft/STL/pull/6346)
 - Improved performance:
   * Improved `<regex>` performance:
     + For lookahead assertions. [#6199](https://github.com/microsoft/STL/pull/6199)
@@ -67,19 +68,20 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Updated our LLVM submodule, including new tests. [#6265](https://github.com/microsoft/STL/pull/6265) [#6297](https://github.com/microsoft/STL/pull/6297)
   * Worked around more assertions in the `lerp()` test on ARM64. [#6266](https://github.com/microsoft/STL/pull/6266)
 - Code cleanups:
-  * Removed compiler bug workarounds. [#6197](https://github.com/microsoft/STL/pull/6197) [#6260](https://github.com/microsoft/STL/pull/6260) [#6282](https://github.com/microsoft/STL/pull/6282) [#6296](https://github.com/microsoft/STL/pull/6296)
+  * Removed compiler bug workarounds. [#6197](https://github.com/microsoft/STL/pull/6197) [#6260](https://github.com/microsoft/STL/pull/6260) [#6282](https://github.com/microsoft/STL/pull/6282) [#6296](https://github.com/microsoft/STL/pull/6296) [#6346](https://github.com/microsoft/STL/pull/6346)
   * Removed alternate codepaths for App and OneCore builds. [#6190](https://github.com/microsoft/STL/pull/6190)
   * Removed an unnecessary escape hatch in `<random>`. [#6246](https://github.com/microsoft/STL/pull/6246)
   * Various cleanups (described in detail in the PRs, not repeated here). [#6256](https://github.com/microsoft/STL/pull/6256) [#6306](https://github.com/microsoft/STL/pull/6306)
   * `<regex>` cleanups. [#6261](https://github.com/microsoft/STL/pull/6261)
 - Infrastructure improvements:
-  * Updated dependencies. [#6197](https://github.com/microsoft/STL/pull/6197) [#6260](https://github.com/microsoft/STL/pull/6260) [#6296](https://github.com/microsoft/STL/pull/6296)
-    + Updated MSVC Compiler to 19.52.36405.1 (now required).
+  * Updated dependencies. [#6197](https://github.com/microsoft/STL/pull/6197) [#6260](https://github.com/microsoft/STL/pull/6260) [#6296](https://github.com/microsoft/STL/pull/6296) [#6346](https://github.com/microsoft/STL/pull/6346)
+    + Updated MSVC Compiler to 19.52.36510 (now required).
     + Updated Clang to 22.1.3 (now required).
     + Updated CMake to 4.3.1 (now required).
-    + Updated Python to 3.14.5 (now required).
+    + Updated Python to 3.14.6 (now required).
     + Updated Windows 11 SDK to 10.0.28000 (now required for STL development, but not usage).
-    + Updated CUDA to 13.2.1.
+    + Updated CUDA to 13.3.0 (now required).
+    + Updated Boost.Math to 1.91.0.
 - Updated `_MSVC_STL_UPDATE`. [#6271](https://github.com/microsoft/STL/pull/6271)
 
 # MSVC Build Tools 14.51
