@@ -38,6 +38,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * [LWG-2746](https://cplusplus.github.io/LWG/issue2746) [#6234](https://github.com/microsoft/STL/pull/6234) Inconsistency between requirements for `emplace` between `optional` and `variant`
   * [LWG-3599](https://cplusplus.github.io/LWG/issue3599) [#6268](https://github.com/microsoft/STL/pull/6268) The `const` overload of `lazy_split_view::begin` should be constrained by `const Pattern`
   * [LWG-3662](https://cplusplus.github.io/LWG/issue3662) [#6235](https://github.com/microsoft/STL/pull/6235) `basic_string::append/assign(NTBS, pos, n)` suboptimal
+  * [LWG-3797](https://cplusplus.github.io/LWG/issue3797) [#6310](https://github.com/microsoft/STL/pull/6310) `elements_view` insufficiently constrained
   * [LWG-3831](https://cplusplus.github.io/LWG/issue3831) [#6227](https://github.com/microsoft/STL/pull/6227) Two-digit formatting of negative `year` is ambiguous
   * [LWG-3891](https://cplusplus.github.io/LWG/issue3891) [#6233](https://github.com/microsoft/STL/pull/6233) [LWG-3870](https://cplusplus.github.io/LWG/issue3870) breaks `std::expected<cv T, E>`
   * [LWG-4026](https://cplusplus.github.io/LWG/issue4026) [#6274](https://github.com/microsoft/STL/pull/6274) Assignment operators of `std::expected` should propagate triviality
