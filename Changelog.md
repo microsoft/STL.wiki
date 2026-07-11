@@ -63,6 +63,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Improved the ARM64/ARM64EC vectorized implementations of:
     + `reverse()` and `ranges::reverse`. [#6275](https://github.com/microsoft/STL/pull/6275)
   * Significantly improved the performance of 128-bit multiplications for ARM64/ARM64EC. [#6281](https://github.com/microsoft/STL/pull/6281)
+  * Slightly improved the performance of 128-bit multiplications for x86. [#6356](https://github.com/microsoft/STL/pull/6356)
 - Enhanced behavior:
   * Silenced a new compiler warning C4877 in the STL. [#6279](https://github.com/microsoft/STL/pull/6279)
 - Improved test coverage:
