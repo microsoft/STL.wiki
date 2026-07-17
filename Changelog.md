@@ -44,6 +44,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * [LWG-4026](https://cplusplus.github.io/LWG/issue4026) [#6274](https://github.com/microsoft/STL/pull/6274) Assignment operators of `std::expected` should propagate triviality
   * [LWG-4125](https://cplusplus.github.io/LWG/issue4125) [#6322](https://github.com/microsoft/STL/pull/6322) `move_iterator`'s default constructor should be constrained
   * [LWG-4218](https://cplusplus.github.io/LWG/issue4218) [#6324](https://github.com/microsoft/STL/pull/6324) Constraint recursion in `basic_const_iterator`'s relational operators due to ADL + [CWG-2369](https://cplusplus.github.io/CWG/issues/2369.html)
+  * [LWG-4223](https://cplusplus.github.io/LWG/issue4223) [#6305](https://github.com/microsoft/STL/pull/6305) Deduction guides for maps are mishandling tuples and references
   * [LWG-4314](https://cplusplus.github.io/LWG/issue4314) [#6244](https://github.com/microsoft/STL/pull/6244) Missing move in `mdspan` layout `mapping::operator()`
   * [LWG-4324](https://cplusplus.github.io/LWG/issue4324) [#6238](https://github.com/microsoft/STL/pull/6238) `unique_ptr<void>::operator*` is not SFINAE-friendly
   * [LWG-4481](https://cplusplus.github.io/LWG/issue4481) [#6232](https://github.com/microsoft/STL/pull/6232) Disallow `chrono::duration<const T, P>`
