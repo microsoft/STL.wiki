@@ -84,13 +84,14 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Various cleanups (described in detail in the PRs, not repeated here). [#6256](https://github.com/microsoft/STL/pull/6256) [#6306](https://github.com/microsoft/STL/pull/6306)
   * `<regex>` cleanups. [#6261](https://github.com/microsoft/STL/pull/6261) [#6289](https://github.com/microsoft/STL/pull/6289)
 - Infrastructure improvements:
-  * Updated dependencies. [#6197](https://github.com/microsoft/STL/pull/6197) [#6260](https://github.com/microsoft/STL/pull/6260) [#6296](https://github.com/microsoft/STL/pull/6296) [#6346](https://github.com/microsoft/STL/pull/6346)
-    + Updated MSVC Compiler to 19.52.36510 (now required).
+  * Updated the CI to use [Dpdsv6](https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/dpdsv6-series) VMs with local temporary storage. [#6362](https://github.com/microsoft/STL/pull/6362)
+  * Updated dependencies. [#6197](https://github.com/microsoft/STL/pull/6197) [#6260](https://github.com/microsoft/STL/pull/6260) [#6296](https://github.com/microsoft/STL/pull/6296) [#6346](https://github.com/microsoft/STL/pull/6346) [#6362](https://github.com/microsoft/STL/pull/6362)
+    + Updated MSVC Compiler to 19.52.36530 (now required).
     + Updated Clang to 22.1.3 (now required).
     + Updated CMake to 4.3.1 (now required).
     + Updated Python to 3.14.6 (now required).
     + Updated Windows 11 SDK to 10.0.28000 (now required for STL development, but not usage).
-    + Updated CUDA to 13.3.0 (now required).
+    + Updated CUDA to 13.3.1 (now required).
     + Updated Boost.Math to 1.91.0.
 - Updated `_MSVC_STL_UPDATE`. [#6271](https://github.com/microsoft/STL/pull/6271) [#6301](https://github.com/microsoft/STL/pull/6301) [#6351](https://github.com/microsoft/STL/pull/6351)
 
