@@ -84,6 +84,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Removed an unnecessary escape hatch in `<random>`. [#6246](https://github.com/microsoft/STL/pull/6246)
   * Various cleanups (described in detail in the PRs, not repeated here). [#6256](https://github.com/microsoft/STL/pull/6256) [#6306](https://github.com/microsoft/STL/pull/6306)
   * `<regex>` cleanups. [#6261](https://github.com/microsoft/STL/pull/6261) [#6289](https://github.com/microsoft/STL/pull/6289)
+  * Removed comments that were citing proposed resolutions for LWG issues, now that those issues have been officially resolved by the March 2026 meeting. [#6358](https://github.com/microsoft/STL/pull/6358)
 - Infrastructure improvements:
   * Updated the CI to use [Dpdsv6](https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/dpdsv6-series) VMs with local temporary storage. [#6362](https://github.com/microsoft/STL/pull/6362)
   * Updated dependencies. [#6197](https://github.com/microsoft/STL/pull/6197) [#6260](https://github.com/microsoft/STL/pull/6260) [#6296](https://github.com/microsoft/STL/pull/6296) [#6346](https://github.com/microsoft/STL/pull/6346) [#6362](https://github.com/microsoft/STL/pull/6362)
