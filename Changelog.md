@@ -66,6 +66,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + For empty alternatives. [#6249](https://github.com/microsoft/STL/pull/6249)
     + For `regex_iterator`. [#6262](https://github.com/microsoft/STL/pull/6262)
     + For `?` quantifiers. [#6267](https://github.com/microsoft/STL/pull/6267)
+    + For non-capturing groups. [#6359](https://github.com/microsoft/STL/pull/6359)
   * Improved the ARM64/ARM64EC vectorized implementations of:
     + `reverse()` and `ranges::reverse`. [#6275](https://github.com/microsoft/STL/pull/6275)
   * Improved the performance of 128-bit multiplications:
