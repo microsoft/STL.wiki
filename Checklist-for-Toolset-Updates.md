@@ -75,7 +75,8 @@ Toolset Update
      + Selected in `$/azure-devops/provision-image.ps1`
 1. Run the following commands to update the pool names in `$/azure-devops/config.yml`:
    * Run `$/azure-devops/create-1es-hosted-pool.ps1 -VMSku 'Fasv6'` to update `x64SlowPoolName`.
-   * Run `$/azure-devops/create-1es-hosted-pool.ps1 -VMSku 'Fasv7'` to update `x64FastPoolName`.
+   * Run `$/azure-devops/create-1es-hosted-pool.ps1 -VMSku 'Fasv7'` to update `x64MediumPoolName`.
+   * Run `$/azure-devops/create-1es-hosted-pool.ps1 -VMSku 'Fadsv7'` to update `x64FastPoolName`.
    * Run `$/azure-devops/create-1es-hosted-pool.ps1 -VMSku 'Dpdsv6'` to update `arm64PoolName`.
    * You can run these commands in parallel.
    * This should take approximately 40 minutes. Update this page if the expected time seems to be consistently wrong.
