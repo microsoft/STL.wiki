@@ -87,7 +87,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * `<regex>` cleanups. [#6261](https://github.com/microsoft/STL/pull/6261) [#6289](https://github.com/microsoft/STL/pull/6289)
   * Removed comments that were citing proposed resolutions for LWG issues, now that those issues have been officially resolved by the March 2026 meeting. [#6358](https://github.com/microsoft/STL/pull/6358)
 - Infrastructure improvements:
-  * Updated the CI to use [Dpdsv6](https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/dpdsv6-series) VMs with local temporary storage. [#6362](https://github.com/microsoft/STL/pull/6362)
+  * Updated the CI to use [Dpdsv6](https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/dpdsv6-series) and [Fadsv7](https://learn.microsoft.com/azure/virtual-machines/sizes/compute-optimized/fadsv7-series) VMs with local temporary storage. [#6362](https://github.com/microsoft/STL/pull/6362) [#6370](https://github.com/microsoft/STL/pull/6370)
   * Updated dependencies. [#6197](https://github.com/microsoft/STL/pull/6197) [#6260](https://github.com/microsoft/STL/pull/6260) [#6296](https://github.com/microsoft/STL/pull/6296) [#6346](https://github.com/microsoft/STL/pull/6346) [#6362](https://github.com/microsoft/STL/pull/6362)
     + Updated MSVC Compiler to 19.52.36530 (now required).
     + Updated Clang to 22.1.3 (now required).
