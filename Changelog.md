@@ -60,6 +60,8 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Fixed Special Math `ellint_2()` to return correct results when the angle is close to `2 * pi`. [#6346](https://github.com/microsoft/STL/pull/6346)
   * Fixed the ARM64/ARM64EC vectorized implementation of `wstring::find_first_of()` to avoid an infinite loop. [#6345](https://github.com/microsoft/STL/pull/6345)
     + This fixed a regression that was introduced by [#6141](https://github.com/microsoft/STL/pull/6141) in the MSVC Build Tools 14.51, and the fix was backported to that release.
+  * Fixed the ARM64/ARM64EC vectorized implementation of the `minmax_element()` family to correctly handle very specific patterns of unsigned elements. [#6376](https://github.com/microsoft/STL/pull/6376)
+    + This fixed a regression that was introduced by [#5949](https://github.com/microsoft/STL/pull/5949) in the MSVC Build Tools 14.51.
   * Fixed `piecewise_linear_distribution`'s behavior when consecutive weights are nearly equal. [#6350](https://github.com/microsoft/STL/pull/6350)
 - Improved performance:
   * Improved `<regex>` performance:
