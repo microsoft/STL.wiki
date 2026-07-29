@@ -84,7 +84,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 - Improved test coverage:
   * Updated tests for upcoming compiler changes. [#6165](https://github.com/microsoft/STL/pull/6165)
   * Fixed CodeQL warnings in Python test scripts. [#6230](https://github.com/microsoft/STL/pull/6230)
-  * Updated our LLVM submodule, including new tests. [#6265](https://github.com/microsoft/STL/pull/6265) [#6297](https://github.com/microsoft/STL/pull/6297)
+  * Updated our LLVM submodule, including new tests. [#6265](https://github.com/microsoft/STL/pull/6265) [#6297](https://github.com/microsoft/STL/pull/6297) [#6385](https://github.com/microsoft/STL/pull/6385)
   * Worked around more assertions in the `lerp()` test on ARM64. [#6266](https://github.com/microsoft/STL/pull/6266)
 - Code cleanups:
   * Removed compiler bug workarounds. [#6197](https://github.com/microsoft/STL/pull/6197) [#6260](https://github.com/microsoft/STL/pull/6260) [#6282](https://github.com/microsoft/STL/pull/6282) [#6296](https://github.com/microsoft/STL/pull/6296) [#6346](https://github.com/microsoft/STL/pull/6346) [#6364](https://github.com/microsoft/STL/pull/6364)
@@ -97,8 +97,8 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + This was completed by [#5883](https://github.com/microsoft/STL/pull/5883) in the MSVC Build Tools 14.51.
 - Infrastructure improvements:
   * Updated the CI to use [Dpdsv6](https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/dpdsv6-series) and [Fadsv7](https://learn.microsoft.com/azure/virtual-machines/sizes/compute-optimized/fadsv7-series) VMs with local temporary storage. [#6362](https://github.com/microsoft/STL/pull/6362) [#6370](https://github.com/microsoft/STL/pull/6370)
-  * Updated dependencies. [#6197](https://github.com/microsoft/STL/pull/6197) [#6260](https://github.com/microsoft/STL/pull/6260) [#6296](https://github.com/microsoft/STL/pull/6296) [#6346](https://github.com/microsoft/STL/pull/6346) [#6362](https://github.com/microsoft/STL/pull/6362)
-    + Updated MSVC Compiler to 19.52.36530 (now required).
+  * Updated dependencies. [#6197](https://github.com/microsoft/STL/pull/6197) [#6260](https://github.com/microsoft/STL/pull/6260) [#6296](https://github.com/microsoft/STL/pull/6296) [#6346](https://github.com/microsoft/STL/pull/6346) [#6362](https://github.com/microsoft/STL/pull/6362) [#6385](https://github.com/microsoft/STL/pull/6385)
+    + Updated MSVC Compiler to 19.52.36615 (now required).
     + Updated Clang to 22.1.3 (now required).
     + Updated CMake to 4.3.1 (now required).
     + Updated Python to 3.14.6 (now required).
