@@ -31,6 +31,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 <!-- This shipped in VS 2026 18.x. -->
 
 ## MSVC Build Tools 14.52 Preview
+- The STL is **C++23 feature complete**.
 - Merged C++23 features:
   * [P0533R9](https://wg21.link/P0533R9) [#6413](https://github.com/microsoft/STL/pull/6413) `constexpr` For `<cmath>` And `<cstdlib>`
     + Initially supported for MSVC only, under the compiler option `/Zc:cmath`. (Clang and EDG support will be enabled when the necessary compiler machinery becomes available.)
