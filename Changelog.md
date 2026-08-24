@@ -32,6 +32,8 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 
 ## MSVC Build Tools 14.52 Preview
 - Merged C++23 features:
+  * [P0533R9](https://wg21.link/P0533R9) [#6413](https://github.com/microsoft/STL/pull/6413) `constexpr` For `<cmath>` And `<cstdlib>`
+    + Initially supported for MSVC only, under the compiler option `/Zc:cmath`. (Clang and EDG support will be enabled when the necessary compiler machinery becomes available.)
   * [P2674R1](https://wg21.link/P2674R1) [#6260](https://github.com/microsoft/STL/pull/6260) `is_implicit_lifetime`
     + Now implemented for EDG. Previously implemented for Clang by [#5445](https://github.com/microsoft/STL/pull/5445) and for MSVC by [#6095](https://github.com/microsoft/STL/pull/6095) in MSVC Build Tools 14.51.
 - Merged LWG issue resolutions:
