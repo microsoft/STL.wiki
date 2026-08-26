@@ -90,7 +90,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Updated our LLVM submodule, including new tests. [#6265](https://github.com/microsoft/STL/pull/6265) [#6297](https://github.com/microsoft/STL/pull/6297) [#6385](https://github.com/microsoft/STL/pull/6385) [#6395](https://github.com/microsoft/STL/pull/6395)
   * Worked around more assertions in the `lerp()` test on ARM64. [#6266](https://github.com/microsoft/STL/pull/6266)
 - Code cleanups:
-  * Removed compiler bug workarounds. [#6197](https://github.com/microsoft/STL/pull/6197) [#6260](https://github.com/microsoft/STL/pull/6260) [#6282](https://github.com/microsoft/STL/pull/6282) [#6296](https://github.com/microsoft/STL/pull/6296) [#6346](https://github.com/microsoft/STL/pull/6346) [#6364](https://github.com/microsoft/STL/pull/6364)
+  * Removed compiler bug workarounds. [#6197](https://github.com/microsoft/STL/pull/6197) [#6260](https://github.com/microsoft/STL/pull/6260) [#6282](https://github.com/microsoft/STL/pull/6282) [#6296](https://github.com/microsoft/STL/pull/6296) [#6346](https://github.com/microsoft/STL/pull/6346) [#6364](https://github.com/microsoft/STL/pull/6364) [#6419](https://github.com/microsoft/STL/pull/6419)
   * Removed alternate codepaths for App and OneCore builds. [#6190](https://github.com/microsoft/STL/pull/6190)
   * Removed an unnecessary escape hatch in `<random>`. [#6246](https://github.com/microsoft/STL/pull/6246)
   * Various cleanups (described in detail in the PRs, not repeated here). [#6256](https://github.com/microsoft/STL/pull/6256) [#6306](https://github.com/microsoft/STL/pull/6306)
@@ -101,11 +101,11 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 - Infrastructure improvements:
   * Updated the CI to use [Dpdsv6](https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/dpdsv6-series) and [Fadsv7](https://learn.microsoft.com/azure/virtual-machines/sizes/compute-optimized/fadsv7-series) VMs with local temporary storage. [#6362](https://github.com/microsoft/STL/pull/6362) [#6370](https://github.com/microsoft/STL/pull/6370)
   * Pinned GitHub Actions to full-length commit hashes instead of major version numbers. [#6409](https://github.com/microsoft/STL/pull/6409)
-  * Updated dependencies. [#6197](https://github.com/microsoft/STL/pull/6197) [#6260](https://github.com/microsoft/STL/pull/6260) [#6296](https://github.com/microsoft/STL/pull/6296) [#6346](https://github.com/microsoft/STL/pull/6346) [#6362](https://github.com/microsoft/STL/pull/6362) [#6385](https://github.com/microsoft/STL/pull/6385)
-    + Updated MSVC Compiler to 19.52.36615 (now required).
+  * Updated dependencies. [#6197](https://github.com/microsoft/STL/pull/6197) [#6260](https://github.com/microsoft/STL/pull/6260) [#6296](https://github.com/microsoft/STL/pull/6296) [#6346](https://github.com/microsoft/STL/pull/6346) [#6362](https://github.com/microsoft/STL/pull/6362) [#6385](https://github.com/microsoft/STL/pull/6385) [#6419](https://github.com/microsoft/STL/pull/6419)
+    + Updated MSVC Compiler to 19.52.36629 (now required).
     + Updated Clang to 22.1.3 (now required).
     + Updated CMake to 4.3.1 (now required).
-    + Updated Python to 3.14.6 (now required).
+    + Updated Python to 3.14.7 (now required).
     + Updated Windows 11 SDK to 10.0.28000 (now required for STL development, but not usage).
     + Updated CUDA to 13.3.1 (now required).
     + Updated Boost.Math to 1.91.0.
