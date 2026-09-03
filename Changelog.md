@@ -75,6 +75,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + For `regex_iterator`. [#6262](https://github.com/microsoft/STL/pull/6262)
     + For `?` quantifiers. [#6267](https://github.com/microsoft/STL/pull/6267)
     + For non-capturing groups. [#6359](https://github.com/microsoft/STL/pull/6359)
+    + For `match_results`. [#6423](https://github.com/microsoft/STL/pull/6423)
   * Added ARM64 SVE vectorized implementations of:
     + `replace()` and `ranges::replace`. [#6195](https://github.com/microsoft/STL/pull/6195)
   * Improved the ARM64/ARM64EC vectorized implementations of:
