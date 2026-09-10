@@ -112,7 +112,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
     + Updated Windows 11 SDK to 10.0.28000 (now required for STL development, but not usage).
     + Updated CUDA to 13.3.1 (now required).
     + Updated Boost.Math to 1.91.0.
-- Updated `_MSVC_STL_UPDATE`. [#6271](https://github.com/microsoft/STL/pull/6271) [#6301](https://github.com/microsoft/STL/pull/6301) [#6351](https://github.com/microsoft/STL/pull/6351) [#6393](https://github.com/microsoft/STL/pull/6393)
+- Updated `_MSVC_STL_UPDATE`. [#6271](https://github.com/microsoft/STL/pull/6271) [#6301](https://github.com/microsoft/STL/pull/6301) [#6351](https://github.com/microsoft/STL/pull/6351) [#6393](https://github.com/microsoft/STL/pull/6393) [#6433](https://github.com/microsoft/STL/pull/6433)
 
 # MSVC Build Tools 14.51
 This shipped in VS 2026 18.6.
