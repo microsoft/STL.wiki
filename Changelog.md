@@ -105,6 +105,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Recorded that [P3235R3](https://wg21.link/P3235R3) "`std::print` More Types Faster With Less Memory" has been fully implemented. [#6377](https://github.com/microsoft/STL/issues/6377)
     + This was completed by [#5883](https://github.com/microsoft/STL/pull/5883) in the MSVC Build Tools 14.51.
   * Removed broken, inactive test code. [#6415](https://github.com/microsoft/STL/pull/6415)
+  * Simplified how the vectorized implementations of the `minmax_element()` family handle signed versus unsigned elements. [#6450](https://github.com/microsoft/STL/pull/6450)
 - Infrastructure improvements:
   * Updated the CI to use [Dpdsv6](https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/dpdsv6-series) and [Fadsv7](https://learn.microsoft.com/azure/virtual-machines/sizes/compute-optimized/fadsv7-series) VMs with local temporary storage. [#6362](https://github.com/microsoft/STL/pull/6362) [#6370](https://github.com/microsoft/STL/pull/6370) [#6444](https://github.com/microsoft/STL/pull/6444)
   * Pinned GitHub Actions to full-length commit hashes instead of major version numbers. [#6409](https://github.com/microsoft/STL/pull/6409)
