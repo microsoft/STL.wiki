@@ -101,6 +101,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Removed an unnecessary escape hatch in `<random>`. [#6246](https://github.com/microsoft/STL/pull/6246)
   * Various cleanups (described in detail in the PRs, not repeated here). [#6256](https://github.com/microsoft/STL/pull/6256) [#6306](https://github.com/microsoft/STL/pull/6306)
   * `<regex>` cleanups. [#6261](https://github.com/microsoft/STL/pull/6261) [#6289](https://github.com/microsoft/STL/pull/6289) [#6441](https://github.com/microsoft/STL/pull/6441)
+  * `<charconv>` cleanups. [#6440](https://github.com/microsoft/STL/pull/6440)
   * Removed comments that were citing proposed resolutions for LWG issues, now that those issues have been officially resolved by the November 2025 and March 2026 meetings. [#6358](https://github.com/microsoft/STL/pull/6358) [#6416](https://github.com/microsoft/STL/pull/6416)
   * Recorded that [P3235R3](https://wg21.link/P3235R3) "`std::print` More Types Faster With Less Memory" has been fully implemented. [#6377](https://github.com/microsoft/STL/issues/6377)
     + This was completed by [#5883](https://github.com/microsoft/STL/pull/5883) in the MSVC Build Tools 14.51.
