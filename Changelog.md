@@ -80,6 +80,9 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Added ARM64 SVE vectorized implementations of:
     + `replace()` and `ranges::replace`. [#6195](https://github.com/microsoft/STL/pull/6195)
     + `remove()`, `remove_copy()`, `ranges::remove`, and `ranges::remove_copy`. [#6407](https://github.com/microsoft/STL/pull/6407)
+    + `bitset`'s conversions to/from strings: [#6420](https://github.com/microsoft/STL/pull/6420)
+      - `bitset::to_string()` and `operator<<(basic_ostream&, const bitset&)`.
+      - `bitset`'s constructors from strings and `operator>>(basic_istream&, bitset&)`.
   * Improved the ARM64/ARM64EC vectorized implementations of:
     + `reverse()` and `ranges::reverse`. [#6275](https://github.com/microsoft/STL/pull/6275)
   * Improved the performance of 128-bit multiplications:
