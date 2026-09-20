@@ -29,7 +29,7 @@ On your development machine:
 Toolset Update
 ===
 1. Create a new branch in your own fork.
-1. Edit `$/azure-devops/create-1es-hosted-pool.ps1` and `$/azure-devops/provision-image.ps1` as needed.
+1. Edit `azure-devops/create-1es-hosted-pool.ps1` and `azure-devops/provision-image.ps1` as needed.
    * To find a new location, check [Azure Capacity Guidance][].
    * To view quota, see [Managing Quota on 1ES Hosted Pools][].
    * To find available VM sizes, check [Azure Internal Pricing][] and run:
@@ -43,39 +43,39 @@ Toolset Update
 1. Cycle locations in `create-1es-hosted-pool.ps1`.
 1. Update version numbers:
    * MSVC
-     + Checked in `$/CMakeLists.txt`
-     + Checked in `$/stl/inc/yvals_core.h` (coarse-grained, limited by MSVC-internal toolset)
+     + Checked in `CMakeLists.txt`
+     + Checked in `stl/inc/yvals_core.h` (coarse-grained, limited by MSVC-internal toolset)
    * WinSDK
-     + Mentioned in `$/README.md`
-     + Checked in `$/CMakeLists.txt`
-     + Selected in `$/azure-devops/provision-image.ps1`
+     + Mentioned in `README.md`
+     + Checked in `CMakeLists.txt`
+     + Selected in `azure-devops/provision-image.ps1`
      + Should match MSVC-internal `.corext/Configs/default.config`
    * CMake
-     + Checked in `$/**/CMakeLists.txt`
+     + Checked in `**/CMakeLists.txt`
    * Python
-     + Mentioned in `$/README.md`
-     + Checked in `$/tests/CMakeLists.txt`
-     + Selected in `$/azure-devops/provision-image.ps1`
+     + Mentioned in `README.md`
+     + Checked in `tests/CMakeLists.txt`
+     + Selected in `azure-devops/provision-image.ps1`
    * Clang
-     + Mentioned in `$/README.md`
-     + Checked in `$/stl/inc/yvals_core.h` (coarse-grained)
-     + Follow update instructions in `$/.clang-format`
-     + Checked in `$/tools/format/CMakeLists.txt`
+     + Mentioned in `README.md`
+     + Checked in `stl/inc/yvals_core.h` (coarse-grained)
+     + Follow update instructions in `.clang-format`
+     + Checked in `tools/format/CMakeLists.txt`
      + Update table in [Macro _MSVC_STL_UPDATE][]
      + Should match MSVC-internal `.corext/Configs/default.config`, `src/qa/distrib.yaml`, `src/vctools/setenv/setenv_common.cmd`
      + Search for more MSVC-internal files mentioning the old `LLVM<nn>` version
    * CUDA
-     + Checked in `$/stl/inc/yvals_core.h`
-     + Selected in `$/azure-devops/provision-image.ps1`
+     + Checked in `stl/inc/yvals_core.h`
+     + Selected in `azure-devops/provision-image.ps1`
      + Update table in [Macro _MSVC_STL_UPDATE][]
    * boost-math
      + The GitHub submodule should match MSVC-internal `src/vctools/vcpkg_overlay_ports/boost-math`
      + Follow the instructions at MSVC-internal `src/vctools/docs/src/workflow_demos/OpenSourceDependencies/oss_dependency.md` to update Central Feed Services
    * PowerShell
-     + Selected in `$/azure-devops/provision-image.ps1`
-1. Run the following commands to update the pool names in `$/azure-devops/config.yml`:
-   * Run `$/azure-devops/create-1es-hosted-pool.ps1 -VMSku 'Fadsv7'` to update `x64PoolName`.
-   * Run `$/azure-devops/create-1es-hosted-pool.ps1 -VMSku 'Dpdsv6'` to update `arm64PoolName`.
+     + Selected in `azure-devops/provision-image.ps1`
+1. In `azure-devops`, run the following commands to update the pool names in `azure-devops/config.yml`:
+   * Run `.\create-1es-hosted-pool.ps1 -VMSku 'Fadsv7'` to update `x64PoolName`.
+   * Run `.\create-1es-hosted-pool.ps1 -VMSku 'Dpdsv6'` to update `arm64PoolName`.
    * You can run these commands in parallel.
    * This should take approximately 40 minutes. Update this page if the expected time seems to be consistently wrong.
 1. Create/update a PR from your branch to microsoft/STL.
