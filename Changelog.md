@@ -1,11 +1,10 @@
 # Table of Contents
+- [MSVC Build Tools 14.53 Preview](#msvc-build-tools-1453-preview)
 - [MSVC Build Tools 14.52 Preview](#msvc-build-tools-1452-preview) - see the [VS 2026 Insiders Release Notes][]
 - [MSVC Build Tools 14.51](#msvc-build-tools-1451) - latest production version, see the [VS 2026 Release Notes][]
 - [MSVC Build Tools 14.50](#msvc-build-tools-1450)
 - [VS 2022 Changelog][] - see the [VS 2022 Release History][]
 - [VS 2019 Changelog][] - see the [VS 2019 Release History][]
-
-C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][std_options] compiler options.
 
 [This C++ Team Blog post][preview_build_tools] explains how to use the newest build tools (i.e. compiler/linker/libraries):
 
@@ -16,6 +15,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * PowerShell: Pass `-Preview` to `Launch-VsDevShell.ps1`.
   * IDE/MSBuild: Set `MSVC Build Tools Version` to `Latest supported` and set `Use MSVC Build Tools Preview` to `Yes`.
 - Verify that `cl.exe` prints its version number with "(PREVIEW)".
+- C++23 features generally require the [`/std:c++23` or `/std:c++latest`][std_options] compiler options.
 
 [VS 2026 Insiders Release Notes]: https://learn.microsoft.com/visualstudio/releases/2026/release-notes-insiders
 [VS 2026 Release Notes]: https://learn.microsoft.com/visualstudio/releases/2026/release-notes
@@ -26,8 +26,15 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
 [std_options]: https://learn.microsoft.com/cpp/build/reference/std-specify-language-standard-version
 [preview_build_tools]: https://devblogs.microsoft.com/cppblog/microsoft-c-msvc-build-tools-v14-51-preview-released-how-to-opt-in/
 
-# MSVC Build Tools 14.52
+# MSVC Build Tools 14.53
 <!-- When we create a GitHub release: COMMIT -->
+<!-- This shipped in VS 2026 18.x. -->
+
+## MSVC Build Tools 14.53 Preview
+- No changes yet.
+
+# MSVC Build Tools 14.52
+<!-- When we create a GitHub release: f023531d8fd0fd668ba9331b349637930611781a -->
 <!-- This shipped in VS 2026 18.x. -->
 
 ## MSVC Build Tools 14.52 Preview
