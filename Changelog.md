@@ -89,6 +89,7 @@ C++23 features generally require the [`/std:c++23preview` or `/std:c++latest`][s
   * Improved the performance of 128-bit multiplications:
     + Significantly for ARM64/ARM64EC. [#6281](https://github.com/microsoft/STL/pull/6281)
     + Slightly for x86. [#6356](https://github.com/microsoft/STL/pull/6356)
+  * Improved the performance of comparing `<random>` distributions. [#6454](https://github.com/microsoft/STL/pull/6454)
 - Enhanced behavior:
   * Silenced a new compiler warning C4877 in the STL. [#6279](https://github.com/microsoft/STL/pull/6279)
 - Improved test coverage:
