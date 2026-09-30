@@ -73,6 +73,8 @@ Toolset Update
      + Follow the instructions at MSVC-internal `src/vctools/docs/src/workflow_demos/OpenSourceDependencies/oss_dependency.md` to update Central Feed Services
    * PowerShell
      + Selected in `azure-devops/provision-image.ps1`
+   * `_MSVC_STL_UPDATE`
+     + Defined in `stl/inc/yvals_core.h`
 1. In `azure-devops`, run the following commands to update the pool names in `azure-devops/config.yml`:
    * Run `.\create-1es-hosted-pool.ps1 -VMSku 'Fadsv7'` to update `x64PoolName`.
    * Run `.\create-1es-hosted-pool.ps1 -VMSku 'Dpdsv6'` to update `arm64PoolName`.
