@@ -38,6 +38,7 @@
     + `unique()`, `unique_copy()`, `ranges::unique`, `ranges::unique_copy`. [#6462](https://github.com/microsoft/STL/pull/6462)
   * Added ARM64 SVE2 vectorized implementations of:
     + `find_first_of()`, `ranges::find_first_of`, `basic_string::find_first_of()`, and `basic_string_view::find_first_of()` for 1-byte and 2-byte elements. [#6468](https://github.com/microsoft/STL/pull/6468)
+  * Improved the performance of signed 128-bit multiplications. [#6406](https://github.com/microsoft/STL/pull/6406)
 - Improved test coverage:
   * Updated our LLVM submodule, including new tests. [#6469](https://github.com/microsoft/STL/pull/6469)
 - Code cleanups:
