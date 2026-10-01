@@ -35,6 +35,8 @@
   * [LWG-4293](https://cplusplus.github.io/LWG/issue4293) [#6437](https://github.com/microsoft/STL/pull/6437) `span::subspan`/`first`/`last` chooses wrong constructor when `T` is `const`-qualified `bool`
 - Improved test coverage:
   * Updated our LLVM submodule, including new tests. [#6469](https://github.com/microsoft/STL/pull/6469)
+- Code cleanups:
+  * Simplified the vectorized implementations of the `minmax_element()` family. [#6459](https://github.com/microsoft/STL/pull/6459)
 - Infrastructure improvements:
   * Updated dependencies. [#6469](https://github.com/microsoft/STL/pull/6469)
     + Updated MSVC Compiler to 19.52.36815 (now required).
