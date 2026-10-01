@@ -31,7 +31,12 @@
 <!-- This shipped in VS 2026 18.x. -->
 
 ## MSVC Build Tools 14.53 Preview
-- No changes yet.
+- Improved test coverage:
+  * Updated our LLVM submodule, including new tests. [#6469](https://github.com/microsoft/STL/pull/6469)
+- Infrastructure improvements:
+  * Updated dependencies. [#6469](https://github.com/microsoft/STL/pull/6469)
+    + Updated MSVC Compiler to 19.52.36815 (now required).
+- Updated `_MSVC_STL_UPDATE`. [#6469](https://github.com/microsoft/STL/pull/6469)
 
 # MSVC Build Tools 14.52
 <!-- When we create a GitHub release: f023531d8fd0fd668ba9331b349637930611781a -->
