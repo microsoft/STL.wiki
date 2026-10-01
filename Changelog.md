@@ -34,6 +34,8 @@
 - Merged LWG issue resolutions:
   * [LWG-4121](https://cplusplus.github.io/LWG/issue4121) [#6457](https://github.com/microsoft/STL/pull/6457) `ranges::to` constructs associative containers via `c.emplace(c.end(), *it)`
   * [LWG-4293](https://cplusplus.github.io/LWG/issue4293) [#6437](https://github.com/microsoft/STL/pull/6437) `span::subspan`/`first`/`last` chooses wrong constructor when `T` is `const`-qualified `bool`
+- Fixed bugs:
+  * Fixed `chrono::month` and `chrono::weekday` arithmetic to avoid integer overflow for extreme inputs. [#6466](https://github.com/microsoft/STL/pull/6466)
 - Improved performance:
   * Improved `<regex>` performance:
     + For greedy loops over fixed strings. [#6464](https://github.com/microsoft/STL/pull/6464)
