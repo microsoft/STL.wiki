@@ -31,6 +31,8 @@
 <!-- This shipped in VS 2026 18.x. -->
 
 ## MSVC Build Tools 14.53 Preview
+- Merged LWG issue resolutions:
+  * [LWG-4293](https://cplusplus.github.io/LWG/issue4293) [#6437](https://github.com/microsoft/STL/pull/6437) `span::subspan`/`first`/`last` chooses wrong constructor when `T` is `const`-qualified `bool`
 - Improved test coverage:
   * Updated our LLVM submodule, including new tests. [#6469](https://github.com/microsoft/STL/pull/6469)
 - Infrastructure improvements:
