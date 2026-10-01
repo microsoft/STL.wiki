@@ -34,6 +34,8 @@
 - Merged LWG issue resolutions:
   * [LWG-4293](https://cplusplus.github.io/LWG/issue4293) [#6437](https://github.com/microsoft/STL/pull/6437) `span::subspan`/`first`/`last` chooses wrong constructor when `T` is `const`-qualified `bool`
 - Improved performance:
+  * Improved `<regex>` performance:
+    + For greedy loops over fixed strings. [#6464](https://github.com/microsoft/STL/pull/6464)
   * Added ARM64 SVE vectorized implementations of:
     + `unique()`, `unique_copy()`, `ranges::unique`, `ranges::unique_copy`. [#6462](https://github.com/microsoft/STL/pull/6462)
   * Added ARM64 SVE2 vectorized implementations of:
