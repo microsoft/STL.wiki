@@ -41,7 +41,7 @@
     + This optimization was introduced by [#1810](https://github.com/microsoft/STL/pull/1810) in the MSVC Build Tools 14.30 / VS 2022 17.0.
 - Improved performance:
   * Improved `<regex>` performance:
-    + For greedy loops over fixed strings. [#6464](https://github.com/microsoft/STL/pull/6464)
+    + For greedy loops over fixed strings. [#6464](https://github.com/microsoft/STL/pull/6464) [#6486](https://github.com/microsoft/STL/pull/6486)
     + For greedy wildcard loops. [#6475](https://github.com/microsoft/STL/pull/6475)
   * Added ARM64 SVE vectorized implementations of:
     + `unique()`, `unique_copy()`, `ranges::unique`, `ranges::unique_copy`. [#6462](https://github.com/microsoft/STL/pull/6462)
