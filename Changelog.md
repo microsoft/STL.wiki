@@ -39,6 +39,8 @@
   * Fixed `chrono::month` and `chrono::weekday` arithmetic to avoid integer overflow for extreme inputs. [#6466](https://github.com/microsoft/STL/pull/6466)
   * Removed an optimization in `ranges::find` for the uncommon case of contiguous ranges with unreachable sentinels, after repeatedly encountering correctness issues in this extreme use of `memchr()`. [#6491](https://github.com/microsoft/STL/pull/6491)
     + This optimization was introduced by [#1810](https://github.com/microsoft/STL/pull/1810) in the MSVC Build Tools 14.30 / VS 2022 17.0.
+  * Fixed Clang compiler errors when calling `find()` and `ranges::find` with elements that have defaulted equality comparisons. [#6298](https://github.com/microsoft/STL/pull/6298)
+    + This fixed a regression that was introduced by [#5767](https://github.com/microsoft/STL/pull/5767) in the MSVC Build Tools 14.51.
 - Improved performance:
   * Improved `<regex>` performance:
     + For greedy loops over fixed strings. [#6464](https://github.com/microsoft/STL/pull/6464) [#6486](https://github.com/microsoft/STL/pull/6486)
