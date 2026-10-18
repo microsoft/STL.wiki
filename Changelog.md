@@ -35,6 +35,7 @@
   * [LWG-4121](https://cplusplus.github.io/LWG/issue4121) [#6457](https://github.com/microsoft/STL/pull/6457) `ranges::to` constructs associative containers via `c.emplace(c.end(), *it)`
   * [LWG-4293](https://cplusplus.github.io/LWG/issue4293) [#6437](https://github.com/microsoft/STL/pull/6437) `span::subspan`/`first`/`last` chooses wrong constructor when `T` is `const`-qualified `bool`
 - Fixed bugs:
+  * Fixed `regex_replace()` to replace a final zero-length match at the end of the input string. [#6485](https://github.com/microsoft/STL/pull/6485)
   * Fixed `chrono::month` and `chrono::weekday` arithmetic to avoid integer overflow for extreme inputs. [#6466](https://github.com/microsoft/STL/pull/6466)
   * Removed an optimization in `ranges::find` for the uncommon case of contiguous ranges with unreachable sentinels, after repeatedly encountering correctness issues in this extreme use of `memchr()`. [#6491](https://github.com/microsoft/STL/pull/6491)
     + This optimization was introduced by [#1810](https://github.com/microsoft/STL/pull/1810) in the MSVC Build Tools 14.30 / VS 2022 17.0.
