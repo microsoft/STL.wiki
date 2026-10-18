@@ -36,6 +36,8 @@
   * [LWG-4293](https://cplusplus.github.io/LWG/issue4293) [#6437](https://github.com/microsoft/STL/pull/6437) `span::subspan`/`first`/`last` chooses wrong constructor when `T` is `const`-qualified `bool`
 - Fixed bugs:
   * Fixed `chrono::month` and `chrono::weekday` arithmetic to avoid integer overflow for extreme inputs. [#6466](https://github.com/microsoft/STL/pull/6466)
+  * Removed an optimization in `ranges::find` for the uncommon case of contiguous ranges with unreachable sentinels, after repeatedly encountering correctness issues in this extreme use of `memchr()`. [#6491](https://github.com/microsoft/STL/pull/6491)
+    + This optimization was introduced by [#1810](https://github.com/microsoft/STL/pull/1810) in the MSVC Build Tools 14.30 / VS 2022 17.0.
 - Improved performance:
   * Improved `<regex>` performance:
     + For greedy loops over fixed strings. [#6464](https://github.com/microsoft/STL/pull/6464)
@@ -50,10 +52,13 @@
   * Updated our LLVM submodule, including new tests. [#6469](https://github.com/microsoft/STL/pull/6469)
 - Code cleanups:
   * Simplified the vectorized implementations of the `minmax_element()` family. [#6459](https://github.com/microsoft/STL/pull/6459)
-  * Removed compiler bug workarounds. [#6474](https://github.com/microsoft/STL/pull/6474)
+  * Removed compiler bug workarounds. [#6474](https://github.com/microsoft/STL/pull/6474) [#6491](https://github.com/microsoft/STL/pull/6491)
 - Infrastructure improvements:
-  * Updated dependencies. [#6469](https://github.com/microsoft/STL/pull/6469)
-    + Updated MSVC Compiler to 19.52.36815 (now required).
+  * Updated dependencies. [#6469](https://github.com/microsoft/STL/pull/6469) [#6491](https://github.com/microsoft/STL/pull/6491)
+    + Updated MSVC Compiler to 19.53.36829 (now required).
+    + Updated Python to 3.15.0 (now required).
+    + Updated CUDA to 13.4.3.
+    + Updated Google Benchmark to 1.10.0.
 - Updated `_MSVC_STL_UPDATE`. [#6469](https://github.com/microsoft/STL/pull/6469)
 
 # MSVC Build Tools 14.52
