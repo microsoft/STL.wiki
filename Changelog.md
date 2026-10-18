@@ -50,6 +50,7 @@
   * Updated our LLVM submodule, including new tests. [#6469](https://github.com/microsoft/STL/pull/6469)
 - Code cleanups:
   * Simplified the vectorized implementations of the `minmax_element()` family. [#6459](https://github.com/microsoft/STL/pull/6459)
+  * Removed compiler bug workarounds. [#6474](https://github.com/microsoft/STL/pull/6474)
 - Infrastructure improvements:
   * Updated dependencies. [#6469](https://github.com/microsoft/STL/pull/6469)
     + Updated MSVC Compiler to 19.52.36815 (now required).
