@@ -59,6 +59,8 @@
   * Simplified `variant`'s spaceship operator. [#6447](https://github.com/microsoft/STL/pull/6447)
 - Improved test coverage:
   * Updated our LLVM submodule, including new tests. [#6469](https://github.com/microsoft/STL/pull/6469)
+- Improved documentation:
+  * Added and updated comments. [#6401](https://github.com/microsoft/STL/pull/6401) [#6482](https://github.com/microsoft/STL/pull/6482)
 - Code cleanups:
   * Simplified the vectorized implementations of the `minmax_element()` family. [#6459](https://github.com/microsoft/STL/pull/6459) [#6472](https://github.com/microsoft/STL/pull/6472) [#6495](https://github.com/microsoft/STL/pull/6495)
   * Removed compiler bug workarounds. [#6474](https://github.com/microsoft/STL/pull/6474) [#6491](https://github.com/microsoft/STL/pull/6491)
@@ -71,7 +73,7 @@
     + Updated Google Benchmark to 1.10.0.
 - Build system improvements:
   * Improved how CMake configures the STL's test coverage on ARM64. [#6384](https://github.com/microsoft/STL/pull/6384)
-- Updated `_MSVC_STL_UPDATE`. [#6469](https://github.com/microsoft/STL/pull/6469)
+- Updated `_MSVC_STL_UPDATE`. [#6469](https://github.com/microsoft/STL/pull/6469) [#6498](https://github.com/microsoft/STL/pull/6498)
 
 # MSVC Build Tools 14.52
 <!-- When we create a GitHub release: f023531d8fd0fd668ba9331b349637930611781a -->
