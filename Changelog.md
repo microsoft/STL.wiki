@@ -59,6 +59,7 @@
 - Code cleanups:
   * Simplified the vectorized implementations of the `minmax_element()` family. [#6459](https://github.com/microsoft/STL/pull/6459) [#6472](https://github.com/microsoft/STL/pull/6472)
   * Removed compiler bug workarounds. [#6474](https://github.com/microsoft/STL/pull/6474) [#6491](https://github.com/microsoft/STL/pull/6491)
+  * Various cleanups (described in detail in the PRs, not repeated here). [#6501](https://github.com/microsoft/STL/pull/6501)
 - Infrastructure improvements:
   * Updated dependencies. [#6469](https://github.com/microsoft/STL/pull/6469) [#6491](https://github.com/microsoft/STL/pull/6491)
     + Updated MSVC Compiler to 19.53.36829 (now required).
