@@ -7,11 +7,15 @@ On your development machine:
 2. [Install Azure PowerShell.](https://learn.microsoft.com/powershell/azure/install-azure-powershell)
    * To install:
      ```pwsh
-     Install-Module -Name Az -Scope CurrentUser -Repository PSGallery -Force
+     Install-Module -Name Az -Scope CurrentUser -Repository azure-powershell -Force
      ```
    * To sign in:
      ```pwsh
      Connect-AzAccount -Subscription 'CPP_STL_GitHub'
+     ```
+   * To check the latest available version:
+     ```pwsh
+     (Find-Module -Name Az -Repository azure-powershell).Version
      ```
    * To check the latest installed version:
      ```pwsh
