@@ -40,6 +40,7 @@ More Work
 * Ensure that `future<const T>` and `promise<const T>` work with the overhauled representation (was [#2599](https://github.com/microsoft/STL/issues/2599))
 * We should regularly *add* exports to prevent people from assuming they can use old DLLs
 * The `/ALTERNATENAME` machinery is a trainwreck of complexity; consider removing it
+  + See [MSVC-PR-802546](https://devdiv.visualstudio.com/DevDiv/_git/msvc/pullrequest/802546) "ATLMFC: Remove pre-Win10 fallbacks, take 2" for the `_AtlWinVerApi` technique taking advantage of [N5054](https://isocpp.org/files/papers/N5054.pdf) \[dcl.link\]/7.
 * Figure out a "no exceptions" story and clean out the weirdness of `_HAS_EXCEPTIONS=0`.
 * Number-suffixed types (`_Meow2`, `_Meow3`) should be cleaned up. The suffixes allowed us to change representations while avoiding ABI mismatch with the original names.
 
@@ -70,4 +71,3 @@ ABI-Breaking Developer Community Tickets
 * [Std::regex_error at memory location](https://developercommunity.visualstudio.com/t/std::regex_error-at-memory-location/249123)
 * [Bogus std::this_thread::sleep_for implementation](https://developercommunity.visualstudio.com/t/Bogus-std::this_thread::sleep_for-implem/58530)
 * [Grouping within repetition causes regex stack error](https://developercommunity.visualstudio.com/t/Grouping-within-repetition-causes-regex-/885115)
-
