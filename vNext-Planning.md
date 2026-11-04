@@ -8,10 +8,6 @@ Salvage The Old vNext Branch
 * Flat C exports
 * Remove `<experimental/filesystem>`
   + Has a large separately compiled component.
-* Remove `<hash_map>`, `<hash_set>`
-  + This could be done without breaking ABI.
-* Remove `tr1`
-  + This could be done without breaking ABI.
 * Other changes?
 * *Don't* salvage "vcplatform" - it has been superseded
 
