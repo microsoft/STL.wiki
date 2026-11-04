@@ -67,5 +67,4 @@ ABI-Breaking Developer Community Tickets
 * [C++ iostreams over 2 GB doesn't work on x64 platform](https://developercommunity.visualstudio.com/t/C-iostreams-over-2-GB-doesnt--wor/320893)
 * [regex complexity exception](https://developercommunity.visualstudio.com/t/regex-complexity-exception/86665)
 * [Std::regex_error at memory location](https://developercommunity.visualstudio.com/t/std::regex_error-at-memory-location/249123)
-* [Bogus std::this_thread::sleep_for implementation](https://developercommunity.visualstudio.com/t/Bogus-std::this_thread::sleep_for-implem/58530)
 * [Grouping within repetition causes regex stack error](https://developercommunity.visualstudio.com/t/Grouping-within-repetition-causes-regex-/885115)
