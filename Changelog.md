@@ -1,7 +1,7 @@
 # Table of Contents
-- [MSVC Build Tools 14.53 Preview](#msvc-build-tools-1453-preview)
-- [MSVC Build Tools 14.52 Preview](#msvc-build-tools-1452-preview) - see the [VS 2026 Insiders Release Notes][]
-- [MSVC Build Tools 14.51](#msvc-build-tools-1451) - latest production version, see the [VS 2026 Release Notes][]
+- [MSVC Build Tools 14.53 Preview](#msvc-build-tools-1453-preview)  - see the [VS 2026 Insiders Release Notes][]
+- [MSVC Build Tools 14.52](#msvc-build-tools-1452) - latest production version, see the [VS 2026 Release Notes][]
+- [MSVC Build Tools 14.51](#msvc-build-tools-1451)
 - [MSVC Build Tools 14.50](#msvc-build-tools-1450)
 - [VS 2022 Changelog][] - see the [VS 2022 Release History][]
 - [VS 2019 Changelog][] - see the [VS 2019 Release History][]
@@ -78,9 +78,8 @@
 
 # MSVC Build Tools 14.52
 <!-- When we create a GitHub release: f023531d8fd0fd668ba9331b349637930611781a -->
-<!-- This shipped in VS 2026 18.x. -->
+This shipped in VS 2026 18.12.
 
-## MSVC Build Tools 14.52 Preview
 - The STL is **C++23 feature complete**.
 - Merged C++23 features:
   * [P0533R9](https://wg21.link/P0533R9) [#6413](https://github.com/microsoft/STL/pull/6413) [#6430](https://github.com/microsoft/STL/pull/6430) [#6425](https://github.com/microsoft/STL/pull/6425) [#6434](https://github.com/microsoft/STL/pull/6434) [#6438](https://github.com/microsoft/STL/pull/6438) [#6446](https://github.com/microsoft/STL/pull/6446) [#6456](https://github.com/microsoft/STL/pull/6456) `constexpr` For `<cmath>` And `<cstdlib>`
