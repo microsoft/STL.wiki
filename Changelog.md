@@ -45,7 +45,7 @@
     + This optimization was introduced by [#1810](https://github.com/microsoft/STL/pull/1810) in the MSVC Build Tools 14.30 / VS 2022 17.0.
   * Fixed Clang compiler errors when calling `find()` and `ranges::find` with elements that have defaulted equality comparisons. [#6298](https://github.com/microsoft/STL/pull/6298)
     + This fixed a regression that was introduced by [#5767](https://github.com/microsoft/STL/pull/5767) in the MSVC Build Tools 14.51.
-  * Fixed a broken assertion message in the implementation of `syncstream`. [#6509](https://github.com/microsoft/STL/pull/6509)
+  * Fixed a broken assertion message in `<syncstream>`'s implementation. [#6509](https://github.com/microsoft/STL/pull/6509)
 - Improved performance:
   * Improved `<regex>` performance:
     + For greedy loops over fixed strings. [#6464](https://github.com/microsoft/STL/pull/6464) [#6486](https://github.com/microsoft/STL/pull/6486)
