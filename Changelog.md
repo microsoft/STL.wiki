@@ -58,6 +58,8 @@
   * Improved `independent_bits_engine` performance by making some computation `constexpr`. [#6497](https://github.com/microsoft/STL/pull/6497)
 - Enhanced behavior:
   * Simplified `variant`'s spaceship operator. [#6447](https://github.com/microsoft/STL/pull/6447)
+  * `complex<NonFloating>` now emits a compiler error explaining that it has unspecified behavior according to the Standard. [#5984](https://github.com/microsoft/STL/pull/5984)
+    + Deprecated since VS 2022 17.4 in November 2022.
 - Improved test coverage:
   * Updated our LLVM submodule, including new tests. [#6469](https://github.com/microsoft/STL/pull/6469)
 - Improved documentation:
