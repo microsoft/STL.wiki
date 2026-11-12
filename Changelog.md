@@ -64,13 +64,13 @@
   * Added and updated comments. [#6401](https://github.com/microsoft/STL/pull/6401) [#6482](https://github.com/microsoft/STL/pull/6482)
 - Code cleanups:
   * Simplified the vectorized implementations of the `minmax_element()` family. [#6459](https://github.com/microsoft/STL/pull/6459) [#6472](https://github.com/microsoft/STL/pull/6472) [#6495](https://github.com/microsoft/STL/pull/6495)
-  * Removed compiler bug workarounds. [#6474](https://github.com/microsoft/STL/pull/6474) [#6491](https://github.com/microsoft/STL/pull/6491)
+  * Removed compiler bug workarounds. [#6474](https://github.com/microsoft/STL/pull/6474) [#6491](https://github.com/microsoft/STL/pull/6491) [#6514](https://github.com/microsoft/STL/pull/6514)
   * Various cleanups (described in detail in the PRs, not repeated here). [#6501](https://github.com/microsoft/STL/pull/6501) [#6496](https://github.com/microsoft/STL/pull/6496) [#6503](https://github.com/microsoft/STL/pull/6503)
 - Infrastructure improvements:
-  * Updated dependencies. [#6469](https://github.com/microsoft/STL/pull/6469) [#6491](https://github.com/microsoft/STL/pull/6491)
-    + Updated MSVC Compiler to 19.53.36829 (now required).
-    + Updated Python to 3.15.0 (now required).
-    + Updated CUDA to 13.4.3.
+  * Updated dependencies. [#6469](https://github.com/microsoft/STL/pull/6469) [#6491](https://github.com/microsoft/STL/pull/6491) [#6514](https://github.com/microsoft/STL/pull/6514)
+    + Updated MSVC Compiler to 19.53.36930 (now required).
+    + Updated Python to 3.15.2 (now required).
+    + Updated CUDA to 13.5.0 (now required).
     + Updated Google Benchmark to 1.10.0.
 - Build system improvements:
   * Improved how CMake configures the STL's test coverage on ARM64. [#6384](https://github.com/microsoft/STL/pull/6384)
