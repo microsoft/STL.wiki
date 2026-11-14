@@ -70,6 +70,7 @@
   * Improved `<mutex>`'s implementation to use the normal machinery for debug assertion dialogs instead of attempting to print messages to `stderr`. [#6511](https://github.com/microsoft/STL/pull/6511)
 - Improved test coverage:
   * Updated our LLVM submodule, including new tests. [#6469](https://github.com/microsoft/STL/pull/6469)
+  * Improved tests to be more careful about including headers in the proper Standard modes. [#6516](https://github.com/microsoft/STL/pull/6516)
 - Improved documentation:
   * Added and updated comments. [#6401](https://github.com/microsoft/STL/pull/6401) [#6482](https://github.com/microsoft/STL/pull/6482)
 - Code cleanups:
