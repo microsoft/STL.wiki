@@ -46,6 +46,11 @@
   * Fixed Clang compiler errors when calling `find()` and `ranges::find` with elements that have defaulted equality comparisons. [#6298](https://github.com/microsoft/STL/pull/6298)
     + This fixed a regression that was introduced by [#5767](https://github.com/microsoft/STL/pull/5767) in the MSVC Build Tools 14.51.
   * Fixed a broken assertion message in `<syncstream>`'s implementation. [#6509](https://github.com/microsoft/STL/pull/6509)
+  * Fixed bugs in parallel algorithms: [#6517](https://github.com/microsoft/STL/pull/6517)
+    + Parallel `exclusive_scan()`, `inclusive_scan()`, `transform_exclusive_scan()`, and `transform_inclusive_scan()` had bogus code for handling different input and output element types, resulting in heap buffer overflows and incorrect results.
+      - This fixed a regression that was introduced by [#4701](https://github.com/microsoft/STL/pull/4701) in VS 2022 17.12.
+    + Parallel `set_intersection()` produced incorrect results.
+    + Parallel `sort()` terminated under low memory conditions instead of falling back to the serial algorithm.
 - Improved performance:
   * Improved `<regex>` performance:
     + For greedy loops over fixed strings. [#6464](https://github.com/microsoft/STL/pull/6464) [#6486](https://github.com/microsoft/STL/pull/6486)
