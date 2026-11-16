@@ -69,8 +69,6 @@
     + Removed never-exercised machinery for dynamically loading leap second info from the OS, handling negative leap seconds, and handling leap seconds in `file_clock`.
     + Changed `file_clock` to have `to_sys()`/`from_sys()` instead of `to_utc()`/`from_utc()`.
   * Simplified `variant`'s spaceship operator. [#6447](https://github.com/microsoft/STL/pull/6447)
-  * `complex<NonFloating>` now emits a compiler error explaining that it has unspecified behavior according to the Standard. [#5984](https://github.com/microsoft/STL/pull/5984)
-    + Deprecated since VS 2022 17.4 in November 2022.
   * Removed the non-Standard `future_error(error_code)` constructor. [#6510](https://github.com/microsoft/STL/pull/6510)
   * Improved `<mutex>`'s implementation to use the normal machinery for debug assertion dialogs instead of attempting to print messages to `stderr`. [#6511](https://github.com/microsoft/STL/pull/6511)
 - Improved test coverage:
