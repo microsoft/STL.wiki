@@ -73,6 +73,7 @@
   * Simplified `variant`'s spaceship operator. [#6447](https://github.com/microsoft/STL/pull/6447)
   * Removed the non-Standard `future_error(error_code)` constructor. [#6510](https://github.com/microsoft/STL/pull/6510)
   * Improved `<mutex>`'s implementation to use the normal machinery for debug assertion dialogs instead of attempting to print messages to `stderr`. [#6511](https://github.com/microsoft/STL/pull/6511)
+  * The `char_traits` primary template now `static_assert`s that it is only provided for the fundamental character types. [#6099](https://github.com/microsoft/STL/pull/6099)
 - Improved test coverage:
   * Updated our LLVM submodule, including new tests. [#6469](https://github.com/microsoft/STL/pull/6469)
   * Improved tests to be more careful about including headers in the proper Standard modes. [#6516](https://github.com/microsoft/STL/pull/6516)
