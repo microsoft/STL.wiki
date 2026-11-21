@@ -66,6 +66,7 @@
   * Slightly improved the performance of ARM64 SVE vectorized algorithms. [#6515](https://github.com/microsoft/STL/pull/6515)
   * Improved the performance of signed 128-bit multiplications. [#6406](https://github.com/microsoft/STL/pull/6406)
   * Improved `independent_bits_engine` performance by making some computation `constexpr`. [#6497](https://github.com/microsoft/STL/pull/6497)
+  * Significantly improved `normal_distribution` performance by implementing Christopher D. McFarland's [modified ziggurat algorithm](https://arxiv.org/abs/1403.6870). [#6104](https://github.com/microsoft/STL/pull/6104)
 - Enhanced behavior:
   * Updated the STL now that future leap seconds have been abolished, including the possibility of negative leap seconds: [#6507](https://github.com/microsoft/STL/pull/6507)
     + Removed never-exercised machinery for dynamically loading leap second info from the OS, handling negative leap seconds, and handling leap seconds in `file_clock`.
