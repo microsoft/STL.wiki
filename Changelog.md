@@ -53,6 +53,8 @@
       - This fixed a regression that was introduced by [#4701](https://github.com/microsoft/STL/pull/4701) in VS 2022 17.12.
     + Parallel `set_intersection()` produced incorrect results.
     + Parallel `sort()` terminated under low memory conditions instead of falling back to the serial algorithm.
+  * Fixed the x64 AVX2 vectorized implementations of `max_element()`, `minmax_element()`, and their `ranges` counterparts to return correct results. [#6521](https://github.com/microsoft/STL/pull/6521)
+    + This fixed a regression that was introduced by [#4917](https://github.com/microsoft/STL/pull/4917) in VS 2022 17.13.
 - Improved performance:
   * Improved `<regex>` performance:
     + For greedy loops over fixed strings. [#6464](https://github.com/microsoft/STL/pull/6464) [#6486](https://github.com/microsoft/STL/pull/6486)
