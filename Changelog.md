@@ -31,6 +31,8 @@
 <!-- This shipped in VS 2026 18.x. -->
 
 ## MSVC Build Tools 14.53 Preview
+- Merged C++26 features:
+  * [P3029R1](https://wg21.link/P3029R1) [#5692](https://github.com/microsoft/STL/pull/5692) Improving `mdspan` And `span` CTAD
 - Improved C++20/23 modules support:
   * Added Clang support for C++23 [P2465R3](https://wg21.link/P2465R3) Standard Library Modules `std` And `std.compat`. [#5982](https://github.com/microsoft/STL/pull/5982)
     + Also supported when compiling in C++20 mode. This extension is portable to the major Standard Library implementations via an informal agreement between implementers (introduced for MSVC by [#3977](https://github.com/microsoft/STL/pull/3977) in the MSVC Build Tools 14.38 / VS 2022 17.8).
