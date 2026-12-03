@@ -99,7 +99,6 @@
 - Updated `_MSVC_STL_UPDATE`. [#6469](https://github.com/microsoft/STL/pull/6469) [#6498](https://github.com/microsoft/STL/pull/6498)
 
 # MSVC Build Tools 14.52
-<!-- When we create a GitHub release: f023531d8fd0fd668ba9331b349637930611781a -->
 This shipped in VS 2026 18.12.
 
 - The STL is **C++23 feature complete**.
