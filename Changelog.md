@@ -55,7 +55,7 @@
       - This fixed a regression that was introduced by [#4701](https://github.com/microsoft/STL/pull/4701) in VS 2022 17.12.
     + Parallel `set_intersection()` produced incorrect results.
     + Parallel `sort()` terminated under low memory conditions instead of falling back to the serial algorithm.
-  * Fixed the x64 AVX2 vectorized implementations of `min_element()`, `max_element()`, `minmax_element()`, and their `ranges` counterparts to return correct results. [#6521](https://github.com/microsoft/STL/pull/6521)
+  * Fixed the x64 AVX2 vectorized implementations of `min_element()`, `max_element()`, `minmax_element()`, and their `ranges` counterparts to return correct results. [#6521](https://github.com/microsoft/STL/pull/6521) [#6536](https://github.com/microsoft/STL/pull/6536)
     + This fixed a regression that was introduced by [#4917](https://github.com/microsoft/STL/pull/4917) in VS 2022 17.13.
   * Fixed a bug affecting CUDA device code calling `copysign(float, float)`. [#6530](https://github.com/microsoft/STL/pull/6530)
     + This fixed a regression that was introduced by [#6157](https://github.com/microsoft/STL/pull/6157) in the MSVC Build Tools 14.51.
