@@ -62,7 +62,7 @@
 - Improved performance:
   * Improved `<regex>` performance:
     + For greedy loops over fixed strings. [#6464](https://github.com/microsoft/STL/pull/6464) [#6486](https://github.com/microsoft/STL/pull/6486)
-    + For greedy wildcard loops. [#6475](https://github.com/microsoft/STL/pull/6475)
+    + For greedy wildcard loops. [#6475](https://github.com/microsoft/STL/pull/6475) [#6531](https://github.com/microsoft/STL/pull/6531)
     + For greedy single-character loops. [#6499](https://github.com/microsoft/STL/pull/6499)
     + For greedy multi-character loops. [#6506](https://github.com/microsoft/STL/pull/6506)
   * Added ARM64 SVE vectorized implementations of:
