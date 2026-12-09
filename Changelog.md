@@ -103,7 +103,7 @@
     + Updated Google Benchmark to 1.10.0.
 - Build system improvements:
   * Improved how CMake configures the STL's test coverage on ARM64. [#6384](https://github.com/microsoft/STL/pull/6384)
-- Updated `_MSVC_STL_UPDATE`. [#6469](https://github.com/microsoft/STL/pull/6469) [#6498](https://github.com/microsoft/STL/pull/6498)
+- Updated `_MSVC_STL_UPDATE`. [#6469](https://github.com/microsoft/STL/pull/6469) [#6498](https://github.com/microsoft/STL/pull/6498) [#6545](https://github.com/microsoft/STL/pull/6545)
 
 # MSVC Build Tools 14.52
 This shipped in VS 2026 18.12.
