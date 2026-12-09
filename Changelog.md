@@ -37,6 +37,7 @@
   * Added Clang support for C++23 [P2465R3](https://wg21.link/P2465R3) Standard Library Modules `std` And `std.compat`. [#5982](https://github.com/microsoft/STL/pull/5982)
     + Also supported when compiling in C++20 mode. This extension is portable to the major Standard Library implementations via an informal agreement between implementers (introduced for MSVC by [#3977](https://github.com/microsoft/STL/pull/3977) in the MSVC Build Tools 14.38 / VS 2022 17.8).
 - Merged LWG issue resolutions:
+  * [LWG-3417](https://cplusplus.github.io/LWG/issue3417) [#6408](https://github.com/microsoft/STL/pull/6408) Missing `volatile` atomic deprecations
   * [LWG-4072](https://cplusplus.github.io/LWG/issue4072) [#6424](https://github.com/microsoft/STL/pull/6424) `std::optional` comparisons: constrain harder
   * [LWG-4121](https://cplusplus.github.io/LWG/issue4121) [#6457](https://github.com/microsoft/STL/pull/6457) `ranges::to` constructs associative containers via `c.emplace(c.end(), *it)`
   * [LWG-4293](https://cplusplus.github.io/LWG/issue4293) [#6437](https://github.com/microsoft/STL/pull/6437) `span::subspan`/`first`/`last` chooses wrong constructor when `T` is `const`-qualified `bool`
