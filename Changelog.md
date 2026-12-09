@@ -38,6 +38,7 @@
   * Added Clang support for C++23 [P2465R3](https://wg21.link/P2465R3) Standard Library Modules `std` And `std.compat`. [#5982](https://github.com/microsoft/STL/pull/5982)
     + Also supported when compiling in C++20 mode. This extension is portable to the major Standard Library implementations via an informal agreement between implementers (introduced for MSVC by [#3977](https://github.com/microsoft/STL/pull/3977) in the MSVC Build Tools 14.38 / VS 2022 17.8).
 - Merged LWG issue resolutions:
+  * [LWG-3353](https://cplusplus.github.io/LWG/issue3353) [#6600](https://github.com/microsoft/STL/pull/6600) `locale`'s copy assignment operator should return `locale&`
   * [LWG-3417](https://cplusplus.github.io/LWG/issue3417) [#6408](https://github.com/microsoft/STL/pull/6408) Missing `volatile` atomic deprecations
   * [LWG-3832](https://cplusplus.github.io/LWG/issue3832) [#6584](https://github.com/microsoft/STL/pull/6584) Missing change for `elements_view::`*`iterator`* in [LWG-3798](https://cplusplus.github.io/LWG/issue3798)
   * [LWG-3898](https://cplusplus.github.io/LWG/issue3898) [#6571](https://github.com/microsoft/STL/pull/6571) Possibly unintended preconditions for completion functions of `std::barrier`
