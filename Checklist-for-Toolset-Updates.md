@@ -81,7 +81,7 @@ Toolset Update
      + Defined in `stl/inc/yvals_core.h`
 1. In `azure-devops`, run the following commands to update the pool names in `azure-devops/config.yml`:
    * Run `.\create-1es-hosted-pool.ps1 -VMSku 'Fadsv7'` to update `x64PoolName`.
-   * Run `.\create-1es-hosted-pool.ps1 -VMSku 'Dpdsv6'` to update `arm64PoolName`.
+   * Run `.\create-1es-hosted-pool.ps1 -VMSku 'Dpdsv7'` to update `arm64PoolName`.
    * You can run these commands in parallel.
    * This should take approximately 40 minutes. Update this page if the expected time seems to be consistently wrong.
 1. Create/update a PR from your branch to microsoft/STL.
