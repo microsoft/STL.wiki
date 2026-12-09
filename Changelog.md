@@ -65,6 +65,7 @@
     + For greedy wildcard loops. [#6475](https://github.com/microsoft/STL/pull/6475) [#6531](https://github.com/microsoft/STL/pull/6531)
     + For greedy single-character loops. [#6499](https://github.com/microsoft/STL/pull/6499)
     + For greedy multi-character loops. [#6506](https://github.com/microsoft/STL/pull/6506)
+    + For greedy loops of small or negated empty character classes. [#6540](https://github.com/microsoft/STL/pull/6540)
   * Added ARM64 SVE vectorized implementations of:
     + `unique()`, `unique_copy()`, `ranges::unique`, `ranges::unique_copy`. [#6462](https://github.com/microsoft/STL/pull/6462)
   * Added ARM64 SVE2 vectorized implementations of:
