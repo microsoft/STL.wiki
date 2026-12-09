@@ -70,6 +70,8 @@
   * Added ARM64 SVE2 vectorized implementations of:
     + `find_first_of()`, `ranges::find_first_of`, `basic_string::find_first_of()`, and `basic_string_view::find_first_of()` for 1-byte and 2-byte elements. [#6468](https://github.com/microsoft/STL/pull/6468)
   * Slightly improved the performance of ARM64 SVE vectorized algorithms. [#6515](https://github.com/microsoft/STL/pull/6515)
+  * Skipped dead scalar code, slightly improving the x64/x86 vectorized implementations of:
+    + The `minmax_element()` and `minmax()` families, and their `ranges` counterparts. [#6537](https://github.com/microsoft/STL/pull/6537)
   * Improved the performance of signed 128-bit multiplications. [#6406](https://github.com/microsoft/STL/pull/6406)
   * Improved `independent_bits_engine` performance by making some computation `constexpr`. [#6497](https://github.com/microsoft/STL/pull/6497)
   * Significantly improved `normal_distribution` performance by implementing Christopher D. McFarland's [modified ziggurat algorithm](https://arxiv.org/abs/1403.6870). [#6104](https://github.com/microsoft/STL/pull/6104)
