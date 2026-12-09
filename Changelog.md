@@ -41,6 +41,7 @@
   * [LWG-3417](https://cplusplus.github.io/LWG/issue3417) [#6408](https://github.com/microsoft/STL/pull/6408) Missing `volatile` atomic deprecations
   * [LWG-4072](https://cplusplus.github.io/LWG/issue4072) [#6424](https://github.com/microsoft/STL/pull/6424) `std::optional` comparisons: constrain harder
   * [LWG-4121](https://cplusplus.github.io/LWG/issue4121) [#6457](https://github.com/microsoft/STL/pull/6457) `ranges::to` constructs associative containers via `c.emplace(c.end(), *it)`
+  * [LWG-4159](https://cplusplus.github.io/LWG/issue4159) [#6555](https://github.com/microsoft/STL/pull/6555) Uses-allocator construction mechanisms should be opted out for node handles
   * [LWG-4293](https://cplusplus.github.io/LWG/issue4293) [#6437](https://github.com/microsoft/STL/pull/6437) `span::subspan`/`first`/`last` chooses wrong constructor when `T` is `const`-qualified `bool`
   * [LWG-4487](https://cplusplus.github.io/LWG/issue4487) [#6554](https://github.com/microsoft/STL/pull/6554) Is member `is_steady` of a *Cpp17Clock* type required to be usable in constant expressions?
 - Fixed bugs:
