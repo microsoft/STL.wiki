@@ -39,6 +39,7 @@
     + Also supported when compiling in C++20 mode. This extension is portable to the major Standard Library implementations via an informal agreement between implementers (introduced for MSVC by [#3977](https://github.com/microsoft/STL/pull/3977) in the MSVC Build Tools 14.38 / VS 2022 17.8).
 - Merged LWG issue resolutions:
   * [LWG-3417](https://cplusplus.github.io/LWG/issue3417) [#6408](https://github.com/microsoft/STL/pull/6408) Missing `volatile` atomic deprecations
+  * [LWG-3832](https://cplusplus.github.io/LWG/issue3832) [#6584](https://github.com/microsoft/STL/pull/6584) Missing change for `elements_view::`*`iterator`* in [LWG-3798](https://cplusplus.github.io/LWG/issue3798)
   * [LWG-3898](https://cplusplus.github.io/LWG/issue3898) [#6571](https://github.com/microsoft/STL/pull/6571) Possibly unintended preconditions for completion functions of `std::barrier`
   * [LWG-4072](https://cplusplus.github.io/LWG/issue4072) [#6424](https://github.com/microsoft/STL/pull/6424) `std::optional` comparisons: constrain harder
   * [LWG-4121](https://cplusplus.github.io/LWG/issue4121) [#6457](https://github.com/microsoft/STL/pull/6457) `ranges::to` constructs associative containers via `c.emplace(c.end(), *it)`
