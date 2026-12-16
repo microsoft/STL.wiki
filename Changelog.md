@@ -66,6 +66,9 @@
     + This fixed a regression that was introduced by [#4917](https://github.com/microsoft/STL/pull/4917) in VS 2022 17.13.
   * Fixed a bug affecting CUDA device code calling `copysign(float, float)`. [#6530](https://github.com/microsoft/STL/pull/6530)
     + This fixed a regression that was introduced by [#6157](https://github.com/microsoft/STL/pull/6157) in the MSVC Build Tools 14.51.
+  * Fixed `/Zc:cmath`'s behavior when it replaces inclusions of `<math.h>` with the STL-internal `<__msvc_math.hpp>` powered by LLVM-libc: [#6619](https://github.com/microsoft/STL/pull/6619)
+    + The header's idempotency has been relaxed to match the UCRT's behavior, so defining [`_USE_MATH_DEFINES`](https://learn.microsoft.com/cpp/c-runtime-library/math-constants) and including the header again will make the macro take effect. (The STL's `<cmath>` remains truly idempotent.)
+    + The header now provides `abs(int)`, `abs(long)`, and `abs(long long)`, which is superior to the UCRT's behavior of providing only `abs(int)`.
 - Improved performance:
   * Improved `<regex>` performance: [#6612](https://github.com/microsoft/STL/pull/6612)
     + For greedy loops over fixed strings. [#6464](https://github.com/microsoft/STL/pull/6464) [#6486](https://github.com/microsoft/STL/pull/6486)
