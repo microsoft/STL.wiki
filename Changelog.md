@@ -67,7 +67,7 @@
   * Fixed a bug affecting CUDA device code calling `copysign(float, float)`. [#6530](https://github.com/microsoft/STL/pull/6530)
     + This fixed a regression that was introduced by [#6157](https://github.com/microsoft/STL/pull/6157) in the MSVC Build Tools 14.51.
 - Improved performance:
-  * Improved `<regex>` performance:
+  * Improved `<regex>` performance: [#6612](https://github.com/microsoft/STL/pull/6612)
     + For greedy loops over fixed strings. [#6464](https://github.com/microsoft/STL/pull/6464) [#6486](https://github.com/microsoft/STL/pull/6486)
     + For greedy wildcard loops. [#6475](https://github.com/microsoft/STL/pull/6475) [#6531](https://github.com/microsoft/STL/pull/6531)
     + For greedy single-character loops. [#6499](https://github.com/microsoft/STL/pull/6499)
