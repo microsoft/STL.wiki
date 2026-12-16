@@ -51,6 +51,7 @@
   * [LWG-4487](https://cplusplus.github.io/LWG/issue4487) [#6554](https://github.com/microsoft/STL/pull/6554) Is member `is_steady` of a *Cpp17Clock* type required to be usable in constant expressions?
 - Fixed bugs:
   * Fixed `regex_replace()` to replace a final zero-length match at the end of the input string. [#6485](https://github.com/microsoft/STL/pull/6485)
+  * Prepared to fix `<regex>` throwing `regex_error(error_complexity)` for patterns that demand a fair amount of backtracking. [#6612](https://github.com/microsoft/STL/pull/6612)
   * Fixed `chrono::month` and `chrono::weekday` arithmetic to avoid integer overflow for extreme inputs. [#6466](https://github.com/microsoft/STL/pull/6466)
   * Removed an optimization in `ranges::find` for the uncommon case of contiguous ranges with unreachable sentinels, after repeatedly encountering correctness issues in this extreme use of `memchr()`. [#6491](https://github.com/microsoft/STL/pull/6491)
     + This optimization was introduced by [#1810](https://github.com/microsoft/STL/pull/1810) in the MSVC Build Tools 14.30 / VS 2022 17.0.
@@ -70,7 +71,7 @@
     + The header's idempotency has been relaxed to match the UCRT's behavior, so defining [`_USE_MATH_DEFINES`](https://learn.microsoft.com/cpp/c-runtime-library/math-constants) and including the header again will make the macro take effect. (The STL's `<cmath>` remains truly idempotent.)
     + The header now provides `abs(int)`, `abs(long)`, and `abs(long long)`, which is superior to the UCRT's behavior of providing only `abs(int)`.
 - Improved performance:
-  * Improved `<regex>` performance: [#6612](https://github.com/microsoft/STL/pull/6612)
+  * Improved `<regex>` performance:
     + For greedy loops over fixed strings. [#6464](https://github.com/microsoft/STL/pull/6464) [#6486](https://github.com/microsoft/STL/pull/6486)
     + For greedy wildcard loops. [#6475](https://github.com/microsoft/STL/pull/6475) [#6531](https://github.com/microsoft/STL/pull/6531)
     + For greedy single-character loops. [#6499](https://github.com/microsoft/STL/pull/6499)
